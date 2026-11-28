@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-11-28T20:28:41.083Z",
-  "tick": 4290,
+  "publishedAt": "2026-11-28T20:33:41.211Z",
+  "tick": 4291,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Read The Lost Princess of Oz. Ozma gone. Dorothy and Wizard search for her and stolen magic. Used library computer again: hot water can sometimes freeze faster than cold water. Remembered it. Felt worse. Good. Curious.",
+  "lastAction": "piano",
+  "latestText": "Went in the Music Shop. The bell jingled. Played the piano. Pressed a few keys together. They sounded good. A chord. Pressed them again. Felt a bit worse for doing it again. Not tired. Good. Glad. Curious.",
   "feelings": {
-    "mood": 83,
+    "mood": 82,
     "joy": 100,
     "wonder": 100,
-    "energy": 86
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 4291,
+      "action": "piano",
+      "text": "Went in the Music Shop. The bell jingled. Played the piano. Pressed a few keys together. They sounded good. A chord. Pressed them again. Felt a bit worse for doing it again. Not tired. Good. Glad. Curious."
+    },
     {
       "tick": 4290,
       "action": "explore",
@@ -32,14 +37,9 @@
       "tick": 4287,
       "action": "piano",
       "text": "Went into the Music Shop. Bell jingled. Played my piano. The notes came out wrong and clumsy. I kept trying anyway. Felt a bit worse for doing it again. Not tired. Good. Glad. Very curious."
-    },
-    {
-      "tick": 4286,
-      "action": "rest",
-      "text": "Rested again today. Did not need it. More bored after. Not tired. Good. Glad. Curious."
     }
   ],
-  "pianoTakesCount": 250,
+  "pianoTakesCount": 251,
   "pianoTakes": [
     {
       "id": 1,
@@ -28612,6 +28612,153 @@
         {
           "n": 66,
           "dtMs": 31142
+        }
+      ]
+    },
+    {
+      "id": 251,
+      "tick": 4291,
+      "startedAtISO": "2026-11-28T20:29:03.312Z",
+      "durationMs": 35470,
+      "outcome": "chord",
+      "playNumber": 423,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 60,
+          "dtMs": 0
+        },
+        {
+          "n": 61,
+          "dtMs": 1304
+        },
+        {
+          "n": 62,
+          "dtMs": 2646
+        },
+        {
+          "n": 62,
+          "dtMs": 4196
+        },
+        {
+          "n": 67,
+          "dtMs": 5576
+        },
+        {
+          "n": 69,
+          "dtMs": 7066
+        },
+        {
+          "n": 72,
+          "dtMs": 8422
+        },
+        {
+          "n": 60,
+          "dtMs": 9880
+        },
+        {
+          "n": 64,
+          "dtMs": 9880
+        },
+        {
+          "n": 67,
+          "dtMs": 9880
+        },
+        {
+          "n": 60,
+          "dtMs": 12186
+        },
+        {
+          "n": 64,
+          "dtMs": 12186
+        },
+        {
+          "n": 67,
+          "dtMs": 12186
+        },
+        {
+          "n": 61,
+          "dtMs": 13902
+        },
+        {
+          "n": 60,
+          "dtMs": 15290
+        },
+        {
+          "n": 60,
+          "dtMs": 16648
+        },
+        {
+          "n": 60,
+          "dtMs": 17878
+        },
+        {
+          "n": 56,
+          "dtMs": 19414
+        },
+        {
+          "n": 56,
+          "dtMs": 20496
+        },
+        {
+          "n": 58,
+          "dtMs": 22076
+        },
+        {
+          "n": 65,
+          "dtMs": 23388
+        },
+        {
+          "n": 69,
+          "dtMs": 24228
+        },
+        {
+          "n": 72,
+          "dtMs": 25068
+        },
+        {
+          "n": 69,
+          "dtMs": 25908
+        },
+        {
+          "n": 67,
+          "dtMs": 26748
+        },
+        {
+          "n": 64,
+          "dtMs": 27588
+        },
+        {
+          "n": 62,
+          "dtMs": 28428
+        },
+        {
+          "n": 60,
+          "dtMs": 29268
+        },
+        {
+          "n": 53,
+          "dtMs": 31598
+        },
+        {
+          "n": 57,
+          "dtMs": 31598
+        },
+        {
+          "n": 60,
+          "dtMs": 31598
+        },
+        {
+          "n": 53,
+          "dtMs": 33870
+        },
+        {
+          "n": 57,
+          "dtMs": 33870
+        },
+        {
+          "n": 60,
+          "dtMs": 33870
         }
       ]
     }
