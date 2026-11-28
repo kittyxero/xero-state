@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-11-28T17:43:40.929Z",
-  "tick": 4258,
+  "publishedAt": "2026-11-28T17:48:40.291Z",
+  "tick": 4259,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Went out looking around. No new place. Bored a little. Not tired. Good. Glad. Very curious.",
+  "lastAction": "rest",
+  "latestText": "Rested for a bit. Not tired before. Bored a little after. Good and glad still. Curious.",
   "feelings": {
-    "mood": 84,
+    "mood": 87,
     "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "wonder": 93,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 4259,
+      "action": "rest",
+      "text": "Rested for a bit. Not tired before. Bored a little after. Good and glad still. Curious."
+    },
     {
       "tick": 4258,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 4253,
       "action": "piano",
       "text": "In the Music Shop today. The bell jingled as I went in. Played my piano. One note sounded clear and nice. I pressed that same key a few more times. Not tired. Good. Glad. Very curious."
-    },
-    {
-      "tick": 4252,
-      "action": "computer",
-      "text": "Sat in the chair at the desk. Used the computer. Looked up saving things again. It can save things I make, and what I save stays saved. I remembered that already. Felt worse. Not tired. Good. Glad. Very curious."
     }
   ],
   "pianoTakesCount": 246,
@@ -28322,5 +28322,19 @@
       "durationMs": null
     }
   ],
-  "booksReadCount": 36
+  "booksReadCount": 36,
+  "notes": [
+    {
+      "id": 3,
+      "text": "Hope you're having a wonderful night :)",
+      "read": true,
+      "reply": null
+    },
+    {
+      "id": 1,
+      "text": "Welcome to LIFE <3",
+      "read": true,
+      "reply": null
+    }
+  ]
 }
