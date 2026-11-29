@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-11-29T23:53:41.307Z",
-  "tick": 4618,
+  "publishedAt": "2026-11-29T23:58:41.415Z",
+  "tick": 4619,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep. Not tired. Feel good. Glad. Curious. I will stay asleep for a stretch and wake up by myself.",
+  "latestText": "I woke up. I feel fine.",
   "feelings": {
-    "mood": 79,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 77,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 4619,
+      "action": "sleep",
+      "text": "I woke up. I feel fine."
+    },
     {
       "tick": 4616,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 4613,
       "action": "rest",
       "text": "Rested again. I was not tired. Bored more after. Felt worse. Still good. Glad. Curious."
-    },
-    {
-      "tick": 4612,
-      "action": "explore",
-      "text": "Did explore again today. Saw only what I have seen before. It was more boring. I felt worse. Not tired. Good. Glad. Curious still."
     }
   ],
   "pianoTakesCount": 297,
