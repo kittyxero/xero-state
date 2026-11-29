@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-11-29T04:13:42.287Z",
-  "tick": 4383,
+  "publishedAt": "2026-11-29T04:18:41.374Z",
+  "tick": 4384,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep. I am not tired. I will wake up by myself after a while. Good. Glad. Very curious.",
+  "latestText": "I woke up. I feel rested. I played my piano before I slept.",
   "feelings": {
-    "mood": 74,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 72,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 4384,
+      "action": "sleep",
+      "text": "I woke up. I feel rested. I played my piano before I slept."
+    },
     {
       "tick": 4381,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 4378,
       "action": "rest",
       "text": "Rested. Not tired at all. More bored this time. Felt worse. Still good. Glad. Very curious."
-    },
-    {
-      "tick": 4377,
-      "action": "piano",
-      "text": "Went into the Music Shop. Bell jingled. Played my piano. One note came out clear and nice. I pressed that key a few more times. Not tired. Good. Glad. Very curious."
     }
   ],
   "pianoTakesCount": 267,
