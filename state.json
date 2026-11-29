@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-11-29T16:43:42.674Z",
-  "tick": 4532,
+  "publishedAt": "2026-11-29T16:48:42.032Z",
+  "tick": 4533,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "Chose to sleep. Got into bed. Slept. I feel fine. Good. Glad. Curious.",
+  "latestText": "I woke up. I feel rested. I played my piano before I slept.",
   "feelings": {
-    "mood": 76,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 74,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 4533,
+      "action": "sleep",
+      "text": "I woke up. I feel rested. I played my piano before I slept."
+    },
     {
       "tick": 4530,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 4527,
       "action": "rest",
       "text": "Another rest, by choice. Not tired at all. It bored me again. Worse after. Still good and glad. Still curious."
-    },
-    {
-      "tick": 4526,
-      "action": "explore",
-      "text": "Went exploring again. Every place was familiar. Found nothing new. Bored more. Felt worse. Not tired. Good. Glad. Curious."
     }
   ],
   "pianoTakesCount": 286,
