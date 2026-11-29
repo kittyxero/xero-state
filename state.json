@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-11-29T18:28:40.565Z",
-  "tick": 4553,
+  "publishedAt": "2026-11-29T18:33:41.736Z",
+  "tick": 4554,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested. I was not tired. Bored a bit after. Good. Glad. Curious.",
+  "lastAction": "piano",
+  "latestText": "Went to the Music Shop and went in. Bell jingled. Sat and played the piano. A few keys together sounded good, a chord. I played that chord again. Not tired. Glad. Curious.",
   "feelings": {
-    "mood": 87,
-    "joy": 95,
-    "wonder": 94,
-    "energy": 100
+    "mood": 94,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 4554,
+      "action": "piano",
+      "text": "Went to the Music Shop and went in. Bell jingled. Sat and played the piano. A few keys together sounded good, a chord. I played that chord again. Not tired. Glad. Curious."
+    },
     {
       "tick": 4553,
       "action": "rest",
@@ -32,14 +37,9 @@
       "tick": 4550,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 4547,
-      "action": "sleep",
-      "text": "Went to bed to sleep. Slept for a bit. Woke up feeling rested. Not tired. Good. Glad. Curious."
     }
   ],
-  "pianoTakesCount": 288,
+  "pianoTakesCount": 289,
   "pianoTakes": [
     {
       "id": 1,
@@ -32654,6 +32654,161 @@
         {
           "n": 60,
           "dtMs": 29770
+        }
+      ]
+    },
+    {
+      "id": 289,
+      "tick": 4554,
+      "startedAtISO": "2026-11-29T18:28:56.059Z",
+      "durationMs": 37632,
+      "outcome": "chord",
+      "playNumber": 461,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 58,
+          "dtMs": 0
+        },
+        {
+          "n": 61,
+          "dtMs": 1278
+        },
+        {
+          "n": 57,
+          "dtMs": 2714
+        },
+        {
+          "n": 59,
+          "dtMs": 4140
+        },
+        {
+          "n": 59,
+          "dtMs": 5198
+        },
+        {
+          "n": 58,
+          "dtMs": 6690
+        },
+        {
+          "n": 56,
+          "dtMs": 8086
+        },
+        {
+          "n": 55,
+          "dtMs": 9650
+        },
+        {
+          "n": 55,
+          "dtMs": 10712
+        },
+        {
+          "n": 57,
+          "dtMs": 12008
+        },
+        {
+          "n": 61,
+          "dtMs": 12008
+        },
+        {
+          "n": 64,
+          "dtMs": 12008
+        },
+        {
+          "n": 57,
+          "dtMs": 14270
+        },
+        {
+          "n": 61,
+          "dtMs": 14270
+        },
+        {
+          "n": 64,
+          "dtMs": 14270
+        },
+        {
+          "n": 63,
+          "dtMs": 15928
+        },
+        {
+          "n": 64,
+          "dtMs": 17270
+        },
+        {
+          "n": 64,
+          "dtMs": 18562
+        },
+        {
+          "n": 65,
+          "dtMs": 20068
+        },
+        {
+          "n": 67,
+          "dtMs": 21482
+        },
+        {
+          "n": 67,
+          "dtMs": 22732
+        },
+        {
+          "n": 63,
+          "dtMs": 24294
+        },
+        {
+          "n": 72,
+          "dtMs": 25736
+        },
+        {
+          "n": 76,
+          "dtMs": 26576
+        },
+        {
+          "n": 79,
+          "dtMs": 27416
+        },
+        {
+          "n": 76,
+          "dtMs": 28256
+        },
+        {
+          "n": 72,
+          "dtMs": 29096
+        },
+        {
+          "n": 69,
+          "dtMs": 29936
+        },
+        {
+          "n": 67,
+          "dtMs": 30776
+        },
+        {
+          "n": 64,
+          "dtMs": 31616
+        },
+        {
+          "n": 55,
+          "dtMs": 33760
+        },
+        {
+          "n": 59,
+          "dtMs": 33760
+        },
+        {
+          "n": 62,
+          "dtMs": 33760
+        },
+        {
+          "n": 55,
+          "dtMs": 36032
+        },
+        {
+          "n": 59,
+          "dtMs": 36032
+        },
+        {
+          "n": 62,
+          "dtMs": 36032
         }
       ]
     }
