@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-11-29T10:23:41.359Z",
-  "tick": 4456,
+  "publishedAt": "2026-11-29T10:28:41.509Z",
+  "tick": 4457,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Sat in the chair at the desk. Used the computer in my apartment. Looked up hot water again. Hot water can sometimes freeze faster than cold water. I remembered that already. Not tired. Good. Glad. Very curious.",
+  "lastAction": "piano",
+  "latestText": "In the Music Shop again. Bell jingled going in. At my piano I played one note. It sounded clear and nice. Pressed that same key a few times more. Boring again. Felt worse. Not tired. Good. Glad. Very curious.",
   "feelings": {
-    "mood": 90,
+    "mood": 86,
     "joy": 100,
     "wonder": 100,
-    "energy": 91
+    "energy": 82
   },
   "recentDiary": [
+    {
+      "tick": 4457,
+      "action": "piano",
+      "text": "In the Music Shop again. Bell jingled going in. At my piano I played one note. It sounded clear and nice. Pressed that same key a few times more. Boring again. Felt worse. Not tired. Good. Glad. Very curious."
+    },
     {
       "tick": 4456,
       "action": "computer",
@@ -32,14 +37,9 @@
       "tick": 4453,
       "action": "piano",
       "text": "In the Music Shop today. Bell jingled on the way in. At the piano, I pressed a few keys at once. They sounded good together. A chord. Pressed them again. Not tired. Good. Glad. Very curious."
-    },
-    {
-      "tick": 4452,
-      "action": "rest",
-      "text": "Rested today. Did not need to. Bored a little after. Felt worse. Not tired. Good. Glad. Very curious."
     }
   ],
-  "pianoTakesCount": 278,
+  "pianoTakesCount": 279,
   "pianoTakes": [
     {
       "id": 1,
@@ -31480,6 +31480,121 @@
         {
           "n": 62,
           "dtMs": 29594
+        }
+      ]
+    },
+    {
+      "id": 279,
+      "tick": 4457,
+      "startedAtISO": "2026-11-29T10:23:50.235Z",
+      "durationMs": 34710,
+      "outcome": "note",
+      "playNumber": 451,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 63,
+          "dtMs": 0
+        },
+        {
+          "n": 63,
+          "dtMs": 1682
+        },
+        {
+          "n": 59,
+          "dtMs": 3258
+        },
+        {
+          "n": 58,
+          "dtMs": 4690
+        },
+        {
+          "n": 58,
+          "dtMs": 6152
+        },
+        {
+          "n": 58,
+          "dtMs": 7888
+        },
+        {
+          "n": 58,
+          "dtMs": 9106
+        },
+        {
+          "n": 57,
+          "dtMs": 10860
+        },
+        {
+          "n": 57,
+          "dtMs": 12042
+        },
+        {
+          "n": 55,
+          "dtMs": 13618
+        },
+        {
+          "n": 53,
+          "dtMs": 15058
+        },
+        {
+          "n": 72,
+          "dtMs": 16760
+        },
+        {
+          "n": 72,
+          "dtMs": 17872
+        },
+        {
+          "n": 72,
+          "dtMs": 18972
+        },
+        {
+          "n": 72,
+          "dtMs": 20034
+        },
+        {
+          "n": 57,
+          "dtMs": 22328
+        },
+        {
+          "n": 60,
+          "dtMs": 23834
+        },
+        {
+          "n": 60,
+          "dtMs": 25502
+        },
+        {
+          "n": 60,
+          "dtMs": 27230
+        },
+        {
+          "n": 64,
+          "dtMs": 28070
+        },
+        {
+          "n": 67,
+          "dtMs": 28910
+        },
+        {
+          "n": 72,
+          "dtMs": 29750
+        },
+        {
+          "n": 67,
+          "dtMs": 30590
+        },
+        {
+          "n": 64,
+          "dtMs": 31430
+        },
+        {
+          "n": 62,
+          "dtMs": 32270
+        },
+        {
+          "n": 60,
+          "dtMs": 33110
         }
       ]
     }
