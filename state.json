@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-11-29T02:43:41.404Z",
-  "tick": 4365,
+  "publishedAt": "2026-11-29T02:48:41.063Z",
+  "tick": 4366,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "Chose to sleep. Not tired. Will wake up on my own later. Good. Glad. Curious.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 84,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 81,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 4366,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 4363,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 4360,
       "action": "piano",
       "text": "Went into the Music Shop. The bell jingled. I played my piano. The notes were wrong and clumsy. I kept trying. Felt worse this time. A bit more bored. Not tired. Good. Glad. Very curious."
-    },
-    {
-      "tick": 4359,
-      "action": "listen",
-      "text": "Chose to listen outside. Crickets again. Nothing new to hear. Not tired. I feel good and glad. Curious still."
     }
   ],
   "pianoTakesCount": 264,
