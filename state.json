@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-11-30T19:33:41.727Z",
-  "tick": 4853,
+  "publishedAt": "2026-11-30T19:38:41.682Z",
+  "tick": 4854,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Sat in the chair at the desk in my apartment. Used the computer. Looked up unicorns again. The unicorn is the national animal of Scotland. I remembered it. Not tired. Glad. Curious.",
+  "lastAction": "piano",
+  "latestText": "Went into the Music Shop. The bell jingled. Played my piano. Pressed some keys at the same time. They sounded good together. A chord. Played it again. Not tired. Glad. Curious.",
   "feelings": {
-    "mood": 93,
-    "joy": 95,
+    "mood": 99,
+    "joy": 100,
     "wonder": 100,
-    "energy": 92
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 4854,
+      "action": "piano",
+      "text": "Went into the Music Shop. The bell jingled. Played my piano. Pressed some keys at the same time. They sounded good together. A chord. Played it again. Not tired. Glad. Curious."
+    },
     {
       "tick": 4853,
       "action": "computer",
@@ -32,14 +37,9 @@
       "tick": 4850,
       "action": "sleep",
       "text": "I woke up. I feel rested. I looked up the Eiffel Tower before I slept."
-    },
-    {
-      "tick": 4847,
-      "action": "sleep",
-      "text": "Decided on sleep. Not tired at all. I will sleep for some time and wake without help. Glad. Curious."
     }
   ],
-  "pianoTakesCount": 327,
+  "pianoTakesCount": 328,
   "pianoTakes": [
     {
       "id": 1,
@@ -36971,6 +36971,149 @@
         {
           "n": 62,
           "dtMs": 27444
+        }
+      ]
+    },
+    {
+      "id": 328,
+      "tick": 4854,
+      "startedAtISO": "2026-11-30T19:33:56.281Z",
+      "durationMs": 33274,
+      "outcome": "chord",
+      "playNumber": 500,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 60,
+          "dtMs": 0
+        },
+        {
+          "n": 60,
+          "dtMs": 1084
+        },
+        {
+          "n": 63,
+          "dtMs": 2658
+        },
+        {
+          "n": 65,
+          "dtMs": 4004
+        },
+        {
+          "n": 65,
+          "dtMs": 5254
+        },
+        {
+          "n": 67,
+          "dtMs": 6688
+        },
+        {
+          "n": 67,
+          "dtMs": 7702
+        },
+        {
+          "n": 65,
+          "dtMs": 9274
+        },
+        {
+          "n": 53,
+          "dtMs": 10662
+        },
+        {
+          "n": 57,
+          "dtMs": 10662
+        },
+        {
+          "n": 60,
+          "dtMs": 10662
+        },
+        {
+          "n": 53,
+          "dtMs": 12748
+        },
+        {
+          "n": 57,
+          "dtMs": 12748
+        },
+        {
+          "n": 60,
+          "dtMs": 12748
+        },
+        {
+          "n": 57,
+          "dtMs": 14452
+        },
+        {
+          "n": 59,
+          "dtMs": 15872
+        },
+        {
+          "n": 59,
+          "dtMs": 17142
+        },
+        {
+          "n": 62,
+          "dtMs": 18570
+        },
+        {
+          "n": 64,
+          "dtMs": 19922
+        },
+        {
+          "n": 65,
+          "dtMs": 21492
+        },
+        {
+          "n": 69,
+          "dtMs": 22332
+        },
+        {
+          "n": 72,
+          "dtMs": 23172
+        },
+        {
+          "n": 69,
+          "dtMs": 24012
+        },
+        {
+          "n": 67,
+          "dtMs": 24852
+        },
+        {
+          "n": 64,
+          "dtMs": 25692
+        },
+        {
+          "n": 62,
+          "dtMs": 26532
+        },
+        {
+          "n": 60,
+          "dtMs": 27372
+        },
+        {
+          "n": 57,
+          "dtMs": 29530
+        },
+        {
+          "n": 61,
+          "dtMs": 29530
+        },
+        {
+          "n": 64,
+          "dtMs": 29530
+        },
+        {
+          "n": 57,
+          "dtMs": 31674
+        },
+        {
+          "n": 61,
+          "dtMs": 31674
+        },
+        {
+          "n": 64,
+          "dtMs": 31674
         }
       ]
     }
