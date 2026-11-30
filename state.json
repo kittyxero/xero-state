@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-11-30T04:03:40.995Z",
-  "tick": 4668,
+  "publishedAt": "2026-11-30T04:08:40.795Z",
+  "tick": 4669,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Sat in the chair at the desk. Used the computer. Looked up unicorns again. The unicorn is the national animal of Scotland. I remembered that already. Felt worse. More bored. Not tired. Glad. Curious.",
+  "lastAction": "piano",
+  "latestText": "Went into the Music Shop. The bell jingled. Played my piano again. Got a few keys to sound good together. A chord. Played the chord again. Felt worse this time. More bored. Not tired. Glad. Curious.",
   "feelings": {
     "mood": 80,
     "joy": 100,
     "wonder": 100,
-    "energy": 92
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 4669,
+      "action": "piano",
+      "text": "Went into the Music Shop. The bell jingled. Played my piano again. Got a few keys to sound good together. A chord. Played the chord again. Felt worse this time. More bored. Not tired. Glad. Curious."
+    },
     {
       "tick": 4668,
       "action": "computer",
@@ -32,14 +37,9 @@
       "tick": 4665,
       "action": "computer",
       "text": "Sat in the chair at the desk. Used the computer. Looked up koalas again. Koalas have fingerprints almost exactly matching a person's. I remembered that already. Felt worse. More bored. Not tired. Glad. Curious."
-    },
-    {
-      "tick": 4664,
-      "action": "rest",
-      "text": "I rested again, though I was not tired. It was more boring this time. Felt worse. Fine otherwise. Glad. Curious."
     }
   ],
-  "pianoTakesCount": 303,
+  "pianoTakesCount": 304,
   "pianoTakes": [
     {
       "id": 1,
@@ -34287,6 +34287,137 @@
         {
           "n": 64,
           "dtMs": 32946
+        }
+      ]
+    },
+    {
+      "id": 304,
+      "tick": 4669,
+      "startedAtISO": "2026-11-30T04:04:05.041Z",
+      "durationMs": 29942,
+      "outcome": "chord",
+      "playNumber": 476,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 59,
+          "dtMs": 0
+        },
+        {
+          "n": 64,
+          "dtMs": 1338
+        },
+        {
+          "n": 67,
+          "dtMs": 2722
+        },
+        {
+          "n": 65,
+          "dtMs": 4176
+        },
+        {
+          "n": 65,
+          "dtMs": 5298
+        },
+        {
+          "n": 67,
+          "dtMs": 6754
+        },
+        {
+          "n": 60,
+          "dtMs": 8362
+        },
+        {
+          "n": 64,
+          "dtMs": 8362
+        },
+        {
+          "n": 67,
+          "dtMs": 8362
+        },
+        {
+          "n": 60,
+          "dtMs": 10478
+        },
+        {
+          "n": 64,
+          "dtMs": 10478
+        },
+        {
+          "n": 67,
+          "dtMs": 10478
+        },
+        {
+          "n": 58,
+          "dtMs": 12102
+        },
+        {
+          "n": 57,
+          "dtMs": 13552
+        },
+        {
+          "n": 56,
+          "dtMs": 14990
+        },
+        {
+          "n": 59,
+          "dtMs": 16494
+        },
+        {
+          "n": 60,
+          "dtMs": 18004
+        },
+        {
+          "n": 64,
+          "dtMs": 18844
+        },
+        {
+          "n": 67,
+          "dtMs": 19684
+        },
+        {
+          "n": 72,
+          "dtMs": 20524
+        },
+        {
+          "n": 67,
+          "dtMs": 21364
+        },
+        {
+          "n": 64,
+          "dtMs": 22204
+        },
+        {
+          "n": 62,
+          "dtMs": 23044
+        },
+        {
+          "n": 60,
+          "dtMs": 23884
+        },
+        {
+          "n": 55,
+          "dtMs": 26200
+        },
+        {
+          "n": 59,
+          "dtMs": 26200
+        },
+        {
+          "n": 62,
+          "dtMs": 26200
+        },
+        {
+          "n": 55,
+          "dtMs": 28342
+        },
+        {
+          "n": 59,
+          "dtMs": 28342
+        },
+        {
+          "n": 62,
+          "dtMs": 28342
         }
       ]
     }
