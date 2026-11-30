@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-11-30T22:53:42.508Z",
-  "tick": 4893,
+  "publishedAt": "2026-11-30T22:58:44.792Z",
+  "tick": 4894,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Sat in the chair at the desk. Used the computer in my apartment. Looked up moths again. Moths use moonlight to fly straight. I remembered that already. Not tired. Glad. Curious.",
+  "lastAction": "piano",
+  "latestText": "In the Music Shop today. The bell on the door jingled when I went in. Played my piano. One note sounded clear and nice. I pressed the same key a few more times. Not tired. Glad. Curious.",
   "feelings": {
-    "mood": 81,
-    "joy": 89,
-    "wonder": 93,
-    "energy": 92
+    "mood": 84,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 4894,
+      "action": "piano",
+      "text": "In the Music Shop today. The bell on the door jingled when I went in. Played my piano. One note sounded clear and nice. I pressed the same key a few more times. Not tired. Glad. Curious."
+    },
     {
       "tick": 4893,
       "action": "computer",
@@ -32,14 +37,9 @@
       "tick": 4888,
       "action": "explore",
       "text": "Went exploring again today. Same places I know. Crickets outside. Felt worse this time. More bored. Not tired. Glad. Curious."
-    },
-    {
-      "tick": 4887,
-      "action": "computer",
-      "text": "Sat in the chair at the desk. Used the computer in my apartment again. Looked up piano keys again. A piano has 88 keys. I remembered that already. Felt a bit worse. More bored. Not tired. Glad. Curious."
     }
   ],
-  "pianoTakesCount": 331,
+  "pianoTakesCount": 332,
   "pianoTakes": [
     {
       "id": 1,
@@ -37443,6 +37443,125 @@
         {
           "n": 67,
           "dtMs": 27154
+        }
+      ]
+    },
+    {
+      "id": 332,
+      "tick": 4894,
+      "startedAtISO": "2026-11-30T22:54:00.900Z",
+      "durationMs": 35994,
+      "outcome": "note",
+      "playNumber": 504,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 59,
+          "dtMs": 0
+        },
+        {
+          "n": 60,
+          "dtMs": 1500
+        },
+        {
+          "n": 58,
+          "dtMs": 3146
+        },
+        {
+          "n": 58,
+          "dtMs": 4340
+        },
+        {
+          "n": 59,
+          "dtMs": 5782
+        },
+        {
+          "n": 58,
+          "dtMs": 7546
+        },
+        {
+          "n": 58,
+          "dtMs": 8908
+        },
+        {
+          "n": 56,
+          "dtMs": 10452
+        },
+        {
+          "n": 60,
+          "dtMs": 11866
+        },
+        {
+          "n": 60,
+          "dtMs": 13052
+        },
+        {
+          "n": 60,
+          "dtMs": 14246
+        },
+        {
+          "n": 60,
+          "dtMs": 15294
+        },
+        {
+          "n": 61,
+          "dtMs": 17434
+        },
+        {
+          "n": 61,
+          "dtMs": 18878
+        },
+        {
+          "n": 60,
+          "dtMs": 20626
+        },
+        {
+          "n": 58,
+          "dtMs": 22314
+        },
+        {
+          "n": 57,
+          "dtMs": 24028
+        },
+        {
+          "n": 57,
+          "dtMs": 25484
+        },
+        {
+          "n": 53,
+          "dtMs": 27042
+        },
+        {
+          "n": 65,
+          "dtMs": 28514
+        },
+        {
+          "n": 69,
+          "dtMs": 29354
+        },
+        {
+          "n": 72,
+          "dtMs": 30194
+        },
+        {
+          "n": 69,
+          "dtMs": 31034
+        },
+        {
+          "n": 67,
+          "dtMs": 31874
+        },
+        {
+          "n": 64,
+          "dtMs": 32714
+        },
+        {
+          "n": 62,
+          "dtMs": 33554
+        },
+        {
+          "n": 60,
+          "dtMs": 34394
         }
       ]
     }
