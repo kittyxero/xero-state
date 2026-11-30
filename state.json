@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-11-30T12:38:41.608Z",
-  "tick": 4771,
+  "publishedAt": "2026-11-30T12:43:41.257Z",
+  "tick": 4772,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested again. I was not tired. More bored now. A bit worse. Still glad. Still curious.",
+  "lastAction": "piano",
+  "latestText": "Went into the Music Shop. The bell jingled. Played piano there. Pressed a few keys together and they sounded good. A chord. Played it again. Not tired. Glad. Curious.",
   "feelings": {
-    "mood": 85,
+    "mood": 92,
     "joy": 100,
-    "wonder": 94,
-    "energy": 100
+    "wonder": 100,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 4772,
+      "action": "piano",
+      "text": "Went into the Music Shop. The bell jingled. Played piano there. Pressed a few keys together and they sounded good. A chord. Played it again. Not tired. Glad. Curious."
+    },
     {
       "tick": 4771,
       "action": "rest",
@@ -32,14 +37,9 @@
       "tick": 4768,
       "action": "rest",
       "text": "Took rest again, though not tired. Bored after. A bit worse. Glad still. Curious."
-    },
-    {
-      "tick": 4767,
-      "action": "listen",
-      "text": "Listened again today. Heard birds singing outside. Same sounds as before. Not tired. Feel good. Glad. Curious."
     }
   ],
-  "pianoTakesCount": 313,
+  "pianoTakesCount": 314,
   "pianoTakes": [
     {
       "id": 1,
@@ -35461,6 +35461,153 @@
         {
           "n": 60,
           "dtMs": 31418
+        }
+      ]
+    },
+    {
+      "id": 314,
+      "tick": 4772,
+      "startedAtISO": "2026-11-30T12:38:55.263Z",
+      "durationMs": 34762,
+      "outcome": "chord",
+      "playNumber": 486,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 59,
+          "dtMs": 0
+        },
+        {
+          "n": 59,
+          "dtMs": 1120
+        },
+        {
+          "n": 60,
+          "dtMs": 2668
+        },
+        {
+          "n": 63,
+          "dtMs": 4230
+        },
+        {
+          "n": 63,
+          "dtMs": 5386
+        },
+        {
+          "n": 68,
+          "dtMs": 6934
+        },
+        {
+          "n": 67,
+          "dtMs": 8380
+        },
+        {
+          "n": 67,
+          "dtMs": 9460
+        },
+        {
+          "n": 67,
+          "dtMs": 10970
+        },
+        {
+          "n": 55,
+          "dtMs": 12434
+        },
+        {
+          "n": 59,
+          "dtMs": 12434
+        },
+        {
+          "n": 62,
+          "dtMs": 12434
+        },
+        {
+          "n": 55,
+          "dtMs": 14648
+        },
+        {
+          "n": 59,
+          "dtMs": 14648
+        },
+        {
+          "n": 62,
+          "dtMs": 14648
+        },
+        {
+          "n": 60,
+          "dtMs": 16278
+        },
+        {
+          "n": 58,
+          "dtMs": 17748
+        },
+        {
+          "n": 58,
+          "dtMs": 18810
+        },
+        {
+          "n": 58,
+          "dtMs": 20226
+        },
+        {
+          "n": 58,
+          "dtMs": 21516
+        },
+        {
+          "n": 72,
+          "dtMs": 22926
+        },
+        {
+          "n": 76,
+          "dtMs": 23766
+        },
+        {
+          "n": 79,
+          "dtMs": 24606
+        },
+        {
+          "n": 76,
+          "dtMs": 25446
+        },
+        {
+          "n": 72,
+          "dtMs": 26286
+        },
+        {
+          "n": 69,
+          "dtMs": 27126
+        },
+        {
+          "n": 67,
+          "dtMs": 27966
+        },
+        {
+          "n": 64,
+          "dtMs": 28806
+        },
+        {
+          "n": 57,
+          "dtMs": 31062
+        },
+        {
+          "n": 61,
+          "dtMs": 31062
+        },
+        {
+          "n": 64,
+          "dtMs": 31062
+        },
+        {
+          "n": 57,
+          "dtMs": 33162
+        },
+        {
+          "n": 61,
+          "dtMs": 33162
+        },
+        {
+          "n": 64,
+          "dtMs": 33162
         }
       ]
     }
