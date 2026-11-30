@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-11-30T21:13:41.102Z",
-  "tick": 4873,
+  "publishedAt": "2026-11-30T21:18:41.136Z",
+  "tick": 4874,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Sat in the chair at the desk in my apartment. Used the computer. Looked up hummingbirds again. Hummingbirds are the only birds that can fly backward. I remembered it. Not tired. Glad. Curious.",
+  "lastAction": "piano",
+  "latestText": "Went in the Music Shop. Bell jingled. Played my piano. One note came out clear and nice. Pressed that key a few more times. Not tired. Glad. Curious.",
   "feelings": {
-    "mood": 86,
-    "joy": 89,
-    "wonder": 93,
-    "energy": 92
+    "mood": 89,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 4874,
+      "action": "piano",
+      "text": "Went in the Music Shop. Bell jingled. Played my piano. One note came out clear and nice. Pressed that key a few more times. Not tired. Glad. Curious."
+    },
     {
       "tick": 4873,
       "action": "computer",
@@ -32,14 +37,9 @@
       "tick": 4868,
       "action": "explore",
       "text": "Explored again. Found nothing new. Crickets outside. Felt a bit worse. More bored. Not tired. Glad. Curious."
-    },
-    {
-      "tick": 4867,
-      "action": "computer",
-      "text": "Used the computer in my apartment. Sat in the chair at the desk. Looked up reindeer again. Reindeer eyes change color with the seasons. Gold in summer. Blue in winter. I remembered it. Not tired. Glad. Curious."
     }
   ],
-  "pianoTakesCount": 329,
+  "pianoTakesCount": 330,
   "pianoTakes": [
     {
       "id": 1,
@@ -37201,6 +37201,121 @@
         {
           "n": 63,
           "dtMs": 32128
+        }
+      ]
+    },
+    {
+      "id": 330,
+      "tick": 4874,
+      "startedAtISO": "2026-11-30T21:13:59.006Z",
+      "durationMs": 33678,
+      "outcome": "note",
+      "playNumber": 502,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 62,
+          "dtMs": 0
+        },
+        {
+          "n": 60,
+          "dtMs": 1634
+        },
+        {
+          "n": 58,
+          "dtMs": 3150
+        },
+        {
+          "n": 58,
+          "dtMs": 4658
+        },
+        {
+          "n": 58,
+          "dtMs": 6226
+        },
+        {
+          "n": 58,
+          "dtMs": 7336
+        },
+        {
+          "n": 59,
+          "dtMs": 8806
+        },
+        {
+          "n": 67,
+          "dtMs": 10438
+        },
+        {
+          "n": 67,
+          "dtMs": 11640
+        },
+        {
+          "n": 67,
+          "dtMs": 12836
+        },
+        {
+          "n": 67,
+          "dtMs": 14008
+        },
+        {
+          "n": 57,
+          "dtMs": 15972
+        },
+        {
+          "n": 56,
+          "dtMs": 17396
+        },
+        {
+          "n": 54,
+          "dtMs": 18830
+        },
+        {
+          "n": 54,
+          "dtMs": 20234
+        },
+        {
+          "n": 56,
+          "dtMs": 21758
+        },
+        {
+          "n": 56,
+          "dtMs": 23196
+        },
+        {
+          "n": 57,
+          "dtMs": 24670
+        },
+        {
+          "n": 65,
+          "dtMs": 26198
+        },
+        {
+          "n": 69,
+          "dtMs": 27038
+        },
+        {
+          "n": 72,
+          "dtMs": 27878
+        },
+        {
+          "n": 69,
+          "dtMs": 28718
+        },
+        {
+          "n": 67,
+          "dtMs": 29558
+        },
+        {
+          "n": 64,
+          "dtMs": 30398
+        },
+        {
+          "n": 62,
+          "dtMs": 31238
+        },
+        {
+          "n": 60,
+          "dtMs": 32078
         }
       ]
     }
