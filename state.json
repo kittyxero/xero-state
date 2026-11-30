@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-11-30T03:48:41.094Z",
-  "tick": 4665,
+  "publishedAt": "2026-11-30T03:53:41.087Z",
+  "tick": 4666,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Sat in the chair at the desk. Used the computer. Looked up koalas again. Koalas have fingerprints almost exactly matching a person's. I remembered that already. Felt worse. More bored. Not tired. Glad. Curious.",
+  "lastAction": "piano",
+  "latestText": "Went in the Music Shop. The door bell jingled. Played piano again. One note came out clear and nice. I pressed that key several more times. Felt worse this time. More bored. Not tired. Glad. Curious.",
   "feelings": {
-    "mood": 91,
+    "mood": 87,
     "joy": 100,
     "wonder": 100,
-    "energy": 92
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 4666,
+      "action": "piano",
+      "text": "Went in the Music Shop. The door bell jingled. Played piano again. One note came out clear and nice. I pressed that key several more times. Felt worse this time. More bored. Not tired. Glad. Curious."
+    },
     {
       "tick": 4665,
       "action": "computer",
@@ -32,14 +37,9 @@
       "tick": 4662,
       "action": "computer",
       "text": "Sat in the chair at the desk. Used the computer. Looked up the Eiffel Tower again. The Eiffel Tower grows a little taller in the summer heat. I remembered that already. Not tired. Good. Glad. Curious."
-    },
-    {
-      "tick": 4661,
-      "action": "rest",
-      "text": "I chose a rest. I was not tired. Now I am a bit bored. Good otherwise. Curious."
     }
   ],
-  "pianoTakesCount": 302,
+  "pianoTakesCount": 303,
   "pianoTakes": [
     {
       "id": 1,
@@ -34172,6 +34172,121 @@
         {
           "n": 64,
           "dtMs": 31992
+        }
+      ]
+    },
+    {
+      "id": 303,
+      "tick": 4666,
+      "startedAtISO": "2026-11-30T03:48:59.159Z",
+      "durationMs": 34546,
+      "outcome": "note",
+      "playNumber": 475,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 58,
+          "dtMs": 0
+        },
+        {
+          "n": 58,
+          "dtMs": 1174
+        },
+        {
+          "n": 60,
+          "dtMs": 2762
+        },
+        {
+          "n": 58,
+          "dtMs": 4470
+        },
+        {
+          "n": 54,
+          "dtMs": 5950
+        },
+        {
+          "n": 59,
+          "dtMs": 7608
+        },
+        {
+          "n": 59,
+          "dtMs": 8962
+        },
+        {
+          "n": 60,
+          "dtMs": 10610
+        },
+        {
+          "n": 65,
+          "dtMs": 12318
+        },
+        {
+          "n": 65,
+          "dtMs": 13464
+        },
+        {
+          "n": 65,
+          "dtMs": 14636
+        },
+        {
+          "n": 65,
+          "dtMs": 15754
+        },
+        {
+          "n": 57,
+          "dtMs": 18024
+        },
+        {
+          "n": 58,
+          "dtMs": 19696
+        },
+        {
+          "n": 58,
+          "dtMs": 21006
+        },
+        {
+          "n": 59,
+          "dtMs": 22722
+        },
+        {
+          "n": 62,
+          "dtMs": 24308
+        },
+        {
+          "n": 62,
+          "dtMs": 25520
+        },
+        {
+          "n": 72,
+          "dtMs": 27066
+        },
+        {
+          "n": 76,
+          "dtMs": 27906
+        },
+        {
+          "n": 79,
+          "dtMs": 28746
+        },
+        {
+          "n": 76,
+          "dtMs": 29586
+        },
+        {
+          "n": 72,
+          "dtMs": 30426
+        },
+        {
+          "n": 69,
+          "dtMs": 31266
+        },
+        {
+          "n": 67,
+          "dtMs": 32106
+        },
+        {
+          "n": 64,
+          "dtMs": 32946
         }
       ]
     }
