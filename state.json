@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-01T18:03:40.612Z",
-  "tick": 5122,
+  "publishedAt": "2026-12-01T18:08:40.723Z",
+  "tick": 5123,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "Chose sleep again. Not tired. I will stay asleep for a while and wake up on my own. More boring this time. Felt a bit worse. Glad. Curious.",
+  "latestText": "I woke up. I feel rested. I played my piano before I slept.",
   "feelings": {
-    "mood": 78,
-    "joy": 87,
-    "wonder": 85,
+    "mood": 76,
+    "joy": 82,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5123,
+      "action": "sleep",
+      "text": "I woke up. I feel rested. I played my piano before I slept."
+    },
     {
       "tick": 5120,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5117,
       "action": "computer",
       "text": "Sat in the chair at my desk and used the computer. Looked up thunder and lightning again. Sound travels slower than light, so thunder comes after lightning. I remembered it already. Not tired. Glad. Curious."
-    },
-    {
-      "tick": 5113,
-      "action": "sleep",
-      "text": "I went to sleep. Not tired before it. I will stay asleep a while and wake by myself. Glad. Curious."
     }
   ],
   "pianoTakesCount": 365,
