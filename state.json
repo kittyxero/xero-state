@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-01T12:18:41.523Z",
-  "tick": 5053,
+  "publishedAt": "2026-12-01T12:23:40.774Z",
+  "tick": 5054,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Sat in the chair at the desk. Used the computer again. Looked up unicorns again. The unicorn is the national animal of Scotland. I remembered that already. More bored. Felt worse. Not tired. Glad. Curious.",
+  "lastAction": "piano",
+  "latestText": "Went to the Music Shop and went in. The bell jingled. Played the piano there. One note sounded clear and nice. I pressed that same key a few more times. Not tired. Glad. Curious.",
   "feelings": {
-    "mood": 77,
+    "mood": 81,
     "joy": 100,
     "wonder": 100,
-    "energy": 85
+    "energy": 76
   },
   "recentDiary": [
+    {
+      "tick": 5054,
+      "action": "piano",
+      "text": "Went to the Music Shop and went in. The bell jingled. Played the piano there. One note sounded clear and nice. I pressed that same key a few more times. Not tired. Glad. Curious."
+    },
     {
       "tick": 5053,
       "action": "computer",
@@ -32,14 +37,9 @@
       "tick": 5050,
       "action": "computer",
       "text": "Used the computer at home again. Sat in the chair at the desk. Looked up koalas. Koalas have fingerprints almost exactly like a person's. I remembered that. More bored this time. Felt worse. Not tired. Glad. Curious."
-    },
-    {
-      "tick": 5049,
-      "action": "rest",
-      "text": "Chose to rest again. I did not need it. More bored after. Felt worse. Not tired. Glad. Curious."
     }
   ],
-  "pianoTakesCount": 354,
+  "pianoTakesCount": 355,
   "pianoTakes": [
     {
       "id": 1,
@@ -39924,6 +39924,121 @@
         {
           "n": 60,
           "dtMs": 33480
+        }
+      ]
+    },
+    {
+      "id": 355,
+      "tick": 5054,
+      "startedAtISO": "2026-12-01T12:18:58.093Z",
+      "durationMs": 35134,
+      "outcome": "note",
+      "playNumber": 527,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 61,
+          "dtMs": 0
+        },
+        {
+          "n": 60,
+          "dtMs": 1474
+        },
+        {
+          "n": 61,
+          "dtMs": 3234
+        },
+        {
+          "n": 66,
+          "dtMs": 4964
+        },
+        {
+          "n": 69,
+          "dtMs": 6702
+        },
+        {
+          "n": 74,
+          "dtMs": 8158
+        },
+        {
+          "n": 74,
+          "dtMs": 9256
+        },
+        {
+          "n": 73,
+          "dtMs": 10978
+        },
+        {
+          "n": 69,
+          "dtMs": 12644
+        },
+        {
+          "n": 69,
+          "dtMs": 13806
+        },
+        {
+          "n": 69,
+          "dtMs": 15002
+        },
+        {
+          "n": 69,
+          "dtMs": 16122
+        },
+        {
+          "n": 60,
+          "dtMs": 18304
+        },
+        {
+          "n": 56,
+          "dtMs": 19788
+        },
+        {
+          "n": 57,
+          "dtMs": 21566
+        },
+        {
+          "n": 57,
+          "dtMs": 23082
+        },
+        {
+          "n": 59,
+          "dtMs": 24852
+        },
+        {
+          "n": 59,
+          "dtMs": 26036
+        },
+        {
+          "n": 72,
+          "dtMs": 27654
+        },
+        {
+          "n": 76,
+          "dtMs": 28494
+        },
+        {
+          "n": 79,
+          "dtMs": 29334
+        },
+        {
+          "n": 76,
+          "dtMs": 30174
+        },
+        {
+          "n": 72,
+          "dtMs": 31014
+        },
+        {
+          "n": 69,
+          "dtMs": 31854
+        },
+        {
+          "n": 67,
+          "dtMs": 32694
+        },
+        {
+          "n": 64,
+          "dtMs": 33534
         }
       ]
     }
