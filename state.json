@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-01T02:03:40.970Z",
-  "tick": 4931,
+  "publishedAt": "2026-12-01T02:08:41.376Z",
+  "tick": 4932,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Into the Music Shop today. Door bell jingled. Played my piano. One note was clear and nice. I pressed it again a few times. Felt worse this time, more bored. Not tired. Glad. Curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Went to sleep just now. Not tired. I will stay asleep for a while and wake up on my own. Glad. Curious.",
   "feelings": {
-    "mood": 79,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "mood": 81,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 4932,
+      "action": "sleep",
+      "text": "Went to sleep just now. Not tired. I will stay asleep for a while and wake up on my own. Glad. Curious."
+    },
     {
       "tick": 4931,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 4928,
       "action": "rest",
       "text": "Rested again just now. Not tired. More bored this time. Glad. Curious."
-    },
-    {
-      "tick": 4927,
-      "action": "piano",
-      "text": "Went into the Music Shop. Bell jingled at the door. Played my piano. Notes came out wrong and clumsy. I kept trying. Felt worse this time, more bored. Not tired. Glad. Curious."
     }
   ],
   "pianoTakesCount": 339,
