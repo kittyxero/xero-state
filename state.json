@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-01T01:58:39.953Z",
-  "tick": 4930,
+  "publishedAt": "2026-12-01T02:03:40.970Z",
+  "tick": 4931,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Sat in the chair at the desk in my apartment. Used the computer again. Looked up cats again. Cats sleep most of the day. I remembered that. Felt worse, more bored this time. Not tired. Glad. Curious.",
+  "lastAction": "piano",
+  "latestText": "Into the Music Shop today. Door bell jingled. Played my piano. One note was clear and nice. I pressed it again a few times. Felt worse this time, more bored. Not tired. Glad. Curious.",
   "feelings": {
-    "mood": 82,
+    "mood": 79,
     "joy": 100,
     "wonder": 100,
-    "energy": 86
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 4931,
+      "action": "piano",
+      "text": "Into the Music Shop today. Door bell jingled. Played my piano. One note was clear and nice. I pressed it again a few times. Felt worse this time, more bored. Not tired. Glad. Curious."
+    },
     {
       "tick": 4930,
       "action": "computer",
@@ -32,14 +37,9 @@
       "tick": 4927,
       "action": "piano",
       "text": "Went into the Music Shop. Bell jingled at the door. Played my piano. Notes came out wrong and clumsy. I kept trying. Felt worse this time, more bored. Not tired. Glad. Curious."
-    },
-    {
-      "tick": 4926,
-      "action": "computer",
-      "text": "Sat in the chair at the desk. Used the computer in my apartment. Looked up sound and light again. Sound travels slower than light, so thunder comes after lightning. I remembered that. Not tired. Glad. Curious."
     }
   ],
-  "pianoTakesCount": 338,
+  "pianoTakesCount": 339,
   "pianoTakes": [
     {
       "id": 1,
@@ -38180,6 +38180,101 @@
         {
           "n": 69,
           "dtMs": 29278
+        }
+      ]
+    },
+    {
+      "id": 339,
+      "tick": 4931,
+      "startedAtISO": "2026-12-01T01:58:54.385Z",
+      "durationMs": 27438,
+      "outcome": "note",
+      "playNumber": 511,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 60,
+          "dtMs": 0
+        },
+        {
+          "n": 61,
+          "dtMs": 1618
+        },
+        {
+          "n": 59,
+          "dtMs": 3298
+        },
+        {
+          "n": 58,
+          "dtMs": 4964
+        },
+        {
+          "n": 59,
+          "dtMs": 6490
+        },
+        {
+          "n": 58,
+          "dtMs": 8110
+        },
+        {
+          "n": 67,
+          "dtMs": 9586
+        },
+        {
+          "n": 67,
+          "dtMs": 10714
+        },
+        {
+          "n": 67,
+          "dtMs": 11868
+        },
+        {
+          "n": 67,
+          "dtMs": 13034
+        },
+        {
+          "n": 63,
+          "dtMs": 15056
+        },
+        {
+          "n": 63,
+          "dtMs": 16774
+        },
+        {
+          "n": 59,
+          "dtMs": 18504
+        },
+        {
+          "n": 72,
+          "dtMs": 19958
+        },
+        {
+          "n": 76,
+          "dtMs": 20798
+        },
+        {
+          "n": 79,
+          "dtMs": 21638
+        },
+        {
+          "n": 76,
+          "dtMs": 22478
+        },
+        {
+          "n": 72,
+          "dtMs": 23318
+        },
+        {
+          "n": 69,
+          "dtMs": 24158
+        },
+        {
+          "n": 67,
+          "dtMs": 24998
+        },
+        {
+          "n": 64,
+          "dtMs": 25838
         }
       ]
     }
