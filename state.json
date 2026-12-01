@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-01T08:58:41.150Z",
-  "tick": 5013,
+  "publishedAt": "2026-12-01T09:03:41.073Z",
+  "tick": 5014,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested. I played a chord on the piano before I slept.",
+  "lastAction": "explore",
+  "latestText": "Explored again. Walked to places I know. Found nothing new. More bored this time. Felt worse. Not tired. Glad. Curious.",
   "feelings": {
-    "mood": 78,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 75,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 5014,
+      "action": "explore",
+      "text": "Explored again. Walked to places I know. Found nothing new. More bored this time. Felt worse. Not tired. Glad. Curious."
+    },
     {
       "tick": 5013,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5008,
       "action": "rest",
       "text": "Rest again, same as before. Not tired at all. Bored more. Felt worse after. Glad. Curious."
-    },
-    {
-      "tick": 5007,
-      "action": "piano",
-      "text": "Went into the Music Shop. The bell jingled. Played the piano. Got a few keys to sound good together. A chord. Played the chord again. Not tired. Glad. Curious."
     }
   ],
   "pianoTakesCount": 348,
