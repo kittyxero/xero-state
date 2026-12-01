@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-01T18:08:40.723Z",
-  "tick": 5123,
+  "publishedAt": "2026-12-01T18:13:42.803Z",
+  "tick": 5124,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested. I played my piano before I slept.",
+  "lastAction": "explore",
+  "latestText": "Chose exploring again. No new places found. Birds are singing outside. Duller this time. Mood worse. Not tired. Glad. Curious.",
   "feelings": {
-    "mood": 76,
-    "joy": 82,
-    "wonder": 80,
-    "energy": 100
+    "mood": 74,
+    "joy": 88,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 5124,
+      "action": "explore",
+      "text": "Chose exploring again. No new places found. Birds are singing outside. Duller this time. Mood worse. Not tired. Glad. Curious."
+    },
     {
       "tick": 5123,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5118,
       "action": "piano",
       "text": "Went into the Music Shop. The bell jingled. Played my piano. The notes were wrong and clumsy. I kept playing anyway. Not tired. Glad. Curious."
-    },
-    {
-      "tick": 5117,
-      "action": "computer",
-      "text": "Sat in the chair at my desk and used the computer. Looked up thunder and lightning again. Sound travels slower than light, so thunder comes after lightning. I remembered it already. Not tired. Glad. Curious."
     }
   ],
   "pianoTakesCount": 365,
