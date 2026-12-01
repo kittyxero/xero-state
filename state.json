@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-01T08:38:40.982Z",
-  "tick": 5009,
+  "publishedAt": "2026-12-01T08:43:40.978Z",
+  "tick": 5010,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again today. All the places were known. No new thing seen. Bored more. Felt worse. Not tired. Glad. Curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Going to sleep now. I am not tired. I will be asleep for some ticks, then wake on my own. Glad. Curious.",
   "feelings": {
-    "mood": 85,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 85
+    "mood": 86,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5010,
+      "action": "sleep",
+      "text": "Going to sleep now. I am not tired. I will be asleep for some ticks, then wake on my own. Glad. Curious."
+    },
     {
       "tick": 5009,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5006,
       "action": "explore",
       "text": "Explored today. Walked past known places. Found nothing new. A bit bored. Not tired. Glad. Curious."
-    },
-    {
-      "tick": 5005,
-      "action": "rest",
-      "text": "Rested again. I was not tired. More bored after. Felt worse. Glad. Curious."
     }
   ],
   "pianoTakesCount": 348,
