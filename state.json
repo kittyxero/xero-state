@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-01T06:48:40.609Z",
-  "tick": 4987,
+  "publishedAt": "2026-12-01T06:53:40.555Z",
+  "tick": 4988,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "Listened. Crickets sounding outside. Same as before. A bit bored. Not tired. Glad. Curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Chose sleep again. Not tired. I will sleep for a while, then wake by myself. It bored me more this time. I feel worse. Glad though. Curious too.",
   "feelings": {
-    "mood": 78,
-    "joy": 97,
-    "wonder": 98,
-    "energy": 80
+    "mood": 73,
+    "joy": 95,
+    "wonder": 95,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 4988,
+      "action": "sleep",
+      "text": "Chose sleep again. Not tired. I will sleep for a while, then wake by myself. It bored me more this time. I feel worse. Glad though. Curious too."
+    },
     {
       "tick": 4987,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 4981,
       "action": "explore",
       "text": "Went exploring again. Saw places I already know. Nothing new showed up. Bored more. Felt worse. Not tired. Glad. Curious."
-    },
-    {
-      "tick": 4980,
-      "action": "piano",
-      "text": "In the Music Shop today. Bell jingled when I went in. Played my piano and got a few keys to sound good together. A chord. Played it again. Not tired. Glad. Curious."
     }
   ],
   "pianoTakesCount": 345,
