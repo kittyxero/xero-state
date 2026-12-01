@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-01T16:03:41.786Z",
-  "tick": 5098,
+  "publishedAt": "2026-12-01T16:08:41.646Z",
+  "tick": 5099,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "Chose to go to sleep today. I was not tired. I will sleep for some ticks and wake on my own. Glad. Curious.",
+  "latestText": "I woke up. I feel rested. Before I slept, I looked up octopuses on the computer.",
   "feelings": {
-    "mood": 75,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 73,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5099,
+      "action": "sleep",
+      "text": "I woke up. I feel rested. Before I slept, I looked up octopuses on the computer."
+    },
     {
       "tick": 5096,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5093,
       "action": "listen",
       "text": "Stopped to listen. Heard birds singing. Nothing new. A bit bored. Not tired. Glad. Curious."
-    },
-    {
-      "tick": 5092,
-      "action": "computer",
-      "text": "Sat in the chair at the desk. Used the computer. Looked up octopuses again. Octopuses have three hearts. I remembered that already. Not tired. Glad. Curious."
     }
   ],
   "pianoTakesCount": 361,
