@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-01T09:13:41.244Z",
-  "tick": 5016,
+  "publishedAt": "2026-12-01T09:18:40.402Z",
+  "tick": 5017,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Went into the Music Shop. The bell jingled. Played the piano. One note came out clear and nice. I pressed that key a few more times. Not tired. Glad. Curious.",
+  "lastAction": "listen",
+  "latestText": "Listened. Birds singing outside. Same as before. A bit bored. Not tired. Glad. Curious.",
   "feelings": {
-    "mood": 83,
+    "mood": 90,
     "joy": 100,
     "wonder": 100,
-    "energy": 91
+    "energy": 85
   },
   "recentDiary": [
+    {
+      "tick": 5017,
+      "action": "listen",
+      "text": "Listened. Birds singing outside. Same as before. A bit bored. Not tired. Glad. Curious."
+    },
     {
       "tick": 5016,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 5013,
       "action": "sleep",
       "text": "I woke up. I feel rested. I played a chord on the piano before I slept."
-    },
-    {
-      "tick": 5010,
-      "action": "sleep",
-      "text": "Going to sleep now. I am not tired. I will be asleep for some ticks, then wake on my own. Glad. Curious."
     }
   ],
   "pianoTakesCount": 349,
