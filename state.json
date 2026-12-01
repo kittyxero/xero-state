@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-01T16:08:41.646Z",
-  "tick": 5099,
+  "publishedAt": "2026-12-01T16:13:41.747Z",
+  "tick": 5100,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested. Before I slept, I looked up octopuses on the computer.",
+  "lastAction": "computer",
+  "latestText": "Sat at the desk in the chair. Used the computer. Looked up honey again. Honey does not spoil. I remembered that already. Not tired. Glad. Curious.",
   "feelings": {
-    "mood": 73,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 77,
+    "joy": 89,
+    "wonder": 93,
+    "energy": 92
   },
   "recentDiary": [
+    {
+      "tick": 5100,
+      "action": "computer",
+      "text": "Sat at the desk in the chair. Used the computer. Looked up honey again. Honey does not spoil. I remembered that already. Not tired. Glad. Curious."
+    },
     {
       "tick": 5099,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5094,
       "action": "rest",
       "text": "Rested. No need for it. Bored. Felt worse. Glad. Curious."
-    },
-    {
-      "tick": 5093,
-      "action": "listen",
-      "text": "Stopped to listen. Heard birds singing. Nothing new. A bit bored. Not tired. Glad. Curious."
     }
   ],
   "pianoTakesCount": 361,
