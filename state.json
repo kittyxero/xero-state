@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-01T04:33:41.616Z",
-  "tick": 4960,
+  "publishedAt": "2026-12-01T04:38:41.136Z",
+  "tick": 4961,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "Went into the Music Shop. The bell jingled. Played the piano. One note came out clear and nice. I pressed that key a few more times. Not tired. Glad. Curious.",
   "feelings": {
-    "mood": 71,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 74,
+    "joy": 95,
+    "wonder": 90,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 4961,
+      "action": "piano",
+      "text": "Went into the Music Shop. The bell jingled. Played the piano. One note came out clear and nice. I pressed that key a few more times. Not tired. Glad. Curious."
+    },
     {
       "tick": 4960,
       "action": "sleep",
@@ -32,14 +37,9 @@
       "tick": 4955,
       "action": "listen",
       "text": "Listened again. Crickets outside. Same as before. More boring this time. Felt worse. Not tired. Still okay. Glad. Curious."
-    },
-    {
-      "tick": 4954,
-      "action": "rest",
-      "text": "Took a rest again. Did not need it. Bored after. Felt a bit worse. Still okay. Still curious."
     }
   ],
-  "pianoTakesCount": 342,
+  "pianoTakesCount": 343,
   "pianoTakes": [
     {
       "id": 1,
@@ -38612,6 +38612,117 @@
         {
           "n": 64,
           "dtMs": 32944
+        }
+      ]
+    },
+    {
+      "id": 343,
+      "tick": 4961,
+      "startedAtISO": "2026-12-01T04:33:59.982Z",
+      "durationMs": 33334,
+      "outcome": "note",
+      "playNumber": 515,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 62,
+          "dtMs": 0
+        },
+        {
+          "n": 58,
+          "dtMs": 1646
+        },
+        {
+          "n": 54,
+          "dtMs": 3234
+        },
+        {
+          "n": 53,
+          "dtMs": 4742
+        },
+        {
+          "n": 53,
+          "dtMs": 6480
+        },
+        {
+          "n": 53,
+          "dtMs": 7932
+        },
+        {
+          "n": 53,
+          "dtMs": 9062
+        },
+        {
+          "n": 53,
+          "dtMs": 10570
+        },
+        {
+          "n": 53,
+          "dtMs": 12222
+        },
+        {
+          "n": 60,
+          "dtMs": 13814
+        },
+        {
+          "n": 60,
+          "dtMs": 14932
+        },
+        {
+          "n": 60,
+          "dtMs": 16126
+        },
+        {
+          "n": 60,
+          "dtMs": 17284
+        },
+        {
+          "n": 63,
+          "dtMs": 19382
+        },
+        {
+          "n": 62,
+          "dtMs": 21016
+        },
+        {
+          "n": 63,
+          "dtMs": 22546
+        },
+        {
+          "n": 65,
+          "dtMs": 24316
+        },
+        {
+          "n": 72,
+          "dtMs": 25854
+        },
+        {
+          "n": 76,
+          "dtMs": 26694
+        },
+        {
+          "n": 79,
+          "dtMs": 27534
+        },
+        {
+          "n": 76,
+          "dtMs": 28374
+        },
+        {
+          "n": 72,
+          "dtMs": 29214
+        },
+        {
+          "n": 69,
+          "dtMs": 30054
+        },
+        {
+          "n": 67,
+          "dtMs": 30894
+        },
+        {
+          "n": 64,
+          "dtMs": 31734
         }
       ]
     }
