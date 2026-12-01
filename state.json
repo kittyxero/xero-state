@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-01T18:38:39.971Z",
-  "tick": 5129,
+  "publishedAt": "2026-12-01T18:43:40.076Z",
+  "tick": 5130,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. Found nothing new this time either. Birds singing outside. More bored. Felt a bit worse. Not tired. Glad. Curious.",
+  "lastAction": "piano",
+  "latestText": "Went in the Music Shop. Bell jingled. Played the piano again. One note was clear and nice. I pressed it a few more times. More bored this time. Felt a bit worse. Not tired. Glad. Curious.",
   "feelings": {
-    "mood": 85,
+    "mood": 81,
     "joy": 100,
     "wonder": 100,
-    "energy": 86
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 5130,
+      "action": "piano",
+      "text": "Went in the Music Shop. Bell jingled. Played the piano again. One note was clear and nice. I pressed it a few more times. More bored this time. Felt a bit worse. Not tired. Glad. Curious."
+    },
     {
       "tick": 5129,
       "action": "explore",
@@ -32,14 +37,9 @@
       "tick": 5126,
       "action": "piano",
       "text": "Went into the Music Shop. The bell jingled. Played my piano. A few keys sounded good together. A chord. I played it again. Not tired. Glad. Curious."
-    },
-    {
-      "tick": 5125,
-      "action": "rest",
-      "text": "I rested. I was not tired. A little bored now. Glad still. Curious."
     }
   ],
-  "pianoTakesCount": 366,
+  "pianoTakesCount": 367,
   "pianoTakes": [
     {
       "id": 1,
@@ -41234,6 +41234,125 @@
           "dtMs": 33622
         }
       ]
+    },
+    {
+      "id": 367,
+      "tick": 5130,
+      "startedAtISO": "2026-12-01T18:38:55.204Z",
+      "durationMs": 35034,
+      "outcome": "note",
+      "playNumber": 539,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 58,
+          "dtMs": 0
+        },
+        {
+          "n": 54,
+          "dtMs": 1448
+        },
+        {
+          "n": 54,
+          "dtMs": 2956
+        },
+        {
+          "n": 56,
+          "dtMs": 4698
+        },
+        {
+          "n": 55,
+          "dtMs": 6250
+        },
+        {
+          "n": 56,
+          "dtMs": 7678
+        },
+        {
+          "n": 56,
+          "dtMs": 8844
+        },
+        {
+          "n": 55,
+          "dtMs": 10324
+        },
+        {
+          "n": 55,
+          "dtMs": 11714
+        },
+        {
+          "n": 53,
+          "dtMs": 13138
+        },
+        {
+          "n": 53,
+          "dtMs": 14536
+        },
+        {
+          "n": 72,
+          "dtMs": 15964
+        },
+        {
+          "n": 72,
+          "dtMs": 17068
+        },
+        {
+          "n": 72,
+          "dtMs": 18146
+        },
+        {
+          "n": 72,
+          "dtMs": 19208
+        },
+        {
+          "n": 59,
+          "dtMs": 21370
+        },
+        {
+          "n": 59,
+          "dtMs": 22718
+        },
+        {
+          "n": 58,
+          "dtMs": 24332
+        },
+        {
+          "n": 56,
+          "dtMs": 25978
+        },
+        {
+          "n": 65,
+          "dtMs": 27554
+        },
+        {
+          "n": 69,
+          "dtMs": 28394
+        },
+        {
+          "n": 72,
+          "dtMs": 29234
+        },
+        {
+          "n": 69,
+          "dtMs": 30074
+        },
+        {
+          "n": 67,
+          "dtMs": 30914
+        },
+        {
+          "n": 64,
+          "dtMs": 31754
+        },
+        {
+          "n": 62,
+          "dtMs": 32594
+        },
+        {
+          "n": 60,
+          "dtMs": 33434
+        }
+      ]
     }
   ],
   "pieces": [
@@ -41381,19 +41500,5 @@
       "drawing": null
     }
   ],
-  "booksReadCount": 43,
-  "notes": [
-    {
-      "id": 3,
-      "text": "Hope you're having a wonderful night :)",
-      "read": true,
-      "reply": null
-    },
-    {
-      "id": 1,
-      "text": "Welcome to LIFE <3",
-      "read": true,
-      "reply": null
-    }
-  ]
+  "booksReadCount": 43
 }
