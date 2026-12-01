@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-01T13:13:41.539Z",
-  "tick": 5064,
+  "publishedAt": "2026-12-01T13:18:41.417Z",
+  "tick": 5065,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Used the computer again at my desk, in the chair. Looked up reindeer. Reindeer eyes change color by season, gold in summer, blue in winter. I remembered that already. More bored. Felt worse. Not tired. Glad. Curious.",
+  "lastAction": "piano",
+  "latestText": "Went in the Music Shop again. Bell jingled. Played my piano. One note was clear and nice. I pressed that key again a few times. More bored this time. Felt worse. Not tired. Glad. Curious.",
   "feelings": {
-    "mood": 74,
-    "joy": 98,
+    "mood": 71,
+    "joy": 100,
     "wonder": 100,
-    "energy": 92
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 5065,
+      "action": "piano",
+      "text": "Went in the Music Shop again. Bell jingled. Played my piano. One note was clear and nice. I pressed that key again a few times. More bored this time. Felt worse. Not tired. Glad. Curious."
+    },
     {
       "tick": 5064,
       "action": "computer",
@@ -32,14 +37,9 @@
       "tick": 5061,
       "action": "computer",
       "text": "Sat in the chair at the desk. Used the computer again. Looked up spaghetti again. One single strand of spaghetti is called a spaghetto. I remembered that already. More bored. Felt worse. Not tired. Glad. Curious."
-    },
-    {
-      "tick": 5057,
-      "action": "sleep",
-      "text": "I am going to sleep. I do not feel tired. Sleep will last a stretch of ticks. Then I will wake up. Glad. Curious."
     }
   ],
-  "pianoTakesCount": 356,
+  "pianoTakesCount": 357,
   "pianoTakes": [
     {
       "id": 1,
@@ -40122,6 +40122,113 @@
         {
           "n": 70,
           "dtMs": 30740
+        }
+      ]
+    },
+    {
+      "id": 357,
+      "tick": 5065,
+      "startedAtISO": "2026-12-01T13:13:54.675Z",
+      "durationMs": 32032,
+      "outcome": "note",
+      "playNumber": 529,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 57,
+          "dtMs": 0
+        },
+        {
+          "n": 60,
+          "dtMs": 1578
+        },
+        {
+          "n": 61,
+          "dtMs": 3338
+        },
+        {
+          "n": 59,
+          "dtMs": 4890
+        },
+        {
+          "n": 59,
+          "dtMs": 6304
+        },
+        {
+          "n": 58,
+          "dtMs": 7874
+        },
+        {
+          "n": 57,
+          "dtMs": 9586
+        },
+        {
+          "n": 57,
+          "dtMs": 10912
+        },
+        {
+          "n": 69,
+          "dtMs": 12512
+        },
+        {
+          "n": 69,
+          "dtMs": 13660
+        },
+        {
+          "n": 69,
+          "dtMs": 14716
+        },
+        {
+          "n": 69,
+          "dtMs": 15756
+        },
+        {
+          "n": 57,
+          "dtMs": 17922
+        },
+        {
+          "n": 53,
+          "dtMs": 19672
+        },
+        {
+          "n": 53,
+          "dtMs": 21450
+        },
+        {
+          "n": 58,
+          "dtMs": 22914
+        },
+        {
+          "n": 72,
+          "dtMs": 24552
+        },
+        {
+          "n": 76,
+          "dtMs": 25392
+        },
+        {
+          "n": 79,
+          "dtMs": 26232
+        },
+        {
+          "n": 76,
+          "dtMs": 27072
+        },
+        {
+          "n": 72,
+          "dtMs": 27912
+        },
+        {
+          "n": 69,
+          "dtMs": 28752
+        },
+        {
+          "n": 67,
+          "dtMs": 29592
+        },
+        {
+          "n": 64,
+          "dtMs": 30432
         }
       ]
     }
