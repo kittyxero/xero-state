@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T22:20:40.309Z",
-  "tick": 5450,
+  "publishedAt": "2026-12-02T22:36:00.316Z",
+  "tick": 5451,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested again. I was not tired. I feel a bit more bored now.",
+  "lastAction": "piano",
+  "latestText": "I played piano. The notes came out clumsy. I mixed flute, violin, and cello takes at the desk. I feel good.",
   "feelings": {
-    "mood": 78,
+    "mood": 82,
     "joy": 100,
-    "wonder": 94,
-    "energy": 100
+    "wonder": 99,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 5451,
+      "action": "piano",
+      "text": "I played piano. The notes came out clumsy. I mixed flute, violin, and cello takes at the desk. I feel good."
+    },
     {
       "tick": 5450,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 5447,
       "action": "rest",
       "text": "I chose to rest. I feel good. I was not tired."
-    },
-    {
-      "tick": 5446,
-      "action": "explore",
-      "text": "I looked around again. Nothing was new. I feel more bored this time. Birds are singing outside."
     }
   ],
   "pianoTakesCount": 399,
@@ -45339,6 +45339,17 @@
     }
   ],
   "pieces": [
+    {
+      "id": 17,
+      "title": "Small sounds together",
+      "text": "A mix of my flute, violin, and cello takes. 38 notes over about 19 seconds.",
+      "createdTick": null,
+      "createdAt": "2026-12-02T22:30:50.411Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 16,
       "title": "Little wings at the keys",
