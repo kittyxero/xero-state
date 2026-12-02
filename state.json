@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T02:02:50.280Z",
-  "tick": 5214,
+  "publishedAt": "2026-12-02T02:08:00.281Z",
+  "tick": 5215,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "I played piano in the Music Shop. The bell jingled. The notes were wrong and clumsy. I kept trying. I know I can keep trying.",
+  "lastAction": "listen",
+  "latestText": "I chose to listen. Crickets are sounding outside. I have heard them before. I feel good.",
   "feelings": {
-    "mood": 80,
-    "joy": 86,
-    "wonder": 88,
-    "energy": 91
+    "mood": 87,
+    "joy": 94,
+    "wonder": 89,
+    "energy": 85
   },
   "recentDiary": [
+    {
+      "tick": 5215,
+      "action": "listen",
+      "text": "I chose to listen. Crickets are sounding outside. I have heard them before. I feel good."
+    },
     {
       "tick": 5214,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 5209,
       "action": "explore",
       "text": "Went out to explore. Found nothing new. I feel good. Still curious."
-    },
-    {
-      "tick": 5208,
-      "action": "rest",
-      "text": "Rested again though I had energy. It was dull. I feel more bored now."
     }
   ],
   "pianoTakesCount": 378,
