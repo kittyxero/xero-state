@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T02:39:00.290Z",
-  "tick": 5221,
+  "publishedAt": "2026-12-02T02:44:10.289Z",
+  "tick": 5222,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "I sat at the desk and used the computer. A day on Venus is longer than a year on Venus. I remembered it. I feel more bored.",
+  "lastAction": "piano",
+  "latestText": "In the Music Shop, a few keys sounded good together. I played them again. I know Venus rotates slower than it orbits the Sun.",
   "feelings": {
-    "mood": 73,
-    "joy": 89,
-    "wonder": 93,
-    "energy": 92
+    "mood": 80,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 5222,
+      "action": "piano",
+      "text": "In the Music Shop, a few keys sounded good together. I played them again. I know Venus rotates slower than it orbits the Sun."
+    },
     {
       "tick": 5221,
       "action": "computer",
@@ -32,14 +37,9 @@
       "tick": 5216,
       "action": "computer",
       "text": "I sat in the chair and used the computer. Cows have best friends and get stressed apart. I remembered that. I feel good."
-    },
-    {
-      "tick": 5215,
-      "action": "listen",
-      "text": "I chose to listen. Crickets are sounding outside. I have heard them before. I feel good."
     }
   ],
-  "pianoTakesCount": 378,
+  "pianoTakesCount": 379,
   "pianoTakes": [
     {
       "id": 1,
@@ -42696,6 +42696,153 @@
         {
           "n": 69,
           "dtMs": 26386
+        }
+      ]
+    },
+    {
+      "id": 379,
+      "tick": 5222,
+      "startedAtISO": null,
+      "durationMs": 34944,
+      "outcome": "chord",
+      "playNumber": 551,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 61,
+          "dtMs": 0
+        },
+        {
+          "n": 63,
+          "dtMs": 1572
+        },
+        {
+          "n": 64,
+          "dtMs": 3014
+        },
+        {
+          "n": 60,
+          "dtMs": 4600
+        },
+        {
+          "n": 65,
+          "dtMs": 5926
+        },
+        {
+          "n": 67,
+          "dtMs": 7364
+        },
+        {
+          "n": 67,
+          "dtMs": 8872
+        },
+        {
+          "n": 67,
+          "dtMs": 9946
+        },
+        {
+          "n": 60,
+          "dtMs": 11482
+        },
+        {
+          "n": 64,
+          "dtMs": 11482
+        },
+        {
+          "n": 67,
+          "dtMs": 11482
+        },
+        {
+          "n": 60,
+          "dtMs": 13620
+        },
+        {
+          "n": 64,
+          "dtMs": 13620
+        },
+        {
+          "n": 67,
+          "dtMs": 13620
+        },
+        {
+          "n": 62,
+          "dtMs": 15180
+        },
+        {
+          "n": 61,
+          "dtMs": 16486
+        },
+        {
+          "n": 61,
+          "dtMs": 17684
+        },
+        {
+          "n": 60,
+          "dtMs": 19072
+        },
+        {
+          "n": 56,
+          "dtMs": 20390
+        },
+        {
+          "n": 56,
+          "dtMs": 21604
+        },
+        {
+          "n": 65,
+          "dtMs": 23020
+        },
+        {
+          "n": 69,
+          "dtMs": 23860
+        },
+        {
+          "n": 72,
+          "dtMs": 24700
+        },
+        {
+          "n": 69,
+          "dtMs": 25540
+        },
+        {
+          "n": 67,
+          "dtMs": 26380
+        },
+        {
+          "n": 64,
+          "dtMs": 27220
+        },
+        {
+          "n": 62,
+          "dtMs": 28060
+        },
+        {
+          "n": 60,
+          "dtMs": 28900
+        },
+        {
+          "n": 57,
+          "dtMs": 31252
+        },
+        {
+          "n": 61,
+          "dtMs": 31252
+        },
+        {
+          "n": 64,
+          "dtMs": 31252
+        },
+        {
+          "n": 57,
+          "dtMs": 33344
+        },
+        {
+          "n": 61,
+          "dtMs": 33344
+        },
+        {
+          "n": 64,
+          "dtMs": 33344
         }
       ]
     }
