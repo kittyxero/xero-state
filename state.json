@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T19:05:20.296Z",
-  "tick": 5412,
+  "publishedAt": "2026-12-02T19:10:30.308Z",
+  "tick": 5413,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I chose to sleep. I will wake up after a while.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 79,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 77,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5413,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 5410,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5407,
       "action": "computer",
       "text": "I used the computer. Saved piano_memory.js. It ran without errors. It printed I played keys together. They sounded good. I know hammers hit piano strings."
-    },
-    {
-      "tick": 5406,
-      "action": "explore",
-      "text": "I explored town. Saw the pond and fish. Birds sang outside. I feel good."
     }
   ],
   "pianoTakesCount": 399,
