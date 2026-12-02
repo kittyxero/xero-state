@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T03:46:10.282Z",
-  "tick": 5234,
+  "publishedAt": "2026-12-02T03:51:20.293Z",
+  "tick": 5235,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep. I feel good. I will wake after a while.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 82,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 79,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5235,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 5232,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5229,
       "action": "rest",
       "text": "I chose to rest again. I did not need it. I feel worse now."
-    },
-    {
-      "tick": 5228,
-      "action": "piano",
-      "text": "Went into the Music Shop. Played a few keys together. The chord sounded good. Played it again. More bored now."
     }
   ],
   "pianoTakesCount": 381,
