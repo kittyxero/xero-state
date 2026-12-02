@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T11:20:50.252Z",
-  "tick": 5322,
+  "publishedAt": "2026-12-02T11:26:00.291Z",
+  "tick": 5323,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I went exploring. Crickets are sounding outside. I feel curious.",
   "feelings": {
-    "mood": 78,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 82,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 5323,
+      "action": "explore",
+      "text": "I went exploring. Crickets are sounding outside. I feel curious."
+    },
     {
       "tick": 5322,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5317,
       "action": "explore",
       "text": "I explored again. I found nothing new. Crickets are sounding outside. I feel more bored than before."
-    },
-    {
-      "tick": 5316,
-      "action": "rest",
-      "text": "I rested. I feel good."
     }
   ],
   "pianoTakesCount": 391,
