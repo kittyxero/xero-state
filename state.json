@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T17:53:10.295Z",
-  "tick": 5398,
+  "publishedAt": "2026-12-02T17:58:20.296Z",
+  "tick": 5399,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "The bell jingled. I played cello for the first time, 13 notes in 14 seconds. They were wrong and clumsy. I kept trying.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep. I will wake on my own.",
   "feelings": {
-    "mood": 77,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 83
+    "mood": 79,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5399,
+      "action": "sleep",
+      "text": "I went to sleep. I will wake on my own."
+    },
     {
       "tick": 5398,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 5395,
       "action": "listen",
       "text": "Listened for a while. Birds are singing outside. I feel good. I don't know what to listen for next."
-    },
-    {
-      "tick": 5394,
-      "action": "piano",
-      "text": "Went into the Music Shop. Bell jingled. First ukulele try: 13 notes in eight seconds. Wrong and clumsy. Kept trying. More bored."
     }
   ],
   "pianoTakesCount": 399,
