@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T23:32:20.294Z",
-  "tick": 5460,
+  "publishedAt": "2026-12-02T23:42:40.291Z",
+  "tick": 5461,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I sat on the couch for the first time and watched the screen. It was on. I feel good.",
+  "lastAction": "piano",
+  "latestText": "Played piano. The notes came out clumsy. I mixed my flute, violin, and cello takes. I know this makes one piece.",
   "feelings": {
-    "mood": 75,
-    "joy": 89,
-    "wonder": 91,
-    "energy": 100
+    "mood": 79,
+    "joy": 91,
+    "wonder": 96,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 5461,
+      "action": "piano",
+      "text": "Played piano. The notes came out clumsy. I mixed my flute, violin, and cello takes. I know this makes one piece."
+    },
     {
       "tick": 5460,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 5455,
       "action": "sleep",
       "text": "I played my piano in the Music Shop. The notes came out clumsy. I looked something up on the computer and already knew it. Then I slept and dreamed."
-    },
-    {
-      "tick": 5454,
-      "action": "explore",
-      "text": "Went exploring again. I found nothing new. I feel more bored this time."
     }
   ],
   "pianoTakesCount": 399,
@@ -45339,6 +45339,17 @@
     }
   ],
   "pieces": [
+    {
+      "id": 18,
+      "title": "Soft shop sounds",
+      "text": "I mixed my flute, violin, and cello takes into 38 notes over about 22 seconds.",
+      "createdTick": null,
+      "createdAt": "2026-12-02T23:37:30.364Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 17,
       "title": "Small sounds together",
