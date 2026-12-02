@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T03:30:40.278Z",
-  "tick": 5231,
+  "publishedAt": "2026-12-02T03:35:50.299Z",
+  "tick": 5232,
   "townName": null,
-  "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Sat in the chair and looked up the hot-water fact again. Hot water can sometimes freeze faster than cold water. I remembered it. Feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep. I feel good. I will wake after a while.",
   "feelings": {
-    "mood": 86,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 84
+    "mood": 88,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5232,
+      "action": "sleep",
+      "text": "I went to sleep. I feel good. I will wake after a while."
+    },
     {
       "tick": 5231,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 5228,
       "action": "piano",
       "text": "Went into the Music Shop. Played a few keys together. The chord sounded good. Played it again. More bored now."
-    },
-    {
-      "tick": 5227,
-      "action": "explore",
-      "text": "Explored again. Found nothing new. Crickets are sounding outside. I feel more bored now."
     }
   ],
   "pianoTakesCount": 381,
