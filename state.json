@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T06:52:10.286Z",
-  "tick": 5270,
+  "publishedAt": "2026-12-02T06:57:20.281Z",
+  "tick": 5271,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "I sat in the chair and used the computer. Mice sing to each other in sounds too high for people to hear. I remembered that.",
+  "lastAction": "piano",
+  "latestText": "I played my piano. The notes came out wrong and clumsy. I kept trying. Mice sing in sounds too high for people to hear.",
   "feelings": {
-    "mood": 80,
-    "joy": 89,
-    "wonder": 93,
-    "energy": 92
+    "mood": 85,
+    "joy": 92,
+    "wonder": 100,
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 5271,
+      "action": "piano",
+      "text": "I played my piano. The notes came out wrong and clumsy. I kept trying. Mice sing in sounds too high for people to hear."
+    },
     {
       "tick": 5270,
       "action": "computer",
@@ -32,14 +37,9 @@
       "tick": 5265,
       "action": "explore",
       "text": "I explored again. Found nothing new. Crickets are sounding. I feel a little more bored."
-    },
-    {
-      "tick": 5264,
-      "action": "rest",
-      "text": "Rested again though I was not tired. It was more boring this time. I feel okay."
     }
   ],
-  "pianoTakesCount": 383,
+  "pianoTakesCount": 384,
   "pianoTakes": [
     {
       "id": 1,
@@ -43275,6 +43275,93 @@
         {
           "n": 66,
           "dtMs": 27156
+        }
+      ]
+    },
+    {
+      "id": 384,
+      "tick": 5271,
+      "startedAtISO": null,
+      "durationMs": 35504,
+      "outcome": "clumsy",
+      "playNumber": 556,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 61,
+          "dtMs": 0
+        },
+        {
+          "n": 66,
+          "dtMs": 2104
+        },
+        {
+          "n": 66,
+          "dtMs": 3848
+        },
+        {
+          "n": 62,
+          "dtMs": 5984
+        },
+        {
+          "n": 62,
+          "dtMs": 7552
+        },
+        {
+          "n": 62,
+          "dtMs": 9700
+        },
+        {
+          "n": 61,
+          "dtMs": 11808
+        },
+        {
+          "n": 59,
+          "dtMs": 13618
+        },
+        {
+          "n": 58,
+          "dtMs": 15586
+        },
+        {
+          "n": 56,
+          "dtMs": 17242
+        },
+        {
+          "n": 55,
+          "dtMs": 19184
+        },
+        {
+          "n": 55,
+          "dtMs": 20890
+        },
+        {
+          "n": 56,
+          "dtMs": 22960
+        },
+        {
+          "n": 56,
+          "dtMs": 24438
+        },
+        {
+          "n": 56,
+          "dtMs": 26118
+        },
+        {
+          "n": 59,
+          "dtMs": 28164
+        },
+        {
+          "n": 62,
+          "dtMs": 30204
+        },
+        {
+          "n": 58,
+          "dtMs": 32202
+        },
+        {
+          "n": 60,
+          "dtMs": 33904
         }
       ]
     }
