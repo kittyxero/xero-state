@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T13:19:40.268Z",
-  "tick": 5345,
+  "publishedAt": "2026-12-02T13:24:50.303Z",
+  "tick": 5346,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I chose to sleep. I will wake up after a stretch of ticks. I feel good.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 84,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 81,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5346,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 5343,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5340,
       "action": "computer",
       "text": "I sat in the chair at my desk and used the computer. Octopuses have three hearts. I remembered that. I feel good."
-    },
-    {
-      "tick": 5339,
-      "action": "piano",
-      "text": "I went into the Music Shop. The bell jingled. I played my piano. The notes sounded wrong and clumsy. I kept trying. I know they came out wrong."
     }
   ],
   "pianoTakesCount": 394,
