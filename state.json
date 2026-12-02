@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T11:00:10.252Z",
-  "tick": 5318,
+  "publishedAt": "2026-12-02T11:05:20.281Z",
+  "tick": 5319,
   "townName": null,
-  "asleep": false,
-  "lastAction": "computer",
-  "latestText": "I sat at the computer. I remembered a piano has 88 keys. I feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep. I feel good.",
   "feelings": {
-    "mood": 85,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 78
+    "mood": 86,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5319,
+      "action": "sleep",
+      "text": "I went to sleep. I feel good."
+    },
     {
       "tick": 5318,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 5315,
       "action": "listen",
       "text": "I chose to listen. Crickets are sounding outside. I have heard this before. I feel fine."
-    },
-    {
-      "tick": 5314,
-      "action": "explore",
-      "text": "Went exploring again. Found nothing new. Crickets are sounding outside. I feel more bored now."
     }
   ],
   "pianoTakesCount": 391,
