@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T05:14:00.300Z",
-  "tick": 5251,
+  "publishedAt": "2026-12-02T05:19:10.291Z",
+  "tick": 5252,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened outside. Crickets are sounding. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I chose to rest. I feel good.",
   "feelings": {
-    "mood": 81,
+    "mood": 84,
     "joy": 91,
-    "wonder": 98,
-    "energy": 80
+    "wonder": 92,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5252,
+      "action": "rest",
+      "text": "I chose to rest. I feel good."
+    },
     {
       "tick": 5251,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 5246,
       "action": "sleep",
       "text": "I went to sleep again. I was not very tired. I feel more bored now."
-    },
-    {
-      "tick": 5245,
-      "action": "explore",
-      "text": "I went out to explore. Crickets sounded. I feel good. Curious."
     }
   ],
   "pianoTakesCount": 382,
