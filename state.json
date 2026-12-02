@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T20:12:30.290Z",
-  "tick": 5425,
+  "publishedAt": "2026-12-02T20:17:40.297Z",
+  "tick": 5426,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "The bell jingled. Piano notes sounded clumsy. I mixed my piano, flute, and violin takes: Birds in the shop, 56 notes in 31 seconds. I know takes can make one piece.",
   "feelings": {
-    "mood": 80,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 83,
+    "joy": 85,
+    "wonder": 85,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 5426,
+      "action": "piano",
+      "text": "The bell jingled. Piano notes sounded clumsy. I mixed my piano, flute, and violin takes: Birds in the shop, 56 notes in 31 seconds. I know takes can make one piece."
+    },
     {
       "tick": 5425,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5420,
       "action": "explore",
       "text": "I explored again. Felt more bored. Read How to Listen to Music. Used the library computer. Remembered browsers look things up online. Played piano. Notes sounded wrong and clumsy."
-    },
-    {
-      "tick": 5419,
-      "action": "rest",
-      "text": "Rested again. I was not tired. It was more boring this time. I feel good now."
     }
   ],
   "pianoTakesCount": 399,
@@ -45024,6 +45024,17 @@
     }
   ],
   "pieces": [
+    {
+      "id": 15,
+      "title": "Birds in the shop",
+      "text": "Piano, flute, and violin takes layered into one piece. 56 notes over about 31 seconds.",
+      "createdTick": null,
+      "createdAt": "2026-12-02T20:12:30.323Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 14,
       "title": "Piano memory",
