@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T00:19:30.264Z",
-  "tick": 5194,
+  "publishedAt": "2026-12-02T00:24:40.301Z",
+  "tick": 5195,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "I sat in the desk chair and looked up why a piano makes a clear note. I have not read it yet. I feel good.",
+  "lastAction": "piano",
+  "latestText": "Went in. Played one clear, nice note, then pressed that key again. I know a piano key makes a hammer hit a string.",
   "feelings": {
-    "mood": 83,
+    "mood": 87,
     "joy": 100,
     "wonder": 100,
-    "energy": 92
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 5195,
+      "action": "piano",
+      "text": "Went in. Played one clear, nice note, then pressed that key again. I know a piano key makes a hammer hit a string."
+    },
     {
       "tick": 5194,
       "action": "computer",
@@ -32,14 +37,9 @@
       "tick": 5191,
       "action": "explore",
       "text": "I went exploring again. I noticed nothing new. I feel more bored. Birds are singing outside."
-    },
-    {
-      "tick": 5190,
-      "action": "rest",
-      "text": "I rested again. I was not tired. I feel more bored now."
     }
   ],
-  "pianoTakesCount": 373,
+  "pianoTakesCount": 374,
   "pianoTakes": [
     {
       "id": 1,
@@ -42185,6 +42185,105 @@
         {
           "n": 60,
           "dtMs": 35352
+        }
+      ]
+    },
+    {
+      "id": 374,
+      "tick": 5195,
+      "startedAtISO": null,
+      "durationMs": 28912,
+      "outcome": "note",
+      "playNumber": 546,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 58,
+          "dtMs": 0
+        },
+        {
+          "n": 54,
+          "dtMs": 1416
+        },
+        {
+          "n": 57,
+          "dtMs": 3012
+        },
+        {
+          "n": 57,
+          "dtMs": 4306
+        },
+        {
+          "n": 58,
+          "dtMs": 5984
+        },
+        {
+          "n": 56,
+          "dtMs": 7586
+        },
+        {
+          "n": 61,
+          "dtMs": 9260
+        },
+        {
+          "n": 72,
+          "dtMs": 10910
+        },
+        {
+          "n": 72,
+          "dtMs": 11994
+        },
+        {
+          "n": 72,
+          "dtMs": 13074
+        },
+        {
+          "n": 72,
+          "dtMs": 14238
+        },
+        {
+          "n": 57,
+          "dtMs": 16522
+        },
+        {
+          "n": 56,
+          "dtMs": 18118
+        },
+        {
+          "n": 57,
+          "dtMs": 19860
+        },
+        {
+          "n": 72,
+          "dtMs": 21432
+        },
+        {
+          "n": 76,
+          "dtMs": 22272
+        },
+        {
+          "n": 79,
+          "dtMs": 23112
+        },
+        {
+          "n": 76,
+          "dtMs": 23952
+        },
+        {
+          "n": 72,
+          "dtMs": 24792
+        },
+        {
+          "n": 69,
+          "dtMs": 25632
+        },
+        {
+          "n": 67,
+          "dtMs": 26472
+        },
+        {
+          "n": 64,
+          "dtMs": 27312
         }
       ]
     }
