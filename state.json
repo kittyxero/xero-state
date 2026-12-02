@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T05:03:40.288Z",
-  "tick": 5249,
+  "publishedAt": "2026-12-02T05:08:50.271Z",
+  "tick": 5250,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I went exploring again. Crickets sounded. I found nothing new. I feel more bored this time.",
   "feelings": {
-    "mood": 76,
-    "joy": 77,
-    "wonder": 80,
-    "energy": 100
+    "mood": 73,
+    "joy": 83,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 5250,
+      "action": "explore",
+      "text": "I went exploring again. Crickets sounded. I found nothing new. I feel more bored this time."
+    },
     {
       "tick": 5249,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5244,
       "action": "piano",
       "text": "The Music Shop bell jingled. I played my piano. The notes came out wrong and clumsy. I kept trying. I feel good."
-    },
-    {
-      "tick": 5243,
-      "action": "sleep",
-      "text": "I woke up. I feel fine."
     }
   ],
   "pianoTakesCount": 382,
