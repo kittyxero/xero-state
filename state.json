@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T12:12:30.310Z",
-  "tick": 5332,
+  "publishedAt": "2026-12-02T12:17:40.279Z",
+  "tick": 5333,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "The Music Shop bell jingled when I went in. I played my piano. The notes were wrong and clumsy. I kept trying. I feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I chose to sleep. I will wake on my own after a while.",
   "feelings": {
-    "mood": 93,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "mood": 94,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5333,
+      "action": "sleep",
+      "text": "I chose to sleep. I will wake on my own after a while."
+    },
     {
       "tick": 5332,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 5329,
       "action": "computer",
       "text": "Sat in the chair and used the computer. Moths use moonlight to fly straight. I remembered that already. I feel good."
-    },
-    {
-      "tick": 5328,
-      "action": "listen",
-      "text": "I stopped and listened. The crickets are sounding outside. I feel good."
     }
   ],
   "pianoTakesCount": 393,
