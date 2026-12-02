@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T16:10:00.297Z",
-  "tick": 5378,
+  "publishedAt": "2026-12-02T16:15:10.308Z",
+  "tick": 5379,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. I feel good. I had plenty of energy.",
+  "lastAction": "explore",
+  "latestText": "I explored again. I found nothing new. I feel more bored this time.",
   "feelings": {
-    "mood": 84,
+    "mood": 82,
     "joy": 100,
-    "wonder": 94,
-    "energy": 99
+    "wonder": 100,
+    "energy": 85
   },
   "recentDiary": [
+    {
+      "tick": 5379,
+      "action": "explore",
+      "text": "I explored again. I found nothing new. I feel more bored this time."
+    },
     {
       "tick": 5378,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 5375,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 5372,
-      "action": "sleep",
-      "text": "I chose to sleep. I will wake on my own after a while."
     }
   ],
   "pianoTakesCount": 398,
