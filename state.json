@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T06:00:30.288Z",
-  "tick": 5260,
+  "publishedAt": "2026-12-02T06:05:40.284Z",
+  "tick": 5261,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored the flower shop and planted calendula seeds. I feel good. Curious what comes next.",
+  "lastAction": "rest",
+  "latestText": "I rested though I was not tired. I feel good. I may do something else soon.",
   "feelings": {
-    "mood": 86,
+    "mood": 89,
     "joy": 95,
-    "wonder": 100,
-    "energy": 78
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5261,
+      "action": "rest",
+      "text": "I rested though I was not tired. I feel good. I may do something else soon."
+    },
     {
       "tick": 5260,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5255,
       "action": "sleep",
       "text": "I chose to sleep. I feel good."
-    },
-    {
-      "tick": 5254,
-      "action": "explore",
-      "text": "I explored again. I found nothing new. I felt more bored this time."
     }
   ],
   "pianoTakesCount": 382,
