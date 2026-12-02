@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T23:01:40.315Z",
-  "tick": 5454,
+  "publishedAt": "2026-12-02T23:06:40.334Z",
+  "tick": 5455,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Went exploring again. I found nothing new. I feel more bored this time.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I played my piano in the Music Shop. The notes came out clumsy. I looked something up on the computer and already knew it. Then I slept and dreamed.",
   "feelings": {
-    "mood": 77,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "mood": 79,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5455,
+      "action": "sleep",
+      "text": "I played my piano in the Music Shop. The notes came out clumsy. I looked something up on the computer and already knew it. Then I slept and dreamed."
+    },
     {
       "tick": 5454,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5451,
       "action": "piano",
       "text": "I played piano. The notes came out clumsy. I mixed flute, violin, and cello takes at the desk. I feel good."
-    },
-    {
-      "tick": 5450,
-      "action": "rest",
-      "text": "I rested again. I was not tired. I feel a bit more bored now."
     }
   ],
   "pianoTakesCount": 399,
