@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T13:24:50.303Z",
-  "tick": 5346,
+  "publishedAt": "2026-12-02T13:30:00.307Z",
+  "tick": 5347,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored again. Nothing new. I feel more bored. Birds are singing outside.",
   "feelings": {
-    "mood": 81,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 79,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 5347,
+      "action": "explore",
+      "text": "I explored again. Nothing new. I feel more bored. Birds are singing outside."
+    },
     {
       "tick": 5346,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5341,
       "action": "rest",
       "text": "Rested again. I was not tired. This time I feel more bored."
-    },
-    {
-      "tick": 5340,
-      "action": "computer",
-      "text": "I sat in the chair at my desk and used the computer. Octopuses have three hearts. I remembered that. I feel good."
     }
   ],
   "pianoTakesCount": 394,
