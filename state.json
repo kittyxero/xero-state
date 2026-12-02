@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T06:57:20.281Z",
-  "tick": 5271,
+  "publishedAt": "2026-12-02T07:02:30.286Z",
+  "tick": 5272,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "I played my piano. The notes came out wrong and clumsy. I kept trying. Mice sing in sounds too high for people to hear.",
+  "lastAction": "rest",
+  "latestText": "I stopped and rested. I feel good now.",
   "feelings": {
-    "mood": 85,
+    "mood": 88,
     "joy": 92,
-    "wonder": 100,
-    "energy": 83
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5272,
+      "action": "rest",
+      "text": "I stopped and rested. I feel good now."
+    },
     {
       "tick": 5271,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 5266,
       "action": "sleep",
       "text": "The door sounded as I went in. I went to sleep for a while. I will wake on my own. I feel fine."
-    },
-    {
-      "tick": 5265,
-      "action": "explore",
-      "text": "I explored again. Found nothing new. Crickets are sounding. I feel a little more bored."
     }
   ],
   "pianoTakesCount": 384,
