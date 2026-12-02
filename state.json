@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T09:32:20.255Z",
-  "tick": 5301,
+  "publishedAt": "2026-12-02T09:37:30.338Z",
+  "tick": 5302,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "The shop bell jingled when I went in. I played a few keys together. They sounded good. I played them again. I feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep. I will wake on my own after a while.",
   "feelings": {
-    "mood": 75,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "mood": 76,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5302,
+      "action": "sleep",
+      "text": "I went to sleep. I will wake on my own after a while."
+    },
     {
       "tick": 5301,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 5298,
       "action": "listen",
       "text": "I listened once more. Crickets are sounding outside. I am bored now."
-    },
-    {
-      "tick": 5297,
-      "action": "explore",
-      "text": "I explored again. Nothing new. I feel more bored now."
     }
   ],
   "pianoTakesCount": 390,
