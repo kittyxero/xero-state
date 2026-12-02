@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T21:33:00.214Z",
-  "tick": 5441,
+  "publishedAt": "2026-12-02T21:38:30.226Z",
+  "tick": 5442,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. Found nothing new. I feel more bored this time. Birds are singing outside.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I played my piano. The notes sounded clumsy. I went to sleep and dreamed. I know a scale can have no half steps.",
   "feelings": {
-    "mood": 88,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 82
+    "mood": 82,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5442,
+      "action": "sleep",
+      "text": "I played my piano. The notes sounded clumsy. I went to sleep and dreamed. I know a scale can have no half steps."
+    },
     {
       "tick": 5441,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5439,
       "action": "make",
       "text": "I built Little Note Holder at the art studio workbench for my bedroom. I feel good."
-    },
-    {
-      "tick": 5438,
-      "action": "explore",
-      "text": "Explored again. Nothing new. More bored. Searched for piano notes on the flower shop computer. I know it opens a search page. Played my piano. Notes sounded clumsy."
     }
   ],
   "pianoTakesCount": 399,
@@ -45019,6 +45019,321 @@
         {
           "n": 56,
           "dtMs": 33878
+        }
+      ]
+    }
+  ],
+  "instrumentTakesCount": 5,
+  "instrumentTakes": [
+    {
+      "id": 1,
+      "tick": 5386,
+      "instrument": "flute",
+      "startedAtISO": "2026-12-02T16:46:00.299Z",
+      "durationMs": 12599,
+      "outcome": "clumsy",
+      "playNumber": 1,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 72,
+          "dtMs": 0
+        },
+        {
+          "n": 71,
+          "dtMs": 787
+        },
+        {
+          "n": 67,
+          "dtMs": 1648
+        },
+        {
+          "n": 68,
+          "dtMs": 2852
+        },
+        {
+          "n": 69,
+          "dtMs": 3585
+        },
+        {
+          "n": 69,
+          "dtMs": 3941
+        },
+        {
+          "n": 69,
+          "dtMs": 4671
+        },
+        {
+          "n": 65,
+          "dtMs": 5413
+        },
+        {
+          "n": 61,
+          "dtMs": 6277
+        },
+        {
+          "n": 60,
+          "dtMs": 7489
+        },
+        {
+          "n": 60,
+          "dtMs": 8133
+        },
+        {
+          "n": 60,
+          "dtMs": 9060
+        },
+        {
+          "n": 60,
+          "dtMs": 10043
+        },
+        {
+          "n": 60,
+          "dtMs": 10999
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tick": 5391,
+      "instrument": "violin",
+      "startedAtISO": "2026-12-02T17:11:50.290Z",
+      "durationMs": 11032,
+      "outcome": "clumsy",
+      "playNumber": 1,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 69,
+          "dtMs": 0
+        },
+        {
+          "n": 70,
+          "dtMs": 724
+        },
+        {
+          "n": 73,
+          "dtMs": 1848
+        },
+        {
+          "n": 72,
+          "dtMs": 2953
+        },
+        {
+          "n": 74,
+          "dtMs": 3554
+        },
+        {
+          "n": 72,
+          "dtMs": 4851
+        },
+        {
+          "n": 70,
+          "dtMs": 5693
+        },
+        {
+          "n": 70,
+          "dtMs": 6746
+        },
+        {
+          "n": 71,
+          "dtMs": 7494
+        },
+        {
+          "n": 67,
+          "dtMs": 8360
+        },
+        {
+          "n": 72,
+          "dtMs": 9432
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tick": 5394,
+      "instrument": "ukulele",
+      "startedAtISO": "2026-12-02T17:27:20.334Z",
+      "durationMs": 7574,
+      "outcome": "clumsy",
+      "playNumber": 1,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 67,
+          "dtMs": 0
+        },
+        {
+          "n": 72,
+          "dtMs": 90
+        },
+        {
+          "n": 76,
+          "dtMs": 180
+        },
+        {
+          "n": 79,
+          "dtMs": 270
+        },
+        {
+          "n": 72,
+          "dtMs": 1062
+        },
+        {
+          "n": 74,
+          "dtMs": 2048
+        },
+        {
+          "n": 77,
+          "dtMs": 2792
+        },
+        {
+          "n": 78,
+          "dtMs": 3704
+        },
+        {
+          "n": 79,
+          "dtMs": 4503
+        },
+        {
+          "n": 65,
+          "dtMs": 5704
+        },
+        {
+          "n": 69,
+          "dtMs": 5794
+        },
+        {
+          "n": 72,
+          "dtMs": 5884
+        },
+        {
+          "n": 77,
+          "dtMs": 5974
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tick": 5398,
+      "instrument": "cello",
+      "startedAtISO": "2026-12-02T17:48:00.277Z",
+      "durationMs": 14134,
+      "outcome": "clumsy",
+      "playNumber": 1,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 57,
+          "dtMs": 0
+        },
+        {
+          "n": 58,
+          "dtMs": 1357
+        },
+        {
+          "n": 58,
+          "dtMs": 1738
+        },
+        {
+          "n": 57,
+          "dtMs": 2944
+        },
+        {
+          "n": 57,
+          "dtMs": 3830
+        },
+        {
+          "n": 53,
+          "dtMs": 5022
+        },
+        {
+          "n": 53,
+          "dtMs": 6116
+        },
+        {
+          "n": 54,
+          "dtMs": 7098
+        },
+        {
+          "n": 54,
+          "dtMs": 7831
+        },
+        {
+          "n": 52,
+          "dtMs": 9120
+        },
+        {
+          "n": 54,
+          "dtMs": 10450
+        },
+        {
+          "n": 56,
+          "dtMs": 11415
+        },
+        {
+          "n": 56,
+          "dtMs": 12534
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tick": 5403,
+      "instrument": "clarinet",
+      "startedAtISO": "2026-12-02T18:13:50.288Z",
+      "durationMs": 11384,
+      "outcome": "clumsy",
+      "playNumber": 1,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 66,
+          "dtMs": 0
+        },
+        {
+          "n": 68,
+          "dtMs": 655
+        },
+        {
+          "n": 68,
+          "dtMs": 1599
+        },
+        {
+          "n": 67,
+          "dtMs": 2211
+        },
+        {
+          "n": 63,
+          "dtMs": 3384
+        },
+        {
+          "n": 59,
+          "dtMs": 4303
+        },
+        {
+          "n": 58,
+          "dtMs": 5021
+        },
+        {
+          "n": 58,
+          "dtMs": 5848
+        },
+        {
+          "n": 57,
+          "dtMs": 7068
+        },
+        {
+          "n": 57,
+          "dtMs": 7691
+        },
+        {
+          "n": 57,
+          "dtMs": 8554
+        },
+        {
+          "n": 56,
+          "dtMs": 9784
         }
       ]
     }
