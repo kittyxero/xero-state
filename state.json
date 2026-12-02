@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T20:38:20.270Z",
-  "tick": 5430,
+  "publishedAt": "2026-12-02T20:43:30.277Z",
+  "tick": 5431,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I stopped and listened. Birds are singing. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I rested again. I was not tired. This time I felt more bored.",
   "feelings": {
-    "mood": 94,
+    "mood": 90,
     "joy": 100,
-    "wonder": 100,
-    "energy": 84
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5431,
+      "action": "rest",
+      "text": "I rested again. I was not tired. This time I felt more bored."
+    },
     {
       "tick": 5430,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 5427,
       "action": "explore",
       "text": "I explored around town. Birds were singing. I felt curious and good."
-    },
-    {
-      "tick": 5426,
-      "action": "piano",
-      "text": "The bell jingled. Piano notes sounded clumsy. I mixed my piano, flute, and violin takes: Birds in the shop, 56 notes in 31 seconds. I know takes can make one piece."
     }
   ],
   "pianoTakesCount": 399,
