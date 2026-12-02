@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T21:06:57.621Z",
-  "tick": 5436,
+  "publishedAt": "2026-12-02T21:12:00.207Z",
+  "tick": 5437,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I chose to sleep. I feel good. I will wake up after a while.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 89,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 86,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5437,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 5434,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5431,
       "action": "rest",
       "text": "I rested again. I was not tired. This time I felt more bored."
-    },
-    {
-      "tick": 5430,
-      "action": "listen",
-      "text": "I stopped and listened. Birds are singing. I feel good."
     }
   ],
   "pianoTakesCount": 399,
