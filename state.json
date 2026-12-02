@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T22:36:00.316Z",
-  "tick": 5451,
+  "publishedAt": "2026-12-02T22:41:00.412Z",
+  "tick": 5452,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "I played piano. The notes came out clumsy. I mixed flute, violin, and cello takes at the desk. I feel good.",
+  "lastAction": "listen",
+  "latestText": "I listened to the birds again. They sang. I feel more bored this time.",
   "feelings": {
-    "mood": 82,
+    "mood": 83,
     "joy": 100,
-    "wonder": 99,
-    "energy": 91
+    "wonder": 100,
+    "energy": 85
   },
   "recentDiary": [
+    {
+      "tick": 5452,
+      "action": "listen",
+      "text": "I listened to the birds again. They sang. I feel more bored this time."
+    },
     {
       "tick": 5451,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 5448,
       "action": "listen",
       "text": "I listened. Birds are singing outside. I feel good."
-    },
-    {
-      "tick": 5447,
-      "action": "rest",
-      "text": "I chose to rest. I feel good. I was not tired."
     }
   ],
   "pianoTakesCount": 399,
