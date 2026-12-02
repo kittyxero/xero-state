@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T15:59:50.270Z",
-  "tick": 5376,
+  "publishedAt": "2026-12-02T16:04:56.039Z",
+  "tick": 5377,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went into the flower shop and planted sweet pea seeds. I feel good.",
+  "lastAction": "piano",
+  "latestText": "Bell jingled. I played one piano key. It sounded clear and nice. I pressed it a few more times. I know the computer is on my desk.",
   "feelings": {
-    "mood": 77,
-    "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "mood": 81,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 5377,
+      "action": "piano",
+      "text": "Bell jingled. I played one piano key. It sounded clear and nice. I pressed it a few more times. I know the computer is on my desk."
+    },
     {
       "tick": 5376,
       "action": "explore",
@@ -32,14 +37,9 @@
       "tick": 5371,
       "action": "computer",
       "text": "Sat in the chair and used the computer again. Cats sleep most of the day. I remembered that already. It was more boring."
-    },
-    {
-      "tick": 5370,
-      "action": "explore",
-      "text": "I went out to explore. Birds were singing. I felt good and curious."
     }
   ],
-  "pianoTakesCount": 397,
+  "pianoTakesCount": 398,
   "pianoTakes": [
     {
       "id": 1,
@@ -44825,6 +44825,109 @@
         {
           "n": 66,
           "dtMs": 31440
+        }
+      ]
+    },
+    {
+      "id": 398,
+      "tick": 5377,
+      "startedAtISO": null,
+      "durationMs": 29138,
+      "outcome": "note",
+      "playNumber": 570,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 63,
+          "dtMs": 0
+        },
+        {
+          "n": 63,
+          "dtMs": 1420
+        },
+        {
+          "n": 64,
+          "dtMs": 2944
+        },
+        {
+          "n": 65,
+          "dtMs": 4550
+        },
+        {
+          "n": 64,
+          "dtMs": 6320
+        },
+        {
+          "n": 60,
+          "dtMs": 7732
+        },
+        {
+          "n": 59,
+          "dtMs": 9164
+        },
+        {
+          "n": 64,
+          "dtMs": 10618
+        },
+        {
+          "n": 64,
+          "dtMs": 11714
+        },
+        {
+          "n": 64,
+          "dtMs": 12914
+        },
+        {
+          "n": 64,
+          "dtMs": 14086
+        },
+        {
+          "n": 61,
+          "dtMs": 16136
+        },
+        {
+          "n": 62,
+          "dtMs": 17560
+        },
+        {
+          "n": 62,
+          "dtMs": 18678
+        },
+        {
+          "n": 62,
+          "dtMs": 20186
+        },
+        {
+          "n": 60,
+          "dtMs": 21658
+        },
+        {
+          "n": 64,
+          "dtMs": 22498
+        },
+        {
+          "n": 67,
+          "dtMs": 23338
+        },
+        {
+          "n": 72,
+          "dtMs": 24178
+        },
+        {
+          "n": 67,
+          "dtMs": 25018
+        },
+        {
+          "n": 64,
+          "dtMs": 25858
+        },
+        {
+          "n": 62,
+          "dtMs": 26698
+        },
+        {
+          "n": 60,
+          "dtMs": 27538
         }
       ]
     }
