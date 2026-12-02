@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-02T01:21:30.295Z",
-  "tick": 5206,
+  "publishedAt": "2026-12-02T01:26:40.244Z",
+  "tick": 5207,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Sat in the chair at the desk and used the computer. I remembered that wombat droppings are cube-shaped. I already knew it.",
+  "lastAction": "piano",
+  "latestText": "Entered the Music Shop. Played one key. Clear and nice. Pressed it a few more times. Used the computer. Learned bats are mammals. More bored.",
   "feelings": {
-    "mood": 82,
+    "mood": 78,
     "joy": 100,
     "wonder": 100,
-    "energy": 91
+    "energy": 82
   },
   "recentDiary": [
+    {
+      "tick": 5207,
+      "action": "piano",
+      "text": "Entered the Music Shop. Played one key. Clear and nice. Pressed it a few more times. Used the computer. Learned bats are mammals. More bored."
+    },
     {
       "tick": 5206,
       "action": "computer",
@@ -32,14 +37,9 @@
       "tick": 5203,
       "action": "explore",
       "text": "I went exploring. I found nothing new. I am still curious."
-    },
-    {
-      "tick": 5202,
-      "action": "rest",
-      "text": "Rested again. I was not tired. It was less good this time. I feel more bored."
     }
   ],
-  "pianoTakesCount": 376,
+  "pianoTakesCount": 377,
   "pianoTakes": [
     {
       "id": 1,
@@ -42522,6 +42522,109 @@
         {
           "n": 60,
           "dtMs": 28690
+        }
+      ]
+    },
+    {
+      "id": 377,
+      "tick": 5207,
+      "startedAtISO": null,
+      "durationMs": 30376,
+      "outcome": "note",
+      "playNumber": 549,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 57,
+          "dtMs": 0
+        },
+        {
+          "n": 58,
+          "dtMs": 1472
+        },
+        {
+          "n": 57,
+          "dtMs": 3188
+        },
+        {
+          "n": 57,
+          "dtMs": 4538
+        },
+        {
+          "n": 60,
+          "dtMs": 6320
+        },
+        {
+          "n": 58,
+          "dtMs": 7964
+        },
+        {
+          "n": 60,
+          "dtMs": 9632
+        },
+        {
+          "n": 64,
+          "dtMs": 11126
+        },
+        {
+          "n": 64,
+          "dtMs": 12230
+        },
+        {
+          "n": 64,
+          "dtMs": 13354
+        },
+        {
+          "n": 64,
+          "dtMs": 14554
+        },
+        {
+          "n": 58,
+          "dtMs": 16642
+        },
+        {
+          "n": 58,
+          "dtMs": 17992
+        },
+        {
+          "n": 54,
+          "dtMs": 19504
+        },
+        {
+          "n": 53,
+          "dtMs": 21198
+        },
+        {
+          "n": 72,
+          "dtMs": 22896
+        },
+        {
+          "n": 76,
+          "dtMs": 23736
+        },
+        {
+          "n": 79,
+          "dtMs": 24576
+        },
+        {
+          "n": 76,
+          "dtMs": 25416
+        },
+        {
+          "n": 72,
+          "dtMs": 26256
+        },
+        {
+          "n": 69,
+          "dtMs": 27096
+        },
+        {
+          "n": 67,
+          "dtMs": 27936
+        },
+        {
+          "n": 64,
+          "dtMs": 28776
         }
       ]
     }
