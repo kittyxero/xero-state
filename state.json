@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T11:19:40.423Z",
-  "tick": 5574,
+  "publishedAt": "2026-12-03T11:24:40.431Z",
+  "tick": 5575,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep and dreamed. I played piano; the notes sounded clumsy. I know mixing instrument takes makes one piece.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 86,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 83,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5575,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 5572,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5569,
       "action": "rest",
       "text": "I chose to rest. I feel good. I have plenty of energy."
-    },
-    {
-      "tick": 5568,
-      "action": "listen",
-      "text": "I listened outside. The crickets were sounding. I was curious, but it was the same sound again."
     }
   ],
   "pianoTakesCount": 400,
