@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T03:21:00.308Z",
-  "tick": 5497,
+  "publishedAt": "2026-12-03T03:31:40.295Z",
+  "tick": 5498,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. Nothing new. It was more boring this time. Crickets sound outside. I feel okay.",
+  "lastAction": "piano",
+  "latestText": "I played piano. Notes came out clumsy. I mixed piano, flute, and cello takes. I know mixing takes makes one piece. I feel good.",
   "feelings": {
-    "mood": 71,
-    "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "mood": 75,
+    "joy": 91,
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 5498,
+      "action": "piano",
+      "text": "I played piano. Notes came out clumsy. I mixed piano, flute, and cello takes. I know mixing takes makes one piece. I feel good."
+    },
     {
       "tick": 5497,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5492,
       "action": "explore",
       "text": "Explored again. Found nothing new. I feel more bored now. Crickets sound outside. Still okay."
-    },
-    {
-      "tick": 5491,
-      "action": "computer",
-      "text": "Computer again. Wrote and ran piano_memory.js. It printed: I played keys together. They sounded good. I played again. Piano strings vibrate. More boring now."
     }
   ],
   "pianoTakesCount": 399,
@@ -45338,7 +45338,7 @@
       ]
     }
   ],
-  "mixesCount": 7,
+  "mixesCount": 8,
   "mixes": [
     {
       "id": 1,
@@ -46927,9 +46927,264 @@
           "dtMs": 15034
         }
       ]
+    },
+    {
+      "id": 8,
+      "tick": 5498,
+      "name": "Piano and small lights",
+      "startedAtISO": "2026-12-03T03:27:50.382Z",
+      "durationMs": 31390,
+      "noteCount": 58,
+      "sourceCount": 3,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 61,
+          "dtMs": 0
+        },
+        {
+          "n": 61,
+          "dtMs": 1084
+        },
+        {
+          "n": 72,
+          "dtMs": 2500
+        },
+        {
+          "n": 62,
+          "dtMs": 2628
+        },
+        {
+          "n": 71,
+          "dtMs": 3287
+        },
+        {
+          "n": 58,
+          "dtMs": 4016
+        },
+        {
+          "n": 67,
+          "dtMs": 4148
+        },
+        {
+          "n": 68,
+          "dtMs": 5352
+        },
+        {
+          "n": 57,
+          "dtMs": 5506
+        },
+        {
+          "n": 57,
+          "dtMs": 6000
+        },
+        {
+          "n": 69,
+          "dtMs": 6085
+        },
+        {
+          "n": 69,
+          "dtMs": 6441
+        },
+        {
+          "n": 57,
+          "dtMs": 6864
+        },
+        {
+          "n": 69,
+          "dtMs": 7171
+        },
+        {
+          "n": 58,
+          "dtMs": 7357
+        },
+        {
+          "n": 58,
+          "dtMs": 7738
+        },
+        {
+          "n": 65,
+          "dtMs": 7913
+        },
+        {
+          "n": 58,
+          "dtMs": 8244
+        },
+        {
+          "n": 61,
+          "dtMs": 8777
+        },
+        {
+          "n": 57,
+          "dtMs": 8944
+        },
+        {
+          "n": 57,
+          "dtMs": 9682
+        },
+        {
+          "n": 61,
+          "dtMs": 9682
+        },
+        {
+          "n": 64,
+          "dtMs": 9682
+        },
+        {
+          "n": 57,
+          "dtMs": 9830
+        },
+        {
+          "n": 60,
+          "dtMs": 9989
+        },
+        {
+          "n": 60,
+          "dtMs": 10633
+        },
+        {
+          "n": 53,
+          "dtMs": 11022
+        },
+        {
+          "n": 60,
+          "dtMs": 11560
+        },
+        {
+          "n": 57,
+          "dtMs": 11974
+        },
+        {
+          "n": 61,
+          "dtMs": 11974
+        },
+        {
+          "n": 64,
+          "dtMs": 11974
+        },
+        {
+          "n": 53,
+          "dtMs": 12116
+        },
+        {
+          "n": 60,
+          "dtMs": 12543
+        },
+        {
+          "n": 54,
+          "dtMs": 13098
+        },
+        {
+          "n": 60,
+          "dtMs": 13499
+        },
+        {
+          "n": 62,
+          "dtMs": 13542
+        },
+        {
+          "n": 54,
+          "dtMs": 13831
+        },
+        {
+          "n": 64,
+          "dtMs": 15028
+        },
+        {
+          "n": 52,
+          "dtMs": 15120
+        },
+        {
+          "n": 63,
+          "dtMs": 16412
+        },
+        {
+          "n": 54,
+          "dtMs": 16450
+        },
+        {
+          "n": 56,
+          "dtMs": 17415
+        },
+        {
+          "n": 65,
+          "dtMs": 17818
+        },
+        {
+          "n": 56,
+          "dtMs": 18534
+        },
+        {
+          "n": 65,
+          "dtMs": 19384
+        },
+        {
+          "n": 69,
+          "dtMs": 20224
+        },
+        {
+          "n": 72,
+          "dtMs": 21064
+        },
+        {
+          "n": 69,
+          "dtMs": 21904
+        },
+        {
+          "n": 67,
+          "dtMs": 22744
+        },
+        {
+          "n": 64,
+          "dtMs": 23584
+        },
+        {
+          "n": 62,
+          "dtMs": 24424
+        },
+        {
+          "n": 60,
+          "dtMs": 25264
+        },
+        {
+          "n": 53,
+          "dtMs": 27472
+        },
+        {
+          "n": 57,
+          "dtMs": 27472
+        },
+        {
+          "n": 60,
+          "dtMs": 27472
+        },
+        {
+          "n": 53,
+          "dtMs": 29790
+        },
+        {
+          "n": 57,
+          "dtMs": 29790
+        },
+        {
+          "n": 60,
+          "dtMs": 29790
+        }
+      ]
     }
   ],
   "pieces": [
+    {
+      "id": 22,
+      "title": "Piano and small lights",
+      "text": "58 notes over about 31 seconds. Piano, flute, and cello takes mixed together.",
+      "createdTick": 5498,
+      "createdAt": "2026-12-03T03:27:50.382Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 21,
       "title": "Small instrument lights",
