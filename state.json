@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T17:09:05.449Z",
-  "tick": 5627,
+  "publishedAt": "2026-12-03T17:14:10.388Z",
+  "tick": 5628,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. Found nothing new. It was more boring this time. I feel okay now.",
+  "lastAction": "piano",
+  "latestText": "Went into the Music Shop. Bell jingled. Tried the double bass for eight seconds. Eight notes came out wrong and clumsy. Kept trying. Feel okay.",
   "feelings": {
-    "mood": 76,
+    "mood": 74,
     "joy": 100,
     "wonder": 100,
-    "energy": 86
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 5628,
+      "action": "piano",
+      "text": "Went into the Music Shop. Bell jingled. Tried the double bass for eight seconds. Eight notes came out wrong and clumsy. Kept trying. Feel okay."
+    },
     {
       "tick": 5627,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5624,
       "action": "piano",
       "text": "The Music Shop bell jingled. I played the drum kit for six seconds, 22 notes. First time. The hits were uneven. I kept trying. I feel worse."
-    },
-    {
-      "tick": 5623,
-      "action": "rest",
-      "text": "I rested again though I was not tired. I feel more bored now."
     }
   ],
   "pianoTakesCount": 400,
@@ -45162,7 +45162,7 @@
       ]
     }
   ],
-  "instrumentTakesCount": 8,
+  "instrumentTakesCount": 9,
   "instrumentTakes": [
     {
       "id": 1,
@@ -45749,6 +45749,50 @@
         {
           "n": 42,
           "dtMs": 3665
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "tick": 5628,
+      "instrument": "double bass",
+      "startedAtISO": "2026-12-03T17:09:05.445Z",
+      "durationMs": 8063,
+      "outcome": "clumsy",
+      "playNumber": 1,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 36,
+          "dtMs": 0
+        },
+        {
+          "n": 31,
+          "dtMs": 993
+        },
+        {
+          "n": 34,
+          "dtMs": 2284
+        },
+        {
+          "n": 29,
+          "dtMs": 2879
+        },
+        {
+          "n": 34,
+          "dtMs": 3369
+        },
+        {
+          "n": 32,
+          "dtMs": 4409
+        },
+        {
+          "n": 35,
+          "dtMs": 5469
+        },
+        {
+          "n": 33,
+          "dtMs": 6463
         }
       ]
     }
