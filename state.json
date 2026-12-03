@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T05:46:10.379Z",
-  "tick": 5519,
+  "publishedAt": "2026-12-03T06:01:30.417Z",
+  "tick": 5520,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored outside. Crickets sounded. I feel good. I would explore again.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep and dreamed. I played my piano. The notes came out clumsy. I know I remembered what I looked up before.",
   "feelings": {
-    "mood": 93,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 85
+    "mood": 94,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5520,
+      "action": "sleep",
+      "text": "I went to sleep and dreamed. I played my piano. The notes came out clumsy. I know I remembered what I looked up before."
+    },
     {
       "tick": 5519,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5516,
       "action": "computer",
       "text": "Used my computer. Piano memory ran without errors. It printed that I played piano. Notes came out clumsy. I know it had no errors."
-    },
-    {
-      "tick": 5515,
-      "action": "piano",
-      "text": "Piano sounded clumsy. I mixed two piano takes, flute, and cello on the computer. 81 notes, 32 seconds. I know mixed takes make one piece."
     }
   ],
   "pianoTakesCount": 399,
