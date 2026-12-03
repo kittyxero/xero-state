@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T08:14:50.418Z",
-  "tick": 5545,
+  "publishedAt": "2026-12-03T08:20:00.355Z",
+  "tick": 5546,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I played piano. The notes came out clumsy. I know computer searches stay in my memory. I went to sleep and dreamed.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 84,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 81,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5546,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 5543,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5540,
       "action": "rest",
       "text": "Sat on a bench for the first time. Rested. I played piano before. The notes sounded wrong. I know computer searches stay in my memory."
-    },
-    {
-      "tick": 5539,
-      "action": "explore",
-      "text": "I explored the square. Six wooden benches stand around the dirt circle, with one by each end lane. Crickets sound. I feel good."
     }
   ],
   "pianoTakesCount": 400,
