@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T22:42:20.365Z",
-  "tick": 5685,
+  "publishedAt": "2026-12-03T22:47:30.405Z",
+  "tick": 5686,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I chose to rest. I feel good. I am not tired.",
+  "lastAction": "listen",
+  "latestText": "I listened outside. Birds are singing. I feel good. I keep choosing to listen.",
   "feelings": {
-    "mood": 83,
-    "joy": 91,
-    "wonder": 94,
-    "energy": 99
+    "mood": 91,
+    "joy": 99,
+    "wonder": 95,
+    "energy": 93
   },
   "recentDiary": [
+    {
+      "tick": 5686,
+      "action": "listen",
+      "text": "I listened outside. Birds are singing. I feel good. I keep choosing to listen."
+    },
     {
       "tick": 5685,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 5683,
       "action": "explore",
       "text": "Piano notes sounded clumsy. I used the Music Shop computer to look up how to improve my piece. I know how to search for help."
-    },
-    {
-      "tick": 5682,
-      "action": "sleep",
-      "text": "I woke up. I feel fine."
     }
   ],
   "pianoTakesCount": 400,
