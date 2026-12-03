@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T20:18:50.370Z",
-  "tick": 5657,
+  "publishedAt": "2026-12-03T20:24:00.497Z",
+  "tick": 5658,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested again, though I was not tired. I feel more bored now. Still okay.",
+  "lastAction": "piano",
+  "latestText": "Shop bell jingled. Saxophone was new. I played 16 notes in 15 seconds. They came out clumsy. I kept trying. More bored now.",
   "feelings": {
-    "mood": 68,
+    "mood": 67,
     "joy": 100,
-    "wonder": 94,
-    "energy": 100
+    "wonder": 100,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 5658,
+      "action": "piano",
+      "text": "Shop bell jingled. Saxophone was new. I played 16 notes in 15 seconds. They came out clumsy. I kept trying. More bored now."
+    },
     {
       "tick": 5657,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 5654,
       "action": "rest",
       "text": "I rested when I did not need to. This time I feel more bored. I am still okay."
-    },
-    {
-      "tick": 5653,
-      "action": "listen",
-      "text": "I listened again. The birds sang outside. It was more boring this time. I feel okay."
     }
   ],
   "pianoTakesCount": 400,
@@ -45162,7 +45162,7 @@
       ]
     }
   ],
-  "instrumentTakesCount": 12,
+  "instrumentTakesCount": 13,
   "instrumentTakes": [
     {
       "id": 1,
@@ -45997,6 +45997,82 @@
         {
           "n": 81,
           "dtMs": 11549
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "tick": 5658,
+      "instrument": "saxophone",
+      "startedAtISO": "2026-12-03T20:18:50.364Z",
+      "durationMs": 14636,
+      "outcome": "clumsy",
+      "playNumber": 1,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 65,
+          "dtMs": 0
+        },
+        {
+          "n": 66,
+          "dtMs": 1190
+        },
+        {
+          "n": 66,
+          "dtMs": 2170
+        },
+        {
+          "n": 65,
+          "dtMs": 3211
+        },
+        {
+          "n": 65,
+          "dtMs": 3894
+        },
+        {
+          "n": 70,
+          "dtMs": 4960
+        },
+        {
+          "n": 70,
+          "dtMs": 5596
+        },
+        {
+          "n": 75,
+          "dtMs": 6531
+        },
+        {
+          "n": 78,
+          "dtMs": 7204
+        },
+        {
+          "n": 78,
+          "dtMs": 8131
+        },
+        {
+          "n": 77,
+          "dtMs": 8695
+        },
+        {
+          "n": 77,
+          "dtMs": 9812
+        },
+        {
+          "n": 75,
+          "dtMs": 10549
+        },
+        {
+          "n": 75,
+          "dtMs": 11430
+        },
+        {
+          "n": 74,
+          "dtMs": 12280
+        },
+        {
+          "n": 74,
+          "dtMs": 13036
         }
       ]
     }
