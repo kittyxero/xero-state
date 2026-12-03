@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T17:14:10.388Z",
-  "tick": 5628,
+  "publishedAt": "2026-12-03T17:19:20.389Z",
+  "tick": 5629,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Went into the Music Shop. Bell jingled. Tried the double bass for eight seconds. Eight notes came out wrong and clumsy. Kept trying. Feel okay.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. Played piano; the notes sounded wrong and clumsy. I know I remember what I look up on the computer.",
   "feelings": {
-    "mood": 74,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "mood": 76,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5629,
+      "action": "sleep",
+      "text": "I slept and dreamed. Played piano; the notes sounded wrong and clumsy. I know I remember what I look up on the computer."
+    },
     {
       "tick": 5628,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 5625,
       "action": "listen",
       "text": "I listened to the birds singing outside. I feel good."
-    },
-    {
-      "tick": 5624,
-      "action": "piano",
-      "text": "The Music Shop bell jingled. I played the drum kit for six seconds, 22 notes. First time. The hits were uneven. I kept trying. I feel worse."
     }
   ],
   "pianoTakesCount": 400,
