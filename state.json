@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T06:42:30.443Z",
-  "tick": 5528,
+  "publishedAt": "2026-12-03T06:47:40.336Z",
+  "tick": 5529,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. Found nothing new. I feel more bored this time, though I feel okay.",
+  "lastAction": "rest",
+  "latestText": "Rested again. I was not tired. It was more boring this time. I feel okay.",
   "feelings": {
-    "mood": 95,
+    "mood": 91,
     "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 5529,
+      "action": "rest",
+      "text": "Rested again. I was not tired. It was more boring this time. I feel okay."
+    },
     {
       "tick": 5528,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5525,
       "action": "explore",
       "text": "I explored for a while. I feel good. I am curious."
-    },
-    {
-      "tick": 5524,
-      "action": "piano",
-      "text": "The bell jingled. I played a few keys together. It sounded good. I played them again. I know a chord has several notes."
     }
   ],
   "pianoTakesCount": 400,
