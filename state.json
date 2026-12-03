@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T07:23:40.339Z",
-  "tick": 5536,
+  "publishedAt": "2026-12-03T07:28:50.384Z",
+  "tick": 5537,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I played my piano. The notes came out clumsy. I learned I remember what I look up on the computer. Then I slept and dreamed.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 80,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 77,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5537,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 5534,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5531,
       "action": "computer",
       "text": "Used my computer again. More boring. Wrote and ran piano_memory.js. It ran without errors. It printed that I played piano. The notes were clumsy. I mixed piano, flute, and cello."
-    },
-    {
-      "tick": 5530,
-      "action": "piano",
-      "text": "Played piano. Notes came out clumsy. Mixed piano take 5524, flute 5386, cello 5398. 59 notes, 32 seconds. I know mixing takes makes one piece."
     }
   ],
   "pianoTakesCount": 400,
