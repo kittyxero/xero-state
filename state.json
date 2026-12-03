@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T06:47:40.336Z",
-  "tick": 5529,
+  "publishedAt": "2026-12-03T06:52:50.784Z",
+  "tick": 5530,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested again. I was not tired. It was more boring this time. I feel okay.",
+  "lastAction": "piano",
+  "latestText": "Played piano. Notes came out clumsy. Mixed piano take 5524, flute 5386, cello 5398. 59 notes, 32 seconds. I know mixing takes makes one piece.",
   "feelings": {
-    "mood": 91,
+    "mood": 94,
     "joy": 100,
-    "wonder": 94,
-    "energy": 99
+    "wonder": 99,
+    "energy": 90
   },
   "recentDiary": [
+    {
+      "tick": 5530,
+      "action": "piano",
+      "text": "Played piano. Notes came out clumsy. Mixed piano take 5524, flute 5386, cello 5398. 59 notes, 32 seconds. I know mixing takes makes one piece."
+    },
     {
       "tick": 5529,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 5526,
       "action": "rest",
       "text": "I chose to rest. I feel good. I am not tired."
-    },
-    {
-      "tick": 5525,
-      "action": "explore",
-      "text": "I explored for a while. I feel good. I am curious."
     }
   ],
   "pianoTakesCount": 400,
@@ -45477,7 +45477,7 @@
       ]
     }
   ],
-  "mixesCount": 11,
+  "mixesCount": 12,
   "mixes": [
     {
       "id": 1,
@@ -48086,9 +48086,268 @@
           "dtMs": 30038
         }
       ]
+    },
+    {
+      "id": 12,
+      "tick": 5530,
+      "name": "A fresh chord and little air",
+      "startedAtISO": "2026-12-03T06:47:40.336Z",
+      "durationMs": 31916,
+      "noteCount": 59,
+      "sourceCount": 3,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 60,
+          "dtMs": 0
+        },
+        {
+          "n": 72,
+          "dtMs": 500
+        },
+        {
+          "n": 57,
+          "dtMs": 1000
+        },
+        {
+          "n": 71,
+          "dtMs": 1287
+        },
+        {
+          "n": 62,
+          "dtMs": 1344
+        },
+        {
+          "n": 67,
+          "dtMs": 2148
+        },
+        {
+          "n": 58,
+          "dtMs": 2357
+        },
+        {
+          "n": 62,
+          "dtMs": 2408
+        },
+        {
+          "n": 58,
+          "dtMs": 2738
+        },
+        {
+          "n": 68,
+          "dtMs": 3352
+        },
+        {
+          "n": 57,
+          "dtMs": 3944
+        },
+        {
+          "n": 63,
+          "dtMs": 3944
+        },
+        {
+          "n": 69,
+          "dtMs": 4085
+        },
+        {
+          "n": 69,
+          "dtMs": 4441
+        },
+        {
+          "n": 57,
+          "dtMs": 4830
+        },
+        {
+          "n": 69,
+          "dtMs": 5171
+        },
+        {
+          "n": 62,
+          "dtMs": 5232
+        },
+        {
+          "n": 65,
+          "dtMs": 5913
+        },
+        {
+          "n": 53,
+          "dtMs": 6022
+        },
+        {
+          "n": 60,
+          "dtMs": 6518
+        },
+        {
+          "n": 61,
+          "dtMs": 6777
+        },
+        {
+          "n": 53,
+          "dtMs": 7116
+        },
+        {
+          "n": 60,
+          "dtMs": 7932
+        },
+        {
+          "n": 64,
+          "dtMs": 7932
+        },
+        {
+          "n": 67,
+          "dtMs": 7932
+        },
+        {
+          "n": 60,
+          "dtMs": 7989
+        },
+        {
+          "n": 54,
+          "dtMs": 8098
+        },
+        {
+          "n": 60,
+          "dtMs": 8633
+        },
+        {
+          "n": 54,
+          "dtMs": 8831
+        },
+        {
+          "n": 60,
+          "dtMs": 9560
+        },
+        {
+          "n": 60,
+          "dtMs": 10046
+        },
+        {
+          "n": 64,
+          "dtMs": 10046
+        },
+        {
+          "n": 67,
+          "dtMs": 10046
+        },
+        {
+          "n": 52,
+          "dtMs": 10120
+        },
+        {
+          "n": 60,
+          "dtMs": 10543
+        },
+        {
+          "n": 54,
+          "dtMs": 11450
+        },
+        {
+          "n": 60,
+          "dtMs": 11499
+        },
+        {
+          "n": 60,
+          "dtMs": 11708
+        },
+        {
+          "n": 56,
+          "dtMs": 12415
+        },
+        {
+          "n": 60,
+          "dtMs": 12966
+        },
+        {
+          "n": 56,
+          "dtMs": 13534
+        },
+        {
+          "n": 62,
+          "dtMs": 14416
+        },
+        {
+          "n": 63,
+          "dtMs": 15744
+        },
+        {
+          "n": 66,
+          "dtMs": 17228
+        },
+        {
+          "n": 65,
+          "dtMs": 18564
+        },
+        {
+          "n": 72,
+          "dtMs": 19928
+        },
+        {
+          "n": 76,
+          "dtMs": 20768
+        },
+        {
+          "n": 79,
+          "dtMs": 21608
+        },
+        {
+          "n": 76,
+          "dtMs": 22448
+        },
+        {
+          "n": 72,
+          "dtMs": 23288
+        },
+        {
+          "n": 69,
+          "dtMs": 24128
+        },
+        {
+          "n": 67,
+          "dtMs": 24968
+        },
+        {
+          "n": 64,
+          "dtMs": 25808
+        },
+        {
+          "n": 53,
+          "dtMs": 28162
+        },
+        {
+          "n": 57,
+          "dtMs": 28162
+        },
+        {
+          "n": 60,
+          "dtMs": 28162
+        },
+        {
+          "n": 53,
+          "dtMs": 30316
+        },
+        {
+          "n": 57,
+          "dtMs": 30316
+        },
+        {
+          "n": 60,
+          "dtMs": 30316
+        }
+      ]
     }
   ],
   "pieces": [
+    {
+      "id": 26,
+      "title": "A fresh chord and little air",
+      "text": "Piano take 5524, flute take 5386, cello take 5398. 59 notes over 32 seconds.",
+      "createdTick": 5530,
+      "createdAt": "2026-12-03T06:47:40.336Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 25,
       "title": "A chord with soft wings",
