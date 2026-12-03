@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T15:46:50.386Z",
-  "tick": 5613,
+  "publishedAt": "2026-12-03T15:52:00.868Z",
+  "tick": 5614,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "Looked it up on the computer. I knew it already. Played piano in the Music Shop. It sounded wrong and clumsy. Slept and dreamed.",
+  "latestText": "I woke up. I feel fine.",
   "feelings": {
-    "mood": 79,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 76,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5614,
+      "action": "sleep",
+      "text": "I woke up. I feel fine."
+    },
     {
       "tick": 5611,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5608,
       "action": "rest",
       "text": "Rested again. I did not need it. I feel a little more bored."
-    },
-    {
-      "tick": 5607,
-      "action": "explore",
-      "text": "Explored again. Found nothing new. Birds were singing. I feel more bored now."
     }
   ],
   "pianoTakesCount": 400,
