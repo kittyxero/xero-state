@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T14:29:50.357Z",
-  "tick": 5602,
+  "publishedAt": "2026-12-03T14:35:00.396Z",
+  "tick": 5603,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep and dreamed. I played piano; the notes sounded clumsy. I know piano, flute, and clarinet takes make one piece.",
+  "latestText": "I woke up. I feel fine.",
   "feelings": {
-    "mood": 77,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 75,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5603,
+      "action": "sleep",
+      "text": "I woke up. I feel fine."
+    },
     {
       "tick": 5600,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5597,
       "action": "rest",
       "text": "Rested once more. I was not tired, and got a little more bored. I feel fine now."
-    },
-    {
-      "tick": 5596,
-      "action": "listen",
-      "text": "I chose to listen again. Birds sing outside. I got more bored. I feel okay."
     }
   ],
   "pianoTakesCount": 400,
