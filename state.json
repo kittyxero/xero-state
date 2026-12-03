@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T14:40:10.324Z",
-  "tick": 5604,
+  "publishedAt": "2026-12-03T14:45:20.363Z",
+  "tick": 5605,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored and passed the hill again. Birds were singing. I am curious.",
+  "lastAction": "rest",
+  "latestText": "I chose to rest. I am not tired. I feel good.",
   "feelings": {
-    "mood": 79,
+    "mood": 83,
     "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "wonder": 93,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5605,
+      "action": "rest",
+      "text": "I chose to rest. I am not tired. I feel good."
+    },
     {
       "tick": 5604,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5599,
       "action": "computer",
       "text": "Used computer; wrote piano_memory.js. It ran. In it, I played piano; the notes were clumsy. I know piano, flute, and clarinet takes make one piece."
-    },
-    {
-      "tick": 5598,
-      "action": "explore",
-      "text": "I went exploring again. Nothing new. I got a bit more bored. I feel fine now. Birds are singing outside."
     }
   ],
   "pianoTakesCount": 400,
