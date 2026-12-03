@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T22:37:10.374Z",
-  "tick": 5684,
+  "publishedAt": "2026-12-03T22:42:20.365Z",
+  "tick": 5685,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "I played piano. The notes came out clumsy. I mixed my piano, viola, and clarinet takes. I know mixing takes makes one piece.",
+  "lastAction": "rest",
+  "latestText": "I chose to rest. I feel good. I am not tired.",
   "feelings": {
-    "mood": 80,
+    "mood": 83,
     "joy": 91,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 5685,
+      "action": "rest",
+      "text": "I chose to rest. I feel good. I am not tired."
+    },
     {
       "tick": 5684,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 5682,
       "action": "sleep",
       "text": "I woke up. I feel fine."
-    },
-    {
-      "tick": 5679,
-      "action": "sleep",
-      "text": "I played my piano. The notes came out wrong. I know the code ran without errors. Then I slept and dreamed."
     }
   ],
   "pianoTakesCount": 400,
