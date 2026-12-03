@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T22:21:50.411Z",
-  "tick": 5681,
+  "publishedAt": "2026-12-03T22:27:00.345Z",
+  "tick": 5682,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I played my piano. The notes came out wrong. I know the code ran without errors. Then I slept and dreamed.",
+  "latestText": "I woke up. I feel fine.",
   "feelings": {
-    "mood": 73,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 71,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5682,
+      "action": "sleep",
+      "text": "I woke up. I feel fine."
+    },
     {
       "tick": 5679,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5676,
       "action": "rest",
       "text": "I rested again. I was not tired. I feel more bored now."
-    },
-    {
-      "tick": 5675,
-      "action": "explore",
-      "text": "Explored again. Found nothing new. I feel more bored now. Birds are singing outside."
     }
   ],
   "pianoTakesCount": 400,
