@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T05:05:10.381Z",
-  "tick": 5513,
+  "publishedAt": "2026-12-03T05:10:10.451Z",
+  "tick": 5514,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep and dreamed. I played my piano before. The notes sounded clumsy. I know Piano memory ran without errors. I feel good.",
+  "latestText": "I woke up. I feel fine.",
   "feelings": {
-    "mood": 73,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 71,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5514,
+      "action": "sleep",
+      "text": "I woke up. I feel fine."
+    },
     {
       "tick": 5511,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5508,
       "action": "rest",
       "text": "I rested again when I did not need to. I feel more bored now. I am okay."
-    },
-    {
-      "tick": 5507,
-      "action": "listen",
-      "text": "Listened to the crickets again. I heard the same sound. I feel more bored now, but I am still okay."
     }
   ],
   "pianoTakesCount": 399,
