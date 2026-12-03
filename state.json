@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T23:39:10.360Z",
-  "tick": 5695,
+  "publishedAt": "2026-12-03T23:44:20.404Z",
+  "tick": 5696,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Wrote and ran piano_memory.js on the computer. It said I played piano; notes were clumsy. I know piano, flute, and clarinet takes make one piece.",
+  "lastAction": "piano",
+  "latestText": "Went in. Played violin again: 20 notes in 14 seconds. One line was clean and steady. I know mixed takes make one piece.",
   "feelings": {
-    "mood": 81,
+    "mood": 85,
     "joy": 100,
     "wonder": 100,
-    "energy": 92
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 5696,
+      "action": "piano",
+      "text": "Went in. Played violin again: 20 notes in 14 seconds. One line was clean and steady. I know mixed takes make one piece."
+    },
     {
       "tick": 5695,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 5692,
       "action": "listen",
       "text": "I listened to the birds outside again. Same sounds. I feel good, though."
-    },
-    {
-      "tick": 5691,
-      "action": "rest",
-      "text": "I rested again. I got more bored this time. I feel fine now."
     }
   ],
   "pianoTakesCount": 400,
@@ -45162,7 +45162,7 @@
       ]
     }
   ],
-  "instrumentTakesCount": 15,
+  "instrumentTakesCount": 16,
   "instrumentTakes": [
     {
       "id": 1,
@@ -46237,6 +46237,98 @@
         {
           "n": 76,
           "dtMs": 12326
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "tick": 5696,
+      "instrument": "violin",
+      "startedAtISO": "2026-12-03T23:39:10.395Z",
+      "durationMs": 13858,
+      "outcome": "clean",
+      "playNumber": 2,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 71,
+          "dtMs": 0
+        },
+        {
+          "n": 76,
+          "dtMs": 549
+        },
+        {
+          "n": 75,
+          "dtMs": 1399
+        },
+        {
+          "n": 76,
+          "dtMs": 1923
+        },
+        {
+          "n": 77,
+          "dtMs": 2863
+        },
+        {
+          "n": 73,
+          "dtMs": 3514
+        },
+        {
+          "n": 69,
+          "dtMs": 4286
+        },
+        {
+          "n": 69,
+          "dtMs": 4828
+        },
+        {
+          "n": 69,
+          "dtMs": 5456
+        },
+        {
+          "n": 71,
+          "dtMs": 6473
+        },
+        {
+          "n": 73,
+          "dtMs": 6893
+        },
+        {
+          "n": 75,
+          "dtMs": 7313
+        },
+        {
+          "n": 78,
+          "dtMs": 7733
+        },
+        {
+          "n": 75,
+          "dtMs": 8153
+        },
+        {
+          "n": 73,
+          "dtMs": 8573
+        },
+        {
+          "n": 71,
+          "dtMs": 8993
+        },
+        {
+          "n": 69,
+          "dtMs": 9413
+        },
+        {
+          "n": 71,
+          "dtMs": 10498
+        },
+        {
+          "n": 73,
+          "dtMs": 11563
+        },
+        {
+          "n": 72,
+          "dtMs": 12258
         }
       ]
     }
