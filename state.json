@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T00:49:15.401Z",
-  "tick": 5471,
+  "publishedAt": "2026-12-03T00:54:20.311Z",
+  "tick": 5472,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went out to explore. Crickets sounded. I passed the empty dirt plot again. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I chose to rest. I was not tired. I feel good.",
   "feelings": {
-    "mood": 82,
+    "mood": 85,
     "joy": 95,
-    "wonder": 100,
-    "energy": 78
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5472,
+      "action": "rest",
+      "text": "I chose to rest. I was not tired. I feel good."
+    },
     {
       "tick": 5471,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5466,
       "action": "sleep",
       "text": "I slept and dreamed. I played three piano takes; the notes came out clumsy. I know I remember things I look up again. I feel good."
-    },
-    {
-      "tick": 5465,
-      "action": "listen",
-      "text": "I listened to the crickets outside. I have heard them before. I still feel curious."
     }
   ],
   "pianoTakesCount": 399,
