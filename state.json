@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T01:35:10.366Z",
-  "tick": 5480,
+  "publishedAt": "2026-12-03T01:40:20.297Z",
+  "tick": 5481,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I chose to listen. Crickets are sounding outside. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I rested again though I was not tired. I feel more bored now.",
   "feelings": {
-    "mood": 98,
+    "mood": 94,
     "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5481,
+      "action": "rest",
+      "text": "I rested again though I was not tired. I feel more bored now."
+    },
     {
       "tick": 5480,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 5477,
       "action": "explore",
       "text": "I chose to explore. I found nothing new. I feel good."
-    },
-    {
-      "tick": 5476,
-      "action": "computer",
-      "text": "Used my computer. Saved and ran piano_memory.js. It printed: I played keys together. They sounded good, so I played them again. Piano hammers strike strings."
     }
   ],
   "pianoTakesCount": 399,
