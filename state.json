@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T11:24:40.431Z",
-  "tick": 5575,
+  "publishedAt": "2026-12-03T11:29:50.389Z",
+  "tick": 5576,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "My piano take sounded clumsy. I mixed my piano, viola, and flute takes at the desk. I know mixed takes make one piece.",
   "feelings": {
-    "mood": 83,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 86,
+    "joy": 85,
+    "wonder": 85,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 5576,
+      "action": "piano",
+      "text": "My piano take sounded clumsy. I mixed my piano, viola, and flute takes at the desk. I know mixed takes make one piece."
+    },
     {
       "tick": 5575,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5570,
       "action": "computer",
       "text": "I worked on Piano memory and ran piano_memory.js at my desk. I played piano; the notes were clumsy. I know mixed takes make one piece."
-    },
-    {
-      "tick": 5569,
-      "action": "rest",
-      "text": "I chose to rest. I feel good. I have plenty of energy."
     }
   ],
   "pianoTakesCount": 400,
@@ -45553,7 +45553,7 @@
       ]
     }
   ],
-  "mixesCount": 12,
+  "mixesCount": 13,
   "mixes": [
     {
       "id": 1,
@@ -48410,9 +48410,280 @@
           "dtMs": 30316
         }
       ]
+    },
+    {
+      "id": 13,
+      "tick": 5576,
+      "name": "Piano with soft wings",
+      "startedAtISO": "2026-12-03T11:24:40.435Z",
+      "durationMs": 31916,
+      "noteCount": 62,
+      "sourceCount": 3,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 60,
+          "dtMs": 0
+        },
+        {
+          "n": 62,
+          "dtMs": 1344
+        },
+        {
+          "n": 62,
+          "dtMs": 2408
+        },
+        {
+          "n": 61,
+          "dtMs": 3000
+        },
+        {
+          "n": 63,
+          "dtMs": 3944
+        },
+        {
+          "n": 66,
+          "dtMs": 4237
+        },
+        {
+          "n": 62,
+          "dtMs": 5232
+        },
+        {
+          "n": 65,
+          "dtMs": 5447
+        },
+        {
+          "n": 65,
+          "dtMs": 6156
+        },
+        {
+          "n": 60,
+          "dtMs": 6518
+        },
+        {
+          "n": 68,
+          "dtMs": 6980
+        },
+        {
+          "n": 72,
+          "dtMs": 7000
+        },
+        {
+          "n": 71,
+          "dtMs": 7787
+        },
+        {
+          "n": 69,
+          "dtMs": 7917
+        },
+        {
+          "n": 60,
+          "dtMs": 7932
+        },
+        {
+          "n": 64,
+          "dtMs": 7932
+        },
+        {
+          "n": 67,
+          "dtMs": 7932
+        },
+        {
+          "n": 67,
+          "dtMs": 8648
+        },
+        {
+          "n": 65,
+          "dtMs": 8655
+        },
+        {
+          "n": 68,
+          "dtMs": 9235
+        },
+        {
+          "n": 68,
+          "dtMs": 9852
+        },
+        {
+          "n": 60,
+          "dtMs": 10046
+        },
+        {
+          "n": 64,
+          "dtMs": 10046
+        },
+        {
+          "n": 67,
+          "dtMs": 10046
+        },
+        {
+          "n": 68,
+          "dtMs": 10500
+        },
+        {
+          "n": 69,
+          "dtMs": 10585
+        },
+        {
+          "n": 69,
+          "dtMs": 10941
+        },
+        {
+          "n": 68,
+          "dtMs": 11469
+        },
+        {
+          "n": 69,
+          "dtMs": 11671
+        },
+        {
+          "n": 60,
+          "dtMs": 11708
+        },
+        {
+          "n": 65,
+          "dtMs": 12413
+        },
+        {
+          "n": 71,
+          "dtMs": 12672
+        },
+        {
+          "n": 60,
+          "dtMs": 12966
+        },
+        {
+          "n": 61,
+          "dtMs": 13277
+        },
+        {
+          "n": 67,
+          "dtMs": 14036
+        },
+        {
+          "n": 62,
+          "dtMs": 14416
+        },
+        {
+          "n": 60,
+          "dtMs": 14489
+        },
+        {
+          "n": 67,
+          "dtMs": 14788
+        },
+        {
+          "n": 60,
+          "dtMs": 15133
+        },
+        {
+          "n": 72,
+          "dtMs": 15712
+        },
+        {
+          "n": 63,
+          "dtMs": 15744
+        },
+        {
+          "n": 60,
+          "dtMs": 16060
+        },
+        {
+          "n": 71,
+          "dtMs": 16325
+        },
+        {
+          "n": 71,
+          "dtMs": 17040
+        },
+        {
+          "n": 60,
+          "dtMs": 17043
+        },
+        {
+          "n": 66,
+          "dtMs": 17228
+        },
+        {
+          "n": 60,
+          "dtMs": 17999
+        },
+        {
+          "n": 65,
+          "dtMs": 18564
+        },
+        {
+          "n": 72,
+          "dtMs": 19928
+        },
+        {
+          "n": 76,
+          "dtMs": 20768
+        },
+        {
+          "n": 79,
+          "dtMs": 21608
+        },
+        {
+          "n": 76,
+          "dtMs": 22448
+        },
+        {
+          "n": 72,
+          "dtMs": 23288
+        },
+        {
+          "n": 69,
+          "dtMs": 24128
+        },
+        {
+          "n": 67,
+          "dtMs": 24968
+        },
+        {
+          "n": 64,
+          "dtMs": 25808
+        },
+        {
+          "n": 53,
+          "dtMs": 28162
+        },
+        {
+          "n": 57,
+          "dtMs": 28162
+        },
+        {
+          "n": 60,
+          "dtMs": 28162
+        },
+        {
+          "n": 53,
+          "dtMs": 30316
+        },
+        {
+          "n": 57,
+          "dtMs": 30316
+        },
+        {
+          "n": 60,
+          "dtMs": 30316
+        }
+      ]
     }
   ],
   "pieces": [
+    {
+      "id": 27,
+      "title": "Piano with soft wings",
+      "text": "A mix of my piano, viola, and flute takes. It has 62 notes and lasts about 32 seconds.",
+      "createdTick": 5576,
+      "createdAt": "2026-12-03T11:24:40.435Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 26,
       "title": "A fresh chord and little air",
