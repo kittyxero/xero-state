@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T03:31:40.295Z",
-  "tick": 5498,
+  "publishedAt": "2026-12-03T03:37:00.555Z",
+  "tick": 5499,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "I played piano. Notes came out clumsy. I mixed piano, flute, and cello takes. I know mixing takes makes one piece. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I rested. I feel good. I was not tired, but I wanted to rest.",
   "feelings": {
-    "mood": 75,
+    "mood": 79,
     "joy": 91,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 5499,
+      "action": "rest",
+      "text": "I rested. I feel good. I was not tired, but I wanted to rest."
+    },
     {
       "tick": 5498,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 5493,
       "action": "sleep",
       "text": "I slept and dreamed. I played my piano in the Music Shop. The notes came out clumsy. I know mixing instrument takes makes one piece."
-    },
-    {
-      "tick": 5492,
-      "action": "explore",
-      "text": "Explored again. Found nothing new. I feel more bored now. Crickets sound outside. Still okay."
     }
   ],
   "pianoTakesCount": 399,
