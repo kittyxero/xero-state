@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T17:50:10.393Z",
-  "tick": 5635,
+  "publishedAt": "2026-12-03T18:00:20.377Z",
+  "tick": 5636,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened outside. Birds were singing. I feel good. I want to listen again.",
+  "lastAction": "rest",
+  "latestText": "I rested. I feel good. Not tired now.",
   "feelings": {
-    "mood": 87,
+    "mood": 90,
     "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 5636,
+      "action": "rest",
+      "text": "I rested. I feel good. Not tired now."
+    },
     {
       "tick": 5635,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 5632,
       "action": "sleep",
       "text": "I woke up. I feel fine."
-    },
-    {
-      "tick": 5629,
-      "action": "sleep",
-      "text": "I slept and dreamed. Played piano; the notes sounded wrong and clumsy. I know I remember what I look up on the computer."
     }
   ],
   "pianoTakesCount": 400,
