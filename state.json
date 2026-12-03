@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T16:12:30.411Z",
-  "tick": 5617,
+  "publishedAt": "2026-12-03T16:17:30.409Z",
+  "tick": 5618,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested for a while. I feel good. Not tired.",
+  "lastAction": "piano",
+  "latestText": "The shop bell jingled. I played the acoustic guitar for the first time. I tried 22 notes for 12 seconds. They came out wrong and clumsy. I feel good.",
   "feelings": {
-    "mood": 88,
-    "joy": 95,
-    "wonder": 94,
-    "energy": 100
+    "mood": 92,
+    "joy": 98,
+    "wonder": 100,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 5618,
+      "action": "piano",
+      "text": "The shop bell jingled. I played the acoustic guitar for the first time. I tried 22 notes for 12 seconds. They came out wrong and clumsy. I feel good."
+    },
     {
       "tick": 5617,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 5614,
       "action": "sleep",
       "text": "I woke up. I feel fine."
-    },
-    {
-      "tick": 5611,
-      "action": "sleep",
-      "text": "Looked it up on the computer. I knew it already. Played piano in the Music Shop. It sounded wrong and clumsy. Slept and dreamed."
     }
   ],
   "pianoTakesCount": 400,
@@ -45162,7 +45162,7 @@
       ]
     }
   ],
-  "instrumentTakesCount": 6,
+  "instrumentTakesCount": 7,
   "instrumentTakes": [
     {
       "id": 1,
@@ -45549,6 +45549,106 @@
         {
           "n": 71,
           "dtMs": 14040
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tick": 5618,
+      "instrument": "acoustic guitar",
+      "startedAtISO": "2026-12-03T16:12:30.415Z",
+      "durationMs": 11617,
+      "outcome": "clumsy",
+      "playNumber": 1,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 45,
+          "dtMs": 0
+        },
+        {
+          "n": 52,
+          "dtMs": 90
+        },
+        {
+          "n": 57,
+          "dtMs": 180
+        },
+        {
+          "n": 60,
+          "dtMs": 270
+        },
+        {
+          "n": 64,
+          "dtMs": 360
+        },
+        {
+          "n": 69,
+          "dtMs": 450
+        },
+        {
+          "n": 64,
+          "dtMs": 934
+        },
+        {
+          "n": 64,
+          "dtMs": 1993
+        },
+        {
+          "n": 63,
+          "dtMs": 3181
+        },
+        {
+          "n": 59,
+          "dtMs": 4306
+        },
+        {
+          "n": 59,
+          "dtMs": 4837
+        },
+        {
+          "n": 60,
+          "dtMs": 5666
+        },
+        {
+          "n": 61,
+          "dtMs": 6563
+        },
+        {
+          "n": 61,
+          "dtMs": 7505
+        },
+        {
+          "n": 62,
+          "dtMs": 8112
+        },
+        {
+          "n": 61,
+          "dtMs": 8959
+        },
+        {
+          "n": 43,
+          "dtMs": 9567
+        },
+        {
+          "n": 50,
+          "dtMs": 9657
+        },
+        {
+          "n": 55,
+          "dtMs": 9747
+        },
+        {
+          "n": 59,
+          "dtMs": 9837
+        },
+        {
+          "n": 62,
+          "dtMs": 9927
+        },
+        {
+          "n": 67,
+          "dtMs": 10017
         }
       ]
     }
