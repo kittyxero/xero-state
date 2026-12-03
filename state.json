@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T15:16:10.314Z",
-  "tick": 5608,
+  "publishedAt": "2026-12-03T15:26:20.367Z",
+  "tick": 5609,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested again. I did not need it. I feel a little more bored.",
+  "lastAction": "piano",
+  "latestText": "I played piano. The notes sounded wrong and clumsy. I mixed piano, viola, and flute takes into one piece. I know mixing takes makes one piece.",
   "feelings": {
-    "mood": 82,
+    "mood": 85,
     "joy": 100,
-    "wonder": 94,
-    "energy": 96
+    "wonder": 99,
+    "energy": 87
   },
   "recentDiary": [
+    {
+      "tick": 5609,
+      "action": "piano",
+      "text": "I played piano. The notes sounded wrong and clumsy. I mixed piano, viola, and flute takes into one piece. I know mixing takes makes one piece."
+    },
     {
       "tick": 5608,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 5605,
       "action": "rest",
       "text": "I chose to rest. I am not tired. I feel good."
-    },
-    {
-      "tick": 5604,
-      "action": "explore",
-      "text": "I explored and passed the hill again. Birds were singing. I am curious."
     }
   ],
   "pianoTakesCount": 400,
@@ -45553,7 +45553,7 @@
       ]
     }
   ],
-  "mixesCount": 14,
+  "mixesCount": 15,
   "mixes": [
     {
       "id": 1,
@@ -45564,230 +45564,335 @@
       "noteCount": 56,
       "sourceCount": 3,
       "source": "brain",
+      "recipe": [
+        {
+          "kind": "piano",
+          "takeId": 396,
+          "offsetMs": 0,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 1,
+          "offsetMs": 4000,
+          "gain": 1
+        },
+        {
+          "kind": "instrument",
+          "takeId": 2,
+          "offsetMs": 9000,
+          "gain": 0.5
+        }
+      ],
+      "sources": [
+        {
+          "kind": "piano",
+          "id": 396,
+          "tick": 5364,
+          "instrument": "piano",
+          "playNumber": 568,
+          "outcome": "chord",
+          "noteCount": 31
+        },
+        {
+          "kind": "instrument",
+          "id": 1,
+          "tick": 5386,
+          "instrument": "flute",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 14
+        },
+        {
+          "kind": "instrument",
+          "id": 2,
+          "tick": 5391,
+          "instrument": "violin",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 11
+        }
+      ],
       "notes": [
         {
           "n": 61,
-          "dtMs": 0
+          "dtMs": 0,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 1084
+          "dtMs": 1084,
+          "v": 75
         },
         {
           "n": 62,
-          "dtMs": 2628
+          "dtMs": 2628,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 4000
+          "dtMs": 4000,
+          "v": 100
         },
         {
           "n": 58,
-          "dtMs": 4016
+          "dtMs": 4016,
+          "v": 75
         },
         {
           "n": 71,
-          "dtMs": 4787
+          "dtMs": 4787,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 5506
+          "dtMs": 5506,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 5648
+          "dtMs": 5648,
+          "v": 100
         },
         {
           "n": 68,
-          "dtMs": 6852
+          "dtMs": 6852,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 6864
+          "dtMs": 6864,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 7585
+          "dtMs": 7585,
+          "v": 100
         },
         {
           "n": 69,
-          "dtMs": 7941
+          "dtMs": 7941,
+          "v": 100
         },
         {
           "n": 58,
-          "dtMs": 8244
+          "dtMs": 8244,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 8671
+          "dtMs": 8671,
+          "v": 100
         },
         {
           "n": 69,
-          "dtMs": 9000
+          "dtMs": 9000,
+          "v": 50
         },
         {
           "n": 65,
-          "dtMs": 9413
+          "dtMs": 9413,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 9682
+          "dtMs": 9682,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 9682
+          "dtMs": 9682,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 9682
+          "dtMs": 9682,
+          "v": 75
         },
         {
           "n": 70,
-          "dtMs": 9724
+          "dtMs": 9724,
+          "v": 50
         },
         {
           "n": 61,
-          "dtMs": 10277
+          "dtMs": 10277,
+          "v": 100
         },
         {
           "n": 73,
-          "dtMs": 10848
+          "dtMs": 10848,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 11489
+          "dtMs": 11489,
+          "v": 100
         },
         {
           "n": 72,
-          "dtMs": 11953
+          "dtMs": 11953,
+          "v": 50
         },
         {
           "n": 57,
-          "dtMs": 11974
+          "dtMs": 11974,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 11974
+          "dtMs": 11974,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 11974
+          "dtMs": 11974,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 12133
+          "dtMs": 12133,
+          "v": 100
         },
         {
           "n": 74,
-          "dtMs": 12554
+          "dtMs": 12554,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 13060
+          "dtMs": 13060,
+          "v": 100
         },
         {
           "n": 62,
-          "dtMs": 13542
+          "dtMs": 13542,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 13851
+          "dtMs": 13851,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 14043
+          "dtMs": 14043,
+          "v": 100
         },
         {
           "n": 70,
-          "dtMs": 14693
+          "dtMs": 14693,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 14999
+          "dtMs": 14999,
+          "v": 100
         },
         {
           "n": 64,
-          "dtMs": 15028
+          "dtMs": 15028,
+          "v": 75
         },
         {
           "n": 70,
-          "dtMs": 15746
+          "dtMs": 15746,
+          "v": 50
         },
         {
           "n": 63,
-          "dtMs": 16412
+          "dtMs": 16412,
+          "v": 75
         },
         {
           "n": 71,
-          "dtMs": 16494
+          "dtMs": 16494,
+          "v": 50
         },
         {
           "n": 67,
-          "dtMs": 17360
+          "dtMs": 17360,
+          "v": 50
         },
         {
           "n": 65,
-          "dtMs": 17818
+          "dtMs": 17818,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 18432
+          "dtMs": 18432,
+          "v": 50
         },
         {
           "n": 65,
-          "dtMs": 19384
+          "dtMs": 19384,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 20224
+          "dtMs": 20224,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 21064
+          "dtMs": 21064,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 21904
+          "dtMs": 21904,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 22744
+          "dtMs": 22744,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 23584
+          "dtMs": 23584,
+          "v": 75
         },
         {
           "n": 62,
-          "dtMs": 24424
+          "dtMs": 24424,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 25264
+          "dtMs": 25264,
+          "v": 75
         },
         {
           "n": 53,
-          "dtMs": 27472
+          "dtMs": 27472,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 27472
+          "dtMs": 27472,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 27472
+          "dtMs": 27472,
+          "v": 75
         },
         {
           "n": 53,
-          "dtMs": 29790
+          "dtMs": 29790,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 29790
+          "dtMs": 29790,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 29790
+          "dtMs": 29790,
+          "v": 75
         }
       ]
     },
@@ -45800,202 +45905,300 @@
       "noteCount": 49,
       "sourceCount": 3,
       "source": "brain",
+      "recipe": [
+        {
+          "kind": "piano",
+          "takeId": 398,
+          "offsetMs": 0,
+          "gain": 1
+        },
+        {
+          "kind": "instrument",
+          "takeId": 3,
+          "offsetMs": 3500,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 4,
+          "offsetMs": 7000,
+          "gain": 0.5
+        }
+      ],
+      "sources": [
+        {
+          "kind": "piano",
+          "id": 398,
+          "tick": 5377,
+          "instrument": "piano",
+          "playNumber": 570,
+          "outcome": "note",
+          "noteCount": 23
+        },
+        {
+          "kind": "instrument",
+          "id": 3,
+          "tick": 5394,
+          "instrument": "ukulele",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 13
+        },
+        {
+          "kind": "instrument",
+          "id": 4,
+          "tick": 5398,
+          "instrument": "cello",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 13
+        }
+      ],
       "notes": [
         {
           "n": 63,
-          "dtMs": 0
+          "dtMs": 0,
+          "v": 100
         },
         {
           "n": 63,
-          "dtMs": 1420
+          "dtMs": 1420,
+          "v": 100
         },
         {
           "n": 64,
-          "dtMs": 2944
+          "dtMs": 2944,
+          "v": 100
         },
         {
           "n": 67,
-          "dtMs": 3500
+          "dtMs": 3500,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 3590
+          "dtMs": 3590,
+          "v": 75
         },
         {
           "n": 76,
-          "dtMs": 3680
+          "dtMs": 3680,
+          "v": 75
         },
         {
           "n": 79,
-          "dtMs": 3770
+          "dtMs": 3770,
+          "v": 75
         },
         {
           "n": 65,
-          "dtMs": 4550
+          "dtMs": 4550,
+          "v": 100
         },
         {
           "n": 72,
-          "dtMs": 4562
+          "dtMs": 4562,
+          "v": 75
         },
         {
           "n": 74,
-          "dtMs": 5548
+          "dtMs": 5548,
+          "v": 75
         },
         {
           "n": 77,
-          "dtMs": 6292
+          "dtMs": 6292,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 6320
+          "dtMs": 6320,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 7000
+          "dtMs": 7000,
+          "v": 50
         },
         {
           "n": 78,
-          "dtMs": 7204
+          "dtMs": 7204,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 7732
+          "dtMs": 7732,
+          "v": 100
         },
         {
           "n": 79,
-          "dtMs": 8003
+          "dtMs": 8003,
+          "v": 75
         },
         {
           "n": 58,
-          "dtMs": 8357
+          "dtMs": 8357,
+          "v": 50
         },
         {
           "n": 58,
-          "dtMs": 8738
+          "dtMs": 8738,
+          "v": 50
         },
         {
           "n": 59,
-          "dtMs": 9164
+          "dtMs": 9164,
+          "v": 100
         },
         {
           "n": 65,
-          "dtMs": 9204
+          "dtMs": 9204,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 9294
+          "dtMs": 9294,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 9384
+          "dtMs": 9384,
+          "v": 75
         },
         {
           "n": 77,
-          "dtMs": 9474
+          "dtMs": 9474,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 9944
+          "dtMs": 9944,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 10618
+          "dtMs": 10618,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 10830
+          "dtMs": 10830,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 11714
+          "dtMs": 11714,
+          "v": 100
         },
         {
           "n": 53,
-          "dtMs": 12022
+          "dtMs": 12022,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 12914
+          "dtMs": 12914,
+          "v": 100
         },
         {
           "n": 53,
-          "dtMs": 13116
+          "dtMs": 13116,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 14086
+          "dtMs": 14086,
+          "v": 100
         },
         {
           "n": 54,
-          "dtMs": 14098
+          "dtMs": 14098,
+          "v": 50
         },
         {
           "n": 54,
-          "dtMs": 14831
+          "dtMs": 14831,
+          "v": 50
         },
         {
           "n": 52,
-          "dtMs": 16120
+          "dtMs": 16120,
+          "v": 50
         },
         {
           "n": 61,
-          "dtMs": 16136
+          "dtMs": 16136,
+          "v": 100
         },
         {
           "n": 54,
-          "dtMs": 17450
+          "dtMs": 17450,
+          "v": 50
         },
         {
           "n": 62,
-          "dtMs": 17560
+          "dtMs": 17560,
+          "v": 100
         },
         {
           "n": 56,
-          "dtMs": 18415
+          "dtMs": 18415,
+          "v": 50
         },
         {
           "n": 62,
-          "dtMs": 18678
+          "dtMs": 18678,
+          "v": 100
         },
         {
           "n": 56,
-          "dtMs": 19534
+          "dtMs": 19534,
+          "v": 50
         },
         {
           "n": 62,
-          "dtMs": 20186
+          "dtMs": 20186,
+          "v": 100
         },
         {
           "n": 60,
-          "dtMs": 21658
+          "dtMs": 21658,
+          "v": 100
         },
         {
           "n": 64,
-          "dtMs": 22498
+          "dtMs": 22498,
+          "v": 100
         },
         {
           "n": 67,
-          "dtMs": 23338
+          "dtMs": 23338,
+          "v": 100
         },
         {
           "n": 72,
-          "dtMs": 24178
+          "dtMs": 24178,
+          "v": 100
         },
         {
           "n": 67,
-          "dtMs": 25018
+          "dtMs": 25018,
+          "v": 100
         },
         {
           "n": 64,
-          "dtMs": 25858
+          "dtMs": 25858,
+          "v": 100
         },
         {
           "n": 62,
-          "dtMs": 26698
+          "dtMs": 26698,
+          "v": 100
         },
         {
           "n": 60,
-          "dtMs": 27538
+          "dtMs": 27538,
+          "v": 100
         }
       ]
     },
@@ -46008,158 +46211,245 @@
       "noteCount": 38,
       "sourceCount": 3,
       "source": "brain",
+      "recipe": [
+        {
+          "kind": "instrument",
+          "takeId": 1,
+          "offsetMs": 0,
+          "gain": 1
+        },
+        {
+          "kind": "instrument",
+          "takeId": 2,
+          "offsetMs": 2500,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 4,
+          "offsetMs": 5000,
+          "gain": 0.75
+        }
+      ],
+      "sources": [
+        {
+          "kind": "instrument",
+          "id": 1,
+          "tick": 5386,
+          "instrument": "flute",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 14
+        },
+        {
+          "kind": "instrument",
+          "id": 2,
+          "tick": 5391,
+          "instrument": "violin",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 11
+        },
+        {
+          "kind": "instrument",
+          "id": 4,
+          "tick": 5398,
+          "instrument": "cello",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 13
+        }
+      ],
       "notes": [
         {
           "n": 72,
-          "dtMs": 0
+          "dtMs": 0,
+          "v": 100
         },
         {
           "n": 71,
-          "dtMs": 787
+          "dtMs": 787,
+          "v": 100
         },
         {
           "n": 67,
-          "dtMs": 1648
+          "dtMs": 1648,
+          "v": 100
         },
         {
           "n": 69,
-          "dtMs": 2500
+          "dtMs": 2500,
+          "v": 75
         },
         {
           "n": 68,
-          "dtMs": 2852
+          "dtMs": 2852,
+          "v": 100
         },
         {
           "n": 70,
-          "dtMs": 3224
+          "dtMs": 3224,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 3585
+          "dtMs": 3585,
+          "v": 100
         },
         {
           "n": 69,
-          "dtMs": 3941
+          "dtMs": 3941,
+          "v": 100
         },
         {
           "n": 73,
-          "dtMs": 4348
+          "dtMs": 4348,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 4671
+          "dtMs": 4671,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 5000
+          "dtMs": 5000,
+          "v": 75
         },
         {
           "n": 65,
-          "dtMs": 5413
+          "dtMs": 5413,
+          "v": 100
         },
         {
           "n": 72,
-          "dtMs": 5453
+          "dtMs": 5453,
+          "v": 75
         },
         {
           "n": 74,
-          "dtMs": 6054
+          "dtMs": 6054,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 6277
+          "dtMs": 6277,
+          "v": 100
         },
         {
           "n": 58,
-          "dtMs": 6357
+          "dtMs": 6357,
+          "v": 75
         },
         {
           "n": 58,
-          "dtMs": 6738
+          "dtMs": 6738,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 7351
+          "dtMs": 7351,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 7489
+          "dtMs": 7489,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 7944
+          "dtMs": 7944,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 8133
+          "dtMs": 8133,
+          "v": 100
         },
         {
           "n": 70,
-          "dtMs": 8193
+          "dtMs": 8193,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 8830
+          "dtMs": 8830,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 9060
+          "dtMs": 9060,
+          "v": 100
         },
         {
           "n": 70,
-          "dtMs": 9246
+          "dtMs": 9246,
+          "v": 75
         },
         {
           "n": 71,
-          "dtMs": 9994
+          "dtMs": 9994,
+          "v": 75
         },
         {
           "n": 53,
-          "dtMs": 10022
+          "dtMs": 10022,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 10043
+          "dtMs": 10043,
+          "v": 100
         },
         {
           "n": 67,
-          "dtMs": 10860
+          "dtMs": 10860,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 10999
+          "dtMs": 10999,
+          "v": 100
         },
         {
           "n": 53,
-          "dtMs": 11116
+          "dtMs": 11116,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 11932
+          "dtMs": 11932,
+          "v": 75
         },
         {
           "n": 54,
-          "dtMs": 12098
+          "dtMs": 12098,
+          "v": 75
         },
         {
           "n": 54,
-          "dtMs": 12831
+          "dtMs": 12831,
+          "v": 75
         },
         {
           "n": 52,
-          "dtMs": 14120
+          "dtMs": 14120,
+          "v": 75
         },
         {
           "n": 54,
-          "dtMs": 15450
+          "dtMs": 15450,
+          "v": 75
         },
         {
           "n": 56,
-          "dtMs": 16415
+          "dtMs": 16415,
+          "v": 75
         },
         {
           "n": 56,
-          "dtMs": 17534
+          "dtMs": 17534,
+          "v": 75
         }
       ]
     },
@@ -46172,158 +46462,245 @@
       "noteCount": 38,
       "sourceCount": 3,
       "source": "brain",
+      "recipe": [
+        {
+          "kind": "instrument",
+          "takeId": 1,
+          "offsetMs": 0,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 2,
+          "offsetMs": 4000,
+          "gain": 0.5
+        },
+        {
+          "kind": "instrument",
+          "takeId": 4,
+          "offsetMs": 8000,
+          "gain": 0.75
+        }
+      ],
+      "sources": [
+        {
+          "kind": "instrument",
+          "id": 1,
+          "tick": 5386,
+          "instrument": "flute",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 14
+        },
+        {
+          "kind": "instrument",
+          "id": 2,
+          "tick": 5391,
+          "instrument": "violin",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 11
+        },
+        {
+          "kind": "instrument",
+          "id": 4,
+          "tick": 5398,
+          "instrument": "cello",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 13
+        }
+      ],
       "notes": [
         {
           "n": 72,
-          "dtMs": 0
+          "dtMs": 0,
+          "v": 75
         },
         {
           "n": 71,
-          "dtMs": 787
+          "dtMs": 787,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 1648
+          "dtMs": 1648,
+          "v": 75
         },
         {
           "n": 68,
-          "dtMs": 2852
+          "dtMs": 2852,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 3585
+          "dtMs": 3585,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 3941
+          "dtMs": 3941,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 4000
+          "dtMs": 4000,
+          "v": 50
         },
         {
           "n": 69,
-          "dtMs": 4671
+          "dtMs": 4671,
+          "v": 75
         },
         {
           "n": 70,
-          "dtMs": 4724
+          "dtMs": 4724,
+          "v": 50
         },
         {
           "n": 65,
-          "dtMs": 5413
+          "dtMs": 5413,
+          "v": 75
         },
         {
           "n": 73,
-          "dtMs": 5848
+          "dtMs": 5848,
+          "v": 50
         },
         {
           "n": 61,
-          "dtMs": 6277
+          "dtMs": 6277,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 6953
+          "dtMs": 6953,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 7489
+          "dtMs": 7489,
+          "v": 75
         },
         {
           "n": 74,
-          "dtMs": 7554
+          "dtMs": 7554,
+          "v": 50
         },
         {
           "n": 57,
-          "dtMs": 8000
+          "dtMs": 8000,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 8133
+          "dtMs": 8133,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 8851
+          "dtMs": 8851,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 9060
+          "dtMs": 9060,
+          "v": 75
         },
         {
           "n": 58,
-          "dtMs": 9357
+          "dtMs": 9357,
+          "v": 75
         },
         {
           "n": 70,
-          "dtMs": 9693
+          "dtMs": 9693,
+          "v": 50
         },
         {
           "n": 58,
-          "dtMs": 9738
+          "dtMs": 9738,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 10043
+          "dtMs": 10043,
+          "v": 75
         },
         {
           "n": 70,
-          "dtMs": 10746
+          "dtMs": 10746,
+          "v": 50
         },
         {
           "n": 57,
-          "dtMs": 10944
+          "dtMs": 10944,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 10999
+          "dtMs": 10999,
+          "v": 75
         },
         {
           "n": 71,
-          "dtMs": 11494
+          "dtMs": 11494,
+          "v": 50
         },
         {
           "n": 57,
-          "dtMs": 11830
+          "dtMs": 11830,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 12360
+          "dtMs": 12360,
+          "v": 50
         },
         {
           "n": 53,
-          "dtMs": 13022
+          "dtMs": 13022,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 13432
+          "dtMs": 13432,
+          "v": 50
         },
         {
           "n": 53,
-          "dtMs": 14116
+          "dtMs": 14116,
+          "v": 75
         },
         {
           "n": 54,
-          "dtMs": 15098
+          "dtMs": 15098,
+          "v": 75
         },
         {
           "n": 54,
-          "dtMs": 15831
+          "dtMs": 15831,
+          "v": 75
         },
         {
           "n": 52,
-          "dtMs": 17120
+          "dtMs": 17120,
+          "v": 75
         },
         {
           "n": 54,
-          "dtMs": 18450
+          "dtMs": 18450,
+          "v": 75
         },
         {
           "n": 56,
-          "dtMs": 19415
+          "dtMs": 19415,
+          "v": 75
         },
         {
           "n": 56,
-          "dtMs": 20534
+          "dtMs": 20534,
+          "v": 75
         }
       ]
     },
@@ -46336,402 +46713,550 @@
       "noteCount": 99,
       "sourceCount": 3,
       "source": "brain",
+      "recipe": [
+        {
+          "kind": "piano",
+          "takeId": 379,
+          "offsetMs": 0,
+          "gain": 0.75
+        },
+        {
+          "kind": "piano",
+          "takeId": 381,
+          "offsetMs": 7000,
+          "gain": 0.5
+        },
+        {
+          "kind": "piano",
+          "takeId": 385,
+          "offsetMs": 14000,
+          "gain": 0.5
+        }
+      ],
+      "sources": [
+        {
+          "kind": "piano",
+          "id": 379,
+          "tick": 5222,
+          "instrument": "piano",
+          "playNumber": 551,
+          "outcome": "chord",
+          "noteCount": 34
+        },
+        {
+          "kind": "piano",
+          "id": 381,
+          "tick": 5228,
+          "instrument": "piano",
+          "playNumber": 553,
+          "outcome": "chord",
+          "noteCount": 33
+        },
+        {
+          "kind": "piano",
+          "id": 385,
+          "tick": 5274,
+          "instrument": "piano",
+          "playNumber": 557,
+          "outcome": "chord",
+          "noteCount": 32
+        }
+      ],
       "notes": [
         {
           "n": 61,
-          "dtMs": 0
+          "dtMs": 0,
+          "v": 75
         },
         {
           "n": 63,
-          "dtMs": 1572
+          "dtMs": 1572,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 3014
+          "dtMs": 3014,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 4600
+          "dtMs": 4600,
+          "v": 75
         },
         {
           "n": 65,
-          "dtMs": 5926
+          "dtMs": 5926,
+          "v": 75
         },
         {
           "n": 59,
-          "dtMs": 7000
+          "dtMs": 7000,
+          "v": 50
         },
         {
           "n": 67,
-          "dtMs": 7364
+          "dtMs": 7364,
+          "v": 75
         },
         {
           "n": 62,
-          "dtMs": 8596
+          "dtMs": 8596,
+          "v": 50
         },
         {
           "n": 67,
-          "dtMs": 8872
+          "dtMs": 8872,
+          "v": 75
         },
         {
           "n": 62,
-          "dtMs": 9862
+          "dtMs": 9862,
+          "v": 50
         },
         {
           "n": 67,
-          "dtMs": 9946
+          "dtMs": 9946,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 11374
+          "dtMs": 11374,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 11482
+          "dtMs": 11482,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 11482
+          "dtMs": 11482,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 11482
+          "dtMs": 11482,
+          "v": 75
         },
         {
           "n": 62,
-          "dtMs": 12952
+          "dtMs": 12952,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 13620
+          "dtMs": 13620,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 13620
+          "dtMs": 13620,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 13620
+          "dtMs": 13620,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 14000
+          "dtMs": 14000,
+          "v": 50
         },
         {
           "n": 63,
-          "dtMs": 14392
+          "dtMs": 14392,
+          "v": 50
         },
         {
           "n": 61,
-          "dtMs": 15044
+          "dtMs": 15044,
+          "v": 50
         },
         {
           "n": 62,
-          "dtMs": 15180
+          "dtMs": 15180,
+          "v": 75
         },
         {
           "n": 66,
-          "dtMs": 15958
+          "dtMs": 15958,
+          "v": 50
         },
         {
           "n": 61,
-          "dtMs": 16486
+          "dtMs": 16486,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 16590
+          "dtMs": 16590,
+          "v": 50
         },
         {
           "n": 53,
-          "dtMs": 17412
+          "dtMs": 17412,
+          "v": 50
         },
         {
           "n": 57,
-          "dtMs": 17412
+          "dtMs": 17412,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 17412
+          "dtMs": 17412,
+          "v": 50
         },
         {
           "n": 61,
-          "dtMs": 17684
+          "dtMs": 17684,
+          "v": 75
         },
         {
           "n": 66,
-          "dtMs": 18040
+          "dtMs": 18040,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 19072
+          "dtMs": 19072,
+          "v": 75
         },
         {
           "n": 71,
-          "dtMs": 19454
+          "dtMs": 19454,
+          "v": 50
         },
         {
           "n": 53,
-          "dtMs": 19652
+          "dtMs": 19652,
+          "v": 50
         },
         {
           "n": 57,
-          "dtMs": 19652
+          "dtMs": 19652,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 19652
+          "dtMs": 19652,
+          "v": 50
         },
         {
           "n": 56,
-          "dtMs": 20390
+          "dtMs": 20390,
+          "v": 75
         },
         {
           "n": 70,
-          "dtMs": 20992
+          "dtMs": 20992,
+          "v": 50
         },
         {
           "n": 57,
-          "dtMs": 21180
+          "dtMs": 21180,
+          "v": 50
         },
         {
           "n": 56,
-          "dtMs": 21604
+          "dtMs": 21604,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 22368
+          "dtMs": 22368,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 22368
+          "dtMs": 22368,
+          "v": 50
         },
         {
           "n": 67,
-          "dtMs": 22368
+          "dtMs": 22368,
+          "v": 50
         },
         {
           "n": 55,
-          "dtMs": 22638
+          "dtMs": 22638,
+          "v": 50
         },
         {
           "n": 65,
-          "dtMs": 23020
+          "dtMs": 23020,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 23860
+          "dtMs": 23860,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 24134
+          "dtMs": 24134,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 24540
+          "dtMs": 24540,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 24540
+          "dtMs": 24540,
+          "v": 50
         },
         {
           "n": 67,
-          "dtMs": 24540
+          "dtMs": 24540,
+          "v": 50
         },
         {
           "n": 72,
-          "dtMs": 24700
+          "dtMs": 24700,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 25540
+          "dtMs": 25540,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 25726
+          "dtMs": 25726,
+          "v": 50
         },
         {
           "n": 59,
-          "dtMs": 26142
+          "dtMs": 26142,
+          "v": 50
         },
         {
           "n": 67,
-          "dtMs": 26380
+          "dtMs": 26380,
+          "v": 75
         },
         {
           "n": 59,
-          "dtMs": 27106
+          "dtMs": 27106,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 27220
+          "dtMs": 27220,
+          "v": 75
         },
         {
           "n": 59,
-          "dtMs": 27268
+          "dtMs": 27268,
+          "v": 50
         },
         {
           "n": 62,
-          "dtMs": 28060
+          "dtMs": 28060,
+          "v": 75
         },
         {
           "n": 59,
-          "dtMs": 28254
+          "dtMs": 28254,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 28634
+          "dtMs": 28634,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 28900
+          "dtMs": 28900,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 29544
+          "dtMs": 29544,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 29936
+          "dtMs": 29936,
+          "v": 50
         },
         {
           "n": 76,
-          "dtMs": 30384
+          "dtMs": 30384,
+          "v": 50
         },
         {
           "n": 79,
-          "dtMs": 31224
+          "dtMs": 31224,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 31232
+          "dtMs": 31232,
+          "v": 50
         },
         {
           "n": 57,
-          "dtMs": 31252
+          "dtMs": 31252,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 31252
+          "dtMs": 31252,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 31252
+          "dtMs": 31252,
+          "v": 75
         },
         {
           "n": 76,
-          "dtMs": 32064
+          "dtMs": 32064,
+          "v": 50
         },
         {
           "n": 61,
-          "dtMs": 32736
+          "dtMs": 32736,
+          "v": 50
         },
         {
           "n": 72,
-          "dtMs": 32904
+          "dtMs": 32904,
+          "v": 50
         },
         {
           "n": 57,
-          "dtMs": 33344
+          "dtMs": 33344,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 33344
+          "dtMs": 33344,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 33344
+          "dtMs": 33344,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 33744
+          "dtMs": 33744,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 34174
+          "dtMs": 34174,
+          "v": 50
         },
         {
           "n": 67,
-          "dtMs": 34584
+          "dtMs": 34584,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 35014
+          "dtMs": 35014,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 35424
+          "dtMs": 35424,
+          "v": 50
         },
         {
           "n": 67,
-          "dtMs": 35854
+          "dtMs": 35854,
+          "v": 50
         },
         {
           "n": 72,
-          "dtMs": 36694
+          "dtMs": 36694,
+          "v": 50
         },
         {
           "n": 67,
-          "dtMs": 37534
+          "dtMs": 37534,
+          "v": 50
         },
         {
           "n": 55,
-          "dtMs": 37770
+          "dtMs": 37770,
+          "v": 50
         },
         {
           "n": 59,
-          "dtMs": 37770
+          "dtMs": 37770,
+          "v": 50
         },
         {
           "n": 62,
-          "dtMs": 37770
+          "dtMs": 37770,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 38374
+          "dtMs": 38374,
+          "v": 50
         },
         {
           "n": 62,
-          "dtMs": 39214
+          "dtMs": 39214,
+          "v": 50
         },
         {
           "n": 55,
-          "dtMs": 39856
+          "dtMs": 39856,
+          "v": 50
         },
         {
           "n": 59,
-          "dtMs": 39856
+          "dtMs": 39856,
+          "v": 50
         },
         {
           "n": 62,
-          "dtMs": 39856
+          "dtMs": 39856,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 40054
+          "dtMs": 40054,
+          "v": 50
         },
         {
           "n": 55,
-          "dtMs": 42284
+          "dtMs": 42284,
+          "v": 50
         },
         {
           "n": 59,
-          "dtMs": 42284
+          "dtMs": 42284,
+          "v": 50
         },
         {
           "n": 62,
-          "dtMs": 42284
+          "dtMs": 42284,
+          "v": 50
         },
         {
           "n": 55,
-          "dtMs": 44540
+          "dtMs": 44540,
+          "v": 50
         },
         {
           "n": 59,
-          "dtMs": 44540
+          "dtMs": 44540,
+          "v": 50
         },
         {
           "n": 62,
-          "dtMs": 44540
+          "dtMs": 44540,
+          "v": 50
         }
       ]
     },
@@ -46744,230 +47269,335 @@
       "noteCount": 56,
       "sourceCount": 3,
       "source": "brain",
+      "recipe": [
+        {
+          "kind": "piano",
+          "takeId": 396,
+          "offsetMs": 0,
+          "gain": 1
+        },
+        {
+          "kind": "instrument",
+          "takeId": 1,
+          "offsetMs": 3000,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 2,
+          "offsetMs": 7000,
+          "gain": 0.5
+        }
+      ],
+      "sources": [
+        {
+          "kind": "piano",
+          "id": 396,
+          "tick": 5364,
+          "instrument": "piano",
+          "playNumber": 568,
+          "outcome": "chord",
+          "noteCount": 31
+        },
+        {
+          "kind": "instrument",
+          "id": 1,
+          "tick": 5386,
+          "instrument": "flute",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 14
+        },
+        {
+          "kind": "instrument",
+          "id": 2,
+          "tick": 5391,
+          "instrument": "violin",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 11
+        }
+      ],
       "notes": [
         {
           "n": 61,
-          "dtMs": 0
+          "dtMs": 0,
+          "v": 100
         },
         {
           "n": 61,
-          "dtMs": 1084
+          "dtMs": 1084,
+          "v": 100
         },
         {
           "n": 62,
-          "dtMs": 2628
+          "dtMs": 2628,
+          "v": 100
         },
         {
           "n": 72,
-          "dtMs": 3000
+          "dtMs": 3000,
+          "v": 75
         },
         {
           "n": 71,
-          "dtMs": 3787
+          "dtMs": 3787,
+          "v": 75
         },
         {
           "n": 58,
-          "dtMs": 4016
+          "dtMs": 4016,
+          "v": 100
         },
         {
           "n": 67,
-          "dtMs": 4648
+          "dtMs": 4648,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 5506
+          "dtMs": 5506,
+          "v": 100
         },
         {
           "n": 68,
-          "dtMs": 5852
+          "dtMs": 5852,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 6585
+          "dtMs": 6585,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 6864
+          "dtMs": 6864,
+          "v": 100
         },
         {
           "n": 69,
-          "dtMs": 6941
+          "dtMs": 6941,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 7000
+          "dtMs": 7000,
+          "v": 50
         },
         {
           "n": 69,
-          "dtMs": 7671
+          "dtMs": 7671,
+          "v": 75
         },
         {
           "n": 70,
-          "dtMs": 7724
+          "dtMs": 7724,
+          "v": 50
         },
         {
           "n": 58,
-          "dtMs": 8244
+          "dtMs": 8244,
+          "v": 100
         },
         {
           "n": 65,
-          "dtMs": 8413
+          "dtMs": 8413,
+          "v": 75
         },
         {
           "n": 73,
-          "dtMs": 8848
+          "dtMs": 8848,
+          "v": 50
         },
         {
           "n": 61,
-          "dtMs": 9277
+          "dtMs": 9277,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 9682
+          "dtMs": 9682,
+          "v": 100
         },
         {
           "n": 61,
-          "dtMs": 9682
+          "dtMs": 9682,
+          "v": 100
         },
         {
           "n": 64,
-          "dtMs": 9682
+          "dtMs": 9682,
+          "v": 100
         },
         {
           "n": 72,
-          "dtMs": 9953
+          "dtMs": 9953,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 10489
+          "dtMs": 10489,
+          "v": 75
         },
         {
           "n": 74,
-          "dtMs": 10554
+          "dtMs": 10554,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 11133
+          "dtMs": 11133,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 11851
+          "dtMs": 11851,
+          "v": 50
         },
         {
           "n": 57,
-          "dtMs": 11974
+          "dtMs": 11974,
+          "v": 100
         },
         {
           "n": 61,
-          "dtMs": 11974
+          "dtMs": 11974,
+          "v": 100
         },
         {
           "n": 64,
-          "dtMs": 11974
+          "dtMs": 11974,
+          "v": 100
         },
         {
           "n": 60,
-          "dtMs": 12060
+          "dtMs": 12060,
+          "v": 75
         },
         {
           "n": 70,
-          "dtMs": 12693
+          "dtMs": 12693,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 13043
+          "dtMs": 13043,
+          "v": 75
         },
         {
           "n": 62,
-          "dtMs": 13542
+          "dtMs": 13542,
+          "v": 100
         },
         {
           "n": 70,
-          "dtMs": 13746
+          "dtMs": 13746,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 13999
+          "dtMs": 13999,
+          "v": 75
         },
         {
           "n": 71,
-          "dtMs": 14494
+          "dtMs": 14494,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 15028
+          "dtMs": 15028,
+          "v": 100
         },
         {
           "n": 67,
-          "dtMs": 15360
+          "dtMs": 15360,
+          "v": 50
         },
         {
           "n": 63,
-          "dtMs": 16412
+          "dtMs": 16412,
+          "v": 100
         },
         {
           "n": 72,
-          "dtMs": 16432
+          "dtMs": 16432,
+          "v": 50
         },
         {
           "n": 65,
-          "dtMs": 17818
+          "dtMs": 17818,
+          "v": 100
         },
         {
           "n": 65,
-          "dtMs": 19384
+          "dtMs": 19384,
+          "v": 100
         },
         {
           "n": 69,
-          "dtMs": 20224
+          "dtMs": 20224,
+          "v": 100
         },
         {
           "n": 72,
-          "dtMs": 21064
+          "dtMs": 21064,
+          "v": 100
         },
         {
           "n": 69,
-          "dtMs": 21904
+          "dtMs": 21904,
+          "v": 100
         },
         {
           "n": 67,
-          "dtMs": 22744
+          "dtMs": 22744,
+          "v": 100
         },
         {
           "n": 64,
-          "dtMs": 23584
+          "dtMs": 23584,
+          "v": 100
         },
         {
           "n": 62,
-          "dtMs": 24424
+          "dtMs": 24424,
+          "v": 100
         },
         {
           "n": 60,
-          "dtMs": 25264
+          "dtMs": 25264,
+          "v": 100
         },
         {
           "n": 53,
-          "dtMs": 27472
+          "dtMs": 27472,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 27472
+          "dtMs": 27472,
+          "v": 100
         },
         {
           "n": 60,
-          "dtMs": 27472
+          "dtMs": 27472,
+          "v": 100
         },
         {
           "n": 53,
-          "dtMs": 29790
+          "dtMs": 29790,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 29790
+          "dtMs": 29790,
+          "v": 100
         },
         {
           "n": 60,
-          "dtMs": 29790
+          "dtMs": 29790,
+          "v": 100
         }
       ]
     },
@@ -46980,166 +47610,255 @@
       "noteCount": 40,
       "sourceCount": 3,
       "source": "brain",
+      "recipe": [
+        {
+          "kind": "instrument",
+          "takeId": 1,
+          "offsetMs": 0,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 3,
+          "offsetMs": 1200,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 4,
+          "offsetMs": 2500,
+          "gain": 0.5
+        }
+      ],
+      "sources": [
+        {
+          "kind": "instrument",
+          "id": 1,
+          "tick": 5386,
+          "instrument": "flute",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 14
+        },
+        {
+          "kind": "instrument",
+          "id": 3,
+          "tick": 5394,
+          "instrument": "ukulele",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 13
+        },
+        {
+          "kind": "instrument",
+          "id": 4,
+          "tick": 5398,
+          "instrument": "cello",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 13
+        }
+      ],
       "notes": [
         {
           "n": 72,
-          "dtMs": 0
+          "dtMs": 0,
+          "v": 75
         },
         {
           "n": 71,
-          "dtMs": 787
+          "dtMs": 787,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 1200
+          "dtMs": 1200,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 1290
+          "dtMs": 1290,
+          "v": 75
         },
         {
           "n": 76,
-          "dtMs": 1380
+          "dtMs": 1380,
+          "v": 75
         },
         {
           "n": 79,
-          "dtMs": 1470
+          "dtMs": 1470,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 1648
+          "dtMs": 1648,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 2262
+          "dtMs": 2262,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 2500
+          "dtMs": 2500,
+          "v": 50
         },
         {
           "n": 68,
-          "dtMs": 2852
+          "dtMs": 2852,
+          "v": 75
         },
         {
           "n": 74,
-          "dtMs": 3248
+          "dtMs": 3248,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 3585
+          "dtMs": 3585,
+          "v": 75
         },
         {
           "n": 58,
-          "dtMs": 3857
+          "dtMs": 3857,
+          "v": 50
         },
         {
           "n": 69,
-          "dtMs": 3941
+          "dtMs": 3941,
+          "v": 75
         },
         {
           "n": 77,
-          "dtMs": 3992
+          "dtMs": 3992,
+          "v": 75
         },
         {
           "n": 58,
-          "dtMs": 4238
+          "dtMs": 4238,
+          "v": 50
         },
         {
           "n": 69,
-          "dtMs": 4671
+          "dtMs": 4671,
+          "v": 75
         },
         {
           "n": 78,
-          "dtMs": 4904
+          "dtMs": 4904,
+          "v": 75
         },
         {
           "n": 65,
-          "dtMs": 5413
+          "dtMs": 5413,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 5444
+          "dtMs": 5444,
+          "v": 50
         },
         {
           "n": 79,
-          "dtMs": 5703
+          "dtMs": 5703,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 6277
+          "dtMs": 6277,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 6330
+          "dtMs": 6330,
+          "v": 50
         },
         {
           "n": 65,
-          "dtMs": 6904
+          "dtMs": 6904,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 6994
+          "dtMs": 6994,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 7084
+          "dtMs": 7084,
+          "v": 75
         },
         {
           "n": 77,
-          "dtMs": 7174
+          "dtMs": 7174,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 7489
+          "dtMs": 7489,
+          "v": 75
         },
         {
           "n": 53,
-          "dtMs": 7522
+          "dtMs": 7522,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 8133
+          "dtMs": 8133,
+          "v": 75
         },
         {
           "n": 53,
-          "dtMs": 8616
+          "dtMs": 8616,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 9060
+          "dtMs": 9060,
+          "v": 75
         },
         {
           "n": 54,
-          "dtMs": 9598
+          "dtMs": 9598,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 10043
+          "dtMs": 10043,
+          "v": 75
         },
         {
           "n": 54,
-          "dtMs": 10331
+          "dtMs": 10331,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 10999
+          "dtMs": 10999,
+          "v": 75
         },
         {
           "n": 52,
-          "dtMs": 11620
+          "dtMs": 11620,
+          "v": 50
         },
         {
           "n": 54,
-          "dtMs": 12950
+          "dtMs": 12950,
+          "v": 50
         },
         {
           "n": 56,
-          "dtMs": 13915
+          "dtMs": 13915,
+          "v": 50
         },
         {
           "n": 56,
-          "dtMs": 15034
+          "dtMs": 15034,
+          "v": 50
         }
       ]
     },
@@ -47152,238 +47871,345 @@
       "noteCount": 58,
       "sourceCount": 3,
       "source": "brain",
+      "recipe": [
+        {
+          "kind": "piano",
+          "takeId": 396,
+          "offsetMs": 0,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 1,
+          "offsetMs": 2500,
+          "gain": 1
+        },
+        {
+          "kind": "instrument",
+          "takeId": 4,
+          "offsetMs": 6000,
+          "gain": 0.5
+        }
+      ],
+      "sources": [
+        {
+          "kind": "piano",
+          "id": 396,
+          "tick": 5364,
+          "instrument": "piano",
+          "playNumber": 568,
+          "outcome": "chord",
+          "noteCount": 31
+        },
+        {
+          "kind": "instrument",
+          "id": 1,
+          "tick": 5386,
+          "instrument": "flute",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 14
+        },
+        {
+          "kind": "instrument",
+          "id": 4,
+          "tick": 5398,
+          "instrument": "cello",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 13
+        }
+      ],
       "notes": [
         {
           "n": 61,
-          "dtMs": 0
+          "dtMs": 0,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 1084
+          "dtMs": 1084,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 2500
+          "dtMs": 2500,
+          "v": 100
         },
         {
           "n": 62,
-          "dtMs": 2628
+          "dtMs": 2628,
+          "v": 75
         },
         {
           "n": 71,
-          "dtMs": 3287
+          "dtMs": 3287,
+          "v": 100
         },
         {
           "n": 58,
-          "dtMs": 4016
+          "dtMs": 4016,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 4148
+          "dtMs": 4148,
+          "v": 100
         },
         {
           "n": 68,
-          "dtMs": 5352
+          "dtMs": 5352,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 5506
+          "dtMs": 5506,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 6000
+          "dtMs": 6000,
+          "v": 50
         },
         {
           "n": 69,
-          "dtMs": 6085
+          "dtMs": 6085,
+          "v": 100
         },
         {
           "n": 69,
-          "dtMs": 6441
+          "dtMs": 6441,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 6864
+          "dtMs": 6864,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 7171
+          "dtMs": 7171,
+          "v": 100
         },
         {
           "n": 58,
-          "dtMs": 7357
+          "dtMs": 7357,
+          "v": 50
         },
         {
           "n": 58,
-          "dtMs": 7738
+          "dtMs": 7738,
+          "v": 50
         },
         {
           "n": 65,
-          "dtMs": 7913
+          "dtMs": 7913,
+          "v": 100
         },
         {
           "n": 58,
-          "dtMs": 8244
+          "dtMs": 8244,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 8777
+          "dtMs": 8777,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 8944
+          "dtMs": 8944,
+          "v": 50
         },
         {
           "n": 57,
-          "dtMs": 9682
+          "dtMs": 9682,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 9682
+          "dtMs": 9682,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 9682
+          "dtMs": 9682,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 9830
+          "dtMs": 9830,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 9989
+          "dtMs": 9989,
+          "v": 100
         },
         {
           "n": 60,
-          "dtMs": 10633
+          "dtMs": 10633,
+          "v": 100
         },
         {
           "n": 53,
-          "dtMs": 11022
+          "dtMs": 11022,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 11560
+          "dtMs": 11560,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 11974
+          "dtMs": 11974,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 11974
+          "dtMs": 11974,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 11974
+          "dtMs": 11974,
+          "v": 75
         },
         {
           "n": 53,
-          "dtMs": 12116
+          "dtMs": 12116,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 12543
+          "dtMs": 12543,
+          "v": 100
         },
         {
           "n": 54,
-          "dtMs": 13098
+          "dtMs": 13098,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 13499
+          "dtMs": 13499,
+          "v": 100
         },
         {
           "n": 62,
-          "dtMs": 13542
+          "dtMs": 13542,
+          "v": 75
         },
         {
           "n": 54,
-          "dtMs": 13831
+          "dtMs": 13831,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 15028
+          "dtMs": 15028,
+          "v": 75
         },
         {
           "n": 52,
-          "dtMs": 15120
+          "dtMs": 15120,
+          "v": 50
         },
         {
           "n": 63,
-          "dtMs": 16412
+          "dtMs": 16412,
+          "v": 75
         },
         {
           "n": 54,
-          "dtMs": 16450
+          "dtMs": 16450,
+          "v": 50
         },
         {
           "n": 56,
-          "dtMs": 17415
+          "dtMs": 17415,
+          "v": 50
         },
         {
           "n": 65,
-          "dtMs": 17818
+          "dtMs": 17818,
+          "v": 75
         },
         {
           "n": 56,
-          "dtMs": 18534
+          "dtMs": 18534,
+          "v": 50
         },
         {
           "n": 65,
-          "dtMs": 19384
+          "dtMs": 19384,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 20224
+          "dtMs": 20224,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 21064
+          "dtMs": 21064,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 21904
+          "dtMs": 21904,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 22744
+          "dtMs": 22744,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 23584
+          "dtMs": 23584,
+          "v": 75
         },
         {
           "n": 62,
-          "dtMs": 24424
+          "dtMs": 24424,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 25264
+          "dtMs": 25264,
+          "v": 75
         },
         {
           "n": 53,
-          "dtMs": 27472
+          "dtMs": 27472,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 27472
+          "dtMs": 27472,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 27472
+          "dtMs": 27472,
+          "v": 75
         },
         {
           "n": 53,
-          "dtMs": 29790
+          "dtMs": 29790,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 29790
+          "dtMs": 29790,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 29790
+          "dtMs": 29790,
+          "v": 75
         }
       ]
     },
@@ -47396,226 +48222,330 @@
       "noteCount": 55,
       "sourceCount": 3,
       "source": "brain",
+      "recipe": [
+        {
+          "kind": "piano",
+          "takeId": 396,
+          "offsetMs": 0,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 2,
+          "offsetMs": 3000,
+          "gain": 0.5
+        },
+        {
+          "kind": "instrument",
+          "takeId": 3,
+          "offsetMs": 9000,
+          "gain": 0.5
+        }
+      ],
+      "sources": [
+        {
+          "kind": "piano",
+          "id": 396,
+          "tick": 5364,
+          "instrument": "piano",
+          "playNumber": 568,
+          "outcome": "chord",
+          "noteCount": 31
+        },
+        {
+          "kind": "instrument",
+          "id": 2,
+          "tick": 5391,
+          "instrument": "violin",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 11
+        },
+        {
+          "kind": "instrument",
+          "id": 3,
+          "tick": 5394,
+          "instrument": "ukulele",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 13
+        }
+      ],
       "notes": [
         {
           "n": 61,
-          "dtMs": 0
+          "dtMs": 0,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 1084
+          "dtMs": 1084,
+          "v": 75
         },
         {
           "n": 62,
-          "dtMs": 2628
+          "dtMs": 2628,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 3000
+          "dtMs": 3000,
+          "v": 50
         },
         {
           "n": 70,
-          "dtMs": 3724
+          "dtMs": 3724,
+          "v": 50
         },
         {
           "n": 58,
-          "dtMs": 4016
+          "dtMs": 4016,
+          "v": 75
         },
         {
           "n": 73,
-          "dtMs": 4848
+          "dtMs": 4848,
+          "v": 50
         },
         {
           "n": 57,
-          "dtMs": 5506
+          "dtMs": 5506,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 5953
+          "dtMs": 5953,
+          "v": 50
         },
         {
           "n": 74,
-          "dtMs": 6554
+          "dtMs": 6554,
+          "v": 50
         },
         {
           "n": 57,
-          "dtMs": 6864
+          "dtMs": 6864,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 7851
+          "dtMs": 7851,
+          "v": 50
         },
         {
           "n": 58,
-          "dtMs": 8244
+          "dtMs": 8244,
+          "v": 75
         },
         {
           "n": 70,
-          "dtMs": 8693
+          "dtMs": 8693,
+          "v": 50
         },
         {
           "n": 67,
-          "dtMs": 9000
+          "dtMs": 9000,
+          "v": 50
         },
         {
           "n": 72,
-          "dtMs": 9090
+          "dtMs": 9090,
+          "v": 50
         },
         {
           "n": 76,
-          "dtMs": 9180
+          "dtMs": 9180,
+          "v": 50
         },
         {
           "n": 79,
-          "dtMs": 9270
+          "dtMs": 9270,
+          "v": 50
         },
         {
           "n": 57,
-          "dtMs": 9682
+          "dtMs": 9682,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 9682
+          "dtMs": 9682,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 9682
+          "dtMs": 9682,
+          "v": 75
         },
         {
           "n": 70,
-          "dtMs": 9746
+          "dtMs": 9746,
+          "v": 50
         },
         {
           "n": 72,
-          "dtMs": 10062
+          "dtMs": 10062,
+          "v": 50
         },
         {
           "n": 71,
-          "dtMs": 10494
+          "dtMs": 10494,
+          "v": 50
         },
         {
           "n": 74,
-          "dtMs": 11048
+          "dtMs": 11048,
+          "v": 50
         },
         {
           "n": 67,
-          "dtMs": 11360
+          "dtMs": 11360,
+          "v": 50
         },
         {
           "n": 77,
-          "dtMs": 11792
+          "dtMs": 11792,
+          "v": 50
         },
         {
           "n": 57,
-          "dtMs": 11974
+          "dtMs": 11974,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 11974
+          "dtMs": 11974,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 11974
+          "dtMs": 11974,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 12432
+          "dtMs": 12432,
+          "v": 50
         },
         {
           "n": 78,
-          "dtMs": 12704
+          "dtMs": 12704,
+          "v": 50
         },
         {
           "n": 79,
-          "dtMs": 13503
+          "dtMs": 13503,
+          "v": 50
         },
         {
           "n": 62,
-          "dtMs": 13542
+          "dtMs": 13542,
+          "v": 75
         },
         {
           "n": 65,
-          "dtMs": 14704
+          "dtMs": 14704,
+          "v": 50
         },
         {
           "n": 69,
-          "dtMs": 14794
+          "dtMs": 14794,
+          "v": 50
         },
         {
           "n": 72,
-          "dtMs": 14884
+          "dtMs": 14884,
+          "v": 50
         },
         {
           "n": 77,
-          "dtMs": 14974
+          "dtMs": 14974,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 15028
+          "dtMs": 15028,
+          "v": 75
         },
         {
           "n": 63,
-          "dtMs": 16412
+          "dtMs": 16412,
+          "v": 75
         },
         {
           "n": 65,
-          "dtMs": 17818
+          "dtMs": 17818,
+          "v": 75
         },
         {
           "n": 65,
-          "dtMs": 19384
+          "dtMs": 19384,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 20224
+          "dtMs": 20224,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 21064
+          "dtMs": 21064,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 21904
+          "dtMs": 21904,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 22744
+          "dtMs": 22744,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 23584
+          "dtMs": 23584,
+          "v": 75
         },
         {
           "n": 62,
-          "dtMs": 24424
+          "dtMs": 24424,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 25264
+          "dtMs": 25264,
+          "v": 75
         },
         {
           "n": 53,
-          "dtMs": 27472
+          "dtMs": 27472,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 27472
+          "dtMs": 27472,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 27472
+          "dtMs": 27472,
+          "v": 75
         },
         {
           "n": 53,
-          "dtMs": 29790
+          "dtMs": 29790,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 29790
+          "dtMs": 29790,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 29790
+          "dtMs": 29790,
+          "v": 75
         }
       ]
     },
@@ -47628,202 +48558,300 @@
       "noteCount": 49,
       "sourceCount": 3,
       "source": "brain",
+      "recipe": [
+        {
+          "kind": "piano",
+          "takeId": 398,
+          "offsetMs": 0,
+          "gain": 1
+        },
+        {
+          "kind": "instrument",
+          "takeId": 1,
+          "offsetMs": 2500,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 5,
+          "offsetMs": 6000,
+          "gain": 0.5
+        }
+      ],
+      "sources": [
+        {
+          "kind": "piano",
+          "id": 398,
+          "tick": 5377,
+          "instrument": "piano",
+          "playNumber": 570,
+          "outcome": "note",
+          "noteCount": 23
+        },
+        {
+          "kind": "instrument",
+          "id": 1,
+          "tick": 5386,
+          "instrument": "flute",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 14
+        },
+        {
+          "kind": "instrument",
+          "id": 5,
+          "tick": 5403,
+          "instrument": "clarinet",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 12
+        }
+      ],
       "notes": [
         {
           "n": 63,
-          "dtMs": 0
+          "dtMs": 0,
+          "v": 100
         },
         {
           "n": 63,
-          "dtMs": 1420
+          "dtMs": 1420,
+          "v": 100
         },
         {
           "n": 72,
-          "dtMs": 2500
+          "dtMs": 2500,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 2944
+          "dtMs": 2944,
+          "v": 100
         },
         {
           "n": 71,
-          "dtMs": 3287
+          "dtMs": 3287,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 4148
+          "dtMs": 4148,
+          "v": 75
         },
         {
           "n": 65,
-          "dtMs": 4550
+          "dtMs": 4550,
+          "v": 100
         },
         {
           "n": 68,
-          "dtMs": 5352
+          "dtMs": 5352,
+          "v": 75
         },
         {
           "n": 66,
-          "dtMs": 6000
+          "dtMs": 6000,
+          "v": 50
         },
         {
           "n": 69,
-          "dtMs": 6085
+          "dtMs": 6085,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 6320
+          "dtMs": 6320,
+          "v": 100
         },
         {
           "n": 69,
-          "dtMs": 6441
+          "dtMs": 6441,
+          "v": 75
         },
         {
           "n": 68,
-          "dtMs": 6655
+          "dtMs": 6655,
+          "v": 50
         },
         {
           "n": 69,
-          "dtMs": 7171
+          "dtMs": 7171,
+          "v": 75
         },
         {
           "n": 68,
-          "dtMs": 7599
+          "dtMs": 7599,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 7732
+          "dtMs": 7732,
+          "v": 100
         },
         {
           "n": 65,
-          "dtMs": 7913
+          "dtMs": 7913,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 8211
+          "dtMs": 8211,
+          "v": 50
         },
         {
           "n": 61,
-          "dtMs": 8777
+          "dtMs": 8777,
+          "v": 75
         },
         {
           "n": 59,
-          "dtMs": 9164
+          "dtMs": 9164,
+          "v": 100
         },
         {
           "n": 63,
-          "dtMs": 9384
+          "dtMs": 9384,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 9989
+          "dtMs": 9989,
+          "v": 75
         },
         {
           "n": 59,
-          "dtMs": 10303
+          "dtMs": 10303,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 10618
+          "dtMs": 10618,
+          "v": 100
         },
         {
           "n": 60,
-          "dtMs": 10633
+          "dtMs": 10633,
+          "v": 75
         },
         {
           "n": 58,
-          "dtMs": 11021
+          "dtMs": 11021,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 11560
+          "dtMs": 11560,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 11714
+          "dtMs": 11714,
+          "v": 100
         },
         {
           "n": 58,
-          "dtMs": 11848
+          "dtMs": 11848,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 12543
+          "dtMs": 12543,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 12914
+          "dtMs": 12914,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 13068
+          "dtMs": 13068,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 13499
+          "dtMs": 13499,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 13691
+          "dtMs": 13691,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 14086
+          "dtMs": 14086,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 14554
+          "dtMs": 14554,
+          "v": 50
         },
         {
           "n": 56,
-          "dtMs": 15784
+          "dtMs": 15784,
+          "v": 50
         },
         {
           "n": 61,
-          "dtMs": 16136
+          "dtMs": 16136,
+          "v": 100
         },
         {
           "n": 62,
-          "dtMs": 17560
+          "dtMs": 17560,
+          "v": 100
         },
         {
           "n": 62,
-          "dtMs": 18678
+          "dtMs": 18678,
+          "v": 100
         },
         {
           "n": 62,
-          "dtMs": 20186
+          "dtMs": 20186,
+          "v": 100
         },
         {
           "n": 60,
-          "dtMs": 21658
+          "dtMs": 21658,
+          "v": 100
         },
         {
           "n": 64,
-          "dtMs": 22498
+          "dtMs": 22498,
+          "v": 100
         },
         {
           "n": 67,
-          "dtMs": 23338
+          "dtMs": 23338,
+          "v": 100
         },
         {
           "n": 72,
-          "dtMs": 24178
+          "dtMs": 24178,
+          "v": 100
         },
         {
           "n": 67,
-          "dtMs": 25018
+          "dtMs": 25018,
+          "v": 100
         },
         {
           "n": 64,
-          "dtMs": 25858
+          "dtMs": 25858,
+          "v": 100
         },
         {
           "n": 62,
-          "dtMs": 26698
+          "dtMs": 26698,
+          "v": 100
         },
         {
           "n": 60,
-          "dtMs": 27538
+          "dtMs": 27538,
+          "v": 100
         }
       ]
     },
@@ -47836,330 +48864,475 @@
       "noteCount": 81,
       "sourceCount": 4,
       "source": "brain",
+      "recipe": [
+        {
+          "kind": "piano",
+          "takeId": 396,
+          "offsetMs": 0,
+          "gain": 0.75
+        },
+        {
+          "kind": "piano",
+          "takeId": 398,
+          "offsetMs": 2500,
+          "gain": 0.5
+        },
+        {
+          "kind": "instrument",
+          "takeId": 1,
+          "offsetMs": 7000,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 4,
+          "offsetMs": 12000,
+          "gain": 0.5
+        }
+      ],
+      "sources": [
+        {
+          "kind": "piano",
+          "id": 396,
+          "tick": 5364,
+          "instrument": "piano",
+          "playNumber": 568,
+          "outcome": "chord",
+          "noteCount": 31
+        },
+        {
+          "kind": "piano",
+          "id": 398,
+          "tick": 5377,
+          "instrument": "piano",
+          "playNumber": 570,
+          "outcome": "note",
+          "noteCount": 23
+        },
+        {
+          "kind": "instrument",
+          "id": 1,
+          "tick": 5386,
+          "instrument": "flute",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 14
+        },
+        {
+          "kind": "instrument",
+          "id": 4,
+          "tick": 5398,
+          "instrument": "cello",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 13
+        }
+      ],
       "notes": [
         {
           "n": 61,
-          "dtMs": 0
+          "dtMs": 0,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 1084
+          "dtMs": 1084,
+          "v": 75
         },
         {
           "n": 63,
-          "dtMs": 2500
+          "dtMs": 2500,
+          "v": 50
         },
         {
           "n": 62,
-          "dtMs": 2628
+          "dtMs": 2628,
+          "v": 75
         },
         {
           "n": 63,
-          "dtMs": 3920
+          "dtMs": 3920,
+          "v": 50
         },
         {
           "n": 58,
-          "dtMs": 4016
+          "dtMs": 4016,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 5444
+          "dtMs": 5444,
+          "v": 50
         },
         {
           "n": 57,
-          "dtMs": 5506
+          "dtMs": 5506,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 6864
+          "dtMs": 6864,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 7000
+          "dtMs": 7000,
+          "v": 75
         },
         {
           "n": 65,
-          "dtMs": 7050
+          "dtMs": 7050,
+          "v": 50
         },
         {
           "n": 71,
-          "dtMs": 7787
+          "dtMs": 7787,
+          "v": 75
         },
         {
           "n": 58,
-          "dtMs": 8244
+          "dtMs": 8244,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 8648
+          "dtMs": 8648,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 8820
+          "dtMs": 8820,
+          "v": 50
         },
         {
           "n": 57,
-          "dtMs": 9682
+          "dtMs": 9682,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 9682
+          "dtMs": 9682,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 9682
+          "dtMs": 9682,
+          "v": 75
         },
         {
           "n": 68,
-          "dtMs": 9852
+          "dtMs": 9852,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 10232
+          "dtMs": 10232,
+          "v": 50
         },
         {
           "n": 69,
-          "dtMs": 10585
+          "dtMs": 10585,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 10941
+          "dtMs": 10941,
+          "v": 75
         },
         {
           "n": 59,
-          "dtMs": 11664
+          "dtMs": 11664,
+          "v": 50
         },
         {
           "n": 69,
-          "dtMs": 11671
+          "dtMs": 11671,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 11974
+          "dtMs": 11974,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 11974
+          "dtMs": 11974,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 11974
+          "dtMs": 11974,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 12000
+          "dtMs": 12000,
+          "v": 50
         },
         {
           "n": 65,
-          "dtMs": 12413
+          "dtMs": 12413,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 13118
+          "dtMs": 13118,
+          "v": 50
         },
         {
           "n": 61,
-          "dtMs": 13277
+          "dtMs": 13277,
+          "v": 75
         },
         {
           "n": 58,
-          "dtMs": 13357
+          "dtMs": 13357,
+          "v": 50
         },
         {
           "n": 62,
-          "dtMs": 13542
+          "dtMs": 13542,
+          "v": 75
         },
         {
           "n": 58,
-          "dtMs": 13738
+          "dtMs": 13738,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 14214
+          "dtMs": 14214,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 14489
+          "dtMs": 14489,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 14944
+          "dtMs": 14944,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 15028
+          "dtMs": 15028,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 15133
+          "dtMs": 15133,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 15414
+          "dtMs": 15414,
+          "v": 50
         },
         {
           "n": 57,
-          "dtMs": 15830
+          "dtMs": 15830,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 16060
+          "dtMs": 16060,
+          "v": 75
         },
         {
           "n": 63,
-          "dtMs": 16412
+          "dtMs": 16412,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 16586
+          "dtMs": 16586,
+          "v": 50
         },
         {
           "n": 53,
-          "dtMs": 17022
+          "dtMs": 17022,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 17043
+          "dtMs": 17043,
+          "v": 75
         },
         {
           "n": 65,
-          "dtMs": 17818
+          "dtMs": 17818,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 17999
+          "dtMs": 17999,
+          "v": 75
         },
         {
           "n": 53,
-          "dtMs": 18116
+          "dtMs": 18116,
+          "v": 50
         },
         {
           "n": 61,
-          "dtMs": 18636
+          "dtMs": 18636,
+          "v": 50
         },
         {
           "n": 54,
-          "dtMs": 19098
+          "dtMs": 19098,
+          "v": 50
         },
         {
           "n": 65,
-          "dtMs": 19384
+          "dtMs": 19384,
+          "v": 75
         },
         {
           "n": 54,
-          "dtMs": 19831
+          "dtMs": 19831,
+          "v": 50
         },
         {
           "n": 62,
-          "dtMs": 20060
+          "dtMs": 20060,
+          "v": 50
         },
         {
           "n": 69,
-          "dtMs": 20224
+          "dtMs": 20224,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 21064
+          "dtMs": 21064,
+          "v": 75
         },
         {
           "n": 52,
-          "dtMs": 21120
+          "dtMs": 21120,
+          "v": 50
         },
         {
           "n": 62,
-          "dtMs": 21178
+          "dtMs": 21178,
+          "v": 50
         },
         {
           "n": 69,
-          "dtMs": 21904
+          "dtMs": 21904,
+          "v": 75
         },
         {
           "n": 54,
-          "dtMs": 22450
+          "dtMs": 22450,
+          "v": 50
         },
         {
           "n": 62,
-          "dtMs": 22686
+          "dtMs": 22686,
+          "v": 50
         },
         {
           "n": 67,
-          "dtMs": 22744
+          "dtMs": 22744,
+          "v": 75
         },
         {
           "n": 56,
-          "dtMs": 23415
+          "dtMs": 23415,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 23584
+          "dtMs": 23584,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 24158
+          "dtMs": 24158,
+          "v": 50
         },
         {
           "n": 62,
-          "dtMs": 24424
+          "dtMs": 24424,
+          "v": 75
         },
         {
           "n": 56,
-          "dtMs": 24534
+          "dtMs": 24534,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 24998
+          "dtMs": 24998,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 25264
+          "dtMs": 25264,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 25838
+          "dtMs": 25838,
+          "v": 50
         },
         {
           "n": 72,
-          "dtMs": 26678
+          "dtMs": 26678,
+          "v": 50
         },
         {
           "n": 53,
-          "dtMs": 27472
+          "dtMs": 27472,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 27472
+          "dtMs": 27472,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 27472
+          "dtMs": 27472,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 27518
+          "dtMs": 27518,
+          "v": 50
         },
         {
           "n": 64,
-          "dtMs": 28358
+          "dtMs": 28358,
+          "v": 50
         },
         {
           "n": 62,
-          "dtMs": 29198
+          "dtMs": 29198,
+          "v": 50
         },
         {
           "n": 53,
-          "dtMs": 29790
+          "dtMs": 29790,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 29790
+          "dtMs": 29790,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 29790
+          "dtMs": 29790,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 30038
+          "dtMs": 30038,
+          "v": 50
         }
       ]
     },
@@ -48172,242 +49345,350 @@
       "noteCount": 59,
       "sourceCount": 3,
       "source": "brain",
+      "recipe": [
+        {
+          "kind": "piano",
+          "takeId": 400,
+          "offsetMs": 0,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 1,
+          "offsetMs": 500,
+          "gain": 1
+        },
+        {
+          "kind": "instrument",
+          "takeId": 4,
+          "offsetMs": 1000,
+          "gain": 0.75
+        }
+      ],
+      "sources": [
+        {
+          "kind": "piano",
+          "id": 400,
+          "tick": 5524,
+          "instrument": "piano",
+          "playNumber": 588,
+          "outcome": "chord",
+          "noteCount": 32
+        },
+        {
+          "kind": "instrument",
+          "id": 1,
+          "tick": 5386,
+          "instrument": "flute",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 14
+        },
+        {
+          "kind": "instrument",
+          "id": 4,
+          "tick": 5398,
+          "instrument": "cello",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 13
+        }
+      ],
       "notes": [
         {
           "n": 60,
-          "dtMs": 0
+          "dtMs": 0,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 500
+          "dtMs": 500,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 1000
+          "dtMs": 1000,
+          "v": 75
         },
         {
           "n": 71,
-          "dtMs": 1287
+          "dtMs": 1287,
+          "v": 100
         },
         {
           "n": 62,
-          "dtMs": 1344
+          "dtMs": 1344,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 2148
+          "dtMs": 2148,
+          "v": 100
         },
         {
           "n": 58,
-          "dtMs": 2357
+          "dtMs": 2357,
+          "v": 75
         },
         {
           "n": 62,
-          "dtMs": 2408
+          "dtMs": 2408,
+          "v": 75
         },
         {
           "n": 58,
-          "dtMs": 2738
+          "dtMs": 2738,
+          "v": 75
         },
         {
           "n": 68,
-          "dtMs": 3352
+          "dtMs": 3352,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 3944
+          "dtMs": 3944,
+          "v": 75
         },
         {
           "n": 63,
-          "dtMs": 3944
+          "dtMs": 3944,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 4085
+          "dtMs": 4085,
+          "v": 100
         },
         {
           "n": 69,
-          "dtMs": 4441
+          "dtMs": 4441,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 4830
+          "dtMs": 4830,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 5171
+          "dtMs": 5171,
+          "v": 100
         },
         {
           "n": 62,
-          "dtMs": 5232
+          "dtMs": 5232,
+          "v": 75
         },
         {
           "n": 65,
-          "dtMs": 5913
+          "dtMs": 5913,
+          "v": 100
         },
         {
           "n": 53,
-          "dtMs": 6022
+          "dtMs": 6022,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 6518
+          "dtMs": 6518,
+          "v": 75
         },
         {
           "n": 61,
-          "dtMs": 6777
+          "dtMs": 6777,
+          "v": 100
         },
         {
           "n": 53,
-          "dtMs": 7116
+          "dtMs": 7116,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 7932
+          "dtMs": 7932,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 7932
+          "dtMs": 7932,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 7932
+          "dtMs": 7932,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 7989
+          "dtMs": 7989,
+          "v": 100
         },
         {
           "n": 54,
-          "dtMs": 8098
+          "dtMs": 8098,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 8633
+          "dtMs": 8633,
+          "v": 100
         },
         {
           "n": 54,
-          "dtMs": 8831
+          "dtMs": 8831,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 9560
+          "dtMs": 9560,
+          "v": 100
         },
         {
           "n": 60,
-          "dtMs": 10046
+          "dtMs": 10046,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 10046
+          "dtMs": 10046,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 10046
+          "dtMs": 10046,
+          "v": 75
         },
         {
           "n": 52,
-          "dtMs": 10120
+          "dtMs": 10120,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 10543
+          "dtMs": 10543,
+          "v": 100
         },
         {
           "n": 54,
-          "dtMs": 11450
+          "dtMs": 11450,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 11499
+          "dtMs": 11499,
+          "v": 100
         },
         {
           "n": 60,
-          "dtMs": 11708
+          "dtMs": 11708,
+          "v": 75
         },
         {
           "n": 56,
-          "dtMs": 12415
+          "dtMs": 12415,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 12966
+          "dtMs": 12966,
+          "v": 75
         },
         {
           "n": 56,
-          "dtMs": 13534
+          "dtMs": 13534,
+          "v": 75
         },
         {
           "n": 62,
-          "dtMs": 14416
+          "dtMs": 14416,
+          "v": 75
         },
         {
           "n": 63,
-          "dtMs": 15744
+          "dtMs": 15744,
+          "v": 75
         },
         {
           "n": 66,
-          "dtMs": 17228
+          "dtMs": 17228,
+          "v": 75
         },
         {
           "n": 65,
-          "dtMs": 18564
+          "dtMs": 18564,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 19928
+          "dtMs": 19928,
+          "v": 75
         },
         {
           "n": 76,
-          "dtMs": 20768
+          "dtMs": 20768,
+          "v": 75
         },
         {
           "n": 79,
-          "dtMs": 21608
+          "dtMs": 21608,
+          "v": 75
         },
         {
           "n": 76,
-          "dtMs": 22448
+          "dtMs": 22448,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 23288
+          "dtMs": 23288,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 24128
+          "dtMs": 24128,
+          "v": 75
         },
         {
           "n": 67,
-          "dtMs": 24968
+          "dtMs": 24968,
+          "v": 75
         },
         {
           "n": 64,
-          "dtMs": 25808
+          "dtMs": 25808,
+          "v": 75
         },
         {
           "n": 53,
-          "dtMs": 28162
+          "dtMs": 28162,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 28162
+          "dtMs": 28162,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 28162
+          "dtMs": 28162,
+          "v": 75
         },
         {
           "n": 53,
-          "dtMs": 30316
+          "dtMs": 30316,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 30316
+          "dtMs": 30316,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 30316
+          "dtMs": 30316,
+          "v": 75
         }
       ]
     },
@@ -48420,254 +49701,365 @@
       "noteCount": 62,
       "sourceCount": 3,
       "source": "brain",
+      "recipe": [
+        {
+          "kind": "piano",
+          "takeId": 400,
+          "offsetMs": 0,
+          "gain": 1
+        },
+        {
+          "kind": "instrument",
+          "takeId": 6,
+          "offsetMs": 3000,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 1,
+          "offsetMs": 7000,
+          "gain": 0.5
+        }
+      ],
+      "sources": [
+        {
+          "kind": "piano",
+          "id": 400,
+          "tick": 5524,
+          "instrument": "piano",
+          "playNumber": 588,
+          "outcome": "chord",
+          "noteCount": 32
+        },
+        {
+          "kind": "instrument",
+          "id": 6,
+          "tick": 5538,
+          "instrument": "viola",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 16
+        },
+        {
+          "kind": "instrument",
+          "id": 1,
+          "tick": 5386,
+          "instrument": "flute",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 14
+        }
+      ],
       "notes": [
         {
           "n": 60,
-          "dtMs": 0
+          "dtMs": 0,
+          "v": 100
         },
         {
           "n": 62,
-          "dtMs": 1344
+          "dtMs": 1344,
+          "v": 100
         },
         {
           "n": 62,
-          "dtMs": 2408
+          "dtMs": 2408,
+          "v": 100
         },
         {
           "n": 61,
-          "dtMs": 3000
+          "dtMs": 3000,
+          "v": 75
         },
         {
           "n": 63,
-          "dtMs": 3944
+          "dtMs": 3944,
+          "v": 100
         },
         {
           "n": 66,
-          "dtMs": 4237
+          "dtMs": 4237,
+          "v": 75
         },
         {
           "n": 62,
-          "dtMs": 5232
+          "dtMs": 5232,
+          "v": 100
         },
         {
           "n": 65,
-          "dtMs": 5447
+          "dtMs": 5447,
+          "v": 75
         },
         {
           "n": 65,
-          "dtMs": 6156
+          "dtMs": 6156,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 6518
+          "dtMs": 6518,
+          "v": 100
         },
         {
           "n": 68,
-          "dtMs": 6980
+          "dtMs": 6980,
+          "v": 75
         },
         {
           "n": 72,
-          "dtMs": 7000
+          "dtMs": 7000,
+          "v": 50
         },
         {
           "n": 71,
-          "dtMs": 7787
+          "dtMs": 7787,
+          "v": 50
         },
         {
           "n": 69,
-          "dtMs": 7917
+          "dtMs": 7917,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 7932
+          "dtMs": 7932,
+          "v": 100
         },
         {
           "n": 64,
-          "dtMs": 7932
+          "dtMs": 7932,
+          "v": 100
         },
         {
           "n": 67,
-          "dtMs": 7932
+          "dtMs": 7932,
+          "v": 100
         },
         {
           "n": 67,
-          "dtMs": 8648
+          "dtMs": 8648,
+          "v": 50
         },
         {
           "n": 65,
-          "dtMs": 8655
+          "dtMs": 8655,
+          "v": 75
         },
         {
           "n": 68,
-          "dtMs": 9235
+          "dtMs": 9235,
+          "v": 75
         },
         {
           "n": 68,
-          "dtMs": 9852
+          "dtMs": 9852,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 10046
+          "dtMs": 10046,
+          "v": 100
         },
         {
           "n": 64,
-          "dtMs": 10046
+          "dtMs": 10046,
+          "v": 100
         },
         {
           "n": 67,
-          "dtMs": 10046
+          "dtMs": 10046,
+          "v": 100
         },
         {
           "n": 68,
-          "dtMs": 10500
+          "dtMs": 10500,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 10585
+          "dtMs": 10585,
+          "v": 50
         },
         {
           "n": 69,
-          "dtMs": 10941
+          "dtMs": 10941,
+          "v": 50
         },
         {
           "n": 68,
-          "dtMs": 11469
+          "dtMs": 11469,
+          "v": 75
         },
         {
           "n": 69,
-          "dtMs": 11671
+          "dtMs": 11671,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 11708
+          "dtMs": 11708,
+          "v": 100
         },
         {
           "n": 65,
-          "dtMs": 12413
+          "dtMs": 12413,
+          "v": 50
         },
         {
           "n": 71,
-          "dtMs": 12672
+          "dtMs": 12672,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 12966
+          "dtMs": 12966,
+          "v": 100
         },
         {
           "n": 61,
-          "dtMs": 13277
+          "dtMs": 13277,
+          "v": 50
         },
         {
           "n": 67,
-          "dtMs": 14036
+          "dtMs": 14036,
+          "v": 75
         },
         {
           "n": 62,
-          "dtMs": 14416
+          "dtMs": 14416,
+          "v": 100
         },
         {
           "n": 60,
-          "dtMs": 14489
+          "dtMs": 14489,
+          "v": 50
         },
         {
           "n": 67,
-          "dtMs": 14788
+          "dtMs": 14788,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 15133
+          "dtMs": 15133,
+          "v": 50
         },
         {
           "n": 72,
-          "dtMs": 15712
+          "dtMs": 15712,
+          "v": 75
         },
         {
           "n": 63,
-          "dtMs": 15744
+          "dtMs": 15744,
+          "v": 100
         },
         {
           "n": 60,
-          "dtMs": 16060
+          "dtMs": 16060,
+          "v": 50
         },
         {
           "n": 71,
-          "dtMs": 16325
+          "dtMs": 16325,
+          "v": 75
         },
         {
           "n": 71,
-          "dtMs": 17040
+          "dtMs": 17040,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 17043
+          "dtMs": 17043,
+          "v": 50
         },
         {
           "n": 66,
-          "dtMs": 17228
+          "dtMs": 17228,
+          "v": 100
         },
         {
           "n": 60,
-          "dtMs": 17999
+          "dtMs": 17999,
+          "v": 50
         },
         {
           "n": 65,
-          "dtMs": 18564
+          "dtMs": 18564,
+          "v": 100
         },
         {
           "n": 72,
-          "dtMs": 19928
+          "dtMs": 19928,
+          "v": 100
         },
         {
           "n": 76,
-          "dtMs": 20768
+          "dtMs": 20768,
+          "v": 100
         },
         {
           "n": 79,
-          "dtMs": 21608
+          "dtMs": 21608,
+          "v": 100
         },
         {
           "n": 76,
-          "dtMs": 22448
+          "dtMs": 22448,
+          "v": 100
         },
         {
           "n": 72,
-          "dtMs": 23288
+          "dtMs": 23288,
+          "v": 100
         },
         {
           "n": 69,
-          "dtMs": 24128
+          "dtMs": 24128,
+          "v": 100
         },
         {
           "n": 67,
-          "dtMs": 24968
+          "dtMs": 24968,
+          "v": 100
         },
         {
           "n": 64,
-          "dtMs": 25808
+          "dtMs": 25808,
+          "v": 100
         },
         {
           "n": 53,
-          "dtMs": 28162
+          "dtMs": 28162,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 28162
+          "dtMs": 28162,
+          "v": 100
         },
         {
           "n": 60,
-          "dtMs": 28162
+          "dtMs": 28162,
+          "v": 100
         },
         {
           "n": 53,
-          "dtMs": 30316
+          "dtMs": 30316,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 30316
+          "dtMs": 30316,
+          "v": 100
         },
         {
           "n": 60,
-          "dtMs": 30316
+          "dtMs": 30316,
+          "v": 100
         }
       ]
     },
@@ -48680,251 +50072,742 @@
       "noteCount": 60,
       "sourceCount": 3,
       "source": "brain",
+      "recipe": [
+        {
+          "kind": "piano",
+          "takeId": 400,
+          "offsetMs": 0,
+          "gain": 1
+        },
+        {
+          "kind": "instrument",
+          "takeId": 6,
+          "offsetMs": 1800,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 5,
+          "offsetMs": 4200,
+          "gain": 0.5
+        }
+      ],
+      "sources": [
+        {
+          "kind": "piano",
+          "id": 400,
+          "tick": 5524,
+          "instrument": "piano",
+          "playNumber": 588,
+          "outcome": "chord",
+          "noteCount": 32
+        },
+        {
+          "kind": "instrument",
+          "id": 6,
+          "tick": 5538,
+          "instrument": "viola",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 16
+        },
+        {
+          "kind": "instrument",
+          "id": 5,
+          "tick": 5403,
+          "instrument": "clarinet",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 12
+        }
+      ],
       "notes": [
         {
           "n": 60,
-          "dtMs": 0
+          "dtMs": 0,
+          "v": 100
         },
         {
           "n": 62,
-          "dtMs": 1344
+          "dtMs": 1344,
+          "v": 100
         },
         {
           "n": 61,
-          "dtMs": 1800
+          "dtMs": 1800,
+          "v": 75
         },
         {
           "n": 62,
-          "dtMs": 2408
+          "dtMs": 2408,
+          "v": 100
         },
         {
           "n": 66,
-          "dtMs": 3037
+          "dtMs": 3037,
+          "v": 75
         },
         {
           "n": 63,
-          "dtMs": 3944
+          "dtMs": 3944,
+          "v": 100
         },
         {
           "n": 66,
-          "dtMs": 4200
+          "dtMs": 4200,
+          "v": 50
         },
         {
           "n": 65,
-          "dtMs": 4247
+          "dtMs": 4247,
+          "v": 75
         },
         {
           "n": 68,
-          "dtMs": 4855
+          "dtMs": 4855,
+          "v": 50
         },
         {
           "n": 65,
-          "dtMs": 4956
+          "dtMs": 4956,
+          "v": 75
         },
         {
           "n": 62,
-          "dtMs": 5232
+          "dtMs": 5232,
+          "v": 100
         },
         {
           "n": 68,
-          "dtMs": 5780
+          "dtMs": 5780,
+          "v": 75
         },
         {
           "n": 68,
-          "dtMs": 5799
+          "dtMs": 5799,
+          "v": 50
         },
         {
           "n": 67,
-          "dtMs": 6411
+          "dtMs": 6411,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 6518
+          "dtMs": 6518,
+          "v": 100
         },
         {
           "n": 69,
-          "dtMs": 6717
+          "dtMs": 6717,
+          "v": 75
         },
         {
           "n": 65,
-          "dtMs": 7455
+          "dtMs": 7455,
+          "v": 75
         },
         {
           "n": 63,
-          "dtMs": 7584
+          "dtMs": 7584,
+          "v": 50
         },
         {
           "n": 60,
-          "dtMs": 7932
+          "dtMs": 7932,
+          "v": 100
         },
         {
           "n": 64,
-          "dtMs": 7932
+          "dtMs": 7932,
+          "v": 100
         },
         {
           "n": 67,
-          "dtMs": 7932
+          "dtMs": 7932,
+          "v": 100
         },
         {
           "n": 68,
-          "dtMs": 8035
+          "dtMs": 8035,
+          "v": 75
         },
         {
           "n": 59,
-          "dtMs": 8503
+          "dtMs": 8503,
+          "v": 50
         },
         {
           "n": 58,
-          "dtMs": 9221
+          "dtMs": 9221,
+          "v": 50
         },
         {
           "n": 68,
-          "dtMs": 9300
+          "dtMs": 9300,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 10046
+          "dtMs": 10046,
+          "v": 100
         },
         {
           "n": 64,
-          "dtMs": 10046
+          "dtMs": 10046,
+          "v": 100
         },
         {
           "n": 67,
-          "dtMs": 10046
+          "dtMs": 10046,
+          "v": 100
         },
         {
           "n": 58,
-          "dtMs": 10048
+          "dtMs": 10048,
+          "v": 50
         },
         {
           "n": 68,
-          "dtMs": 10269
+          "dtMs": 10269,
+          "v": 75
         },
         {
           "n": 57,
-          "dtMs": 11268
+          "dtMs": 11268,
+          "v": 50
         },
         {
           "n": 71,
-          "dtMs": 11472
+          "dtMs": 11472,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 11708
+          "dtMs": 11708,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 11891
+          "dtMs": 11891,
+          "v": 50
         },
         {
           "n": 57,
-          "dtMs": 12754
+          "dtMs": 12754,
+          "v": 50
         },
         {
           "n": 67,
-          "dtMs": 12836
+          "dtMs": 12836,
+          "v": 75
         },
         {
           "n": 60,
-          "dtMs": 12966
+          "dtMs": 12966,
+          "v": 100
         },
         {
           "n": 67,
-          "dtMs": 13588
+          "dtMs": 13588,
+          "v": 75
         },
         {
           "n": 56,
-          "dtMs": 13984
+          "dtMs": 13984,
+          "v": 50
         },
         {
           "n": 62,
-          "dtMs": 14416
+          "dtMs": 14416,
+          "v": 100
         },
         {
           "n": 72,
-          "dtMs": 14512
+          "dtMs": 14512,
+          "v": 75
         },
         {
           "n": 71,
-          "dtMs": 15125
+          "dtMs": 15125,
+          "v": 75
         },
         {
           "n": 63,
-          "dtMs": 15744
+          "dtMs": 15744,
+          "v": 100
         },
         {
           "n": 71,
-          "dtMs": 15840
+          "dtMs": 15840,
+          "v": 75
         },
         {
           "n": 66,
-          "dtMs": 17228
+          "dtMs": 17228,
+          "v": 100
         },
         {
           "n": 65,
-          "dtMs": 18564
+          "dtMs": 18564,
+          "v": 100
         },
         {
           "n": 72,
-          "dtMs": 19928
+          "dtMs": 19928,
+          "v": 100
         },
         {
           "n": 76,
-          "dtMs": 20768
+          "dtMs": 20768,
+          "v": 100
         },
         {
           "n": 79,
-          "dtMs": 21608
+          "dtMs": 21608,
+          "v": 100
         },
         {
           "n": 76,
-          "dtMs": 22448
+          "dtMs": 22448,
+          "v": 100
         },
         {
           "n": 72,
-          "dtMs": 23288
+          "dtMs": 23288,
+          "v": 100
         },
         {
           "n": 69,
-          "dtMs": 24128
+          "dtMs": 24128,
+          "v": 100
         },
         {
           "n": 67,
-          "dtMs": 24968
+          "dtMs": 24968,
+          "v": 100
         },
         {
           "n": 64,
-          "dtMs": 25808
+          "dtMs": 25808,
+          "v": 100
         },
         {
           "n": 53,
-          "dtMs": 28162
+          "dtMs": 28162,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 28162
+          "dtMs": 28162,
+          "v": 100
         },
         {
           "n": 60,
-          "dtMs": 28162
+          "dtMs": 28162,
+          "v": 100
         },
         {
           "n": 53,
-          "dtMs": 30316
+          "dtMs": 30316,
+          "v": 100
         },
         {
           "n": 57,
-          "dtMs": 30316
+          "dtMs": 30316,
+          "v": 100
         },
         {
           "n": 60,
-          "dtMs": 30316
+          "dtMs": 30316,
+          "v": 100
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "tick": 5609,
+      "name": "A low wing beside a chord",
+      "startedAtISO": "2026-12-03T15:16:10.319Z",
+      "durationMs": 31916,
+      "noteCount": 62,
+      "sourceCount": 3,
+      "source": "brain",
+      "recipe": [
+        {
+          "kind": "piano",
+          "takeId": 400,
+          "offsetMs": 0,
+          "gain": 1
+        },
+        {
+          "kind": "instrument",
+          "takeId": 6,
+          "offsetMs": 2500,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 1,
+          "offsetMs": 11000,
+          "gain": 0.5
+        }
+      ],
+      "sources": [
+        {
+          "kind": "piano",
+          "id": 400,
+          "tick": 5524,
+          "instrument": "piano",
+          "playNumber": 588,
+          "outcome": "chord",
+          "noteCount": 32
+        },
+        {
+          "kind": "instrument",
+          "id": 6,
+          "tick": 5538,
+          "instrument": "viola",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 16
+        },
+        {
+          "kind": "instrument",
+          "id": 1,
+          "tick": 5386,
+          "instrument": "flute",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 14
+        }
+      ],
+      "notes": [
+        {
+          "n": 60,
+          "dtMs": 0,
+          "v": 100
+        },
+        {
+          "n": 62,
+          "dtMs": 1344,
+          "v": 100
+        },
+        {
+          "n": 62,
+          "dtMs": 2408,
+          "v": 100
+        },
+        {
+          "n": 61,
+          "dtMs": 2500,
+          "v": 75
+        },
+        {
+          "n": 66,
+          "dtMs": 3737,
+          "v": 75
+        },
+        {
+          "n": 63,
+          "dtMs": 3944,
+          "v": 100
+        },
+        {
+          "n": 65,
+          "dtMs": 4947,
+          "v": 75
+        },
+        {
+          "n": 62,
+          "dtMs": 5232,
+          "v": 100
+        },
+        {
+          "n": 65,
+          "dtMs": 5656,
+          "v": 75
+        },
+        {
+          "n": 68,
+          "dtMs": 6480,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 6518,
+          "v": 100
+        },
+        {
+          "n": 69,
+          "dtMs": 7417,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 7932,
+          "v": 100
+        },
+        {
+          "n": 64,
+          "dtMs": 7932,
+          "v": 100
+        },
+        {
+          "n": 67,
+          "dtMs": 7932,
+          "v": 100
+        },
+        {
+          "n": 65,
+          "dtMs": 8155,
+          "v": 75
+        },
+        {
+          "n": 68,
+          "dtMs": 8735,
+          "v": 75
+        },
+        {
+          "n": 68,
+          "dtMs": 10000,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 10046,
+          "v": 100
+        },
+        {
+          "n": 64,
+          "dtMs": 10046,
+          "v": 100
+        },
+        {
+          "n": 67,
+          "dtMs": 10046,
+          "v": 100
+        },
+        {
+          "n": 68,
+          "dtMs": 10969,
+          "v": 75
+        },
+        {
+          "n": 72,
+          "dtMs": 11000,
+          "v": 50
+        },
+        {
+          "n": 60,
+          "dtMs": 11708,
+          "v": 100
+        },
+        {
+          "n": 71,
+          "dtMs": 11787,
+          "v": 50
+        },
+        {
+          "n": 71,
+          "dtMs": 12172,
+          "v": 75
+        },
+        {
+          "n": 67,
+          "dtMs": 12648,
+          "v": 50
+        },
+        {
+          "n": 60,
+          "dtMs": 12966,
+          "v": 100
+        },
+        {
+          "n": 67,
+          "dtMs": 13536,
+          "v": 75
+        },
+        {
+          "n": 68,
+          "dtMs": 13852,
+          "v": 50
+        },
+        {
+          "n": 67,
+          "dtMs": 14288,
+          "v": 75
+        },
+        {
+          "n": 62,
+          "dtMs": 14416,
+          "v": 100
+        },
+        {
+          "n": 69,
+          "dtMs": 14585,
+          "v": 50
+        },
+        {
+          "n": 69,
+          "dtMs": 14941,
+          "v": 50
+        },
+        {
+          "n": 72,
+          "dtMs": 15212,
+          "v": 75
+        },
+        {
+          "n": 69,
+          "dtMs": 15671,
+          "v": 50
+        },
+        {
+          "n": 63,
+          "dtMs": 15744,
+          "v": 100
+        },
+        {
+          "n": 71,
+          "dtMs": 15825,
+          "v": 75
+        },
+        {
+          "n": 65,
+          "dtMs": 16413,
+          "v": 50
+        },
+        {
+          "n": 71,
+          "dtMs": 16540,
+          "v": 75
+        },
+        {
+          "n": 66,
+          "dtMs": 17228,
+          "v": 100
+        },
+        {
+          "n": 61,
+          "dtMs": 17277,
+          "v": 50
+        },
+        {
+          "n": 60,
+          "dtMs": 18489,
+          "v": 50
+        },
+        {
+          "n": 65,
+          "dtMs": 18564,
+          "v": 100
+        },
+        {
+          "n": 60,
+          "dtMs": 19133,
+          "v": 50
+        },
+        {
+          "n": 72,
+          "dtMs": 19928,
+          "v": 100
+        },
+        {
+          "n": 60,
+          "dtMs": 20060,
+          "v": 50
+        },
+        {
+          "n": 76,
+          "dtMs": 20768,
+          "v": 100
+        },
+        {
+          "n": 60,
+          "dtMs": 21043,
+          "v": 50
+        },
+        {
+          "n": 79,
+          "dtMs": 21608,
+          "v": 100
+        },
+        {
+          "n": 60,
+          "dtMs": 21999,
+          "v": 50
+        },
+        {
+          "n": 76,
+          "dtMs": 22448,
+          "v": 100
+        },
+        {
+          "n": 72,
+          "dtMs": 23288,
+          "v": 100
+        },
+        {
+          "n": 69,
+          "dtMs": 24128,
+          "v": 100
+        },
+        {
+          "n": 67,
+          "dtMs": 24968,
+          "v": 100
+        },
+        {
+          "n": 64,
+          "dtMs": 25808,
+          "v": 100
+        },
+        {
+          "n": 53,
+          "dtMs": 28162,
+          "v": 100
+        },
+        {
+          "n": 57,
+          "dtMs": 28162,
+          "v": 100
+        },
+        {
+          "n": 60,
+          "dtMs": 28162,
+          "v": 100
+        },
+        {
+          "n": 53,
+          "dtMs": 30316,
+          "v": 100
+        },
+        {
+          "n": 57,
+          "dtMs": 30316,
+          "v": 100
+        },
+        {
+          "n": 60,
+          "dtMs": 30316,
+          "v": 100
         }
       ]
     }
   ],
   "pieces": [
+    {
+      "id": 30,
+      "title": "A low wing beside a chord",
+      "text": "62 notes over about 32 seconds.",
+      "createdTick": 5609,
+      "createdAt": "2026-12-03T15:16:10.319Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 29,
       "title": "piano_memory.js",
@@ -49358,6 +51241,13 @@
       "zone": "living",
       "screen": "on",
       "sessionNumber": 2
+    }
+  ],
+  "benchSits": [
+    {
+      "id": 1,
+      "tick": 5540,
+      "sitNumber": 1
     }
   ],
   "chalkboard": null,
