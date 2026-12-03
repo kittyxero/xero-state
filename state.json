@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T21:35:50.497Z",
-  "tick": 5672,
+  "publishedAt": "2026-12-03T21:41:00.400Z",
+  "tick": 5673,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested again though I was not tired. I feel more bored now, but I am fine.",
+  "lastAction": "piano",
+  "latestText": "Played piano. Wrong, clumsy notes. Mixed piano, flute, and violin takes at the desk: 63 notes, about 32 seconds. I know mixing takes make one piece.",
   "feelings": {
-    "mood": 73,
+    "mood": 77,
     "joy": 100,
-    "wonder": 94,
-    "energy": 100
+    "wonder": 99,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 5673,
+      "action": "piano",
+      "text": "Played piano. Wrong, clumsy notes. Mixed piano, flute, and violin takes at the desk: 63 notes, about 32 seconds. I know mixing takes make one piece."
+    },
     {
       "tick": 5672,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 5669,
       "action": "rest",
       "text": "I chose rest again. I was not tired, and now I am more bored. I am still fine."
-    },
-    {
-      "tick": 5668,
-      "action": "listen",
-      "text": "I listened. Birds are singing outside. I feel good. Nothing new."
     }
   ],
   "pianoTakesCount": 400,
@@ -46169,7 +46169,7 @@
       ]
     }
   ],
-  "mixesCount": 17,
+  "mixesCount": 18,
   "mixes": [
     {
       "id": 1,
@@ -52187,9 +52187,396 @@
           "v": 100
         }
       ]
+    },
+    {
+      "id": 18,
+      "tick": 5673,
+      "name": "Flute beside a sleepy chord",
+      "startedAtISO": "2026-12-03T21:35:50.436Z",
+      "durationMs": 31916,
+      "noteCount": 63,
+      "sourceCount": 3,
+      "source": "brain",
+      "recipe": [
+        {
+          "kind": "piano",
+          "takeId": 400,
+          "offsetMs": 0,
+          "gain": 1
+        },
+        {
+          "kind": "instrument",
+          "takeId": 14,
+          "offsetMs": 3000,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 2,
+          "offsetMs": 9000,
+          "gain": 0.5
+        }
+      ],
+      "sources": [
+        {
+          "kind": "piano",
+          "id": 400,
+          "tick": 5524,
+          "instrument": "piano",
+          "playNumber": 588,
+          "outcome": "chord",
+          "noteCount": 32
+        },
+        {
+          "kind": "instrument",
+          "id": 14,
+          "tick": 5664,
+          "instrument": "flute",
+          "playNumber": 2,
+          "outcome": "clean",
+          "noteCount": 20
+        },
+        {
+          "kind": "instrument",
+          "id": 2,
+          "tick": 5391,
+          "instrument": "violin",
+          "playNumber": 1,
+          "outcome": "clumsy",
+          "noteCount": 11
+        }
+      ],
+      "notes": [
+        {
+          "n": 60,
+          "dtMs": 0,
+          "v": 100
+        },
+        {
+          "n": 62,
+          "dtMs": 1344,
+          "v": 100
+        },
+        {
+          "n": 62,
+          "dtMs": 2408,
+          "v": 100
+        },
+        {
+          "n": 75,
+          "dtMs": 3000,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 3819,
+          "v": 75
+        },
+        {
+          "n": 63,
+          "dtMs": 3944,
+          "v": 100
+        },
+        {
+          "n": 77,
+          "dtMs": 4784,
+          "v": 75
+        },
+        {
+          "n": 62,
+          "dtMs": 5232,
+          "v": 100
+        },
+        {
+          "n": 79,
+          "dtMs": 5468,
+          "v": 75
+        },
+        {
+          "n": 80,
+          "dtMs": 6056,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 6518,
+          "v": 100
+        },
+        {
+          "n": 83,
+          "dtMs": 6762,
+          "v": 75
+        },
+        {
+          "n": 83,
+          "dtMs": 7145,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 7932,
+          "v": 100
+        },
+        {
+          "n": 64,
+          "dtMs": 7932,
+          "v": 100
+        },
+        {
+          "n": 67,
+          "dtMs": 7932,
+          "v": 100
+        },
+        {
+          "n": 75,
+          "dtMs": 8111,
+          "v": 75
+        },
+        {
+          "n": 77,
+          "dtMs": 8531,
+          "v": 75
+        },
+        {
+          "n": 79,
+          "dtMs": 8951,
+          "v": 75
+        },
+        {
+          "n": 69,
+          "dtMs": 9000,
+          "v": 50
+        },
+        {
+          "n": 82,
+          "dtMs": 9371,
+          "v": 75
+        },
+        {
+          "n": 70,
+          "dtMs": 9724,
+          "v": 50
+        },
+        {
+          "n": 79,
+          "dtMs": 9791,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 10046,
+          "v": 100
+        },
+        {
+          "n": 64,
+          "dtMs": 10046,
+          "v": 100
+        },
+        {
+          "n": 67,
+          "dtMs": 10046,
+          "v": 100
+        },
+        {
+          "n": 77,
+          "dtMs": 10211,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 10631,
+          "v": 75
+        },
+        {
+          "n": 73,
+          "dtMs": 10848,
+          "v": 50
+        },
+        {
+          "n": 73,
+          "dtMs": 11051,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 11708,
+          "v": 100
+        },
+        {
+          "n": 72,
+          "dtMs": 11953,
+          "v": 50
+        },
+        {
+          "n": 75,
+          "dtMs": 12028,
+          "v": 75
+        },
+        {
+          "n": 74,
+          "dtMs": 12554,
+          "v": 50
+        },
+        {
+          "n": 75,
+          "dtMs": 12961,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 12966,
+          "v": 100
+        },
+        {
+          "n": 76,
+          "dtMs": 13788,
+          "v": 75
+        },
+        {
+          "n": 72,
+          "dtMs": 13851,
+          "v": 50
+        },
+        {
+          "n": 62,
+          "dtMs": 14416,
+          "v": 100
+        },
+        {
+          "n": 70,
+          "dtMs": 14693,
+          "v": 50
+        },
+        {
+          "n": 76,
+          "dtMs": 14769,
+          "v": 75
+        },
+        {
+          "n": 78,
+          "dtMs": 15406,
+          "v": 75
+        },
+        {
+          "n": 63,
+          "dtMs": 15744,
+          "v": 100
+        },
+        {
+          "n": 70,
+          "dtMs": 15746,
+          "v": 50
+        },
+        {
+          "n": 71,
+          "dtMs": 16494,
+          "v": 50
+        },
+        {
+          "n": 66,
+          "dtMs": 17228,
+          "v": 100
+        },
+        {
+          "n": 67,
+          "dtMs": 17360,
+          "v": 50
+        },
+        {
+          "n": 72,
+          "dtMs": 18432,
+          "v": 50
+        },
+        {
+          "n": 65,
+          "dtMs": 18564,
+          "v": 100
+        },
+        {
+          "n": 72,
+          "dtMs": 19928,
+          "v": 100
+        },
+        {
+          "n": 76,
+          "dtMs": 20768,
+          "v": 100
+        },
+        {
+          "n": 79,
+          "dtMs": 21608,
+          "v": 100
+        },
+        {
+          "n": 76,
+          "dtMs": 22448,
+          "v": 100
+        },
+        {
+          "n": 72,
+          "dtMs": 23288,
+          "v": 100
+        },
+        {
+          "n": 69,
+          "dtMs": 24128,
+          "v": 100
+        },
+        {
+          "n": 67,
+          "dtMs": 24968,
+          "v": 100
+        },
+        {
+          "n": 64,
+          "dtMs": 25808,
+          "v": 100
+        },
+        {
+          "n": 53,
+          "dtMs": 28162,
+          "v": 100
+        },
+        {
+          "n": 57,
+          "dtMs": 28162,
+          "v": 100
+        },
+        {
+          "n": 60,
+          "dtMs": 28162,
+          "v": 100
+        },
+        {
+          "n": 53,
+          "dtMs": 30316,
+          "v": 100
+        },
+        {
+          "n": 57,
+          "dtMs": 30316,
+          "v": 100
+        },
+        {
+          "n": 60,
+          "dtMs": 30316,
+          "v": 100
+        }
+      ]
     }
   ],
   "pieces": [
+    {
+      "id": 35,
+      "title": "Flute beside a sleepy chord",
+      "text": "Piano take from tick 5524, flute take from tick 5664, and violin take from tick 5391. 63 notes, about 32 seconds.",
+      "createdTick": 5673,
+      "createdAt": "2026-12-03T21:35:50.436Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 34,
       "title": "Trumpet under a blue chord",
