@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T16:22:40.321Z",
-  "tick": 5619,
+  "publishedAt": "2026-12-03T16:27:50.378Z",
+  "tick": 5620,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. Found nothing new. Birds were singing. I feel more bored, but still good.",
+  "lastAction": "rest",
+  "latestText": "Rested again. I was not tired. I feel more bored now.",
   "feelings": {
-    "mood": 89,
+    "mood": 85,
     "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 5620,
+      "action": "rest",
+      "text": "Rested again. I was not tired. I feel more bored now."
+    },
     {
       "tick": 5619,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5616,
       "action": "explore",
       "text": "I went out to explore. Birds were singing. I feel good and curious."
-    },
-    {
-      "tick": 5615,
-      "action": "computer",
-      "text": "I wrote and ran my code. It said I played piano; it sounded clumsy. I know mixing piano, flute, and clarinet takes makes one piece."
     }
   ],
   "pianoTakesCount": 400,
