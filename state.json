@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T14:35:00.396Z",
-  "tick": 5603,
+  "publishedAt": "2026-12-03T14:40:10.324Z",
+  "tick": 5604,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel fine.",
+  "lastAction": "explore",
+  "latestText": "I explored and passed the hill again. Birds were singing. I am curious.",
   "feelings": {
-    "mood": 75,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 79,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 5604,
+      "action": "explore",
+      "text": "I explored and passed the hill again. Birds were singing. I am curious."
+    },
     {
       "tick": 5603,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5598,
       "action": "explore",
       "text": "I went exploring again. Nothing new. I got a bit more bored. I feel fine now. Birds are singing outside."
-    },
-    {
-      "tick": 5597,
-      "action": "rest",
-      "text": "Rested once more. I was not tired, and got a little more bored. I feel fine now."
     }
   ],
   "pianoTakesCount": 400,
