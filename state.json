@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T01:20:00.340Z",
-  "tick": 5477,
+  "publishedAt": "2026-12-03T01:25:00.427Z",
+  "tick": 5478,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I chose to explore. I found nothing new. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I chose to rest once more. I had no need to. I feel a little more bored.",
   "feelings": {
-    "mood": 99,
+    "mood": 95,
     "joy": 100,
-    "wonder": 100,
-    "energy": 78
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5478,
+      "action": "rest",
+      "text": "I chose to rest once more. I had no need to. I feel a little more bored."
+    },
     {
       "tick": 5477,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5474,
       "action": "listen",
       "text": "I chose to listen. Crickets are sounding outside. I feel good."
-    },
-    {
-      "tick": 5473,
-      "action": "piano",
-      "text": "Played piano. Notes were wrong and clumsy. Mixed piano, flute, and violin takes at the desk. I know mixing takes makes one piece."
     }
   ],
   "pianoTakesCount": 399,
