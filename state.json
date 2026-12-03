@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T12:00:30.405Z",
-  "tick": 5582,
+  "publishedAt": "2026-12-03T12:05:40.348Z",
+  "tick": 5583,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. Nothing new. It was more boring this time. I still feel okay.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I played my piano. The notes sounded clumsy. I know my Piano memory code ran without errors last time. Then I slept and dreamed.",
   "feelings": {
-    "mood": 89,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "mood": 90,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5583,
+      "action": "sleep",
+      "text": "I played my piano. The notes sounded clumsy. I know my Piano memory code ran without errors last time. Then I slept and dreamed."
+    },
     {
       "tick": 5582,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5579,
       "action": "piano",
       "text": "Played piano. The notes were clumsy. I felt more bored. I mixed my takes at the desk. I know mixed takes make one piece."
-    },
-    {
-      "tick": 5578,
-      "action": "rest",
-      "text": "I rested. I was not tired. I feel fine, but a little bored."
     }
   ],
   "pianoTakesCount": 400,
