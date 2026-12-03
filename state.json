@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T12:26:10.364Z",
-  "tick": 5587,
+  "publishedAt": "2026-12-03T12:36:30.337Z",
+  "tick": 5588,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. Found nothing new. It was more boring this time. Birds were singing outside. I still feel okay.",
+  "lastAction": "rest",
+  "latestText": "I rested for a while. I feel good.",
   "feelings": {
-    "mood": 78,
+    "mood": 81,
     "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "wonder": 93,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5588,
+      "action": "rest",
+      "text": "I rested for a while. I feel good."
+    },
     {
       "tick": 5587,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5582,
       "action": "explore",
       "text": "I explored again. Nothing new. It was more boring this time. I still feel okay."
-    },
-    {
-      "tick": 5581,
-      "action": "rest",
-      "text": "I rested again. I was not tired. It was more boring this time. I still feel fine."
     }
   ],
   "pianoTakesCount": 400,
