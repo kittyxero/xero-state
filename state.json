@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T16:07:30.369Z",
-  "tick": 5616,
+  "publishedAt": "2026-12-03T16:12:30.411Z",
+  "tick": 5617,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went out to explore. Birds were singing. I feel good and curious.",
+  "lastAction": "rest",
+  "latestText": "I rested for a while. I feel good. Not tired.",
   "feelings": {
-    "mood": 84,
+    "mood": 88,
     "joy": 95,
-    "wonder": 100,
-    "energy": 78
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5617,
+      "action": "rest",
+      "text": "I rested for a while. I feel good. Not tired."
+    },
     {
       "tick": 5616,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5611,
       "action": "sleep",
       "text": "Looked it up on the computer. I knew it already. Played piano in the Music Shop. It sounded wrong and clumsy. Slept and dreamed."
-    },
-    {
-      "tick": 5610,
-      "action": "explore",
-      "text": "Explored again. Nothing new. Birds sang outside. I feel a little more bored."
     }
   ],
   "pianoTakesCount": 400,
