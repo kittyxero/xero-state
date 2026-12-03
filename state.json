@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T20:49:40.405Z",
-  "tick": 5663,
+  "publishedAt": "2026-12-03T20:54:50.496Z",
+  "tick": 5664,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested again though I was not tired. I feel more bored, but okay.",
+  "lastAction": "piano",
+  "latestText": "Bell jingled. I played the flute for the second time. One line came out clean and steady. I kept playing: 20 notes in about 14 seconds.",
   "feelings": {
-    "mood": 69,
+    "mood": 73,
     "joy": 100,
-    "wonder": 94,
-    "energy": 100
+    "wonder": 100,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 5664,
+      "action": "piano",
+      "text": "Bell jingled. I played the flute for the second time. One line came out clean and steady. I kept playing: 20 notes in about 14 seconds."
+    },
     {
       "tick": 5663,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 5660,
       "action": "rest",
       "text": "I rested again when I did not need to. I feel more bored now, but still okay."
-    },
-    {
-      "tick": 5659,
-      "action": "listen",
-      "text": "Listened to the birds again. I got bored sooner this time. I feel okay now."
     }
   ],
   "pianoTakesCount": 400,
@@ -45162,7 +45162,7 @@
       ]
     }
   ],
-  "instrumentTakesCount": 13,
+  "instrumentTakesCount": 14,
   "instrumentTakes": [
     {
       "id": 1,
@@ -46073,6 +46073,98 @@
         {
           "n": 74,
           "dtMs": 13036
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "tick": 5664,
+      "instrument": "flute",
+      "startedAtISO": "2026-12-03T20:49:40.415Z",
+      "durationMs": 14006,
+      "outcome": "clean",
+      "playNumber": 2,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 75,
+          "dtMs": 0
+        },
+        {
+          "n": 75,
+          "dtMs": 819
+        },
+        {
+          "n": 77,
+          "dtMs": 1784
+        },
+        {
+          "n": 79,
+          "dtMs": 2468
+        },
+        {
+          "n": 80,
+          "dtMs": 3056
+        },
+        {
+          "n": 83,
+          "dtMs": 3762
+        },
+        {
+          "n": 83,
+          "dtMs": 4145
+        },
+        {
+          "n": 75,
+          "dtMs": 5111
+        },
+        {
+          "n": 77,
+          "dtMs": 5531
+        },
+        {
+          "n": 79,
+          "dtMs": 5951
+        },
+        {
+          "n": 82,
+          "dtMs": 6371
+        },
+        {
+          "n": 79,
+          "dtMs": 6791
+        },
+        {
+          "n": 77,
+          "dtMs": 7211
+        },
+        {
+          "n": 75,
+          "dtMs": 7631
+        },
+        {
+          "n": 73,
+          "dtMs": 8051
+        },
+        {
+          "n": 75,
+          "dtMs": 9028
+        },
+        {
+          "n": 75,
+          "dtMs": 9961
+        },
+        {
+          "n": 76,
+          "dtMs": 10788
+        },
+        {
+          "n": 76,
+          "dtMs": 11769
+        },
+        {
+          "n": 78,
+          "dtMs": 12406
         }
       ]
     }
