@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T03:37:00.555Z",
-  "tick": 5499,
+  "publishedAt": "2026-12-03T03:42:20.308Z",
+  "tick": 5500,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. I feel good. I was not tired, but I wanted to rest.",
+  "lastAction": "explore",
+  "latestText": "I walked around town again. I found no new thing. It bored me more. I feel fine.",
   "feelings": {
-    "mood": 79,
-    "joy": 91,
-    "wonder": 94,
-    "energy": 99
+    "mood": 76,
+    "joy": 97,
+    "wonder": 100,
+    "energy": 85
   },
   "recentDiary": [
+    {
+      "tick": 5500,
+      "action": "explore",
+      "text": "I walked around town again. I found no new thing. It bored me more. I feel fine."
+    },
     {
       "tick": 5499,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 5496,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 5493,
-      "action": "sleep",
-      "text": "I slept and dreamed. I played my piano in the Music Shop. The notes came out clumsy. I know mixing instrument takes makes one piece."
     }
   ],
   "pianoTakesCount": 399,
