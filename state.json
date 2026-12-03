@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T03:47:40.307Z",
-  "tick": 5501,
+  "publishedAt": "2026-12-03T03:53:00.368Z",
+  "tick": 5502,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "I played piano again. Notes were clumsy. It bored me more. I mixed three takes. I know mixing takes makes one piece.",
+  "lastAction": "rest",
+  "latestText": "I rested again. I was not tired. I felt more bored after. I feel fine now.",
   "feelings": {
-    "mood": 73,
+    "mood": 70,
     "joy": 99,
-    "wonder": 100,
-    "energy": 76
+    "wonder": 94,
+    "energy": 98
   },
   "recentDiary": [
+    {
+      "tick": 5502,
+      "action": "rest",
+      "text": "I rested again. I was not tired. I felt more bored after. I feel fine now."
+    },
     {
       "tick": 5501,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 5498,
       "action": "piano",
       "text": "I played piano. Notes came out clumsy. I mixed piano, flute, and cello takes. I know mixing takes makes one piece. I feel good."
-    },
-    {
-      "tick": 5497,
-      "action": "explore",
-      "text": "I explored again. Nothing new. It was more boring this time. Crickets sound outside. I feel okay."
     }
   ],
   "pianoTakesCount": 399,
