@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T19:37:40.497Z",
-  "tick": 5651,
+  "publishedAt": "2026-12-03T19:47:55.420Z",
+  "tick": 5652,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested again. I was not tired. I feel more bored now. Still okay.",
+  "lastAction": "piano",
+  "latestText": "The bell jingled. First time on trumpet. 15 notes in 13 seconds. Wrong and clumsy. I kept trying. I feel good.",
   "feelings": {
-    "mood": 70,
+    "mood": 75,
     "joy": 100,
-    "wonder": 94,
-    "energy": 100
+    "wonder": 100,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 5652,
+      "action": "piano",
+      "text": "The bell jingled. First time on trumpet. 15 notes in 13 seconds. Wrong and clumsy. I kept trying. I feel good."
+    },
     {
       "tick": 5651,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 5648,
       "action": "rest",
       "text": "Rested again though I had plenty of energy. It was more boring this time. I feel okay."
-    },
-    {
-      "tick": 5647,
-      "action": "listen",
-      "text": "I listened to the birds again. Same sound. I feel more bored this time."
     }
   ],
   "pianoTakesCount": 400,
@@ -45162,7 +45162,7 @@
       ]
     }
   ],
-  "instrumentTakesCount": 11,
+  "instrumentTakesCount": 12,
   "instrumentTakes": [
     {
       "id": 1,
@@ -45925,6 +45925,78 @@
         {
           "n": 29,
           "dtMs": 6832
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "tick": 5652,
+      "instrument": "trumpet",
+      "startedAtISO": "2026-12-03T19:42:50.410Z",
+      "durationMs": 13149,
+      "outcome": "clumsy",
+      "playNumber": 1,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 68,
+          "dtMs": 0
+        },
+        {
+          "n": 68,
+          "dtMs": 501
+        },
+        {
+          "n": 69,
+          "dtMs": 1857
+        },
+        {
+          "n": 69,
+          "dtMs": 2444
+        },
+        {
+          "n": 69,
+          "dtMs": 3456
+        },
+        {
+          "n": 67,
+          "dtMs": 4083
+        },
+        {
+          "n": 69,
+          "dtMs": 4706
+        },
+        {
+          "n": 74,
+          "dtMs": 5369
+        },
+        {
+          "n": 74,
+          "dtMs": 5913
+        },
+        {
+          "n": 73,
+          "dtMs": 6706
+        },
+        {
+          "n": 78,
+          "dtMs": 7449
+        },
+        {
+          "n": 82,
+          "dtMs": 8618
+        },
+        {
+          "n": 82,
+          "dtMs": 9853
+        },
+        {
+          "n": 81,
+          "dtMs": 10683
+        },
+        {
+          "n": 81,
+          "dtMs": 11549
         }
       ]
     }
