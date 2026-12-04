@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T01:16:50.372Z",
-  "tick": 5713,
+  "publishedAt": "2026-12-04T01:22:00.349Z",
+  "tick": 5714,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "I used my desk computer and worked on Piano memory. The file ran without errors. I know I remember things I look up again. My piano notes came out clumsy before.",
+  "lastAction": "piano",
+  "latestText": "Played cello again. 15 notes in 15 seconds. They were wrong and clumsy. Kept trying. I remember things I look up again. Feel good.",
   "feelings": {
-    "mood": 89,
+    "mood": 94,
     "joy": 100,
     "wonder": 100,
-    "energy": 92
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 5714,
+      "action": "piano",
+      "text": "Played cello again. 15 notes in 15 seconds. They were wrong and clumsy. Kept trying. I remember things I look up again. Feel good."
+    },
     {
       "tick": 5713,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 5710,
       "action": "listen",
       "text": "I listened to the crickets outside. I feel good."
-    },
-    {
-      "tick": 5709,
-      "action": "rest",
-      "text": "I rested. I am not tired. I feel good."
     }
   ],
   "pianoTakesCount": 400,
@@ -45162,7 +45162,7 @@
       ]
     }
   ],
-  "instrumentTakesCount": 18,
+  "instrumentTakesCount": 19,
   "instrumentTakes": [
     {
       "id": 1,
@@ -46541,6 +46541,78 @@
         {
           "n": 54,
           "dtMs": 13874
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "tick": 5714,
+      "instrument": "cello",
+      "startedAtISO": "2026-12-04T01:16:50.369Z",
+      "durationMs": 14663,
+      "outcome": "clumsy",
+      "playNumber": 2,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 55,
+          "dtMs": 0
+        },
+        {
+          "n": 56,
+          "dtMs": 1079
+        },
+        {
+          "n": 55,
+          "dtMs": 2389
+        },
+        {
+          "n": 55,
+          "dtMs": 3249
+        },
+        {
+          "n": 60,
+          "dtMs": 3982
+        },
+        {
+          "n": 60,
+          "dtMs": 5003
+        },
+        {
+          "n": 59,
+          "dtMs": 5686
+        },
+        {
+          "n": 58,
+          "dtMs": 6316
+        },
+        {
+          "n": 58,
+          "dtMs": 7380
+        },
+        {
+          "n": 54,
+          "dtMs": 8177
+        },
+        {
+          "n": 56,
+          "dtMs": 9424
+        },
+        {
+          "n": 52,
+          "dtMs": 10699
+        },
+        {
+          "n": 53,
+          "dtMs": 11619
+        },
+        {
+          "n": 52,
+          "dtMs": 12292
+        },
+        {
+          "n": 51,
+          "dtMs": 13063
         }
       ]
     }
