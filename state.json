@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T10:04:30.420Z",
-  "tick": 5808,
+  "publishedAt": "2026-12-04T10:09:40.375Z",
+  "tick": 5809,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. Passed the empty plot off Main Street. Crickets were sounding. I feel good and curious.",
+  "lastAction": "rest",
+  "latestText": "I rested. I feel good. I was not tired, but resting was fine.",
   "feelings": {
-    "mood": 85,
+    "mood": 88,
     "joy": 91,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 5809,
+      "action": "rest",
+      "text": "I rested. I feel good. I was not tired, but resting was fine."
+    },
     {
       "tick": 5808,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5803,
       "action": "sleep",
       "text": "I went to sleep and dreamed. I played piano; the notes came out wrong and clumsy. I know I had looked that up before. I feel good."
-    },
-    {
-      "tick": 5802,
-      "action": "computer",
-      "text": "At my computer, I wrote piano_memory.js. It ran without errors and printed old diary words. I know it works. No piano today. I feel good."
     }
   ],
   "pianoTakesCount": 400,
