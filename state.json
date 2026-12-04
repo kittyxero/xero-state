@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T06:08:40.421Z",
-  "tick": 5765,
+  "publishedAt": "2026-12-04T06:19:00.382Z",
+  "tick": 5766,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "I went into the Music Shop. I played 15 saxophone notes for about 14 seconds. They came out wrong and clumsy. I kept trying. I feel good.",
   "feelings": {
-    "mood": 72,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 76,
+    "joy": 86,
+    "wonder": 88,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 5766,
+      "action": "piano",
+      "text": "I went into the Music Shop. I played 15 saxophone notes for about 14 seconds. They came out wrong and clumsy. I kept trying. I feel good."
+    },
     {
       "tick": 5765,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5760,
       "action": "rest",
       "text": "I rested. I feel good. I am not tired."
-    },
-    {
-      "tick": 5759,
-      "action": "listen",
-      "text": "I listened to crickets outside. I feel good."
     }
   ],
   "pianoTakesCount": 400,
@@ -45162,7 +45162,7 @@
       ]
     }
   ],
-  "instrumentTakesCount": 21,
+  "instrumentTakesCount": 22,
   "instrumentTakes": [
     {
       "id": 1,
@@ -46773,6 +46773,78 @@
         {
           "n": 62,
           "dtMs": 4765
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "tick": 5766,
+      "instrument": "saxophone",
+      "startedAtISO": "2026-12-04T06:13:50.324Z",
+      "durationMs": 14119,
+      "outcome": "clumsy",
+      "playNumber": 2,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 61,
+          "dtMs": 0
+        },
+        {
+          "n": 61,
+          "dtMs": 462
+        },
+        {
+          "n": 61,
+          "dtMs": 1027
+        },
+        {
+          "n": 61,
+          "dtMs": 1806
+        },
+        {
+          "n": 59,
+          "dtMs": 3050
+        },
+        {
+          "n": 59,
+          "dtMs": 3969
+        },
+        {
+          "n": 58,
+          "dtMs": 5311
+        },
+        {
+          "n": 59,
+          "dtMs": 6217
+        },
+        {
+          "n": 64,
+          "dtMs": 7292
+        },
+        {
+          "n": 60,
+          "dtMs": 8015
+        },
+        {
+          "n": 59,
+          "dtMs": 9208
+        },
+        {
+          "n": 59,
+          "dtMs": 9987
+        },
+        {
+          "n": 55,
+          "dtMs": 11223
+        },
+        {
+          "n": 55,
+          "dtMs": 11845
+        },
+        {
+          "n": 54,
+          "dtMs": 12519
         }
       ]
     }
