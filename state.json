@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T21:45:41.569Z",
-  "tick": 5938,
+  "publishedAt": "2026-12-04T21:50:51.717Z",
+  "tick": 5939,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. I found nothing new. It felt more boring this time. Birds sang outside.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played piano. The notes sounded wrong and clumsy. I looked something up and knew it already. Sleeping again felt more boring.",
   "feelings": {
-    "mood": 83,
-    "joy": 98,
-    "wonder": 100,
-    "energy": 85
+    "mood": 78,
+    "joy": 96,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5939,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played piano. The notes sounded wrong and clumsy. I looked something up and knew it already. Sleeping again felt more boring."
+    },
     {
       "tick": 5938,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5935,
       "action": "explore",
       "text": "I explored town. Birds sang outside. I felt good and curious. I want to explore more."
-    },
-    {
-      "tick": 5934,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 400,
