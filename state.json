@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T00:56:10.368Z",
-  "tick": 5709,
+  "publishedAt": "2026-12-04T01:01:20.415Z",
+  "tick": 5710,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. I am not tired. I feel good.",
+  "lastAction": "listen",
+  "latestText": "I listened to the crickets outside. I feel good.",
   "feelings": {
-    "mood": 85,
+    "mood": 93,
     "joy": 100,
-    "wonder": 94,
-    "energy": 99
+    "wonder": 95,
+    "energy": 93
   },
   "recentDiary": [
+    {
+      "tick": 5710,
+      "action": "listen",
+      "text": "I listened to the crickets outside. I feel good."
+    },
     {
       "tick": 5709,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 5706,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 5703,
-      "action": "sleep",
-      "text": "I went to sleep and dreamed. I played piano notes; they came out clumsy. I know I remember things I look up on the computer."
     }
   ],
   "pianoTakesCount": 400,
