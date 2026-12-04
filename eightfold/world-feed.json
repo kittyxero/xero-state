@@ -2,35 +2,24 @@
  "kind": "eightfold-world",
  "version": 1,
  "world": {
-  "name": "Avelath",
-  "tick": 21,
-  "season": "Summer",
-  "year": 225,
-  "eraLabel": "Summer, Year 225 of the Chronicle",
-  "totalPopulation": 7825135825,
-  "townsAlive": 15,
-  "zombiesActive": 191416659,
-  "infectedActive": 525356559,
-  "cureProgress": 65.3,
-  "pathogen": {
-   "name": "Hollow Thirst — Umbral strain",
-   "kind": "plague",
-   "traits": [
-    "swift-conversion",
-    "high-lethality",
-    "hardy-hide",
-    "airborne-drift"
-   ],
-   "mutations": 4,
-   "originTown": "Ashugard"
-  },
-  "publishedAt": "2026-12-04T21:32:37+00:00"
+  "name": "Aveloria",
+  "tick": 0,
+  "season": "Spring",
+  "year": 222,
+  "eraLabel": "Spring, Year 222 of the Chronicle",
+  "totalPopulation": 8000000000,
+  "townsAlive": 14,
+  "zombiesActive": 0,
+  "infectedActive": 0,
+  "cureProgress": 0.0,
+  "pathogen": null,
+  "publishedAt": "2026-12-04T21:38:52+00:00"
  },
  "map": {
   "regions": [
    {
     "id": "r1",
-    "name": "High steppe",
+    "name": "Verdant shore",
     "kind": "coast",
     "x": 2,
     "y": 2,
@@ -39,7 +28,7 @@
    },
    {
     "id": "r2",
-    "name": "Ember marsh",
+    "name": "Iron fields",
     "kind": "plains",
     "x": 54,
     "y": 2,
@@ -48,7 +37,7 @@
    },
    {
     "id": "r3",
-    "name": "Ember reach",
+    "name": "Whisper wastes",
     "kind": "mountains",
     "x": 2,
     "y": 36,
@@ -57,7 +46,7 @@
    },
    {
     "id": "r4",
-    "name": "Whisper reach",
+    "name": "Pale marsh",
     "kind": "desert",
     "x": 36,
     "y": 36,
@@ -66,7 +55,7 @@
    },
    {
     "id": "r5",
-    "name": "High wastes",
+    "name": "High wood",
     "kind": "forest",
     "x": 70,
     "y": 36,
@@ -85,7 +74,11 @@
    },
    {
     "a": "t1",
-    "b": "t13"
+    "b": "t14"
+   },
+   {
+    "a": "t11",
+    "b": "t2"
    },
    {
     "a": "t2",
@@ -96,39 +89,35 @@
     "b": "t5"
    },
    {
-    "a": "t10",
-    "b": "t2"
+    "a": "t13",
+    "b": "t3"
    },
    {
     "a": "t3",
     "b": "t8"
    },
    {
-    "a": "t11",
-    "b": "t3"
+    "a": "t3",
+    "b": "t4"
    },
    {
     "a": "t13",
-    "b": "t3"
-   },
-   {
-    "a": "t14",
     "b": "t4"
    },
    {
     "a": "t4",
-    "b": "t9"
-   },
-   {
-    "a": "t4",
-    "b": "t5"
+    "b": "t8"
    },
    {
     "a": "t10",
     "b": "t5"
    },
    {
-    "a": "t14",
+    "a": "t5",
+    "b": "t9"
+   },
+   {
+    "a": "t11",
     "b": "t5"
    },
    {
@@ -136,596 +125,467 @@
     "b": "t6"
    },
    {
-    "a": "t13",
+    "a": "t14",
     "b": "t6"
    },
    {
-    "a": "t5",
-    "b": "t7"
-   },
-   {
-    "a": "t1",
-    "b": "t7"
-   },
-   {
     "a": "t11",
-    "b": "t8"
+    "b": "t7"
+   },
+   {
+    "a": "t7",
+    "b": "t9"
    },
    {
     "a": "t13",
     "b": "t8"
    },
    {
-    "a": "t14",
+    "a": "t10",
     "b": "t9"
    },
    {
-    "a": "t5",
+    "a": "t4",
     "b": "t9"
    },
    {
     "a": "t10",
+    "b": "t4"
+   },
+   {
+    "a": "t12",
     "b": "t14"
    },
    {
-    "a": "t10",
-    "b": "t4"
-   },
-   {
-    "a": "t11",
-    "b": "t13"
-   },
-   {
-    "a": "t12",
-    "b": "t13"
-   },
-   {
-    "a": "t11",
-    "b": "t15"
+    "a": "t14",
+    "b": "t3"
    }
   ]
  },
  "towns": [
   {
    "id": "t1",
-   "name": "Braneholm",
-   "region": "High steppe",
-   "x": 40.9,
-   "y": 11.1,
-   "population": 854546352,
-   "healthy": 753027753,
-   "infected": 88473287,
-   "zombies": 13045312,
-   "culture": "Emberkin",
+   "name": "Toroley",
+   "region": "Verdant shore",
+   "x": 16.1,
+   "y": 9.8,
+   "population": 749046420,
+   "healthy": 749046420,
+   "infected": 0,
+   "zombies": 0,
+   "culture": "Ashen",
    "specialty": "fishing",
-   "government": "monarchy",
-   "faith": "the First Sower",
-   "mood": 100,
-   "moodLabel": "joyful",
-   "foodMonths": 14.0,
-   "wealth": 194,
+   "government": "council",
+   "faith": "the Quiet Star",
+   "mood": 57,
+   "moodLabel": "uneasy",
+   "foodMonths": 4.3,
+   "wealth": 72,
    "techs": [],
-   "status": "besieged",
-   "foundedLabel": "founded 85 years before the Chronicle by Emberkin settlers seeking fishing",
-   "measures": [
-    "quarantine"
-   ],
+   "status": "stable",
+   "foundedLabel": "founded 116 years before the Chronicle by Ashen settlers seeking fishing",
+   "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Zev Elm",
-    "role": "scholar",
-    "line": "Came to Braneholm and took up the work of a scholar."
+    "name": "Doran Elm",
+    "role": "ruler",
+    "line": "Came to Toroley and took up the work of a ruler."
    }
   },
   {
    "id": "t2",
-   "name": "Rynomar",
-   "region": "Ember marsh",
-   "x": 92.0,
-   "y": 14.7,
-   "population": 740116761,
-   "healthy": 731459310,
-   "infected": 8657451,
+   "name": "Pelebrook",
+   "region": "Iron fields",
+   "x": 90.3,
+   "y": 6.4,
+   "population": 317061950,
+   "healthy": 317061950,
+   "infected": 0,
    "zombies": 0,
    "culture": "Saltborn",
    "specialty": "mining",
-   "government": "council",
-   "faith": "the First Sower",
-   "mood": 100,
-   "moodLabel": "joyful",
-   "foodMonths": 12.4,
-   "wealth": 135,
+   "government": "guild rule",
+   "faith": "the Tide Mother",
+   "mood": 66,
+   "moodLabel": "content",
+   "foodMonths": 4.3,
+   "wealth": 180,
    "techs": [],
-   "status": "besieged",
-   "foundedLabel": "founded 147 years before the Chronicle by Saltborn settlers seeking mining",
-   "measures": [
-    "quarantine",
-    "routes-closed"
-   ],
+   "status": "stable",
+   "foundedLabel": "founded 82 years before the Chronicle by Saltborn settlers seeking mining",
+   "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Yara Briar",
-    "role": "agitator",
-    "line": "Came to Rynomar and took up the work of a agitator."
+    "name": "Mira Marsh",
+    "role": "ruler",
+    "line": "Came to Pelebrook and took up the work of a ruler."
    }
   },
   {
    "id": "t3",
-   "name": "Ashugard",
-   "region": "Ember reach",
-   "x": 18.5,
-   "y": 50.4,
-   "population": 532258587,
-   "healthy": 247454151,
-   "infected": 205221785,
-   "zombies": 79582651,
+   "name": "Torishaw",
+   "region": "Whisper wastes",
+   "x": 27.5,
+   "y": 46.5,
+   "population": 537235352,
+   "healthy": 537235352,
+   "infected": 0,
+   "zombies": 0,
    "culture": "Riverine",
    "specialty": "scholarship",
-   "government": "elder circle",
-   "faith": "the Stone Witness",
-   "mood": 100,
-   "moodLabel": "joyful",
-   "foodMonths": 4.9,
-   "wealth": 178,
-   "techs": [
-    "Road Crews",
-    "Windmills",
-    "Printing",
-    "Herbalism"
-   ],
-   "status": "besieged",
-   "foundedLabel": "founded 279 years before the Chronicle by Riverine settlers seeking scholarship",
-   "measures": [
-    "quarantine",
-    "routes-closed"
-   ],
+   "government": "republic",
+   "faith": "the Quiet Star",
+   "mood": 77,
+   "moodLabel": "content",
+   "foodMonths": 2.2,
+   "wealth": 196,
+   "techs": [],
+   "status": "stable",
+   "foundedLabel": "founded 355 years before the Chronicle by Riverine settlers seeking scholarship",
+   "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Rhea Pine",
-    "role": "priest",
-    "line": "Came to Ashugard and took up the work of a priest."
+    "name": "Tamsin Marsh",
+    "role": "ruler",
+    "line": "Came to Torishaw and took up the work of a ruler."
    }
   },
   {
    "id": "t4",
-   "name": "Feniley",
-   "region": "Whisper reach",
-   "x": 59.8,
-   "y": 49.2,
-   "population": 619889000,
-   "healthy": 619889000,
+   "name": "Ryneton",
+   "region": "Pale marsh",
+   "x": 40.5,
+   "y": 49.6,
+   "population": 467435415,
+   "healthy": 467435415,
    "infected": 0,
    "zombies": 0,
-   "culture": "Riverine",
+   "culture": "Lowland",
    "specialty": "faith",
-   "government": "monarchy",
-   "faith": "the Quiet Star",
-   "mood": 91,
-   "moodLabel": "joyful",
-   "foodMonths": 11.7,
-   "wealth": 62,
+   "government": "council",
+   "faith": "the Ember Saint",
+   "mood": 63,
+   "moodLabel": "content",
+   "foodMonths": 4.6,
+   "wealth": 125,
    "techs": [],
-   "status": "thriving",
-   "foundedLabel": "founded 199 years before the Chronicle by Riverine settlers seeking faith",
+   "status": "stable",
+   "foundedLabel": "founded 208 years before the Chronicle by Lowland settlers seeking faith",
    "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Elowen Cobble",
-    "role": "scholar",
-    "line": "A plain season in Feniley. Grain at 9.67; mood 67."
+    "name": "Alba Dune",
+    "role": "ruler",
+    "line": "Came to Ryneton and took up the work of a ruler."
    }
   },
   {
    "id": "t5",
-   "name": "Selafell",
-   "region": "High wastes",
-   "x": 72.7,
-   "y": 42.3,
-   "population": 431958584,
-   "healthy": 431958584,
+   "name": "Rynomere",
+   "region": "High wood",
+   "x": 81.7,
+   "y": 51.6,
+   "population": 810034077,
+   "healthy": 810034077,
    "infected": 0,
    "zombies": 0,
-   "culture": "Lowland",
+   "culture": "Riverine",
    "specialty": "trade",
-   "government": "guild rule",
-   "faith": "no single faith",
-   "mood": 95,
-   "moodLabel": "joyful",
-   "foodMonths": 11.9,
-   "wealth": 73,
+   "government": "council",
+   "faith": "the First Sower",
+   "mood": 62,
+   "moodLabel": "content",
+   "foodMonths": 2.5,
+   "wealth": 62,
    "techs": [],
-   "status": "thriving",
-   "foundedLabel": "founded 138 years before the Chronicle by Lowland settlers seeking trade",
-   "measures": [
-    "quarantine",
-    "routes-closed"
-   ],
+   "status": "stable",
+   "foundedLabel": "founded 317 years before the Chronicle by Riverine settlers seeking trade",
+   "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Alba Hale",
-    "role": "agitator",
-    "line": "Came to Selafell and took up the work of a agitator."
+    "name": "Yara Dune",
+    "role": "ruler",
+    "line": "Came to Rynomere and took up the work of a ruler."
    }
   },
   {
    "id": "t6",
-   "name": "Coroton",
-   "region": "High steppe",
-   "x": 20.6,
-   "y": 8.1,
-   "population": 296441068,
-   "healthy": 282160416,
-   "infected": 12607538,
-   "zombies": 1673114,
-   "culture": "Saltborn",
+   "name": "Beliford",
+   "region": "Verdant shore",
+   "x": 7.6,
+   "y": 6.8,
+   "population": 435357406,
+   "healthy": 435357406,
+   "infected": 0,
+   "zombies": 0,
+   "culture": "Emberkin",
    "specialty": "farming",
-   "government": "monarchy",
-   "faith": "no single faith",
-   "mood": 100,
-   "moodLabel": "joyful",
-   "foodMonths": 14.0,
-   "wealth": 119,
+   "government": "elder circle",
+   "faith": "the Ember Saint",
+   "mood": 76,
+   "moodLabel": "content",
+   "foodMonths": 3.1,
+   "wealth": 158,
    "techs": [],
-   "status": "besieged",
-   "foundedLabel": "founded 97 years before the Chronicle by Saltborn settlers seeking farming",
-   "measures": [
-    "quarantine",
-    "routes-closed"
-   ],
+   "status": "stable",
+   "foundedLabel": "founded 242 years before the Chronicle by Emberkin settlers seeking farming",
+   "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Ula Ink",
-    "role": "priest",
-    "line": "Came to Coroton and took up the work of a priest."
+    "name": "Rhea Ink",
+    "role": "ruler",
+    "line": "Came to Beliford and took up the work of a ruler."
    }
   },
   {
    "id": "t7",
-   "name": "Belemar",
-   "region": "Ember marsh",
-   "x": 82.5,
-   "y": 7.7,
-   "population": 712833590,
-   "healthy": 708249999,
-   "infected": 4583591,
+   "name": "Selagard",
+   "region": "Iron fields",
+   "x": 62.3,
+   "y": 14.7,
+   "population": 736173976,
+   "healthy": 736173976,
+   "infected": 0,
    "zombies": 0,
-   "culture": "Riverine",
+   "culture": "Starwatch",
    "specialty": "craft",
-   "government": "council",
-   "faith": "the First Sower",
-   "mood": 100,
-   "moodLabel": "joyful",
-   "foodMonths": 13.1,
-   "wealth": 202,
+   "government": "elder circle",
+   "faith": "the Tide Mother",
+   "mood": 67,
+   "moodLabel": "content",
+   "foodMonths": 4.4,
+   "wealth": 44,
    "techs": [],
-   "status": "besieged",
-   "foundedLabel": "founded 133 years before the Chronicle by Riverine settlers seeking craft",
-   "measures": [
-    "quarantine",
-    "routes-closed"
-   ],
+   "status": "stable",
+   "foundedLabel": "founded 288 years before the Chronicle by Starwatch settlers seeking craft",
+   "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Hob Oat",
-    "role": "scholar",
-    "line": "Came to Belemar and took up the work of a scholar."
+    "name": "Doran Oat",
+    "role": "ruler",
+    "line": "Came to Selagard and took up the work of a ruler."
    }
   },
   {
    "id": "t8",
-   "name": "Valiton",
-   "region": "Ember reach",
-   "x": 11.0,
-   "y": 49.2,
-   "population": 364690815,
-   "healthy": 138252865,
-   "infected": 138070455,
-   "zombies": 88367495,
-   "culture": "Emberkin",
+   "name": "Coriholm",
+   "region": "Whisper wastes",
+   "x": 18.5,
+   "y": 49.5,
+   "population": 335025775,
+   "healthy": 335025775,
+   "infected": 0,
+   "zombies": 0,
+   "culture": "Ashen",
    "specialty": "healing",
-   "government": "monarchy",
-   "faith": "the Stone Witness",
-   "mood": 94,
-   "moodLabel": "joyful",
+   "government": "republic",
+   "faith": "the Ember Saint",
+   "mood": 60,
+   "moodLabel": "content",
    "foodMonths": 2.4,
-   "wealth": 153,
-   "techs": [
-    "Herbalism",
-    "Medicine"
-   ],
-   "status": "besieged",
-   "foundedLabel": "founded 207 years before the Chronicle by Emberkin settlers seeking healing",
-   "measures": [
-    "quarantine"
-   ],
+   "wealth": 127,
+   "techs": [],
+   "status": "stable",
+   "foundedLabel": "founded 167 years before the Chronicle by Ashen settlers seeking healing",
+   "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Tamsin Ash",
-    "role": "agitator",
-    "line": "Came to Valiton and took up the work of a agitator."
+    "name": "Mira Quarry",
+    "role": "ruler",
+    "line": "Came to Coriholm and took up the work of a ruler."
    }
   },
   {
    "id": "t9",
-   "name": "Galimar",
-   "region": "Whisper reach",
-   "x": 48.7,
-   "y": 47.3,
-   "population": 414944556,
-   "healthy": 414944556,
+   "name": "Wynuton",
+   "region": "Pale marsh",
+   "x": 62.5,
+   "y": 44.2,
+   "population": 720447485,
+   "healthy": 720447485,
    "infected": 0,
    "zombies": 0,
-   "culture": "Emberkin",
-   "specialty": "healing",
-   "government": "theocracy",
-   "faith": "the Quiet Star",
-   "mood": 98,
-   "moodLabel": "joyful",
-   "foodMonths": 8.8,
-   "wealth": 117,
-   "techs": [
-    "Herbalism"
-   ],
-   "status": "thriving",
-   "foundedLabel": "founded 248 years before the Chronicle by Emberkin settlers seeking healing",
+   "culture": "Starwatch",
+   "specialty": "trade",
+   "government": "guild rule",
+   "faith": "the Ember Saint",
+   "mood": 58,
+   "moodLabel": "uneasy",
+   "foodMonths": 4.4,
+   "wealth": 74,
+   "techs": [],
+   "status": "stable",
+   "foundedLabel": "founded 71 years before the Chronicle by Starwatch settlers seeking trade",
    "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Ilsa Flint",
-    "role": "priest",
-    "line": "Came to Galimar and took up the work of a priest."
+    "name": "Ilsa Marsh",
+    "role": "ruler",
+    "line": "Came to Wynuton and took up the work of a ruler."
    }
   },
   {
    "id": "t10",
-   "name": "Rynushaw",
-   "region": "High wastes",
-   "x": 74.8,
-   "y": 53.4,
-   "population": 466829507,
-   "healthy": 466829507,
+   "name": "Lorostead",
+   "region": "High wood",
+   "x": 76.4,
+   "y": 56.7,
+   "population": 696226993,
+   "healthy": 696226993,
    "infected": 0,
    "zombies": 0,
-   "culture": "Hillfolk",
-   "specialty": "trade",
-   "government": "theocracy",
-   "faith": "the Quiet Star",
-   "mood": 100,
-   "moodLabel": "joyful",
-   "foodMonths": 14.0,
-   "wealth": 195,
+   "culture": "Ashen",
+   "specialty": "farming",
+   "government": "monarchy",
+   "faith": "no single faith",
+   "mood": 60,
+   "moodLabel": "content",
+   "foodMonths": 4.6,
+   "wealth": 194,
    "techs": [],
-   "status": "thriving",
-   "foundedLabel": "founded 185 years before the Chronicle by Hillfolk settlers seeking trade",
-   "measures": [
-    "quarantine",
-    "routes-closed"
-   ],
+   "status": "stable",
+   "foundedLabel": "founded 197 years before the Chronicle by Ashen settlers seeking farming",
+   "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Vera Dune",
-    "role": "scholar",
-    "line": "Came to Rynushaw and took up the work of a scholar."
+    "name": "Ada Reed",
+    "role": "ruler",
+    "line": "Came to Lorostead and took up the work of a ruler."
    }
   },
   {
    "id": "t11",
-   "name": "Fenumar",
-   "region": "Ember reach",
-   "x": 9.6,
-   "y": 53.2,
-   "population": 826412076,
-   "healthy": 812974500,
-   "infected": 12056424,
-   "zombies": 1381152,
+   "name": "Lorushaw",
+   "region": "Iron fields",
+   "x": 90.2,
+   "y": 13.8,
+   "population": 260961794,
+   "healthy": 260961794,
+   "infected": 0,
+   "zombies": 0,
    "culture": "Thornwise",
-   "specialty": "scholarship",
+   "specialty": "faith",
    "government": "elder circle",
-   "faith": "the Stone Witness",
-   "mood": 83,
-   "moodLabel": "joyful",
-   "foodMonths": 4.3,
-   "wealth": 104,
-   "techs": [
-    "Granaries"
-   ],
-   "status": "besieged",
-   "foundedLabel": "founded 223 years before the Chronicle by Thornwise settlers seeking scholarship",
-   "measures": [
-    "quarantine",
-    "routes-closed"
-   ],
+   "faith": "no single faith",
+   "mood": 57,
+   "moodLabel": "uneasy",
+   "foodMonths": 4.6,
+   "wealth": 174,
+   "techs": [],
+   "status": "stable",
+   "foundedLabel": "founded 69 years before the Chronicle by Thornwise settlers seeking faith",
+   "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Joren Dune",
-    "role": "agitator",
-    "line": "Came to Fenumar and took up the work of a agitator."
+    "name": "Quill Quarry",
+    "role": "ruler",
+    "line": "Came to Lorushaw and took up the work of a ruler."
    }
   },
   {
    "id": "t12",
-   "name": "Toruwick",
-   "region": "High steppe",
-   "x": 32.8,
-   "y": 5.2,
-   "population": 756617494,
-   "healthy": 720205029,
-   "infected": 32146598,
-   "zombies": 4265867,
-   "culture": "Saltborn",
+   "name": "Torowick",
+   "region": "Verdant shore",
+   "x": 17.4,
+   "y": 10.1,
+   "population": 575766907,
+   "healthy": 575766907,
+   "infected": 0,
+   "zombies": 0,
+   "culture": "Hillfolk",
    "specialty": "trade",
-   "government": "theocracy",
-   "faith": "the First Sower",
-   "mood": 87,
-   "moodLabel": "joyful",
-   "foodMonths": 14.0,
-   "wealth": 42,
+   "government": "elder circle",
+   "faith": "the Quiet Star",
+   "mood": 57,
+   "moodLabel": "uneasy",
+   "foodMonths": 2.7,
+   "wealth": 131,
    "techs": [],
-   "status": "besieged",
-   "foundedLabel": "founded 44 years before the Chronicle by Saltborn settlers seeking trade",
-   "measures": [
-    "quarantine",
-    "routes-closed"
-   ],
+   "status": "stable",
+   "foundedLabel": "founded 50 years before the Chronicle by Hillfolk settlers seeking trade",
+   "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Yara Marsh",
-    "role": "priest",
-    "line": "Came to Toruwick and took up the work of a priest."
+    "name": "Bram Kettle",
+    "role": "ruler",
+    "line": "Came to Torowick and took up the work of a ruler."
    }
   },
   {
    "id": "t13",
-   "name": "Noroley",
-   "region": "Ember reach",
-   "x": 22.7,
-   "y": 40.7,
-   "population": 509118772,
-   "healthy": 482769463,
-   "infected": 23248241,
-   "zombies": 3101068,
-   "culture": "Riverine",
-   "specialty": "craft",
+   "name": "Beluton",
+   "region": "Whisper wastes",
+   "x": 23.9,
+   "y": 50.1,
+   "population": 718214977,
+   "healthy": 718214977,
+   "infected": 0,
+   "zombies": 0,
+   "culture": "Saltborn",
+   "specialty": "fishing",
    "government": "council",
-   "faith": "the Quiet Star",
+   "faith": "no single faith",
    "mood": 54,
    "moodLabel": "uneasy",
-   "foodMonths": 6.6,
-   "wealth": 31,
+   "foodMonths": 2.5,
+   "wealth": 94,
    "techs": [],
-   "status": "besieged",
-   "foundedLabel": "founded 224 years before the Chronicle by Riverine settlers seeking craft",
-   "measures": [
-    "quarantine",
-    "routes-closed"
-   ],
+   "status": "stable",
+   "foundedLabel": "founded 305 years before the Chronicle by Saltborn settlers seeking fishing",
+   "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Faye Ash",
-    "role": "scholar",
-    "line": "Came to Noroley and took up the work of a scholar."
+    "name": "Bram Marsh",
+    "role": "ruler",
+    "line": "Came to Beluton and took up the work of a ruler."
    }
   },
   {
    "id": "t14",
-   "name": "Seliholm",
-   "region": "Whisper reach",
-   "x": 60.8,
-   "y": 57.0,
-   "population": 262079937,
-   "healthy": 262079937,
+   "name": "Branashaw",
+   "region": "Verdant shore",
+   "x": 32.2,
+   "y": 24.7,
+   "population": 641011473,
+   "healthy": 641011473,
    "infected": 0,
    "zombies": 0,
-   "culture": "Thornwise",
-   "specialty": "healing",
-   "government": "council",
-   "faith": "the Quiet Star",
-   "mood": 75,
+   "culture": "Lowland",
+   "specialty": "faith",
+   "government": "theocracy",
+   "faith": "the First Sower",
+   "mood": 78,
    "moodLabel": "content",
-   "foodMonths": 11.0,
-   "wealth": 103,
-   "techs": [
-    "Medicine",
-    "Herbalism"
-   ],
-   "status": "thriving",
-   "foundedLabel": "founded 195 years before the Chronicle by Thornwise settlers seeking healing",
+   "foodMonths": 4.6,
+   "wealth": 119,
+   "techs": [],
+   "status": "stable",
+   "foundedLabel": "founded 188 years before the Chronicle by Lowland settlers seeking faith",
    "measures": [],
-   "scars": [
-    "Meteor Scar — the Night the Sky Fell"
-   ],
+   "scars": [],
    "notableOfMoment": {
-    "name": "Gala Briar",
-    "role": "agitator",
-    "line": "Came to Seliholm and took up the work of a agitator."
-   }
-  },
-  {
-   "id": "t15",
-   "name": "Ashegard",
-   "region": "Ember reach",
-   "x": 12.6,
-   "y": 55.6,
-   "population": 36398726,
-   "healthy": 36107537,
-   "infected": 291189,
-   "zombies": 0,
-   "culture": "Thornwise-daughters",
-   "specialty": "scholarship",
-   "government": "elder circle",
-   "faith": "the Stone Witness",
-   "mood": 59,
-   "moodLabel": "uneasy",
-   "foodMonths": 1.6,
-   "wealth": 114,
-   "techs": [
-    "Herbalism"
-   ],
-   "status": "besieged",
-   "foundedLabel": "founded this year by settlers out of Fenumar",
-   "measures": [
-    "quarantine",
-    "routes-closed"
-   ],
-   "scars": [
-    "Meteor Scar — the Night the Sky Fell"
-   ],
-   "notableOfMoment": {
-    "name": "Ilsa Cobble",
+    "name": "Quill Kettle",
     "role": "ruler",
-    "line": "Walked out of Fenumar to found Ashegard."
+    "line": "Came to Branashaw and took up the work of a ruler."
    }
   }
  ],
  "notables": [
   {
-   "name": "Emric Ash",
-   "town": "Braneholm",
-   "role": "ruler",
-   "traits": [
-    "stubborn",
-    "cautious"
-   ],
-   "followers": 0,
-   "diary": "Braneholm holds its breath: 101,518,599 afflicted, cure at 65%. I am a ruler; I do what I can."
-  },
-  {
-   "name": "Zev Elm",
-   "town": "Braneholm",
-   "role": "scholar",
-   "traits": [
-    "curious",
-    "cautious"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Tamsin Thorn",
-   "town": "Braneholm",
-   "role": "merchant",
-   "traits": [
-    "curious",
-    "greedy"
-   ],
-   "followers": 0,
-   "diary": "Tamsin Thorn, merchant of Braneholm, greedy to the bone, smuggles goods past the closed road into Belemar — and carries Hollow Thirst with them. 2,130,759 infected."
-  },
-  {
-   "name": "Ada Kettle",
-   "town": "Braneholm",
-   "role": "priest",
-   "traits": [
-    "stubborn",
-    "zealous"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
    "name": "Doran Elm",
-   "town": "Rynomar",
+   "town": "Toroley",
    "role": "ruler",
+   "traits": [
+    "ambitious",
+    "cautious"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Kessa Elm",
+   "town": "Toroley",
+   "role": "scholar",
    "traits": [
     "curious",
     "cautious"
@@ -734,152 +594,53 @@
    "diary": ""
   },
   {
-   "name": "Yara Briar",
-   "town": "Rynomar",
-   "role": "agitator",
-   "traits": [
-    "generous",
-    "proud"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Yara Stone",
-   "town": "Rynomar",
-   "role": "healer",
-   "traits": [
-    "patient",
-    "smuggler"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Fenn Flint",
-   "town": "Rynomar",
-   "role": "general",
-   "traits": [
-    "ambitious",
-    "zealous"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Ilsa Stone",
-   "town": "Rynomar",
+   "name": "Perrin Elm",
+   "town": "Toroley",
    "role": "merchant",
    "traits": [
-    "suspicious",
+    "generous",
     "greedy"
    ],
    "followers": 0,
    "diary": ""
   },
   {
-   "name": "Wend Lark",
-   "town": "Ashugard",
-   "role": "ruler",
-   "traits": [
-    "devout",
-    "cautious"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Rhea Pine",
-   "town": "Ashugard",
+   "name": "Faye Oat",
+   "town": "Toroley",
    "role": "priest",
    "traits": [
-    "suspicious",
-    "greedy"
+    "devout",
+    "stern"
    ],
    "followers": 0,
    "diary": ""
   },
   {
-   "name": "Odette Nettle",
-   "town": "Ashugard",
-   "role": "scholar",
-   "traits": [
-    "generous",
-    "smuggler"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Alba Lark",
-   "town": "Ashugard",
-   "role": "agitator",
+   "name": "Mira Marsh",
+   "town": "Pelebrook",
+   "role": "ruler",
    "traits": [
     "stubborn",
-    "merciful"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Soren Elm",
-   "town": "Feniley",
-   "role": "ruler",
-   "traits": [
-    "kind",
     "cautious"
    ],
    "followers": 0,
    "diary": ""
   },
   {
-   "name": "Elowen Cobble",
-   "town": "Feniley",
-   "role": "scholar",
-   "traits": [
-    "generous",
-    "merciful"
-   ],
-   "followers": 0,
-   "diary": "A plain season in Feniley. Grain at 9.67; mood 67."
-  },
-  {
-   "name": "Yara Lark",
-   "town": "Feniley",
-   "role": "merchant",
-   "traits": [
-    "suspicious",
-    "greedy"
-   ],
-   "followers": 0,
-   "diary": "Good days in Feniley. Even the pigeons look pleased."
-  },
-  {
-   "name": "Emric Stone",
-   "town": "Feniley",
-   "role": "priest",
-   "traits": [
-    "bold",
-    "zealous"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Wend Hale",
-   "town": "Selafell",
-   "role": "ruler",
+   "name": "Dessa Juniper",
+   "town": "Pelebrook",
+   "role": "agitator",
    "traits": [
     "devout",
-    "cautious"
+    "stern"
    ],
    "followers": 0,
    "diary": ""
   },
   {
-   "name": "Alba Hale",
-   "town": "Selafell",
-   "role": "agitator",
+   "name": "Ada Elm",
+   "town": "Pelebrook",
+   "role": "healer",
    "traits": [
     "patient",
     "merciful"
@@ -888,20 +649,64 @@
    "diary": ""
   },
   {
-   "name": "Dessa Elm",
-   "town": "Selafell",
-   "role": "healer",
+   "name": "Dessa Stone",
+   "town": "Pelebrook",
+   "role": "general",
    "traits": [
-    "devout",
+    "bold",
+    "cautious"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Faye Thorn",
+   "town": "Pelebrook",
+   "role": "merchant",
+   "traits": [
+    "suspicious",
+    "greedy"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Tamsin Marsh",
+   "town": "Torishaw",
+   "role": "ruler",
+   "traits": [
+    "stubborn",
+    "cautious"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Quill Elm",
+   "town": "Torishaw",
+   "role": "priest",
+   "traits": [
+    "frugal",
+    "greedy"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Lior Briar",
+   "town": "Torishaw",
+   "role": "scholar",
+   "traits": [
+    "bold",
     "smuggler"
    ],
    "followers": 0,
    "diary": ""
   },
   {
-   "name": "Celia Cobble",
-   "town": "Selafell",
-   "role": "general",
+   "name": "Vera Elm",
+   "town": "Torishaw",
+   "role": "agitator",
    "traits": [
     "frugal",
     "proud"
@@ -910,119 +715,295 @@
    "diary": ""
   },
   {
-   "name": "Emric Hale",
-   "town": "Coroton",
+   "name": "Alba Dune",
+   "town": "Ryneton",
    "role": "ruler",
    "traits": [
-    "ambitious",
+    "patient",
     "cautious"
    ],
    "followers": 0,
    "diary": ""
   },
   {
-   "name": "Ula Ink",
-   "town": "Coroton",
-   "role": "priest",
-   "traits": [
-    "patient",
-    "smuggler"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Quill Thorn",
-   "town": "Coroton",
+   "name": "Alba Ink",
+   "town": "Ryneton",
    "role": "scholar",
    "traits": [
-    "patient",
+    "suspicious",
     "zealous"
    ],
    "followers": 0,
    "diary": ""
   },
   {
-   "name": "Rhea Gorse",
-   "town": "Coroton",
-   "role": "agitator",
-   "traits": [
-    "suspicious",
-    "stern"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Perrin Cobble",
-   "town": "Coroton",
-   "role": "elder",
+   "name": "Tamsin Oat",
+   "town": "Ryneton",
+   "role": "merchant",
    "traits": [
     "curious",
-    "stern"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Bram Ink",
-   "town": "Belemar",
-   "role": "ruler",
-   "traits": [
-    "devout",
-    "cautious"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Hob Oat",
-   "town": "Belemar",
-   "role": "scholar",
-   "traits": [
-    "bold",
     "greedy"
    ],
    "followers": 0,
    "diary": ""
   },
   {
-   "name": "Rhea Thorn",
-   "town": "Belemar",
+   "name": "Zev Juniper",
+   "town": "Ryneton",
+   "role": "priest",
+   "traits": [
+    "generous",
+    "smuggler"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Celia Oat",
+   "town": "Ryneton",
+   "role": "healer",
+   "traits": [
+    "generous",
+    "proud"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Yara Dune",
+   "town": "Rynomere",
+   "role": "ruler",
+   "traits": [
+    "frugal",
+    "cautious"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Quill Cobble",
+   "town": "Rynomere",
+   "role": "agitator",
+   "traits": [
+    "curious",
+    "greedy"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Mira Reed",
+   "town": "Rynomere",
+   "role": "healer",
+   "traits": [
+    "ambitious",
+    "smuggler"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Yara Dune",
+   "town": "Rynomere",
+   "role": "general",
+   "traits": [
+    "patient",
+    "cautious"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Lior Thorn",
+   "town": "Rynomere",
    "role": "merchant",
+   "traits": [
+    "generous",
+    "greedy"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Rhea Ink",
+   "town": "Beliford",
+   "role": "ruler",
+   "traits": [
+    "bold",
+    "merciful"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Mira Dune",
+   "town": "Beliford",
+   "role": "priest",
+   "traits": [
+    "ambitious",
+    "stern"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Bram Pine",
+   "town": "Beliford",
+   "role": "scholar",
+   "traits": [
+    "devout",
+    "smuggler"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Fenn Quarry",
+   "town": "Beliford",
+   "role": "agitator",
+   "traits": [
+    "generous",
+    "merciful"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Doran Oat",
+   "town": "Selagard",
+   "role": "ruler",
    "traits": [
     "devout",
     "cautious"
    ],
    "followers": 0,
-   "diary": "A plain season in Belemar. Grain at 9.67; mood 60."
+   "diary": ""
   },
   {
-   "name": "Ula Pine",
-   "town": "Belemar",
-   "role": "priest",
+   "name": "Emric Kettle",
+   "town": "Selagard",
+   "role": "scholar",
    "traits": [
-    "frugal",
+    "devout",
     "zealous"
    ],
    "followers": 0,
    "diary": ""
   },
   {
-   "name": "Hob Hale",
-   "town": "Belemar",
-   "role": "healer",
+   "name": "Vera Hale",
+   "town": "Selagard",
+   "role": "merchant",
    "traits": [
-    "bold",
+    "stubborn",
     "zealous"
    ],
    "followers": 0,
-   "diary": "Belemar holds its breath: 4,583,591 afflicted, cure at 65%. I am a healer; I do what I can."
+   "diary": ""
   },
   {
-   "name": "Ula Elm",
-   "town": "Valiton",
+   "name": "Ilsa Reed",
+   "town": "Selagard",
+   "role": "priest",
+   "traits": [
+    "devout",
+    "zealous"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Mira Hale",
+   "town": "Selagard",
+   "role": "healer",
+   "traits": [
+    "stubborn",
+    "proud"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Mira Quarry",
+   "town": "Coriholm",
    "role": "ruler",
+   "traits": [
+    "suspicious",
+    "zealous"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Perrin Kettle",
+   "town": "Coriholm",
+   "role": "agitator",
+   "traits": [
+    "frugal",
+    "cautious"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Vera Briar",
+   "town": "Coriholm",
+   "role": "healer",
+   "traits": [
+    "curious",
+    "proud"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Emric Quarry",
+   "town": "Coriholm",
+   "role": "general",
+   "traits": [
+    "devout",
+    "greedy"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Ilsa Marsh",
+   "town": "Wynuton",
+   "role": "ruler",
+   "traits": [
+    "frugal",
+    "cautious"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Fenn Stone",
+   "town": "Wynuton",
+   "role": "priest",
+   "traits": [
+    "devout",
+    "zealous"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Joren Quarry",
+   "town": "Wynuton",
+   "role": "scholar",
+   "traits": [
+    "stubborn",
+    "cautious"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Emric Cobble",
+   "town": "Wynuton",
+   "role": "agitator",
    "traits": [
     "curious",
     "stern"
@@ -1031,206 +1012,63 @@
    "diary": ""
   },
   {
-   "name": "Tamsin Ash",
-   "town": "Valiton",
-   "role": "agitator",
+   "name": "Ada Reed",
+   "town": "Lorostead",
+   "role": "ruler",
    "traits": [
-    "suspicious",
+    "stubborn",
     "cautious"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Odette Kettle",
-   "town": "Valiton",
-   "role": "healer",
-   "traits": [
-    "bold",
-    "zealous"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Fenn Nettle",
-   "town": "Valiton",
-   "role": "general",
-   "traits": [
-    "frugal",
-    "stern"
    ],
    "followers": 0,
    "diary": ""
   },
   {
    "name": "Dessa Quarry",
-   "town": "Galimar",
-   "role": "ruler",
-   "traits": [
-    "frugal",
-    "cautious"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Ilsa Flint",
-   "town": "Galimar",
-   "role": "priest",
-   "traits": [
-    "bold",
-    "zealous"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Elowen Pine",
-   "town": "Galimar",
+   "town": "Lorostead",
    "role": "scholar",
-   "traits": [
-    "suspicious",
-    "smuggler"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Dessa Cobble",
-   "town": "Galimar",
-   "role": "agitator",
    "traits": [
     "ambitious",
-    "greedy"
+    "merciful"
    ],
    "followers": 0,
    "diary": ""
   },
   {
-   "name": "Vera Pine",
-   "town": "Rynushaw",
-   "role": "ruler",
-   "traits": [
-    "stubborn",
-    "smuggler"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Vera Dune",
-   "town": "Rynushaw",
-   "role": "scholar",
-   "traits": [
-    "kind",
-    "proud"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Ilsa Lark",
-   "town": "Rynushaw",
+   "name": "Ula Cobble",
+   "town": "Lorostead",
    "role": "merchant",
    "traits": [
-    "patient",
-    "greedy"
+    "curious",
+    "merciful"
    ],
    "followers": 0,
    "diary": ""
   },
   {
-   "name": "Faye Cobble",
-   "town": "Rynushaw",
+   "name": "Lior Pine",
+   "town": "Lorostead",
    "role": "priest",
    "traits": [
-    "kind",
-    "smuggler"
-   ],
-   "followers": 0,
-   "diary": "A plain season in Rynushaw. Grain at 9.67; mood 63."
-  },
-  {
-   "name": "Vera Briar",
-   "town": "Fenumar",
-   "role": "ruler",
-   "traits": [
-    "suspicious",
-    "cautious"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Joren Dune",
-   "town": "Fenumar",
-   "role": "agitator",
-   "traits": [
-    "generous",
-    "cautious"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Vera Kettle",
-   "town": "Fenumar",
-   "role": "healer",
-   "traits": [
-    "suspicious",
-    "smuggler"
-   ],
-   "followers": 0,
-   "diary": "Fenumar holds its breath: 13,437,576 afflicted, cure at 65%. I am a healer; I do what I can."
-  },
-  {
-   "name": "Joren Nettle",
-   "town": "Fenumar",
-   "role": "general",
-   "traits": [
-    "bold",
-    "greedy"
+    "ambitious",
+    "zealous"
    ],
    "followers": 0,
    "diary": ""
   },
   {
    "name": "Quill Quarry",
-   "town": "Toruwick",
+   "town": "Lorushaw",
    "role": "ruler",
    "traits": [
-    "curious",
+    "ambitious",
     "cautious"
    ],
    "followers": 0,
    "diary": ""
   },
   {
-   "name": "Yara Marsh",
-   "town": "Toruwick",
-   "role": "priest",
-   "traits": [
-    "bold",
-    "zealous"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Kessa Gorse",
-   "town": "Toruwick",
-   "role": "scholar",
-   "traits": [
-    "patient",
-    "stern"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Corin Juniper",
-   "town": "Toruwick",
+   "name": "Hob Kettle",
+   "town": "Lorushaw",
    "role": "agitator",
    "traits": [
     "devout",
@@ -1240,122 +1078,155 @@
    "diary": ""
   },
   {
-   "name": "Yara Kettle",
-   "town": "Noroley",
-   "role": "ruler",
-   "traits": [
-    "curious",
-    "cautious"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Faye Ash",
-   "town": "Noroley",
-   "role": "scholar",
-   "traits": [
-    "patient",
-    "cautious"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Doran Ink",
-   "town": "Noroley",
-   "role": "merchant",
-   "traits": [
-    "kind",
-    "greedy"
-   ],
-   "followers": 0,
-   "diary": "Doran Ink, merchant of Noroley, greedy to the bone, smuggles goods past the closed road into Fenumar — and carries Crimson Shiver (the Rising) with them. 2,511,187 infected."
-  },
-  {
-   "name": "Elowen Juniper",
-   "town": "Noroley",
-   "role": "priest",
-   "traits": [
-    "stubborn",
-    "zealous"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Perrin Quarry",
-   "town": "Seliholm",
-   "role": "ruler",
-   "traits": [
-    "kind",
-    "proud"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Gala Briar",
-   "town": "Seliholm",
-   "role": "agitator",
-   "traits": [
-    "bold",
-    "proud"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Fenn Gorse",
-   "town": "Seliholm",
+   "name": "Ula Marsh",
+   "town": "Lorushaw",
    "role": "healer",
    "traits": [
-    "generous",
-    "cautious"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Vera Reed",
-   "town": "Seliholm",
-   "role": "general",
-   "traits": [
-    "stubborn",
+    "devout",
     "smuggler"
    ],
    "followers": 0,
    "diary": ""
   },
   {
-   "name": "Ilsa Cobble",
-   "town": "Ashegard",
+   "name": "Nils Lark",
+   "town": "Lorushaw",
+   "role": "general",
+   "traits": [
+    "devout",
+    "cautious"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Bram Kettle",
+   "town": "Torowick",
    "role": "ruler",
    "traits": [
-    "bold",
-    "bold"
+    "frugal",
+    "zealous"
    ],
    "followers": 0,
    "diary": ""
   },
   {
-   "name": "Yara Kettle",
-   "town": "Ashegard",
-   "role": "merchant",
-   "traits": [
-    "stubborn",
-    "bold"
-   ],
-   "followers": 0,
-   "diary": ""
-  },
-  {
-   "name": "Lior Elm",
-   "town": "Ashegard",
+   "name": "Doran Nettle",
+   "town": "Torowick",
    "role": "priest",
    "traits": [
+    "devout",
+    "zealous"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Ula Kettle",
+   "town": "Torowick",
+   "role": "scholar",
+   "traits": [
+    "stubborn",
+    "stern"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Faye Nettle",
+   "town": "Torowick",
+   "role": "agitator",
+   "traits": [
+    "bold",
+    "merciful"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Bram Marsh",
+   "town": "Beluton",
+   "role": "ruler",
+   "traits": [
+    "ambitious",
+    "greedy"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Faye Nettle",
+   "town": "Beluton",
+   "role": "scholar",
+   "traits": [
+    "suspicious",
+    "merciful"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Emric Hale",
+   "town": "Beluton",
+   "role": "merchant",
+   "traits": [
     "patient",
-    "bold"
+    "greedy"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Celia Dune",
+   "town": "Beluton",
+   "role": "priest",
+   "traits": [
+    "frugal",
+    "zealous"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Quill Kettle",
+   "town": "Branashaw",
+   "role": "ruler",
+   "traits": [
+    "ambitious",
+    "smuggler"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Faye Flint",
+   "town": "Branashaw",
+   "role": "agitator",
+   "traits": [
+    "curious",
+    "zealous"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Ilsa Ash",
+   "town": "Branashaw",
+   "role": "healer",
+   "traits": [
+    "ambitious",
+    "merciful"
+   ],
+   "followers": 0,
+   "diary": ""
+  },
+  {
+   "name": "Kessa Marsh",
+   "town": "Branashaw",
+   "role": "general",
+   "traits": [
+    "bold",
+    "proud"
    ],
    "followers": 0,
    "diary": ""
@@ -1363,669 +1234,140 @@
  ],
  "chronicle": [
   {
-   "tick": 21,
-   "when": "Summer, Year 225 of the Chronicle",
-   "kind": "festival",
-   "text": "A festival in Belemar: full granaries (13.1 months) and high hearts."
-  },
-  {
-   "tick": 21,
-   "when": "Summer, Year 225 of the Chronicle",
-   "kind": "festival",
-   "text": "A festival in Coroton: full granaries (14.0 months) and high hearts."
-  },
-  {
-   "tick": 21,
-   "when": "Summer, Year 225 of the Chronicle",
-   "kind": "faith",
-   "text": "The faith of Feniley (the Quiet Star) takes root in Galimar."
-  },
-  {
-   "tick": 21,
-   "when": "Summer, Year 225 of the Chronicle",
-   "kind": "festival",
-   "text": "A festival in Feniley: full granaries (11.7 months) and high hearts."
-  },
-  {
-   "tick": 21,
-   "when": "Summer, Year 225 of the Chronicle",
-   "kind": "outbreak",
-   "text": "Hollow Thirst — Umbral strain: 525,356,559 infected, 191,416,659 sick across 10 towns. Cure at 65%."
-  },
-  {
-   "tick": 21,
-   "when": "Summer, Year 225 of the Chronicle",
-   "kind": "spread",
-   "text": "Hollow Thirst crosses into Ashegard along the road from Fenumar: 291,189 infected."
-  },
-  {
-   "tick": 21,
-   "when": "Summer, Year 225 of the Chronicle",
-   "kind": "measure",
-   "text": "The council of Rynushaw acts in Rynushaw: quarantine, routes-closed imposed as Hollow Thirst closes in (0 afflicted)."
-  },
-  {
-   "tick": 21,
-   "when": "Summer, Year 225 of the Chronicle",
-   "kind": "mutation",
-   "text": "The pathogen evolves (answer to the cure at 50%): Hollow Thirst — Umbral strain gains airborne-drift — it rides the wind between near towns, roads or no roads. Mutation #4."
-  },
-  {
-   "tick": 21,
-   "when": "Summer, Year 225 of the Chronicle",
-   "kind": "cure",
-   "text": "The cure reaches 50% — gathered scholars and frightened towns pour wealth into it (65% and climbing)."
-  },
-  {
-   "tick": 20,
-   "when": "Spring, Year 225 of the Chronicle",
-   "kind": "prediction",
-   "text": "Elowen Cobble of Feniley predicts: Fenumar will be afflicted by Hollow Thirst within 4 seasons."
-  },
-  {
-   "tick": 20,
-   "when": "Spring, Year 225 of the Chronicle",
-   "kind": "prediction",
-   "text": "Scored: Elowen Cobble's prediction — \"Seliholm will be afflicted by Crimson Shiver (the Rising) within 4 seasons\" — was WRONG (actual: 0 afflicted)."
-  },
-  {
-   "tick": 20,
-   "when": "Spring, Year 225 of the Chronicle",
-   "kind": "tech",
-   "text": "Seliholm invents Herbalism. The world is quietly different now."
-  },
-  {
-   "tick": 20,
-   "when": "Spring, Year 225 of the Chronicle",
-   "kind": "alliance",
-   "text": "Fenumar and Valiton swear alliance; trade quickens."
-  },
-  {
-   "tick": 20,
-   "when": "Spring, Year 225 of the Chronicle",
-   "kind": "tech",
-   "text": "Fenumar invents Granaries. The world is quietly different now."
-  },
-  {
-   "tick": 20,
-   "when": "Spring, Year 225 of the Chronicle",
-   "kind": "festival",
-   "text": "A festival in Coroton: full granaries (14.0 months) and high hearts."
-  },
-  {
-   "tick": 20,
-   "when": "Spring, Year 225 of the Chronicle",
-   "kind": "tech",
-   "text": "Ashugard invents Herbalism. The world is quietly different now."
-  },
-  {
-   "tick": 20,
-   "when": "Spring, Year 225 of the Chronicle",
-   "kind": "festival",
-   "text": "A festival in Braneholm: full granaries (14.0 months) and high hearts."
-  },
-  {
-   "tick": 20,
-   "when": "Spring, Year 225 of the Chronicle",
-   "kind": "outbreak",
-   "text": "Hollow Thirst — Gilded strain: 443,822,946 infected, 191,416,659 sick across 9 towns. Cure at 48%."
-  },
-  {
-   "tick": 20,
-   "when": "Spring, Year 225 of the Chronicle",
-   "kind": "mutation",
-   "text": "The pathogen evolves (sheer numbers of the turned): Hollow Thirst — Gilded strain gains hardy-hide — the dead linger, slow to rot, slow to leave. Mutation #3."
-  },
-  {
-   "tick": 20,
-   "when": "Spring, Year 225 of the Chronicle",
-   "kind": "spread",
-   "text": "Hollow Thirst crosses into Rynomar along the road from Belemar: 5,918,355 infected."
-  },
-  {
-   "tick": 20,
-   "when": "Spring, Year 225 of the Chronicle",
-   "kind": "measure",
-   "text": "Wend Hale the ruler, cautious as ever, acts in Selafell: quarantine, routes-closed imposed as Hollow Thirst closes in (0 afflicted)."
-  },
-  {
-   "tick": 20,
-   "when": "Spring, Year 225 of the Chronicle",
-   "kind": "measure",
-   "text": "Doran Elm the ruler, cautious as ever, acts in Rynomar: quarantine, routes-closed imposed as Hollow Thirst closes in (0 afflicted)."
-  },
-  {
-   "tick": 20,
-   "when": "Spring, Year 225 of the Chronicle",
-   "kind": "god",
-   "text": "Crates fall from the sky over Seliholm: food stores jump from 4.0 to 10.0 months, and the granaries sing."
-  },
-  {
-   "tick": 19,
-   "when": "Winter, Year 224 of the Chronicle",
-   "kind": "festival",
-   "text": "A festival in Galimar: full granaries (8.4 months) and high hearts."
-  },
-  {
-   "tick": 19,
-   "when": "Winter, Year 224 of the Chronicle",
-   "kind": "festival",
-   "text": "A festival in Belemar: full granaries (12.1 months) and high hearts."
-  },
-  {
-   "tick": 19,
-   "when": "Winter, Year 224 of the Chronicle",
-   "kind": "tech",
-   "text": "Ashugard invents Printing. The world is quietly different now."
-  },
-  {
-   "tick": 19,
-   "when": "Winter, Year 224 of the Chronicle",
-   "kind": "festival",
-   "text": "A festival in Braneholm: full granaries (14.0 months) and high hearts."
-  },
-  {
-   "tick": 19,
-   "when": "Winter, Year 224 of the Chronicle",
-   "kind": "outbreak",
-   "text": "Hollow Thirst — Scarlet strain: 379,136,749 infected, 191,416,659 sick across 8 towns. Cure at 32%."
-  },
-  {
-   "tick": 19,
-   "when": "Winter, Year 224 of the Chronicle",
-   "kind": "notable",
-   "text": "Tamsin Thorn, merchant of Braneholm, greedy to the bone, smuggles goods past the closed road into Belemar — and carries Hollow Thirst with them. 2,130,759 infected."
-  },
-  {
-   "tick": 19,
-   "when": "Winter, Year 224 of the Chronicle",
-   "kind": "mutation",
-   "text": "The pathogen evolves (answer to the cure at 25%): Hollow Thirst — Scarlet strain gains high-lethality — the dead now take far more of the living with them. Mutation #2."
-  },
-  {
-   "tick": 19,
-   "when": "Winter, Year 224 of the Chronicle",
-   "kind": "cure",
-   "text": "The cure reaches 25% — gathered scholars and frightened towns pour wealth into it (32% and climbing)."
-  },
-  {
-   "tick": 19,
-   "when": "Winter, Year 224 of the Chronicle",
-   "kind": "nature",
-   "text": "Flood strikes the High wastes country in Winter."
-  },
-  {
-   "tick": 19,
-   "when": "Winter, Year 224 of the Chronicle",
-   "kind": "god",
-   "text": "A meteor strikes Seliholm: 57,032,230 dead, stores burned, the sky red for a night."
-  },
-  {
-   "tick": 19,
-   "when": "Winter, Year 224 of the Chronicle",
-   "kind": "scar",
-   "text": "Seliholm will carry this forever: Meteor Scar — the Night the Sky Fell."
-  },
-  {
-   "tick": 18,
-   "when": "Autumn, Year 224 of the Chronicle",
-   "kind": "prediction",
-   "text": "Odette Kettle of Valiton predicts: Toruwick will be afflicted by Hollow Thirst within 4 seasons."
-  },
-  {
-   "tick": 18,
-   "when": "Autumn, Year 224 of the Chronicle",
-   "kind": "prediction",
-   "text": "Scored: Faye Ash's prediction — \"Seliholm will be afflicted by Crimson Shiver (the Rising) within 4 seasons\" — was WRONG (actual: 0 afflicted)."
-  },
-  {
-   "tick": 18,
-   "when": "Autumn, Year 224 of the Chronicle",
-   "kind": "prediction",
-   "text": "Scored: Elowen Cobble's prediction — \"the grain price will exceed 11.4 within 2 years\" — was WRONG (actual: 9.95)."
-  },
-  {
-   "tick": 18,
-   "when": "Autumn, Year 224 of the Chronicle",
-   "kind": "festival",
-   "text": "A festival in Seliholm: full granaries (11.7 months) and high hearts."
-  },
-  {
-   "tick": 18,
-   "when": "Autumn, Year 224 of the Chronicle",
-   "kind": "feud",
-   "text": "Toruwick and Coroton fall into feud; the road between them empties."
-  },
-  {
-   "tick": 18,
-   "when": "Autumn, Year 224 of the Chronicle",
-   "kind": "festival",
-   "text": "A festival in Fenumar: full granaries (3.9 months) and high hearts."
+   "tick": 0,
+   "when": "Spring, Year 222 of the Chronicle",
+   "kind": "genesis",
+   "text": "The Chronicle of Aveloria opens: 14 towns, 8,000,000,000 souls, one shared sky."
   }
  ],
  "predictions": {
-  "scoreboard": [
-   {
-    "name": "Quill Thorn",
-    "town": "Coroton",
-    "made": 1,
-    "correct": 1
-   },
-   {
-    "name": "Odette Nettle",
-    "town": "Ashugard",
-    "made": 2,
-    "correct": 1
-   },
-   {
-    "name": "Elowen Pine",
-    "town": "Galimar",
-    "made": 2,
-    "correct": 0
-   },
-   {
-    "name": "Elowen Cobble",
-    "town": "Feniley",
-    "made": 2,
-    "correct": 0
-   },
-   {
-    "name": "Faye Ash",
-    "town": "Noroley",
-    "made": 1,
-    "correct": 0
-   },
-   {
-    "name": "Odette Kettle",
-    "town": "Valiton",
-    "made": 0,
-    "correct": 0
-   }
-  ],
-  "open": [
-   {
-    "by": "Odette Kettle",
-    "text": "Toruwick will be afflicted by Hollow Thirst within 4 seasons",
-    "due": "tick 22"
-   },
-   {
-    "by": "Elowen Cobble",
-    "text": "Fenumar will be afflicted by Hollow Thirst within 4 seasons",
-    "due": "tick 24"
-   }
-  ],
-  "recent": [
-   {
-    "by": "Elowen Pine",
-    "text": "the grain price will exceed 11.4 within 2 years",
-    "ok": false,
-    "actual": "9.88"
-   },
-   {
-    "by": "Quill Thorn",
-    "text": "the grain price will exceed 10.5 within 2 years",
-    "ok": true,
-    "actual": "10.81"
-   },
-   {
-    "by": "Elowen Pine",
-    "text": "Coroton's people will pass 298,875,300 within 2 years",
-    "ok": false,
-    "actual": "297053216"
-   },
-   {
-    "by": "Odette Nettle",
-    "text": "Valiton's people will pass 455,292,753 within 2 years",
-    "ok": false,
-    "actual": "416462509"
-   },
-   {
-    "by": "Elowen Cobble",
-    "text": "the grain price will exceed 11.4 within 2 years",
-    "ok": false,
-    "actual": "9.95"
-   },
-   {
-    "by": "Odette Nettle",
-    "text": "Ashugard will be afflicted by Amber Fever (the Rising) within 4 seasons",
-    "ok": true,
-    "actual": "117,238,337 afflicted"
-   },
-   {
-    "by": "Faye Ash",
-    "text": "Seliholm will be afflicted by Crimson Shiver (the Rising) within 4 seasons",
-    "ok": false,
-    "actual": "0 afflicted"
-   },
-   {
-    "by": "Elowen Cobble",
-    "text": "Seliholm will be afflicted by Crimson Shiver (the Rising) within 4 seasons",
-    "ok": false,
-    "actual": "0 afflicted"
-   }
-  ]
+  "scoreboard": [],
+  "open": [],
+  "recent": []
  },
  "archive": [
   {
    "kind": "culture",
-   "name": "Emberkin",
-   "from": "Braneholm",
-   "when": "Spring, Year 220 of the Chronicle"
-  },
-  {
-   "kind": "government",
-   "name": "monarchy",
-   "from": "Braneholm",
-   "when": "Spring, Year 220 of the Chronicle"
-  },
-  {
-   "kind": "faith",
-   "name": "the Quiet Star",
-   "from": "Braneholm",
-   "when": "Spring, Year 220 of the Chronicle"
-  },
-  {
-   "kind": "culture",
-   "name": "Saltborn",
-   "from": "Rynomar",
-   "when": "Spring, Year 220 of the Chronicle"
+   "name": "Ashen",
+   "from": "Toroley",
+   "when": "Spring, Year 222 of the Chronicle"
   },
   {
    "kind": "government",
    "name": "council",
-   "from": "Rynomar",
-   "when": "Spring, Year 220 of the Chronicle"
+   "from": "Toroley",
+   "when": "Spring, Year 222 of the Chronicle"
   },
   {
    "kind": "faith",
-   "name": "the Tide Mother",
-   "from": "Rynomar",
-   "when": "Spring, Year 220 of the Chronicle"
+   "name": "the Quiet Star",
+   "from": "Toroley",
+   "when": "Spring, Year 222 of the Chronicle"
   },
   {
    "kind": "culture",
-   "name": "Riverine",
-   "from": "Ashugard",
-   "when": "Spring, Year 220 of the Chronicle"
-  },
-  {
-   "kind": "government",
-   "name": "elder circle",
-   "from": "Ashugard",
-   "when": "Spring, Year 220 of the Chronicle"
-  },
-  {
-   "kind": "faith",
-   "name": "the Stone Witness",
-   "from": "Ashugard",
-   "when": "Spring, Year 220 of the Chronicle"
-  },
-  {
-   "kind": "culture",
-   "name": "Lowland",
-   "from": "Selafell",
-   "when": "Spring, Year 220 of the Chronicle"
+   "name": "Saltborn",
+   "from": "Pelebrook",
+   "when": "Spring, Year 222 of the Chronicle"
   },
   {
    "kind": "government",
    "name": "guild rule",
-   "from": "Selafell",
-   "when": "Spring, Year 220 of the Chronicle"
+   "from": "Pelebrook",
+   "when": "Spring, Year 222 of the Chronicle"
   },
   {
    "kind": "faith",
-   "name": "no single faith",
-   "from": "Selafell",
-   "when": "Spring, Year 220 of the Chronicle"
+   "name": "the Tide Mother",
+   "from": "Pelebrook",
+   "when": "Spring, Year 222 of the Chronicle"
+  },
+  {
+   "kind": "culture",
+   "name": "Riverine",
+   "from": "Torishaw",
+   "when": "Spring, Year 222 of the Chronicle"
+  },
+  {
+   "kind": "government",
+   "name": "republic",
+   "from": "Torishaw",
+   "when": "Spring, Year 222 of the Chronicle"
+  },
+  {
+   "kind": "culture",
+   "name": "Lowland",
+   "from": "Ryneton",
+   "when": "Spring, Year 222 of the Chronicle"
+  },
+  {
+   "kind": "faith",
+   "name": "the Ember Saint",
+   "from": "Ryneton",
+   "when": "Spring, Year 222 of the Chronicle"
   },
   {
    "kind": "faith",
    "name": "the First Sower",
-   "from": "Belemar",
-   "when": "Spring, Year 220 of the Chronicle"
-  },
-  {
-   "kind": "government",
-   "name": "theocracy",
-   "from": "Galimar",
-   "when": "Spring, Year 220 of the Chronicle"
+   "from": "Rynomere",
+   "when": "Spring, Year 222 of the Chronicle"
   },
   {
    "kind": "culture",
-   "name": "Hillfolk",
-   "from": "Rynushaw",
-   "when": "Spring, Year 220 of the Chronicle"
+   "name": "Emberkin",
+   "from": "Beliford",
+   "when": "Spring, Year 222 of the Chronicle"
+  },
+  {
+   "kind": "government",
+   "name": "elder circle",
+   "from": "Beliford",
+   "when": "Spring, Year 222 of the Chronicle"
+  },
+  {
+   "kind": "culture",
+   "name": "Starwatch",
+   "from": "Selagard",
+   "when": "Spring, Year 222 of the Chronicle"
+  },
+  {
+   "kind": "government",
+   "name": "monarchy",
+   "from": "Lorostead",
+   "when": "Spring, Year 222 of the Chronicle"
+  },
+  {
+   "kind": "faith",
+   "name": "no single faith",
+   "from": "Lorostead",
+   "when": "Spring, Year 222 of the Chronicle"
   },
   {
    "kind": "culture",
    "name": "Thornwise",
-   "from": "Fenumar",
-   "when": "Spring, Year 220 of the Chronicle"
+   "from": "Lorushaw",
+   "when": "Spring, Year 222 of the Chronicle"
   },
   {
    "kind": "culture",
-   "name": "Thornwise-daughters",
-   "from": "Ashegard",
-   "when": "Autumn, Year 220 of the Chronicle"
-  },
-  {
-   "kind": "tech",
-   "name": "Herbalism",
-   "from": "Galimar",
-   "when": "Winter, Year 221 of the Chronicle"
-  },
-  {
-   "kind": "tech",
-   "name": "Medicine",
-   "from": "Seliholm",
+   "name": "Hillfolk",
+   "from": "Torowick",
    "when": "Spring, Year 222 of the Chronicle"
   },
   {
-   "kind": "scar",
-   "name": "Ashegard: Meteor Scar — the Night the Sky Fell",
-   "from": "Ashegard",
-   "when": "Winter, Year 222 of the Chronicle"
-  },
-  {
-   "kind": "pathogen",
-   "name": "Amber Fever (the Rising)",
-   "from": "Valiton",
-   "when": "Spring, Year 223 of the Chronicle"
-  },
-  {
-   "kind": "pathogen",
-   "name": "Crimson Shiver (the Rising)",
-   "from": "Ashugard",
-   "when": "Summer, Year 223 of the Chronicle"
-  },
-  {
-   "kind": "tech",
-   "name": "Road Crews",
-   "from": "Ashugard",
-   "when": "Summer, Year 223 of the Chronicle"
-  },
-  {
-   "kind": "mutation",
-   "name": "Crimson Shiver (the Rising) — Swift strain: water-crossing",
-   "from": "Ashugard",
-   "when": "Autumn, Year 223 of the Chronicle"
-  },
-  {
-   "kind": "mutation",
-   "name": "Crimson Shiver (the Rising) — Gilded strain: swift-conversion",
-   "from": "Ashugard",
-   "when": "Spring, Year 224 of the Chronicle"
-  },
-  {
-   "kind": "mutation",
-   "name": "Crimson Shiver (the Rising) — Hollow strain: airborne-drift",
-   "from": "Ashugard",
-   "when": "Summer, Year 224 of the Chronicle"
-  },
-  {
-   "kind": "tech",
-   "name": "Windmills",
-   "from": "Ashugard",
-   "when": "Summer, Year 224 of the Chronicle"
-  },
-  {
-   "kind": "pathogen",
-   "name": "Hollow Thirst",
-   "from": "Ashugard",
-   "when": "Autumn, Year 224 of the Chronicle"
-  },
-  {
-   "kind": "mutation",
-   "name": "Hollow Thirst — Umbral strain: swift-conversion",
-   "from": "Ashugard",
-   "when": "Autumn, Year 224 of the Chronicle"
-  },
-  {
-   "kind": "scar",
-   "name": "Seliholm: Meteor Scar — the Night the Sky Fell",
-   "from": "Seliholm",
-   "when": "Winter, Year 224 of the Chronicle"
-  },
-  {
-   "kind": "mutation",
-   "name": "Hollow Thirst — Scarlet strain: high-lethality",
-   "from": "Ashugard",
-   "when": "Winter, Year 224 of the Chronicle"
-  },
-  {
-   "kind": "tech",
-   "name": "Printing",
-   "from": "Ashugard",
-   "when": "Winter, Year 224 of the Chronicle"
-  },
-  {
-   "kind": "mutation",
-   "name": "Hollow Thirst — Gilded strain: hardy-hide",
-   "from": "Ashugard",
-   "when": "Spring, Year 225 of the Chronicle"
-  },
-  {
-   "kind": "tech",
-   "name": "Granaries",
-   "from": "Fenumar",
-   "when": "Spring, Year 225 of the Chronicle"
-  },
-  {
-   "kind": "mutation",
-   "name": "Hollow Thirst — Umbral strain: airborne-drift",
-   "from": "Ashugard",
-   "when": "Summer, Year 225 of the Chronicle"
-  }
- ],
- "proposals": [
-  {
-   "text": "Council proposal: set quarantine_trigger from 0.81 to 0.891",
-   "verdict": "ADOPTED",
-   "detail": "shadow trial 12 ticks: baseline welfare 7,682,709,926 vs trial 7,682,709,926",
-   "when": "Winter, Year 223 of the Chronicle"
-  },
-  {
-   "text": "Council proposal: set quarantine_trigger from 0.9 to 0.81",
-   "verdict": "ADOPTED",
-   "detail": "shadow trial 12 ticks: baseline welfare 8,352,445,217 vs trial 8,352,445,217",
+   "kind": "government",
+   "name": "theocracy",
+   "from": "Branashaw",
    "when": "Spring, Year 222 of the Chronicle"
-  },
-  {
-   "text": "Council proposal: set quarantine_trigger from 1.0 to 0.9",
-   "verdict": "ADOPTED",
-   "detail": "shadow trial 12 ticks: baseline welfare 7,968,298,213 vs trial 7,968,298,213",
-   "when": "Summer, Year 220 of the Chronicle"
   }
  ],
+ "proposals": [],
  "economy": {
-  "grainPrice": 10.17,
-  "grainTrend": "up",
-  "flows": [
-   {
-    "from": "Seliholm",
-    "to": "Galimar",
-    "amount": 4
-   },
-   {
-    "from": "Seliholm",
-    "to": "Feniley",
-    "amount": 3
-   },
-   {
-    "from": "Feniley",
-    "to": "Galimar",
-    "amount": 3
-   }
-  ]
+  "grainPrice": 10.0,
+  "grainTrend": "flat",
+  "flows": []
  },
- "godLog": [
-  {
-   "action": "supplies",
-   "target": "Seliholm",
-   "when": "Spring, Year 225 of the Chronicle",
-   "text": "Crates fall from the sky over Seliholm: food stores jump from 4.0 to 10.0 months, and the granaries sing."
-  },
-  {
-   "action": "meteor",
-   "target": "Seliholm",
-   "when": "Winter, Year 224 of the Chronicle",
-   "text": "A meteor strikes Seliholm: 57,032,230 dead, stores burned, the sky red for a night."
-  },
-  {
-   "action": "plague",
-   "target": "Ashugard",
-   "when": "Autumn, Year 224 of the Chronicle",
-   "text": "A sickness is loosed on Ashugard from above."
-  },
-  {
-   "action": "flood",
-   "target": "Ashugard",
-   "when": "Summer, Year 224 of the Chronicle",
-   "text": "Floods drown the Ember reach country: 48,984,583 dead across the region, harvests ruined."
-  },
-  {
-   "action": "flood",
-   "target": "Ashugard",
-   "when": "Winter, Year 223 of the Chronicle",
-   "text": "Floods drown the Ember reach country: 49,891,138 dead across the region, harvests ruined."
-  },
-  {
-   "action": "flood",
-   "target": "Ashugard",
-   "when": "Winter, Year 223 of the Chronicle",
-   "text": "Floods drown the Ember reach country: 50,909,325 dead across the region, harvests ruined."
-  },
-  {
-   "action": "flood",
-   "target": "Ashugard",
-   "when": "Winter, Year 223 of the Chronicle",
-   "text": "Floods drown the Ember reach country: 51,948,291 dead across the region, harvests ruined."
-  },
-  {
-   "action": "flood",
-   "target": "Ashugard",
-   "when": "Autumn, Year 223 of the Chronicle",
-   "text": "Floods drown the Ember reach country: 52,905,898 dead across the region, harvests ruined."
-  },
-  {
-   "action": "zombie",
-   "target": "Ashugard",
-   "when": "Summer, Year 223 of the Chronicle",
-   "text": "The sky darkens over Ashugard. What rises there will not stay there."
-  },
-  {
-   "action": "zombie",
-   "target": "Valiton",
-   "when": "Spring, Year 223 of the Chronicle",
-   "text": "The sky darkens over Valiton. What rises there will not stay there."
-  },
-  {
-   "action": "meteor",
-   "target": "Ashegard",
-   "when": "Winter, Year 222 of the Chronicle",
-   "text": "A meteor strikes Ashegard: 8,769,348 dead, stores burned, the sky red for a night."
-  }
- ],
+ "godLog": [],
  "charter": [
   {
    "level": "L4 - self-running",
@@ -2053,26 +1395,5 @@
    "text": "The world sends nothing out, contacts no one, and spends nothing."
   }
  ],
- "history": [
-  {
-   "label": "Year 221",
-   "population": 8070622097
-  },
-  {
-   "label": "Year 222",
-   "population": 8141512714
-  },
-  {
-   "label": "Year 223",
-   "population": 8202967946
-  },
-  {
-   "label": "Year 224",
-   "population": 8057434686
-  },
-  {
-   "label": "Year 225",
-   "population": 7860774346
-  }
- ]
+ "history": []
 }
