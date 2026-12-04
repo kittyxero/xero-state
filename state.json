@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T10:20:00.336Z",
-  "tick": 5811,
+  "publishedAt": "2026-12-04T10:25:00.442Z",
+  "tick": 5812,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened outside. Crickets are sounding. I feel good and curious.",
+  "lastAction": "rest",
+  "latestText": "I rested again. I was not tired. I feel more bored now.",
   "feelings": {
-    "mood": 91,
+    "mood": 88,
     "joy": 100,
-    "wonder": 100,
-    "energy": 84
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5812,
+      "action": "rest",
+      "text": "I rested again. I was not tired. I feel more bored now."
+    },
     {
       "tick": 5811,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 5808,
       "action": "explore",
       "text": "I explored again. Passed the empty plot off Main Street. Crickets were sounding. I feel good and curious."
-    },
-    {
-      "tick": 5807,
-      "action": "piano",
-      "text": "I played piano. Notes came out wrong and clumsy. I mixed my takes at the desk: 82 notes in about 15 seconds. I know code runs."
     }
   ],
   "pianoTakesCount": 400,
