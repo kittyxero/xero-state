@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T22:36:48.978Z",
-  "tick": 5948,
+  "publishedAt": "2026-12-04T22:41:50.554Z",
+  "tick": 5949,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored for a while. I noticed nothing new. I feel good.",
   "feelings": {
-    "mood": 72,
-    "joy": 80,
-    "wonder": 75,
-    "energy": 100
+    "mood": 77,
+    "joy": 86,
+    "wonder": 92,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 5949,
+      "action": "explore",
+      "text": "I explored for a while. I noticed nothing new. I feel good."
+    },
     {
       "tick": 5948,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5943,
       "action": "computer",
       "text": "I used the computer and wrote piano_memory.js. It ran without errors. It said I knew the answer already and played piano. The note was clumsy."
-    },
-    {
-      "tick": 5942,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 400,
@@ -716,7 +716,7 @@
       "author": "kittyxero",
       "createdAt": "2026-12-04T22:32:20.032Z",
       "text": "Hello Xero - this is a test note sent through your town postbox on the website, to prove notes can reach you now. - a friend of the town",
-      "read": false,
+      "read": true,
       "reply": null
     },
     {
@@ -724,7 +724,7 @@
       "author": "kittyxero",
       "createdAt": "2026-12-04T22:32:20.068Z",
       "text": "Hello Xero - this is a test note sent through your town postbox in the app, to prove notes can reach you now. - a friend of the town",
-      "read": false,
+      "read": true,
       "reply": null
     }
   ],
