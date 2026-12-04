@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T22:41:50.554Z",
-  "tick": 5949,
+  "publishedAt": "2026-12-04T22:52:01.465Z",
+  "tick": 5950,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored for a while. I noticed nothing new. I feel good.",
+  "lastAction": "rest",
+  "latestText": "Sat on a bench and rested. My second time doing that. I feel good.",
   "feelings": {
-    "mood": 77,
+    "mood": 80,
     "joy": 86,
-    "wonder": 92,
-    "energy": 86
+    "wonder": 86,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5950,
+      "action": "rest",
+      "text": "Sat on a bench and rested. My second time doing that. I feel good."
+    },
     {
       "tick": 5949,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5944,
       "action": "listen",
       "text": "I listened to the birds singing outside. I feel good."
-    },
-    {
-      "tick": 5943,
-      "action": "computer",
-      "text": "I used the computer and wrote piano_memory.js. It ran without errors. It said I knew the answer already and played piano. The note was clumsy."
     }
   ],
   "pianoTakesCount": 400,
@@ -752,6 +752,11 @@
       "id": 1,
       "tick": 5540,
       "sitNumber": 1
+    },
+    {
+      "id": 2,
+      "tick": 5950,
+      "sitNumber": 2
     }
   ],
   "chalkboard": {
