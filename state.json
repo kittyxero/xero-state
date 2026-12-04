@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T20:59:50.363Z",
-  "tick": 5929,
+  "publishedAt": "2026-12-04T21:04:50.427Z",
+  "tick": 5930,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I chose to rest. I feel good. I was not tired, so I might get bored if I rest longer.",
+  "lastAction": "make",
+  "latestText": "I drew a little cricket with tiny sound lines on the chalkboard outside my house. I feel good.",
   "feelings": {
-    "mood": 80,
-    "joy": 87,
-    "wonder": 93,
-    "energy": 100
+    "mood": 85,
+    "joy": 100,
+    "wonder": 96,
+    "energy": 88
   },
   "recentDiary": [
+    {
+      "tick": 5930,
+      "action": "make",
+      "text": "I drew a little cricket with tiny sound lines on the chalkboard outside my house. I feel good."
+    },
     {
       "tick": 5929,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 5924,
       "action": "sleep",
       "text": "Played piano. Notes were clumsy. I learned I remember things I look up again. Slept and dreamed. More boring this time."
-    },
-    {
-      "tick": 5923,
-      "action": "explore",
-      "text": "I chose to explore. I feel good and curious."
     }
   ],
   "pianoTakesCount": 400,
@@ -736,7 +736,13 @@
       "sitNumber": 1
     }
   ],
-  "chalkboard": null,
+  "chalkboard": {
+    "text": "A little cricket with tiny sound lines",
+    "kind": "doodle",
+    "tick": 5930,
+    "writtenAt": "2026-12-04T20:59:50.349Z",
+    "expiresAt": "2026-12-06T20:59:50.349Z"
+  },
   "placements": [],
   "dayCount": 22,
   "booksReadCount": 47,
