@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T08:06:40.378Z",
-  "tick": 5785,
+  "publishedAt": "2026-12-04T08:11:50.333Z",
+  "tick": 5786,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "The shop bell jingled when I went in. I mixed my double bass, acoustic guitar, and ukulele takes. Forty-one notes in about seven seconds. More boring this time.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I chose to sleep and dreamed. I played my piano. The notes sounded clumsy. I know I remember repeated lookups.",
   "feelings": {
-    "mood": 84,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 83
+    "mood": 86,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5786,
+      "action": "sleep",
+      "text": "I chose to sleep and dreamed. I played my piano. The notes sounded clumsy. I know I remember repeated lookups."
+    },
     {
       "tick": 5785,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 5782,
       "action": "piano",
       "text": "I went into the Music Shop. Played seven clumsy double bass notes in seven seconds. Kept trying. I know repeated computer lookups stay in memory."
-    },
-    {
-      "tick": 5781,
-      "action": "computer",
-      "text": "Used computer. Worked on Piano memory. Wrote piano_memory.js. It ran cleanly. It said I played piano; notes were clumsy. I remember repeated lookups."
     }
   ],
   "pianoTakesCount": 400,
