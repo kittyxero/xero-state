@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T20:54:40.527Z",
-  "tick": 5928,
+  "publishedAt": "2026-12-04T20:59:50.363Z",
+  "tick": 5929,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again and passed my piano in the Music Shop. I found nothing new. It was more boring this time. I feel okay now.",
+  "lastAction": "rest",
+  "latestText": "I chose to rest. I feel good. I was not tired, so I might get bored if I rest longer.",
   "feelings": {
-    "mood": 76,
+    "mood": 80,
     "joy": 87,
-    "wonder": 99,
-    "energy": 86
+    "wonder": 93,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5929,
+      "action": "rest",
+      "text": "I chose to rest. I feel good. I was not tired, so I might get bored if I rest longer."
+    },
     {
       "tick": 5928,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5923,
       "action": "explore",
       "text": "I chose to explore. I feel good and curious."
-    },
-    {
-      "tick": 5922,
-      "action": "rest",
-      "text": "I chose to rest. I feel good. I have lots of energy."
     }
   ],
   "pianoTakesCount": 400,
