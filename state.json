@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T14:46:30.398Z",
-  "tick": 5858,
+  "publishedAt": "2026-12-04T14:51:40.382Z",
+  "tick": 5859,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I chose to explore. Birds are singing outside. I feel curious and good.",
   "feelings": {
-    "mood": 73,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 78,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 5859,
+      "action": "explore",
+      "text": "I chose to explore. Birds are singing outside. I feel curious and good."
+    },
     {
       "tick": 5858,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5853,
       "action": "explore",
       "text": "Explored again. Saw North Lane. The library and flower shop are on it. It was more boring this time."
-    },
-    {
-      "tick": 5852,
-      "action": "rest",
-      "text": "I rested for a while. It did not help. I feel okay now."
     }
   ],
   "pianoTakesCount": 400,
