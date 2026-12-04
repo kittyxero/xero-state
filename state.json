@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T18:26:00.398Z",
-  "tick": 5901,
+  "publishedAt": "2026-12-04T18:31:10.355Z",
+  "tick": 5902,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. Saw Main Street and the rows of shop fronts. The Music Shop and arcade are on it. I feel more bored.",
+  "lastAction": "rest",
+  "latestText": "I rested again. I was not tired. I feel a little more bored this time.",
   "feelings": {
-    "mood": 81,
+    "mood": 77,
     "joy": 100,
-    "wonder": 100,
-    "energy": 76
+    "wonder": 94,
+    "energy": 98
   },
   "recentDiary": [
+    {
+      "tick": 5902,
+      "action": "rest",
+      "text": "I rested again. I was not tired. I feel a little more bored this time."
+    },
     {
       "tick": 5901,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5898,
       "action": "explore",
       "text": "I went out to explore. Birds were singing. I felt curious and good."
-    },
-    {
-      "tick": 5897,
-      "action": "piano",
-      "text": "I played piano. The notes were clumsy. I mixed my flute, violin, and ukulele takes into one piece. I know mixed takes make one piece."
     }
   ],
   "pianoTakesCount": 400,
