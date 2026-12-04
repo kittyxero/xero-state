@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T08:01:30.419Z",
-  "tick": 5784,
+  "publishedAt": "2026-12-04T08:06:40.378Z",
+  "tick": 5785,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Used my computer again. Wrote piano_memory.js and ran it without errors. I remember repeated lookups. My piano notes were clumsy before. This was more boring.",
+  "lastAction": "piano",
+  "latestText": "The shop bell jingled when I went in. I mixed my double bass, acoustic guitar, and ukulele takes. Forty-one notes in about seven seconds. More boring this time.",
   "feelings": {
-    "mood": 88,
-    "joy": 98,
+    "mood": 84,
+    "joy": 100,
     "wonder": 100,
-    "energy": 92
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 5785,
+      "action": "piano",
+      "text": "The shop bell jingled when I went in. I mixed my double bass, acoustic guitar, and ukulele takes. Forty-one notes in about seven seconds. More boring this time."
+    },
     {
       "tick": 5784,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 5781,
       "action": "computer",
       "text": "Used computer. Worked on Piano memory. Wrote piano_memory.js. It ran cleanly. It said I played piano; notes were clumsy. I remember repeated lookups."
-    },
-    {
-      "tick": 5780,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 400,
@@ -46889,7 +46889,7 @@
       ]
     }
   ],
-  "mixesCount": 26,
+  "mixesCount": 27,
   "mixes": [
     {
       "id": 1,
@@ -56601,9 +56601,286 @@
           "v": 75
         }
       ]
+    },
+    {
+      "id": 27,
+      "tick": 5785,
+      "name": "Small strings over bass",
+      "startedAtISO": "2026-12-04T08:01:30.421Z",
+      "durationMs": 6887,
+      "noteCount": 41,
+      "sourceCount": 3,
+      "source": "brain",
+      "recipe": [
+        {
+          "kind": "instrument",
+          "takeId": 23,
+          "offsetMs": 0,
+          "gain": 0.5
+        },
+        {
+          "kind": "instrument",
+          "takeId": 21,
+          "offsetMs": 0,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 20,
+          "offsetMs": 0,
+          "gain": 1
+        }
+      ],
+      "sources": [
+        {
+          "kind": "instrument",
+          "id": 23,
+          "tick": 5782,
+          "instrument": "double bass",
+          "playNumber": 2,
+          "outcome": "clumsy",
+          "noteCount": 7
+        },
+        {
+          "kind": "instrument",
+          "id": 21,
+          "tick": 5758,
+          "instrument": "acoustic guitar",
+          "playNumber": 2,
+          "outcome": "clean",
+          "noteCount": 19
+        },
+        {
+          "kind": "instrument",
+          "id": 20,
+          "tick": 5734,
+          "instrument": "ukulele",
+          "playNumber": 2,
+          "outcome": "clean",
+          "noteCount": 15
+        }
+      ],
+      "notes": [
+        {
+          "n": 36,
+          "dtMs": 0,
+          "v": 50
+        },
+        {
+          "n": 40,
+          "dtMs": 0,
+          "v": 75
+        },
+        {
+          "n": 64,
+          "dtMs": 0,
+          "v": 100
+        },
+        {
+          "n": 47,
+          "dtMs": 45,
+          "v": 75
+        },
+        {
+          "n": 69,
+          "dtMs": 45,
+          "v": 100
+        },
+        {
+          "n": 52,
+          "dtMs": 90,
+          "v": 75
+        },
+        {
+          "n": 72,
+          "dtMs": 90,
+          "v": 100
+        },
+        {
+          "n": 55,
+          "dtMs": 135,
+          "v": 75
+        },
+        {
+          "n": 76,
+          "dtMs": 135,
+          "v": 100
+        },
+        {
+          "n": 59,
+          "dtMs": 180,
+          "v": 75
+        },
+        {
+          "n": 64,
+          "dtMs": 225,
+          "v": 75
+        },
+        {
+          "n": 67,
+          "dtMs": 966,
+          "v": 100
+        },
+        {
+          "n": 71,
+          "dtMs": 1011,
+          "v": 100
+        },
+        {
+          "n": 74,
+          "dtMs": 1056,
+          "v": 100
+        },
+        {
+          "n": 79,
+          "dtMs": 1101,
+          "v": 100
+        },
+        {
+          "n": 41,
+          "dtMs": 1192,
+          "v": 75
+        },
+        {
+          "n": 39,
+          "dtMs": 1209,
+          "v": 50
+        },
+        {
+          "n": 48,
+          "dtMs": 1237,
+          "v": 75
+        },
+        {
+          "n": 53,
+          "dtMs": 1282,
+          "v": 75
+        },
+        {
+          "n": 57,
+          "dtMs": 1327,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 1372,
+          "v": 75
+        },
+        {
+          "n": 65,
+          "dtMs": 1417,
+          "v": 75
+        },
+        {
+          "n": 44,
+          "dtMs": 1960,
+          "v": 50
+        },
+        {
+          "n": 72,
+          "dtMs": 2008,
+          "v": 100
+        },
+        {
+          "n": 64,
+          "dtMs": 2122,
+          "v": 75
+        },
+        {
+          "n": 49,
+          "dtMs": 2502,
+          "v": 50
+        },
+        {
+          "n": 62,
+          "dtMs": 2544,
+          "v": 75
+        },
+        {
+          "n": 77,
+          "dtMs": 2696,
+          "v": 100
+        },
+        {
+          "n": 63,
+          "dtMs": 3039,
+          "v": 75
+        },
+        {
+          "n": 77,
+          "dtMs": 3044,
+          "v": 100
+        },
+        {
+          "n": 47,
+          "dtMs": 3052,
+          "v": 50
+        },
+        {
+          "n": 66,
+          "dtMs": 3484,
+          "v": 75
+        },
+        {
+          "n": 76,
+          "dtMs": 3662,
+          "v": 100
+        },
+        {
+          "n": 66,
+          "dtMs": 3950,
+          "v": 75
+        },
+        {
+          "n": 47,
+          "dtMs": 4140,
+          "v": 50
+        },
+        {
+          "n": 77,
+          "dtMs": 4351,
+          "v": 100
+        },
+        {
+          "n": 62,
+          "dtMs": 4427,
+          "v": 75
+        },
+        {
+          "n": 62,
+          "dtMs": 4765,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 4855,
+          "v": 100
+        },
+        {
+          "n": 47,
+          "dtMs": 5223,
+          "v": 50
+        },
+        {
+          "n": 75,
+          "dtMs": 5287,
+          "v": 100
+        }
+      ]
     }
   ],
   "pieces": [
+    {
+      "id": 46,
+      "title": "Small strings over bass",
+      "text": "A mix of my double bass, acoustic guitar, and ukulele takes. Forty-one notes in about seven seconds.",
+      "createdTick": 5785,
+      "createdAt": "2026-12-04T08:01:30.421Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 45,
       "title": "Three clear little voices",
