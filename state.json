@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T15:01:55.411Z",
-  "tick": 5861,
+  "publishedAt": "2026-12-04T15:07:00.343Z",
+  "tick": 5862,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "I built Kitchen Birdsong Shelf at the art studio workbench. It is for my kitchen.",
+  "lastAction": "piano",
+  "latestText": "I went into the Music Shop. The bell jingled. I played ukulele for eight seconds. Sixteen notes came out clean and steady. I feel good.",
   "feelings": {
-    "mood": 87,
+    "mood": 90,
     "joy": 100,
-    "wonder": 94,
-    "energy": 88
+    "wonder": 100,
+    "energy": 79
   },
   "recentDiary": [
+    {
+      "tick": 5862,
+      "action": "piano",
+      "text": "I went into the Music Shop. The bell jingled. I played ukulele for eight seconds. Sixteen notes came out clean and steady. I feel good."
+    },
     {
       "tick": 5861,
       "action": "make",
@@ -32,11 +37,6 @@
       "tick": 5858,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 5855,
-      "action": "sleep",
-      "text": "I slept and dreamed. I played piano notes; they came out wrong and clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 400,
@@ -45162,7 +45162,7 @@
       ]
     }
   ],
-  "instrumentTakesCount": 30,
+  "instrumentTakesCount": 31,
   "instrumentTakes": [
     {
       "id": 1,
@@ -47493,6 +47493,82 @@
         {
           "n": 68,
           "dtMs": 14416
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "tick": 5862,
+      "instrument": "ukulele",
+      "startedAtISO": "2026-12-04T15:01:55.414Z",
+      "durationMs": 7733,
+      "outcome": "clean",
+      "playNumber": 3,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 64,
+          "dtMs": 0
+        },
+        {
+          "n": 69,
+          "dtMs": 45
+        },
+        {
+          "n": 72,
+          "dtMs": 90
+        },
+        {
+          "n": 76,
+          "dtMs": 135
+        },
+        {
+          "n": 67,
+          "dtMs": 1147
+        },
+        {
+          "n": 71,
+          "dtMs": 1192
+        },
+        {
+          "n": 74,
+          "dtMs": 1237
+        },
+        {
+          "n": 79,
+          "dtMs": 1282
+        },
+        {
+          "n": 72,
+          "dtMs": 2387
+        },
+        {
+          "n": 72,
+          "dtMs": 2744
+        },
+        {
+          "n": 74,
+          "dtMs": 3409
+        },
+        {
+          "n": 73,
+          "dtMs": 4063
+        },
+        {
+          "n": 72,
+          "dtMs": 4744
+        },
+        {
+          "n": 72,
+          "dtMs": 5132
+        },
+        {
+          "n": 77,
+          "dtMs": 5818
+        },
+        {
+          "n": 77,
+          "dtMs": 6133
         }
       ]
     }
