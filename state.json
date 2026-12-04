@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T06:34:20.332Z",
-  "tick": 5768,
+  "publishedAt": "2026-12-04T06:44:35.380Z",
+  "tick": 5769,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. I feel good. I am not tired.",
+  "lastAction": "piano",
+  "latestText": "Played piano again. Wrong and clumsy. Worse this time. Mixed my flute, violin, and sax takes. I know mixed takes make one piece.",
   "feelings": {
-    "mood": 84,
-    "joy": 92,
-    "wonder": 94,
-    "energy": 99
+    "mood": 81,
+    "joy": 94,
+    "wonder": 99,
+    "energy": 90
   },
   "recentDiary": [
+    {
+      "tick": 5769,
+      "action": "piano",
+      "text": "Played piano again. Wrong and clumsy. Worse this time. Mixed my flute, violin, and sax takes. I know mixed takes make one piece."
+    },
     {
       "tick": 5768,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 5765,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 5762,
-      "action": "sleep",
-      "text": "Slept and dreamed. Played piano in Music Shop; notes came out clumsy. Looked it up on computer; I already knew it. More bored."
     }
   ],
   "pianoTakesCount": 400,
@@ -46849,7 +46849,7 @@
       ]
     }
   ],
-  "mixesCount": 24,
+  "mixesCount": 25,
   "mixes": [
     {
       "id": 1,
@@ -55849,9 +55849,356 @@
           "v": 75
         }
       ]
+    },
+    {
+      "id": 25,
+      "tick": 5769,
+      "name": "A sax with two clear wings",
+      "startedAtISO": "2026-12-04T06:39:30.374Z",
+      "durationMs": 15119,
+      "noteCount": 55,
+      "sourceCount": 3,
+      "source": "brain",
+      "recipe": [
+        {
+          "kind": "instrument",
+          "takeId": 14,
+          "offsetMs": 0,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 16,
+          "offsetMs": 500,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 22,
+          "offsetMs": 1000,
+          "gain": 0.5
+        }
+      ],
+      "sources": [
+        {
+          "kind": "instrument",
+          "id": 14,
+          "tick": 5664,
+          "instrument": "flute",
+          "playNumber": 2,
+          "outcome": "clean",
+          "noteCount": 20
+        },
+        {
+          "kind": "instrument",
+          "id": 16,
+          "tick": 5696,
+          "instrument": "violin",
+          "playNumber": 2,
+          "outcome": "clean",
+          "noteCount": 20
+        },
+        {
+          "kind": "instrument",
+          "id": 22,
+          "tick": 5766,
+          "instrument": "saxophone",
+          "playNumber": 2,
+          "outcome": "clumsy",
+          "noteCount": 15
+        }
+      ],
+      "notes": [
+        {
+          "n": 75,
+          "dtMs": 0,
+          "v": 75
+        },
+        {
+          "n": 71,
+          "dtMs": 500,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 819,
+          "v": 75
+        },
+        {
+          "n": 61,
+          "dtMs": 1000,
+          "v": 50
+        },
+        {
+          "n": 76,
+          "dtMs": 1049,
+          "v": 75
+        },
+        {
+          "n": 61,
+          "dtMs": 1462,
+          "v": 50
+        },
+        {
+          "n": 77,
+          "dtMs": 1784,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 1899,
+          "v": 75
+        },
+        {
+          "n": 61,
+          "dtMs": 2027,
+          "v": 50
+        },
+        {
+          "n": 76,
+          "dtMs": 2423,
+          "v": 75
+        },
+        {
+          "n": 79,
+          "dtMs": 2468,
+          "v": 75
+        },
+        {
+          "n": 61,
+          "dtMs": 2806,
+          "v": 50
+        },
+        {
+          "n": 80,
+          "dtMs": 3056,
+          "v": 75
+        },
+        {
+          "n": 77,
+          "dtMs": 3363,
+          "v": 75
+        },
+        {
+          "n": 83,
+          "dtMs": 3762,
+          "v": 75
+        },
+        {
+          "n": 73,
+          "dtMs": 4014,
+          "v": 75
+        },
+        {
+          "n": 59,
+          "dtMs": 4050,
+          "v": 50
+        },
+        {
+          "n": 83,
+          "dtMs": 4145,
+          "v": 75
+        },
+        {
+          "n": 69,
+          "dtMs": 4786,
+          "v": 75
+        },
+        {
+          "n": 59,
+          "dtMs": 4969,
+          "v": 50
+        },
+        {
+          "n": 75,
+          "dtMs": 5111,
+          "v": 75
+        },
+        {
+          "n": 69,
+          "dtMs": 5328,
+          "v": 75
+        },
+        {
+          "n": 77,
+          "dtMs": 5531,
+          "v": 75
+        },
+        {
+          "n": 79,
+          "dtMs": 5951,
+          "v": 75
+        },
+        {
+          "n": 69,
+          "dtMs": 5956,
+          "v": 75
+        },
+        {
+          "n": 58,
+          "dtMs": 6311,
+          "v": 50
+        },
+        {
+          "n": 82,
+          "dtMs": 6371,
+          "v": 75
+        },
+        {
+          "n": 79,
+          "dtMs": 6791,
+          "v": 75
+        },
+        {
+          "n": 71,
+          "dtMs": 6973,
+          "v": 75
+        },
+        {
+          "n": 77,
+          "dtMs": 7211,
+          "v": 75
+        },
+        {
+          "n": 59,
+          "dtMs": 7217,
+          "v": 50
+        },
+        {
+          "n": 73,
+          "dtMs": 7393,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 7631,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 7813,
+          "v": 75
+        },
+        {
+          "n": 73,
+          "dtMs": 8051,
+          "v": 75
+        },
+        {
+          "n": 78,
+          "dtMs": 8233,
+          "v": 75
+        },
+        {
+          "n": 64,
+          "dtMs": 8292,
+          "v": 50
+        },
+        {
+          "n": 75,
+          "dtMs": 8653,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 9015,
+          "v": 50
+        },
+        {
+          "n": 75,
+          "dtMs": 9028,
+          "v": 75
+        },
+        {
+          "n": 73,
+          "dtMs": 9073,
+          "v": 75
+        },
+        {
+          "n": 71,
+          "dtMs": 9493,
+          "v": 75
+        },
+        {
+          "n": 69,
+          "dtMs": 9913,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 9961,
+          "v": 75
+        },
+        {
+          "n": 59,
+          "dtMs": 10208,
+          "v": 50
+        },
+        {
+          "n": 76,
+          "dtMs": 10788,
+          "v": 75
+        },
+        {
+          "n": 59,
+          "dtMs": 10987,
+          "v": 50
+        },
+        {
+          "n": 71,
+          "dtMs": 10998,
+          "v": 75
+        },
+        {
+          "n": 76,
+          "dtMs": 11769,
+          "v": 75
+        },
+        {
+          "n": 73,
+          "dtMs": 12063,
+          "v": 75
+        },
+        {
+          "n": 55,
+          "dtMs": 12223,
+          "v": 50
+        },
+        {
+          "n": 78,
+          "dtMs": 12406,
+          "v": 75
+        },
+        {
+          "n": 72,
+          "dtMs": 12758,
+          "v": 75
+        },
+        {
+          "n": 55,
+          "dtMs": 12845,
+          "v": 50
+        },
+        {
+          "n": 54,
+          "dtMs": 13519,
+          "v": 50
+        }
+      ]
     }
   ],
   "pieces": [
+    {
+      "id": 43,
+      "title": "A sax with two clear wings",
+      "text": "I layered my flute take from tick 5664, my violin take from tick 5696, and my sax take from tick 5766. It has 55 notes over about 15 seconds.",
+      "createdTick": 5769,
+      "createdAt": "2026-12-04T06:39:30.374Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 42,
       "title": "Four clear little wings",
