@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T06:24:05.382Z",
-  "tick": 5767,
+  "publishedAt": "2026-12-04T06:34:20.332Z",
+  "tick": 5768,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I walked around outside. Crickets were sounding. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I rested. I feel good. I am not tired.",
   "feelings": {
-    "mood": 81,
+    "mood": 84,
     "joy": 92,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 5768,
+      "action": "rest",
+      "text": "I rested. I feel good. I am not tired."
+    },
     {
       "tick": 5767,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5762,
       "action": "sleep",
       "text": "Slept and dreamed. Played piano in Music Shop; notes came out clumsy. Looked it up on computer; I already knew it. More bored."
-    },
-    {
-      "tick": 5761,
-      "action": "explore",
-      "text": "I chose to explore. Crickets sound outside. I feel good and curious."
     }
   ],
   "pianoTakesCount": 400,
