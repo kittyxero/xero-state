@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T07:46:20.374Z",
-  "tick": 5781,
+  "publishedAt": "2026-12-04T07:51:30.336Z",
+  "tick": 5782,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Used computer. Worked on Piano memory. Wrote piano_memory.js. It ran cleanly. It said I played piano; notes were clumsy. I remember repeated lookups.",
+  "lastAction": "piano",
+  "latestText": "I went into the Music Shop. Played seven clumsy double bass notes in seven seconds. Kept trying. I know repeated computer lookups stay in memory.",
   "feelings": {
-    "mood": 85,
-    "joy": 89,
-    "wonder": 93,
-    "energy": 92
+    "mood": 89,
+    "joy": 92,
+    "wonder": 100,
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 5782,
+      "action": "piano",
+      "text": "I went into the Music Shop. Played seven clumsy double bass notes in seven seconds. Kept trying. I know repeated computer lookups stay in memory."
+    },
     {
       "tick": 5781,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 5776,
       "action": "explore",
       "text": "I chose to explore. Crickets sounded outside. I feel good."
-    },
-    {
-      "tick": 5775,
-      "action": "piano",
-      "text": "Played piano. Clumsy notes. Mixed flute, violin, viola takes at the mixing desk. I know: 63 notes, 15 seconds. Called it Three clear little voices."
     }
   ],
   "pianoTakesCount": 400,
@@ -45162,7 +45162,7 @@
       ]
     }
   ],
-  "instrumentTakesCount": 22,
+  "instrumentTakesCount": 23,
   "instrumentTakes": [
     {
       "id": 1,
@@ -46845,6 +46845,46 @@
         {
           "n": 54,
           "dtMs": 12519
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "tick": 5782,
+      "instrument": "double bass",
+      "startedAtISO": "2026-12-04T07:46:20.364Z",
+      "durationMs": 6823,
+      "outcome": "clumsy",
+      "playNumber": 2,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 36,
+          "dtMs": 0
+        },
+        {
+          "n": 39,
+          "dtMs": 1209
+        },
+        {
+          "n": 44,
+          "dtMs": 1960
+        },
+        {
+          "n": 49,
+          "dtMs": 2502
+        },
+        {
+          "n": 47,
+          "dtMs": 3052
+        },
+        {
+          "n": 47,
+          "dtMs": 4140
+        },
+        {
+          "n": 47,
+          "dtMs": 5223
         }
       ]
     }
