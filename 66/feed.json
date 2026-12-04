@@ -1,10 +1,10 @@
 {
  "name": "66",
- "tick": 180,
- "entries": 180,
+ "tick": 181,
+ "entries": 181,
  "chainOk": true,
- "chainDetail": "chain OK: 180 entries, tip 3a45b15c24cfaf0b...",
- "lastTickAt": "2026-12-04T01:02:45+00:00",
+ "chainDetail": "chain OK: 181 entries, tip 35d2b75f685a2b93...",
+ "lastTickAt": "2026-12-04T01:32:49+00:00",
  "counts": {
   "diary": 63,
   "plans": 0,
@@ -642,7 +642,7 @@
   }
  ],
  "world": {
-  "current": "shore",
+  "current": "deep",
   "places": [
    {
     "id": "den",
@@ -656,7 +656,7 @@
     "name": "the shore",
     "desc": "A shingle shore where still water meets open water. Waves come in and leave rows of marks on the wet ground.",
     "visits": 1,
-    "here": true
+    "here": false
    },
    {
     "id": "hill",
@@ -676,8 +676,8 @@
     "id": "deep",
     "name": "the deep water",
     "desc": "The dark water out past the shore, too deep to see the bottom. Things move slowly down there.",
-    "visits": 0,
-    "here": false
+    "visits": 1,
+    "here": true
    },
    {
     "id": "meadow",
@@ -694,7 +694,7 @@
    "uid": null,
    "home": "/home/hatch/wild-seed"
   },
-  "homeBytes": 6242492,
+  "homeBytes": 6243046,
   "machineImageBytes": 196475832,
   "machineHostname": "sixtysix",
   "machineOs": "Debian GNU/Linux 12 (bookworm)",
@@ -716,5 +716,5 @@
    "stdout": "--~~~~~~~~~~~~~---            ---~~~~~~~\n~~~~~~~~~~~---             ---~~~~~~~~~~\n~~~~~~~~---            ---~~~~~~~~~~~~~-\n~~~~---             ---~~~~~~~~~~~~~--- \n~---            ---~~~~~~~~~~~~~---     \n             ---~~~~~~~~~~~~~---        \n         ---~~~~~~~~~~~~~---            \nseven rows of a tide that is mine\n"
   }
  },
- "publishedAt": "2026-12-04T01:02:55.747154+00:00"
+ "publishedAt": "2026-12-04T01:32:59.824594+00:00"
 }
