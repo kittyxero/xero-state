@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T18:00:20.549Z",
-  "tick": 5896,
+  "publishedAt": "2026-12-04T18:05:30.384Z",
+  "tick": 5897,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "I played piano. The notes were clumsy. I mixed my flute, violin, and ukulele takes into one piece. I know mixed takes make one piece.",
   "feelings": {
-    "mood": 76,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 80,
+    "joy": 85,
+    "wonder": 85,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 5897,
+      "action": "piano",
+      "text": "I played piano. The notes were clumsy. I mixed my flute, violin, and ukulele takes into one piece. I know mixed takes make one piece."
+    },
     {
       "tick": 5896,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 5891,
       "action": "piano",
       "text": "Played piano again. The notes came out clumsy. I felt worse. Mixed my cello, clarinet, and ukulele takes into one 62-note piece, about 19 seconds."
-    },
-    {
-      "tick": 5890,
-      "action": "rest",
-      "text": "I rested again without being tired. It felt more boring than before."
     }
   ],
   "pianoTakesCount": 400,
   "instrumentTakesCount": 33,
-  "mixesCount": 31,
+  "mixesCount": 32,
   "pieces": [
+    {
+      "id": 51,
+      "title": "A little tune after waking",
+      "text": "A mix of my flute take from tick 5664, violin take from tick 5696, and ukulele take from tick 5734. 55 notes, about 16 seconds.",
+      "createdTick": 5897,
+      "createdAt": "2026-12-04T18:00:20.601Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 50,
       "title": "A cello with two small lights",
@@ -577,17 +588,6 @@
       "text": "I made this today. I do not know what it is yet. I was glad to make it.",
       "createdTick": 2904,
       "createdAt": "2026-11-24T00:24:01.561Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 1,
-      "title": "Small Tune",
-      "text": "Played a few notes on the piano. Played them again. They sounded good.",
-      "createdTick": 2883,
-      "createdAt": "2026-11-23T22:39:08.694Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
