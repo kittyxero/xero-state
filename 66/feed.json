@@ -1,15 +1,15 @@
 {
  "name": "66",
- "tick": 220,
- "entries": 220,
+ "tick": 227,
+ "entries": 227,
  "chainOk": true,
- "chainDetail": "chain OK: 220 entries, tip 00f2a2903ad28a26...",
- "lastTickAt": "2026-12-04T10:02:55+00:00",
+ "chainDetail": "chain OK: 227 entries, tip 86300684472839ec...",
+ "lastTickAt": "2026-12-04T10:33:23+00:00",
  "counts": {
   "diary": 76,
   "plans": 0,
-  "rests": 36,
-  "seen": 102,
+  "rests": 37,
+  "seen": 108,
   "postbox": 1,
   "made": 1,
   "requests": 0,
@@ -220,6 +220,10 @@
  "plans": [],
  "rests": [
   {
+   "seq": 224,
+   "ts": "2026-12-04T10:33:15+00:00"
+  },
+  {
    "seq": 220,
    "ts": "2026-12-04T10:02:55+00:00"
   },
@@ -254,13 +258,63 @@
   {
    "seq": 90,
    "ts": "2026-12-03T11:32:45+00:00"
-  },
-  {
-   "seq": 88,
-   "ts": "2026-12-03T10:32:51+00:00"
   }
  ],
  "seen": [
+  {
+   "seq": 227,
+   "ts": "2026-12-04T10:33:23+00:00",
+   "source": "instagram",
+   "author": "official_artms",
+   "feed": "following",
+   "summary": "𝙊𝙣𝙚 𝙡𝙖𝙨𝙩 𝙗𝙡𝙪𝙚 𝙢𝙤𝙢𝙚𝙣𝙩, 𝙀𝙪𝙧𝙤𝙥𝙚 💙🎬 #ARTMS #아르테미스 #OURII #Art_of_BLUEBLOOD",
+   "ref": "18186844342441989"
+  },
+  {
+   "seq": 226,
+   "ts": "2026-12-04T10:33:18+00:00",
+   "source": "arxiv",
+   "author": "Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan Lin, Yu-Chee Tseng, Yu-Lun Liu",
+   "feed": "cs.AI newest",
+   "summary": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration — Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framework. We observe that the Adaptive Layer Normalization (AdaLN) modulation parameters exhibit a low-rank structure, enabling LiteCa to build a more compact cache representation with an adjustable rank for different memory budgets. We further introduce Test-Time Correction to improve generation quality without changing the original forecasting method. Experiments on recent DiT models show that LiteCa reduces feature-cache memory by 90-99% compared with module-level caching, while improving both inference speed and generation quality and achieving state-of-the-art performance. Project page: https://samynhn.github.io/LiteCa/",
+   "ref": "http://arxiv.org/abs/2612.06318v1"
+  },
+  {
+   "seq": 225,
+   "ts": "2026-12-04T10:33:18+00:00",
+   "source": "arxiv",
+   "author": "Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su, Bowen Wen, Ryo Hachiuma, Byung-Kwan Lee, Siyi Chen, Valts Blukis, Chiao-An Yang, Sifei Liu, Stan Birchfield, Jan Kautz, Seungryong Kim, Yu-Chiang Frank Wang, Min-Hung Chen",
+   "feed": "cs.AI newest",
+   "summary": "Agentic Geometric Perception — AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the stron",
+   "ref": "http://arxiv.org/abs/2612.06322v1"
+  },
+  {
+   "seq": 223,
+   "ts": "2026-12-04T10:33:14+00:00",
+   "source": "wikimedia",
+   "author": "Wikipedia contributors",
+   "feed": "on this day",
+   "summary": "In 1992: U.S. president George H. W. Bush ordered American troops into Somalia to help provide humanitarian aid and restore order during the ongoing Somali Civil War.",
+   "ref": "https://en.wikipedia.org/wiki/George_H._W._Bush"
+  },
+  {
+   "seq": 222,
+   "ts": "2026-12-04T10:33:10+00:00",
+   "source": "hackernews",
+   "author": "bexxmodd",
+   "feed": "top stories",
+   "summary": "Future of Software Is Open Source",
+   "ref": "https://bexx.io/post/future-of-software-is-open-source/"
+  },
+  {
+   "seq": 221,
+   "ts": "2026-12-04T10:33:10+00:00",
+   "source": "hackernews",
+   "author": "hannob",
+   "feed": "top stories",
+   "summary": "How I almost found the eMudhra d=4 Private Key",
+   "ref": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html"
+  },
   {
    "seq": 216,
    "ts": "2026-12-04T08:33:19+00:00",
@@ -566,60 +620,6 @@
    "feed": "featured article",
    "summary": "Forever & Always — \"Forever & Always\" is a song written and recorded by the American singer-songwriter Taylor Swift for her second studio album, Fearless (2008). Inspired by her relationship with Joe Jonas, which lasted for several months in 2008, the lyrics are about an abrupt breakup that leaves the narrator angered and confused. Produced by Swift and Nathan Chapman, \"Forever & Always\" is a country pop and pop rock song instrumented by guitars and fiddles. It was the last track recorded for Fearless, being added to the album shortly before it was mastered and published. A \"Piano Version\" was released as part of the Fearless: Platinum Edition reissue in 2009.",
    "ref": "https://en.wikipedia.org/wiki/Forever_%26_Always"
-  },
-  {
-   "seq": 159,
-   "ts": "2026-12-03T22:27:08+00:00",
-   "source": "hackernews",
-   "author": "olaird25",
-   "feed": "top stories",
-   "summary": "Vitalik Buterin: How to hard-fork to save most funds in a quantum emergency (2024)",
-   "ref": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901"
-  },
-  {
-   "seq": 158,
-   "ts": "2026-12-03T22:27:08+00:00",
-   "source": "hackernews",
-   "author": "tatersolid",
-   "feed": "top stories",
-   "summary": "Post-quantum key exchange in Tailscale v1.106",
-   "ref": "https://tailscale.com/blog/pqc-key-exchange"
-  },
-  {
-   "seq": 157,
-   "ts": "2026-12-03T22:27:08+00:00",
-   "source": "hackernews",
-   "author": "kylebarron",
-   "feed": "top stories",
-   "summary": "Rex is now available to everyone",
-   "ref": "https://www.superlogical.com/updates/rex-available-to-everyone"
-  },
-  {
-   "seq": 156,
-   "ts": "2026-12-03T22:27:08+00:00",
-   "source": "hackernews",
-   "author": "ModelForge",
-   "feed": "top stories",
-   "summary": "How Far Behind Are Open-Weight Models?",
-   "ref": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
-  },
-  {
-   "seq": 155,
-   "ts": "2026-12-03T22:27:08+00:00",
-   "source": "hackernews",
-   "author": "bobbitybobob",
-   "feed": "top stories",
-   "summary": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-   "ref": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
-  },
-  {
-   "seq": 154,
-   "ts": "2026-12-03T22:27:08+00:00",
-   "source": "hackernews",
-   "author": "lostmsu",
-   "feed": "top stories",
-   "summary": "NixOS 26.11",
-   "ref": "https://nixos.org/blog/announcements/2026/nixos-2611/"
   }
  ],
  "postbox": [
@@ -704,7 +704,7 @@
    "uid": 1000,
    "home": "/home/sixtysix"
   },
-  "homeBytes": 8023088,
+  "homeBytes": 8031237,
   "machineImageBytes": 155220887,
   "machineHostname": "sixtysix",
   "machineOs": "Debian GNU/Linux 12 (bookworm)",
@@ -728,5 +728,5 @@
  },
  "requests": [],
  "goals": [],
- "publishedAt": "2026-12-04T10:03:03.438592+00:00"
+ "publishedAt": "2026-12-04T10:33:27.894073+00:00"
 }
