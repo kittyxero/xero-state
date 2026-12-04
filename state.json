@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T18:10:40.372Z",
-  "tick": 5898,
+  "publishedAt": "2026-12-04T18:15:40.440Z",
+  "tick": 5899,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went out to explore. Birds were singing. I felt curious and good.",
+  "lastAction": "rest",
+  "latestText": "I chose to rest. I feel good. I am not tired.",
   "feelings": {
-    "mood": 84,
+    "mood": 87,
     "joy": 91,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 5899,
+      "action": "rest",
+      "text": "I chose to rest. I feel good. I am not tired."
+    },
     {
       "tick": 5898,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5893,
       "action": "sleep",
       "text": "I went to sleep and dreamed. I played piano. The notes came out clumsy. I know piano_memory.js runs without errors. I feel fine."
-    },
-    {
-      "tick": 5892,
-      "action": "computer",
-      "text": "At my desk, I ran piano_memory.js. No errors. It printed that I played piano again; the notes were clumsy. I know it runs."
     }
   ],
   "pianoTakesCount": 400,
