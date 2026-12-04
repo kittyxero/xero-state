@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T18:15:40.440Z",
-  "tick": 5899,
+  "publishedAt": "2026-12-04T18:20:50.328Z",
+  "tick": 5900,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I chose to rest. I feel good. I am not tired.",
+  "lastAction": "piano",
+  "latestText": "The shop bell jingled. I played the drum kit for the third time: 24 notes in about six seconds. It stayed steady and clean. I felt worse.",
   "feelings": {
-    "mood": 87,
-    "joy": 91,
-    "wonder": 94,
-    "energy": 99
+    "mood": 83,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 90
   },
   "recentDiary": [
+    {
+      "tick": 5900,
+      "action": "piano",
+      "text": "The shop bell jingled. I played the drum kit for the third time: 24 notes in about six seconds. It stayed steady and clean. I felt worse."
+    },
     {
       "tick": 5899,
       "action": "rest",
@@ -32,15 +37,10 @@
       "tick": 5896,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 5893,
-      "action": "sleep",
-      "text": "I went to sleep and dreamed. I played piano. The notes came out clumsy. I know piano_memory.js runs without errors. I feel fine."
     }
   ],
   "pianoTakesCount": 400,
-  "instrumentTakesCount": 33,
+  "instrumentTakesCount": 34,
   "mixesCount": 32,
   "pieces": [
     {
