@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T01:37:20.394Z",
-  "tick": 5717,
+  "publishedAt": "2026-12-04T01:42:30.407Z",
+  "tick": 5718,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened outside. The crickets were sounding. I feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept and dreamed. I played piano in the Music Shop. The notes came out wrong. I know I remember things I look up again.",
   "feelings": {
-    "mood": 93,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "mood": 94,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5718,
+      "action": "sleep",
+      "text": "Slept and dreamed. I played piano in the Music Shop. The notes came out wrong. I know I remember things I look up again."
+    },
     {
       "tick": 5717,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 5714,
       "action": "piano",
       "text": "Played cello again. 15 notes in 15 seconds. They were wrong and clumsy. Kept trying. I remember things I look up again. Feel good."
-    },
-    {
-      "tick": 5713,
-      "action": "computer",
-      "text": "I used my desk computer and worked on Piano memory. The file ran without errors. I know I remember things I look up again. My piano notes came out clumsy before."
     }
   ],
   "pianoTakesCount": 400,
