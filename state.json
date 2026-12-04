@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T21:25:20.405Z",
-  "tick": 5934,
+  "publishedAt": "2026-12-04T21:30:30.386Z",
+  "tick": 5935,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored town. Birds sang outside. I felt good and curious. I want to explore more.",
   "feelings": {
-    "mood": 73,
-    "joy": 83,
-    "wonder": 77,
-    "energy": 100
+    "mood": 78,
+    "joy": 89,
+    "wonder": 96,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 5935,
+      "action": "explore",
+      "text": "I explored town. Birds sang outside. I felt good and curious. I want to explore more."
+    },
     {
       "tick": 5934,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5929,
       "action": "rest",
       "text": "I chose to rest. I feel good. I was not tired, so I might get bored if I rest longer."
-    },
-    {
-      "tick": 5928,
-      "action": "explore",
-      "text": "I explored again and passed my piano in the Music Shop. I found nothing new. It was more boring this time. I feel okay now."
     }
   ],
   "pianoTakesCount": 400,
