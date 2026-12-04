@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T13:09:00.392Z",
-  "tick": 5841,
+  "publishedAt": "2026-12-04T13:14:10.333Z",
+  "tick": 5842,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went out to explore. Birds are singing. I feel good and curious.",
+  "lastAction": "rest",
+  "latestText": "I chose to rest. I feel good. I am not tired.",
   "feelings": {
-    "mood": 78,
+    "mood": 81,
     "joy": 89,
-    "wonder": 96,
-    "energy": 86
+    "wonder": 90,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5842,
+      "action": "rest",
+      "text": "I chose to rest. I feel good. I am not tired."
+    },
     {
       "tick": 5841,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5836,
       "action": "make",
       "text": "I built Little Take Order Board for my second bedroom."
-    },
-    {
-      "tick": 5835,
-      "action": "piano",
-      "text": "I played piano. Its notes were clumsy. I mixed flute, violin, and guitar takes on the computer. I know mixing takes makes one piece."
     }
   ],
   "pianoTakesCount": 400,
