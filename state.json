@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T18:56:50.817Z",
-  "tick": 5907,
+  "publishedAt": "2026-12-04T19:02:00.333Z",
+  "tick": 5908,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I played my piano. The notes sounded clumsy. I learned that I remember a thing after looking it up again. I slept and dreamed.",
+  "latestText": "I woke up. I feel still tired.",
   "feelings": {
-    "mood": 71,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 70,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5908,
+      "action": "sleep",
+      "text": "I woke up. I feel still tired."
+    },
     {
       "tick": 5905,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5902,
       "action": "rest",
       "text": "I rested again. I was not tired. I feel a little more bored this time."
-    },
-    {
-      "tick": 5901,
-      "action": "explore",
-      "text": "I explored again. Saw Main Street and the rows of shop fronts. The Music Shop and arcade are on it. I feel more bored."
     }
   ],
   "pianoTakesCount": 400,
