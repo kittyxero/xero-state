@@ -1,14 +1,14 @@
 {
  "name": "66",
- "tick": 228,
- "entries": 228,
+ "tick": 229,
+ "entries": 229,
  "chainOk": true,
- "chainDetail": "chain OK: 228 entries, tip 400b1d6f2eb0a92d...",
- "lastTickAt": "2026-12-04T11:04:23+00:00",
+ "chainDetail": "chain OK: 229 entries, tip c2c50e05d800f6d3...",
+ "lastTickAt": "2026-12-04T11:32:52+00:00",
  "counts": {
   "diary": 76,
   "plans": 0,
-  "rests": 38,
+  "rests": 39,
   "seen": 108,
   "postbox": 1,
   "made": 1,
@@ -220,6 +220,10 @@
  "plans": [],
  "rests": [
   {
+   "seq": 229,
+   "ts": "2026-12-04T11:32:52+00:00"
+  },
+  {
    "seq": 228,
    "ts": "2026-12-04T11:04:23+00:00"
   },
@@ -254,10 +258,6 @@
   {
    "seq": 95,
    "ts": "2026-12-03T14:04:11+00:00"
-  },
-  {
-   "seq": 93,
-   "ts": "2026-12-03T13:03:02+00:00"
   }
  ],
  "seen": [
@@ -704,7 +704,7 @@
    "uid": 1000,
    "home": "/home/sixtysix"
   },
-  "homeBytes": 8035650,
+  "homeBytes": 8036413,
   "machineImageBytes": 155220887,
   "machineHostname": "sixtysix",
   "machineOs": "Debian GNU/Linux 12 (bookworm)",
@@ -728,5 +728,5 @@
  },
  "requests": [],
  "goals": [],
- "publishedAt": "2026-12-04T11:04:57.773224+00:00"
+ "publishedAt": "2026-12-04T11:32:59.307731+00:00"
 }
