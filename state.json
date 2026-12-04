@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T09:54:10.440Z",
-  "tick": 5806,
+  "publishedAt": "2026-12-04T09:59:20.364Z",
+  "tick": 5807,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "I played piano. Notes came out wrong and clumsy. I mixed my takes at the desk: 82 notes in about 15 seconds. I know code runs.",
   "feelings": {
-    "mood": 77,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 80,
+    "joy": 85,
+    "wonder": 85,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 5807,
+      "action": "piano",
+      "text": "I played piano. Notes came out wrong and clumsy. I mixed my takes at the desk: 82 notes in about 15 seconds. I know code runs."
+    },
     {
       "tick": 5806,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5801,
       "action": "explore",
       "text": "I went exploring again. I found nothing new. I feel a bit more bored now."
-    },
-    {
-      "tick": 5800,
-      "action": "rest",
-      "text": "I rested again though I was not tired. I feel a little more bored. I am okay now."
     }
   ],
   "pianoTakesCount": 400,
@@ -47073,7 +47073,7 @@
       ]
     }
   ],
-  "mixesCount": 27,
+  "mixesCount": 28,
   "mixes": [
     {
       "id": 1,
@@ -57051,9 +57051,506 @@
           "v": 100
         }
       ]
+    },
+    {
+      "id": 28,
+      "tick": 5807,
+      "name": "Quiet strings and wings",
+      "startedAtISO": "2026-12-04T09:54:10.435Z",
+      "durationMs": 15474,
+      "noteCount": 82,
+      "sourceCount": 4,
+      "source": "brain",
+      "recipe": [
+        {
+          "kind": "instrument",
+          "takeId": 14,
+          "offsetMs": 0,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 16,
+          "offsetMs": 0,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 18,
+          "offsetMs": 0,
+          "gain": 0.5
+        },
+        {
+          "kind": "instrument",
+          "takeId": 21,
+          "offsetMs": 0,
+          "gain": 0.75
+        }
+      ],
+      "sources": [
+        {
+          "kind": "instrument",
+          "id": 14,
+          "tick": 5664,
+          "instrument": "flute",
+          "playNumber": 2,
+          "outcome": "clean",
+          "noteCount": 20
+        },
+        {
+          "kind": "instrument",
+          "id": 16,
+          "tick": 5696,
+          "instrument": "violin",
+          "playNumber": 2,
+          "outcome": "clean",
+          "noteCount": 20
+        },
+        {
+          "kind": "instrument",
+          "id": 18,
+          "tick": 5708,
+          "instrument": "viola",
+          "playNumber": 2,
+          "outcome": "clean",
+          "noteCount": 23
+        },
+        {
+          "kind": "instrument",
+          "id": 21,
+          "tick": 5758,
+          "instrument": "acoustic guitar",
+          "playNumber": 2,
+          "outcome": "clean",
+          "noteCount": 19
+        }
+      ],
+      "notes": [
+        {
+          "n": 40,
+          "dtMs": 0,
+          "v": 75
+        },
+        {
+          "n": 63,
+          "dtMs": 0,
+          "v": 50
+        },
+        {
+          "n": 71,
+          "dtMs": 0,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 0,
+          "v": 75
+        },
+        {
+          "n": 47,
+          "dtMs": 45,
+          "v": 75
+        },
+        {
+          "n": 52,
+          "dtMs": 90,
+          "v": 75
+        },
+        {
+          "n": 55,
+          "dtMs": 135,
+          "v": 75
+        },
+        {
+          "n": 59,
+          "dtMs": 180,
+          "v": 75
+        },
+        {
+          "n": 64,
+          "dtMs": 225,
+          "v": 75
+        },
+        {
+          "n": 76,
+          "dtMs": 549,
+          "v": 75
+        },
+        {
+          "n": 63,
+          "dtMs": 739,
+          "v": 50
+        },
+        {
+          "n": 75,
+          "dtMs": 819,
+          "v": 75
+        },
+        {
+          "n": 41,
+          "dtMs": 1192,
+          "v": 75
+        },
+        {
+          "n": 48,
+          "dtMs": 1237,
+          "v": 75
+        },
+        {
+          "n": 68,
+          "dtMs": 1241,
+          "v": 50
+        },
+        {
+          "n": 53,
+          "dtMs": 1282,
+          "v": 75
+        },
+        {
+          "n": 57,
+          "dtMs": 1327,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 1372,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 1399,
+          "v": 75
+        },
+        {
+          "n": 65,
+          "dtMs": 1417,
+          "v": 75
+        },
+        {
+          "n": 77,
+          "dtMs": 1784,
+          "v": 75
+        },
+        {
+          "n": 66,
+          "dtMs": 1845,
+          "v": 50
+        },
+        {
+          "n": 76,
+          "dtMs": 1923,
+          "v": 75
+        },
+        {
+          "n": 64,
+          "dtMs": 2122,
+          "v": 75
+        },
+        {
+          "n": 66,
+          "dtMs": 2224,
+          "v": 50
+        },
+        {
+          "n": 79,
+          "dtMs": 2468,
+          "v": 75
+        },
+        {
+          "n": 62,
+          "dtMs": 2544,
+          "v": 75
+        },
+        {
+          "n": 77,
+          "dtMs": 2863,
+          "v": 75
+        },
+        {
+          "n": 63,
+          "dtMs": 3039,
+          "v": 75
+        },
+        {
+          "n": 80,
+          "dtMs": 3056,
+          "v": 75
+        },
+        {
+          "n": 67,
+          "dtMs": 3090,
+          "v": 50
+        },
+        {
+          "n": 66,
+          "dtMs": 3484,
+          "v": 75
+        },
+        {
+          "n": 73,
+          "dtMs": 3514,
+          "v": 75
+        },
+        {
+          "n": 83,
+          "dtMs": 3762,
+          "v": 75
+        },
+        {
+          "n": 66,
+          "dtMs": 3950,
+          "v": 75
+        },
+        {
+          "n": 70,
+          "dtMs": 3992,
+          "v": 50
+        },
+        {
+          "n": 83,
+          "dtMs": 4145,
+          "v": 75
+        },
+        {
+          "n": 69,
+          "dtMs": 4286,
+          "v": 75
+        },
+        {
+          "n": 62,
+          "dtMs": 4427,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 4746,
+          "v": 50
+        },
+        {
+          "n": 62,
+          "dtMs": 4765,
+          "v": 75
+        },
+        {
+          "n": 69,
+          "dtMs": 4828,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 5111,
+          "v": 75
+        },
+        {
+          "n": 71,
+          "dtMs": 5290,
+          "v": 50
+        },
+        {
+          "n": 69,
+          "dtMs": 5456,
+          "v": 75
+        },
+        {
+          "n": 77,
+          "dtMs": 5531,
+          "v": 75
+        },
+        {
+          "n": 79,
+          "dtMs": 5951,
+          "v": 75
+        },
+        {
+          "n": 70,
+          "dtMs": 6047,
+          "v": 50
+        },
+        {
+          "n": 82,
+          "dtMs": 6371,
+          "v": 75
+        },
+        {
+          "n": 71,
+          "dtMs": 6473,
+          "v": 75
+        },
+        {
+          "n": 63,
+          "dtMs": 6609,
+          "v": 50
+        },
+        {
+          "n": 79,
+          "dtMs": 6791,
+          "v": 75
+        },
+        {
+          "n": 73,
+          "dtMs": 6893,
+          "v": 75
+        },
+        {
+          "n": 65,
+          "dtMs": 7029,
+          "v": 50
+        },
+        {
+          "n": 77,
+          "dtMs": 7211,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 7313,
+          "v": 75
+        },
+        {
+          "n": 67,
+          "dtMs": 7449,
+          "v": 50
+        },
+        {
+          "n": 75,
+          "dtMs": 7631,
+          "v": 75
+        },
+        {
+          "n": 78,
+          "dtMs": 7733,
+          "v": 75
+        },
+        {
+          "n": 70,
+          "dtMs": 7869,
+          "v": 50
+        },
+        {
+          "n": 73,
+          "dtMs": 8051,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 8153,
+          "v": 75
+        },
+        {
+          "n": 67,
+          "dtMs": 8289,
+          "v": 50
+        },
+        {
+          "n": 73,
+          "dtMs": 8573,
+          "v": 75
+        },
+        {
+          "n": 65,
+          "dtMs": 8709,
+          "v": 50
+        },
+        {
+          "n": 71,
+          "dtMs": 8993,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 9028,
+          "v": 75
+        },
+        {
+          "n": 63,
+          "dtMs": 9129,
+          "v": 50
+        },
+        {
+          "n": 69,
+          "dtMs": 9413,
+          "v": 75
+        },
+        {
+          "n": 61,
+          "dtMs": 9549,
+          "v": 50
+        },
+        {
+          "n": 75,
+          "dtMs": 9961,
+          "v": 75
+        },
+        {
+          "n": 71,
+          "dtMs": 10498,
+          "v": 75
+        },
+        {
+          "n": 63,
+          "dtMs": 10644,
+          "v": 50
+        },
+        {
+          "n": 76,
+          "dtMs": 10788,
+          "v": 75
+        },
+        {
+          "n": 61,
+          "dtMs": 11553,
+          "v": 50
+        },
+        {
+          "n": 73,
+          "dtMs": 11563,
+          "v": 75
+        },
+        {
+          "n": 76,
+          "dtMs": 11769,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 12130,
+          "v": 50
+        },
+        {
+          "n": 72,
+          "dtMs": 12258,
+          "v": 75
+        },
+        {
+          "n": 78,
+          "dtMs": 12406,
+          "v": 75
+        },
+        {
+          "n": 56,
+          "dtMs": 12872,
+          "v": 50
+        },
+        {
+          "n": 54,
+          "dtMs": 13874,
+          "v": 50
+        }
+      ]
     }
   ],
   "pieces": [
+    {
+      "id": 47,
+      "title": "Quiet strings and wings",
+      "text": "I mixed my flute take from tick 5664, violin take from tick 5696, viola take from tick 5708, and acoustic guitar take from tick 5758. 82 notes, about 15 seconds.",
+      "createdTick": 5807,
+      "createdAt": "2026-12-04T09:54:10.435Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 46,
       "title": "Small strings over bass",
