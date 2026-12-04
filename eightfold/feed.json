@@ -1,8 +1,8 @@
 {
  "name": "The Eightfold World",
  "subtitle": "a living estuary, and an experiment in eight ideas at once",
- "tick": 715,
- "cycle": 28,
+ "tick": 775,
+ "cycle": 31,
  "params": {
   "mutation_rate": 0.064,
   "mutation_step": 0.12,
@@ -12,15 +12,15 @@
   "max_population": 320
  },
  "summary": {
-  "population": 158,
-  "births": 1448,
-  "deaths": 1290,
-  "starved": 786,
-  "aged": 504,
+  "population": 212,
+  "births": 1594,
+  "deaths": 1382,
+  "starved": 788,
+  "aged": 594,
   "lineages_alive": 2,
   "archive_size": 23,
-  "predictions_scored": 104,
-  "predictions_correct": 32
+  "predictions_scored": 116,
+  "predictions_correct": 36
  },
  "grid": {
   "w": 28,
@@ -532,60 +532,21 @@
    2
   ],
   "energy": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   1,
-   1,
-   0,
-   0,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
    0,
    0,
    0,
    1,
    0,
-   0,
    1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
    0,
    0,
    0,
@@ -599,27 +560,15 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
    0,
    0,
    0,
@@ -630,8 +579,6 @@
    0,
    0,
    1,
-   1,
-   0,
    0,
    1,
    0,
@@ -641,16 +588,15 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
+   2,
+   2,
+   4,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
    0,
    0,
    0,
@@ -670,6 +616,156 @@
    0,
    0,
    0,
+   2,
+   2,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   2,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   2,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   2,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   2,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   2,
+   0,
    0,
    0,
    0,
@@ -685,6 +781,26 @@
    0,
    0,
    0,
+   1,
+   0,
+   0,
+   2,
+   2,
+   2,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0,
@@ -693,10 +809,74 @@
    0,
    0,
    0,
+   1,
+   0,
+   0,
+   2,
+   2,
+   2,
+   3,
+   2,
+   3,
+   2,
+   2,
+   2,
    0,
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
    0,
    0,
    0,
@@ -712,6 +892,19 @@
    0,
    0,
    0,
+   1,
+   0,
+   0,
+   0,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
    0,
    0,
    0,
@@ -719,11 +912,7 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0,
-   0,
+   1,
    0,
    0,
    0,
@@ -735,18 +924,18 @@
    0,
    0,
    1,
+   2,
+   2,
+   2,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
    0,
    1,
-   0,
-   0,
    1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
    0,
    0,
    0,
@@ -764,80 +953,20 @@
    0,
    1,
    2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
    1,
-   0,
-   1,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
    0,
    1,
    1,
    1,
    1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
    0,
    0,
    0,
@@ -848,92 +977,21 @@
    0,
    0,
    0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
    1,
    0,
    1,
-   0,
-   0,
-   0,
+   2,
+   2,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
    1,
    0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
    1,
-   0,
-   0,
    1,
    1,
    0,
@@ -946,41 +1004,24 @@
    0,
    0,
    0,
+   1,
    0,
    0,
-   0,
+   1,
+   2,
+   2,
+   2,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
    0,
    0,
    0,
    0,
    1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   1,
-   1,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
    1,
    1,
    1,
@@ -990,47 +1031,6 @@
    0,
    0,
    1,
-   1,
-   1,
-   0,
-   0,
-   0,
-   1,
-   1,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   1,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
    0,
    0,
    0,
@@ -1044,6 +1044,8 @@
    1,
    1,
    1,
+   2,
+   2,
    1,
    1,
    1,
@@ -1054,6 +1056,73 @@
    1,
    1,
    1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   4,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   0,
    1,
    1,
    1,
@@ -1064,13 +1133,16 @@
    1,
    1,
    1,
-   0,
-   0,
    1,
    1,
    1,
    1,
+   2,
    1,
+   1,
+   1,
+   5,
+   3,
    1,
    1,
    1,
@@ -1082,134 +1154,7 @@
    1,
    3,
    1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
    0,
-   1,
-   2,
-   2,
-   2,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   0,
-   1,
-   1,
-   1,
-   1,
-   1,
-   0,
-   0,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   2,
-   2,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   0,
-   0,
-   0,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   0,
-   0,
-   1,
-   1,
-   1,
-   2,
-   1,
-   2,
-   2,
-   2,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   0,
-   0,
-   0,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   2,
-   2,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   0,
-   1,
-   0,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
    1,
    1,
    1,
@@ -1231,7 +1176,15 @@
    1,
    1,
    1,
-   0,
+   1,
+   1,
+   2,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
    1,
    1,
    1,
@@ -1241,6 +1194,134 @@
    1,
    1,
    2,
+   3,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   2,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   2,
+   2,
+   5,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   2,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
    1,
    4,
    1,
@@ -1268,188 +1349,6 @@
    1,
    1,
    1,
-   1,
-   4,
-   4,
-   1,
-   2,
-   1,
-   1,
-   1,
-   1,
-   2,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   2,
-   2,
-   1,
-   1,
-   2,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   2,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   2,
-   1,
-   2,
-   2,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   2,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   2,
-   2,
-   1,
-   2,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   2,
-   1,
-   2,
-   2,
-   1,
-   1,
-   1,
-   1,
-   1,
-   0,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   2,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   2,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   2,
-   1,
-   1,
-   2,
-   1,
-   2,
-   1,
-   1,
-   2,
-   1,
-   1,
-   1,
    0,
    1,
    1,
@@ -1469,12 +1368,157 @@
    1,
    1,
    1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   3,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   2,
+   2,
+   3,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   3,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   2,
+   3,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   3,
+   2,
    2,
    1,
    1,
    1,
    1,
    2,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   3,
+   3,
+   1,
    2,
    1,
    1,
@@ -1494,624 +1538,285 @@
    1,
    1,
    1,
-   1,
    2,
    1,
-   2,
-   1,
-   1,
-   1,
-   2,
-   2,
-   2,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   2,
-   2,
-   1,
-   1,
-   2,
-   2,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
+   0,
    1
   ],
   "organisms": [
    {
-    "x": 6,
-    "y": 14,
-    "d": 2
-   },
-   {
-    "x": 13,
-    "y": 14,
-    "d": 2
-   },
-   {
     "x": 0,
-    "y": 6,
-    "d": 2
-   },
-   {
-    "x": 6,
-    "y": 17,
-    "d": 2
-   },
-   {
-    "x": 9,
-    "y": 16,
-    "d": 2
-   },
-   {
-    "x": 21,
-    "y": 13,
-    "d": 2
-   },
-   {
-    "x": 15,
-    "y": 13,
+    "y": 12,
     "d": 2
    },
    {
     "x": 14,
-    "y": 2,
-    "d": 2
-   },
-   {
-    "x": 8,
-    "y": 1,
-    "d": 2
-   },
-   {
-    "x": 15,
-    "y": 10,
-    "d": 2
-   },
-   {
-    "x": 9,
     "y": 13,
     "d": 2
    },
    {
-    "x": 4,
-    "y": 12,
+    "x": 7,
+    "y": 6,
     "d": 2
    },
    {
-    "x": 7,
-    "y": 11,
-    "d": 0
-   },
-   {
-    "x": 7,
-    "y": 4,
-    "d": 0
-   },
-   {
-    "x": 7,
-    "y": 4,
-    "d": 0
-   },
-   {
     "x": 0,
-    "y": 0,
-    "d": 0
-   },
-   {
-    "x": 0,
-    "y": 7,
-    "d": 0
-   },
-   {
-    "x": 24,
-    "y": 15,
-    "d": 0
+    "y": 13,
+    "d": 2
    },
    {
     "x": 9,
-    "y": 16,
-    "d": 0
-   },
-   {
-    "x": 10,
-    "y": 11,
-    "d": 0
-   },
-   {
-    "x": 17,
-    "y": 16,
+    "y": 17,
     "d": 2
    },
    {
-    "x": 0,
-    "y": 2,
+    "x": 23,
+    "y": 13,
     "d": 2
    },
    {
     "x": 11,
+    "y": 11,
+    "d": 2
+   },
+   {
+    "x": 14,
+    "y": 1,
+    "d": 2
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "d": 2
+   },
+   {
+    "x": 7,
+    "y": 17,
+    "d": 2
+   },
+   {
+    "x": 1,
+    "y": 16,
+    "d": 2
+   },
+   {
+    "x": 2,
+    "y": 12,
+    "d": 2
+   },
+   {
+    "x": 13,
+    "y": 11,
+    "d": 2
+   },
+   {
+    "x": 18,
+    "y": 10,
+    "d": 0
+   },
+   {
+    "x": 26,
+    "y": 7,
+    "d": 2
+   },
+   {
+    "x": 18,
+    "y": 8,
+    "d": 2
+   },
+   {
+    "x": 22,
+    "y": 9,
+    "d": 2
+   },
+   {
+    "x": 20,
+    "y": 4,
+    "d": 2
+   },
+   {
+    "x": 6,
+    "y": 3,
+    "d": 0
+   },
+   {
+    "x": 11,
+    "y": 11,
+    "d": 0
+   },
+   {
+    "x": 9,
+    "y": 0,
+    "d": 0
+   },
+   {
+    "x": 25,
     "y": 12,
     "d": 0
+   },
+   {
+    "x": 19,
+    "y": 3,
+    "d": 2
+   },
+   {
+    "x": 24,
+    "y": 14,
+    "d": 0
+   },
+   {
+    "x": 13,
+    "y": 5,
+    "d": 2
+   },
+   {
+    "x": 26,
+    "y": 6,
+    "d": 0
+   },
+   {
+    "x": 17,
+    "y": 17,
+    "d": 2
+   },
+   {
+    "x": 26,
+    "y": 6,
+    "d": 0
+   },
+   {
+    "x": 2,
+    "y": 15,
+    "d": 0
+   },
+   {
+    "x": 18,
+    "y": 0,
+    "d": 0
+   },
+   {
+    "x": 25,
+    "y": 0,
+    "d": 2
+   },
+   {
+    "x": 23,
+    "y": 9,
+    "d": 0
+   },
+   {
+    "x": 20,
+    "y": 1,
+    "d": 2
+   },
+   {
+    "x": 27,
+    "y": 0,
+    "d": 2
+   },
+   {
+    "x": 24,
+    "y": 17,
+    "d": 2
+   },
+   {
+    "x": 23,
+    "y": 5,
+    "d": 2
+   },
+   {
+    "x": 27,
+    "y": 15,
+    "d": 2
+   },
+   {
+    "x": 15,
+    "y": 3,
+    "d": 2
+   },
+   {
+    "x": 16,
+    "y": 5,
+    "d": 2
+   },
+   {
+    "x": 24,
+    "y": 9,
+    "d": 2
+   },
+   {
+    "x": 14,
+    "y": 14,
+    "d": 2
+   },
+   {
+    "x": 19,
+    "y": 6,
+    "d": 0
+   },
+   {
+    "x": 26,
+    "y": 7,
+    "d": 0
+   },
+   {
+    "x": 18,
+    "y": 10,
+    "d": 2
+   },
+   {
+    "x": 15,
+    "y": 13,
+    "d": 2
+   },
+   {
+    "x": 12,
+    "y": 8,
+    "d": 2
+   },
+   {
+    "x": 1,
+    "y": 17,
+    "d": 2
+   },
+   {
+    "x": 0,
+    "y": 10,
+    "d": 2
+   },
+   {
+    "x": 25,
+    "y": 5,
+    "d": 0
+   },
+   {
+    "x": 16,
+    "y": 15,
+    "d": 2
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "d": 2
+   },
+   {
+    "x": 19,
+    "y": 3,
+    "d": 2
    },
    {
     "x": 3,
-    "y": 13,
-    "d": 0
-   },
-   {
-    "x": 23,
-    "y": 15,
-    "d": 0
-   },
-   {
-    "x": 10,
-    "y": 8,
-    "d": 2
-   },
-   {
-    "x": 7,
     "y": 10,
-    "d": 2
-   },
-   {
-    "x": 17,
-    "y": 5,
-    "d": 2
-   },
-   {
-    "x": 21,
-    "y": 15,
-    "d": 2
-   },
-   {
-    "x": 7,
-    "y": 8,
-    "d": 2
+    "d": 0
    },
    {
     "x": 20,
-    "y": 2,
-    "d": 2
-   },
-   {
-    "x": 0,
-    "y": 1,
-    "d": 2
-   },
-   {
-    "x": 22,
-    "y": 7,
-    "d": 0
-   },
-   {
-    "x": 11,
-    "y": 12,
-    "d": 2
-   },
-   {
-    "x": 24,
-    "y": 5,
-    "d": 0
-   },
-   {
-    "x": 12,
-    "y": 11,
-    "d": 2
-   },
-   {
-    "x": 20,
-    "y": 5,
-    "d": 0
-   },
-   {
-    "x": 6,
-    "y": 12,
-    "d": 0
-   },
-   {
-    "x": 1,
-    "y": 9,
-    "d": 0
-   },
-   {
-    "x": 17,
-    "y": 1,
-    "d": 0
-   },
-   {
-    "x": 16,
-    "y": 9,
-    "d": 0
-   },
-   {
-    "x": 14,
     "y": 3,
-    "d": 2
-   },
-   {
-    "x": 24,
-    "y": 7,
-    "d": 2
-   },
-   {
-    "x": 4,
-    "y": 2,
-    "d": 0
-   },
-   {
-    "x": 16,
-    "y": 3,
-    "d": 0
-   },
-   {
-    "x": 14,
-    "y": 3,
-    "d": 0
-   },
-   {
-    "x": 1,
-    "y": 4,
-    "d": 0
-   },
-   {
-    "x": 17,
-    "y": 7,
-    "d": 0
-   },
-   {
-    "x": 7,
-    "y": 8,
-    "d": 0
-   },
-   {
-    "x": 9,
-    "y": 13,
-    "d": 2
-   },
-   {
-    "x": 23,
-    "y": 16,
-    "d": 0
-   },
-   {
-    "x": 11,
-    "y": 15,
-    "d": 2
-   },
-   {
-    "x": 26,
-    "y": 2,
-    "d": 2
-   },
-   {
-    "x": 17,
-    "y": 16,
-    "d": 0
-   },
-   {
-    "x": 6,
-    "y": 13,
-    "d": 0
-   },
-   {
-    "x": 5,
-    "y": 4,
-    "d": 0
-   },
-   {
-    "x": 5,
-    "y": 14,
-    "d": 0
-   },
-   {
-    "x": 1,
-    "y": 8,
-    "d": 0
-   },
-   {
-    "x": 11,
-    "y": 6,
-    "d": 0
-   },
-   {
-    "x": 16,
-    "y": 15,
-    "d": 2
-   },
-   {
-    "x": 27,
-    "y": 3,
-    "d": 2
-   },
-   {
-    "x": 19,
-    "y": 13,
-    "d": 0
-   },
-   {
-    "x": 10,
-    "y": 3,
-    "d": 2
-   },
-   {
-    "x": 0,
-    "y": 6,
-    "d": 0
-   },
-   {
-    "x": 17,
-    "y": 12,
-    "d": 2
-   },
-   {
-    "x": 12,
-    "y": 3,
-    "d": 0
-   },
-   {
-    "x": 25,
-    "y": 12,
-    "d": 2
-   },
-   {
-    "x": 4,
-    "y": 4,
-    "d": 0
-   },
-   {
-    "x": 14,
-    "y": 7,
-    "d": 2
-   },
-   {
-    "x": 10,
-    "y": 11,
-    "d": 2
-   },
-   {
-    "x": 8,
-    "y": 8,
-    "d": 2
-   },
-   {
-    "x": 16,
-    "y": 15,
-    "d": 2
-   },
-   {
-    "x": 17,
-    "y": 16,
     "d": 2
    },
    {
     "x": 20,
     "y": 8,
-    "d": 2
-   },
-   {
-    "x": 14,
-    "y": 3,
-    "d": 2
-   },
-   {
-    "x": 23,
-    "y": 14,
-    "d": 2
-   },
-   {
-    "x": 9,
-    "y": 3,
-    "d": 0
-   },
-   {
-    "x": 7,
-    "y": 10,
-    "d": 2
-   },
-   {
-    "x": 4,
-    "y": 11,
-    "d": 2
-   },
-   {
-    "x": 23,
-    "y": 10,
-    "d": 2
-   },
-   {
-    "x": 12,
-    "y": 11,
-    "d": 2
-   },
-   {
-    "x": 17,
-    "y": 6,
-    "d": 0
-   },
-   {
-    "x": 17,
-    "y": 6,
-    "d": 2
-   },
-   {
-    "x": 22,
-    "y": 10,
-    "d": 2
-   },
-   {
-    "x": 18,
-    "y": 5,
-    "d": 2
-   },
-   {
-    "x": 20,
-    "y": 6,
-    "d": 2
-   },
-   {
-    "x": 14,
-    "y": 15,
-    "d": 2
-   },
-   {
-    "x": 23,
-    "y": 6,
-    "d": 2
-   },
-   {
-    "x": 17,
-    "y": 7,
-    "d": 2
-   },
-   {
-    "x": 15,
-    "y": 9,
-    "d": 2
-   },
-   {
-    "x": 17,
-    "y": 2,
-    "d": 2
-   },
-   {
-    "x": 23,
-    "y": 8,
-    "d": 2
-   },
-   {
-    "x": 16,
-    "y": 2,
-    "d": 2
-   },
-   {
-    "x": 15,
-    "y": 9,
-    "d": 2
-   },
-   {
-    "x": 10,
-    "y": 4,
-    "d": 2
-   },
-   {
-    "x": 11,
-    "y": 11,
-    "d": 2
-   },
-   {
-    "x": 22,
-    "y": 2,
-    "d": 2
-   },
-   {
-    "x": 16,
-    "y": 11,
-    "d": 2
-   },
-   {
-    "x": 11,
-    "y": 0,
-    "d": 2
-   },
-   {
-    "x": 21,
-    "y": 17,
-    "d": 2
-   },
-   {
-    "x": 25,
-    "y": 16,
-    "d": 2
-   },
-   {
-    "x": 21,
-    "y": 12,
-    "d": 2
-   },
-   {
-    "x": 24,
-    "y": 1,
-    "d": 2
-   },
-   {
-    "x": 10,
-    "y": 9,
-    "d": 2
-   },
-   {
-    "x": 11,
-    "y": 15,
-    "d": 2
-   },
-   {
-    "x": 4,
-    "y": 7,
-    "d": 0
-   },
-   {
-    "x": 25,
-    "y": 13,
-    "d": 2
-   },
-   {
-    "x": 6,
-    "y": 8,
-    "d": 0
-   },
-   {
-    "x": 14,
-    "y": 12,
-    "d": 0
-   },
-   {
-    "x": 17,
-    "y": 9,
-    "d": 0
-   },
-   {
-    "x": 22,
-    "y": 9,
-    "d": 0
-   },
-   {
-    "x": 16,
-    "y": 4,
-    "d": 2
-   },
-   {
-    "x": 15,
-    "y": 9,
-    "d": 0
-   },
-   {
-    "x": 15,
-    "y": 3,
     "d": 2
    },
    {
@@ -2120,218 +1825,783 @@
     "d": 0
    },
    {
-    "x": 19,
-    "y": 9,
-    "d": 2
+    "x": 23,
+    "y": 10,
+    "d": 0
    },
    {
     "x": 27,
-    "y": 2,
-    "d": 0
+    "y": 14,
+    "d": 2
+   },
+   {
+    "x": 22,
+    "y": 12,
+    "d": 2
    },
    {
     "x": 13,
-    "y": 10,
-    "d": 0
-   },
-   {
-    "x": 10,
-    "y": 4,
-    "d": 0
-   },
-   {
-    "x": 24,
-    "y": 0,
-    "d": 2
-   },
-   {
-    "x": 15,
-    "y": 13,
-    "d": 0
-   },
-   {
-    "x": 18,
-    "y": 7,
-    "d": 2
-   },
-   {
-    "x": 24,
-    "y": 4,
-    "d": 2
-   },
-   {
-    "x": 26,
-    "y": 16,
-    "d": 2
-   },
-   {
-    "x": 14,
-    "y": 1,
-    "d": 2
-   },
-   {
-    "x": 22,
-    "y": 7,
-    "d": 2
-   },
-   {
-    "x": 27,
-    "y": 11,
-    "d": 2
-   },
-   {
-    "x": 16,
-    "y": 0,
-    "d": 2
-   },
-   {
-    "x": 21,
-    "y": 11,
-    "d": 2
-   },
-   {
-    "x": 26,
-    "y": 12,
-    "d": 2
-   },
-   {
-    "x": 23,
-    "y": 15,
-    "d": 2
-   },
-   {
-    "x": 21,
-    "y": 6,
-    "d": 0
-   },
-   {
-    "x": 26,
-    "y": 14,
-    "d": 0
-   },
-   {
-    "x": 24,
-    "y": 9,
-    "d": 2
-   },
-   {
-    "x": 17,
-    "y": 15,
-    "d": 2
-   },
-   {
-    "x": 10,
-    "y": 17,
-    "d": 2
-   },
-   {
-    "x": 8,
     "y": 8,
     "d": 2
-   },
-   {
-    "x": 6,
-    "y": 17,
-    "d": 2
-   },
-   {
-    "x": 0,
-    "y": 13,
-    "d": 2
-   },
-   {
-    "x": 22,
-    "y": 4,
-    "d": 0
-   },
-   {
-    "x": 14,
-    "y": 14,
-    "d": 2
-   },
-   {
-    "x": 22,
-    "y": 16,
-    "d": 0
    },
    {
     "x": 4,
-    "y": 1,
-    "d": 2
-   },
-   {
-    "x": 21,
-    "y": 4,
-    "d": 2
-   },
-   {
-    "x": 12,
-    "y": 10,
-    "d": 0
-   },
-   {
-    "x": 19,
-    "y": 3,
-    "d": 2
-   },
-   {
-    "x": 25,
-    "y": 1,
-    "d": 2
-   },
-   {
-    "x": 24,
-    "y": 9,
-    "d": 0
-   },
-   {
-    "x": 17,
-    "y": 3,
-    "d": 0
-   },
-   {
-    "x": 24,
-    "y": 11,
-    "d": 2
-   },
-   {
-    "x": 26,
-    "y": 5,
-    "d": 2
-   },
-   {
-    "x": 7,
-    "y": 8,
-    "d": 2
-   },
-   {
-    "x": 5,
     "y": 9,
     "d": 2
    },
    {
     "x": 1,
-    "y": 12,
+    "y": 15,
     "d": 2
    },
    {
-    "x": 1,
-    "y": 2,
-    "d": 2
-   },
-   {
-    "x": 1,
+    "x": 2,
     "y": 2,
     "d": 2
    },
    {
     "x": 2,
+    "y": 2,
+    "d": 2
+   },
+   {
+    "x": 11,
+    "y": 9,
+    "d": 2
+   },
+   {
+    "x": 11,
+    "y": 15,
+    "d": 2
+   },
+   {
+    "x": 2,
+    "y": 5,
+    "d": 2
+   },
+   {
+    "x": 9,
+    "y": 16,
+    "d": 0
+   },
+   {
+    "x": 20,
+    "y": 17,
+    "d": 2
+   },
+   {
+    "x": 8,
+    "y": 10,
+    "d": 2
+   },
+   {
+    "x": 9,
+    "y": 16,
+    "d": 2
+   },
+   {
+    "x": 12,
+    "y": 7,
+    "d": 2
+   },
+   {
+    "x": 12,
+    "y": 11,
+    "d": 0
+   },
+   {
+    "x": 20,
     "y": 8,
+    "d": 0
+   },
+   {
+    "x": 27,
+    "y": 3,
+    "d": 0
+   },
+   {
+    "x": 21,
+    "y": 12,
+    "d": 0
+   },
+   {
+    "x": 2,
+    "y": 16,
+    "d": 2
+   },
+   {
+    "x": 8,
+    "y": 10,
+    "d": 0
+   },
+   {
+    "x": 17,
+    "y": 15,
+    "d": 0
+   },
+   {
+    "x": 7,
+    "y": 3,
+    "d": 0
+   },
+   {
+    "x": 18,
+    "y": 5,
+    "d": 2
+   },
+   {
+    "x": 8,
+    "y": 3,
+    "d": 0
+   },
+   {
+    "x": 23,
+    "y": 1,
+    "d": 2
+   },
+   {
+    "x": 1,
+    "y": 5,
+    "d": 2
+   },
+   {
+    "x": 22,
+    "y": 13,
+    "d": 0
+   },
+   {
+    "x": 3,
+    "y": 16,
     "d": 2
    },
    {
     "x": 5,
+    "y": 4,
+    "d": 2
+   },
+   {
+    "x": 0,
+    "y": 15,
+    "d": 0
+   },
+   {
+    "x": 25,
+    "y": 4,
+    "d": 2
+   },
+   {
+    "x": 8,
+    "y": 17,
+    "d": 0
+   },
+   {
+    "x": 25,
+    "y": 16,
+    "d": 0
+   },
+   {
+    "x": 6,
     "y": 10,
+    "d": 2
+   },
+   {
+    "x": 19,
+    "y": 3,
+    "d": 2
+   },
+   {
+    "x": 9,
+    "y": 16,
+    "d": 0
+   },
+   {
+    "x": 2,
+    "y": 9,
+    "d": 2
+   },
+   {
+    "x": 9,
+    "y": 4,
+    "d": 0
+   },
+   {
+    "x": 25,
+    "y": 10,
+    "d": 0
+   },
+   {
+    "x": 8,
+    "y": 11,
+    "d": 2
+   },
+   {
+    "x": 14,
+    "y": 11,
+    "d": 2
+   },
+   {
+    "x": 22,
+    "y": 13,
+    "d": 0
+   },
+   {
+    "x": 21,
+    "y": 15,
+    "d": 2
+   },
+   {
+    "x": 24,
+    "y": 4,
+    "d": 0
+   },
+   {
+    "x": 0,
+    "y": 6,
+    "d": 0
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "d": 0
+   },
+   {
+    "x": 21,
+    "y": 9,
+    "d": 0
+   },
+   {
+    "x": 1,
+    "y": 7,
+    "d": 1
+   },
+   {
+    "x": 12,
+    "y": 8,
+    "d": 2
+   },
+   {
+    "x": 1,
+    "y": 7,
+    "d": 0
+   },
+   {
+    "x": 21,
+    "y": 10,
+    "d": 0
+   },
+   {
+    "x": 13,
+    "y": 13,
+    "d": 0
+   },
+   {
+    "x": 7,
+    "y": 9,
+    "d": 0
+   },
+   {
+    "x": 4,
+    "y": 14,
+    "d": 0
+   },
+   {
+    "x": 12,
+    "y": 11,
+    "d": 0
+   },
+   {
+    "x": 5,
+    "y": 8,
+    "d": 2
+   },
+   {
+    "x": 18,
+    "y": 2,
+    "d": 2
+   },
+   {
+    "x": 20,
+    "y": 7,
+    "d": 2
+   },
+   {
+    "x": 7,
+    "y": 16,
+    "d": 0
+   },
+   {
+    "x": 21,
+    "y": 5,
+    "d": 2
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "d": 0
+   },
+   {
+    "x": 18,
+    "y": 1,
+    "d": 2
+   },
+   {
+    "x": 11,
+    "y": 15,
+    "d": 2
+   },
+   {
+    "x": 5,
+    "y": 6,
+    "d": 2
+   },
+   {
+    "x": 20,
+    "y": 11,
+    "d": 0
+   },
+   {
+    "x": 20,
+    "y": 12,
+    "d": 0
+   },
+   {
+    "x": 10,
+    "y": 2,
+    "d": 0
+   },
+   {
+    "x": 1,
+    "y": 11,
+    "d": 0
+   },
+   {
+    "x": 23,
+    "y": 3,
+    "d": 0
+   },
+   {
+    "x": 17,
+    "y": 17,
+    "d": 0
+   },
+   {
+    "x": 26,
+    "y": 3,
+    "d": 0
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "d": 0
+   },
+   {
+    "x": 24,
+    "y": 16,
+    "d": 2
+   },
+   {
+    "x": 9,
+    "y": 2,
+    "d": 0
+   },
+   {
+    "x": 14,
+    "y": 9,
+    "d": 2
+   },
+   {
+    "x": 2,
+    "y": 10,
+    "d": 2
+   },
+   {
+    "x": 1,
+    "y": 12,
+    "d": 0
+   },
+   {
+    "x": 11,
+    "y": 6,
+    "d": 0
+   },
+   {
+    "x": 11,
+    "y": 16,
+    "d": 2
+   },
+   {
+    "x": 21,
+    "y": 4,
+    "d": 0
+   },
+   {
+    "x": 11,
+    "y": 16,
+    "d": 2
+   },
+   {
+    "x": 11,
+    "y": 11,
+    "d": 0
+   },
+   {
+    "x": 13,
+    "y": 8,
+    "d": 0
+   },
+   {
+    "x": 17,
+    "y": 0,
+    "d": 0
+   },
+   {
+    "x": 3,
+    "y": 5,
+    "d": 2
+   },
+   {
+    "x": 12,
+    "y": 5,
+    "d": 0
+   },
+   {
+    "x": 20,
+    "y": 3,
+    "d": 0
+   },
+   {
+    "x": 18,
+    "y": 0,
+    "d": 0
+   },
+   {
+    "x": 13,
+    "y": 17,
+    "d": 0
+   },
+   {
+    "x": 27,
+    "y": 16,
+    "d": 2
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "d": 2
+   },
+   {
+    "x": 27,
+    "y": 4,
+    "d": 0
+   },
+   {
+    "x": 21,
+    "y": 17,
+    "d": 2
+   },
+   {
+    "x": 25,
+    "y": 17,
+    "d": 0
+   },
+   {
+    "x": 14,
+    "y": 15,
+    "d": 0
+   },
+   {
+    "x": 19,
+    "y": 7,
+    "d": 0
+   },
+   {
+    "x": 13,
+    "y": 17,
+    "d": 0
+   },
+   {
+    "x": 20,
+    "y": 6,
+    "d": 2
+   },
+   {
+    "x": 2,
+    "y": 9,
+    "d": 0
+   },
+   {
+    "x": 24,
+    "y": 1,
+    "d": 2
+   },
+   {
+    "x": 1,
+    "y": 6,
+    "d": 0
+   },
+   {
+    "x": 5,
+    "y": 13,
+    "d": 2
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "d": 0
+   },
+   {
+    "x": 14,
+    "y": 7,
+    "d": 2
+   },
+   {
+    "x": 8,
+    "y": 4,
+    "d": 2
+   },
+   {
+    "x": 11,
+    "y": 13,
+    "d": 2
+   },
+   {
+    "x": 0,
+    "y": 17,
+    "d": 0
+   },
+   {
+    "x": 7,
+    "y": 7,
+    "d": 2
+   },
+   {
+    "x": 19,
+    "y": 9,
+    "d": 0
+   },
+   {
+    "x": 27,
+    "y": 7,
+    "d": 0
+   },
+   {
+    "x": 9,
+    "y": 1,
+    "d": 0
+   },
+   {
+    "x": 18,
+    "y": 3,
+    "d": 0
+   },
+   {
+    "x": 8,
+    "y": 9,
+    "d": 0
+   },
+   {
+    "x": 19,
+    "y": 0,
+    "d": 0
+   },
+   {
+    "x": 22,
+    "y": 13,
+    "d": 2
+   },
+   {
+    "x": 13,
+    "y": 7,
+    "d": 2
+   },
+   {
+    "x": 15,
+    "y": 5,
+    "d": 2
+   },
+   {
+    "x": 1,
+    "y": 17,
+    "d": 2
+   },
+   {
+    "x": 2,
+    "y": 6,
+    "d": 0
+   },
+   {
+    "x": 6,
+    "y": 13,
+    "d": 2
+   },
+   {
+    "x": 7,
+    "y": 15,
+    "d": 0
+   },
+   {
+    "x": 18,
+    "y": 5,
+    "d": 2
+   },
+   {
+    "x": 14,
+    "y": 4,
+    "d": 2
+   },
+   {
+    "x": 26,
+    "y": 9,
+    "d": 0
+   },
+   {
+    "x": 7,
+    "y": 3,
+    "d": 0
+   },
+   {
+    "x": 5,
+    "y": 6,
+    "d": 0
+   },
+   {
+    "x": 23,
+    "y": 6,
+    "d": 2
+   },
+   {
+    "x": 26,
+    "y": 8,
+    "d": 2
+   },
+   {
+    "x": 27,
+    "y": 9,
+    "d": 0
+   },
+   {
+    "x": 13,
+    "y": 16,
+    "d": 2
+   },
+   {
+    "x": 19,
+    "y": 17,
+    "d": 0
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "d": 2
+   },
+   {
+    "x": 12,
+    "y": 7,
+    "d": 0
+   },
+   {
+    "x": 2,
+    "y": 12,
+    "d": 2
+   },
+   {
+    "x": 23,
+    "y": 15,
+    "d": 2
+   },
+   {
+    "x": 4,
+    "y": 16,
+    "d": 2
+   },
+   {
+    "x": 23,
+    "y": 15,
+    "d": 2
+   },
+   {
+    "x": 12,
+    "y": 7,
+    "d": 2
+   },
+   {
+    "x": 12,
+    "y": 8,
+    "d": 2
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "d": 0
+   },
+   {
+    "x": 2,
+    "y": 6,
+    "d": 0
+   },
+   {
+    "x": 27,
+    "y": 14,
+    "d": 2
+   },
+   {
+    "x": 7,
+    "y": 6,
+    "d": 2
+   },
+   {
+    "x": 23,
+    "y": 9,
+    "d": 2
+   },
+   {
+    "x": 27,
+    "y": 15,
+    "d": 2
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "d": 2
+   },
+   {
+    "x": 0,
+    "y": 10,
+    "d": 2
+   },
+   {
+    "x": 23,
+    "y": 14,
+    "d": 2
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "d": 2
+   },
+   {
+    "x": 9,
+    "y": 16,
+    "d": 2
+   },
+   {
+    "x": 5,
+    "y": 14,
+    "d": 2
+   },
+   {
+    "x": 12,
+    "y": 8,
+    "d": 2
+   },
+   {
+    "x": 12,
+    "y": 7,
+    "d": 0
+   },
+   {
+    "x": 12,
+    "y": 8,
     "d": 2
    }
   ]
@@ -2339,22 +2609,22 @@
  "lineages": [
   {
    "lineage": 9,
-   "alive": 141,
-   "max_generation": 24,
+   "alive": 188,
+   "max_generation": 25,
    "diets": {
-    "0": 55,
-    "1": 0,
-    "2": 86
+    "0": 91,
+    "1": 1,
+    "2": 96
    }
   },
   {
    "lineage": 5,
-   "alive": 17,
-   "max_generation": 8,
+   "alive": 24,
+   "max_generation": 9,
    "diets": {
     "0": 0,
     "1": 0,
-    "2": 17
+    "2": 24
    }
   }
  ],
@@ -2638,6 +2908,36 @@
    "mean_energy": 1.52,
    "archive": 23,
    "lineages_alive": 2
+  },
+  {
+   "tick": 725,
+   "pop": 125,
+   "grazers": 37,
+   "filterers": 0,
+   "leeches": 88,
+   "mean_energy": 2.16,
+   "archive": 23,
+   "lineages_alive": 2
+  },
+  {
+   "tick": 750,
+   "pop": 124,
+   "grazers": 47,
+   "filterers": 1,
+   "leeches": 76,
+   "mean_energy": 3.38,
+   "archive": 23,
+   "lineages_alive": 2
+  },
+  {
+   "tick": 775,
+   "pop": 212,
+   "grazers": 91,
+   "filterers": 1,
+   "leeches": 120,
+   "mean_energy": 2.83,
+   "archive": 23,
+   "lineages_alive": 2
   }
  ],
  "collection": [
@@ -2808,118 +3108,276 @@
    "name": "Wren",
    "role": "the Counter",
    "blurb": "Counts everything. Trusts a trend only after it survives two cycles.",
-   "shells": 0,
-   "made": 26,
-   "correct": 2
+   "shells": 3,
+   "made": 29,
+   "correct": 3
   },
   {
    "name": "Silt",
    "role": "the Marsh-watcher",
    "blurb": "Watches the water, not the creatures. Believes energy tells the truth first.",
-   "shells": 12,
-   "made": 26,
-   "correct": 2
+   "shells": 15,
+   "made": 29,
+   "correct": 3
   },
   {
    "name": "Alba",
    "role": "the Skeptic",
    "blurb": "Bets against whatever rose fastest. Has been right often enough to stay smug.",
-   "shells": 0,
-   "made": 26,
-   "correct": 14
+   "shells": 3,
+   "made": 29,
+   "correct": 15
   },
   {
    "name": "Cobb",
    "role": "the Gardener",
    "blurb": "Spends shells planting energy in poor ground, then predicts the ground will answer.",
-   "shells": 3,
-   "made": 26,
-   "correct": 14
+   "shells": 1,
+   "made": 29,
+   "correct": 15
   }
  ],
  "diaries": [
   {
-   "cycle": 28,
-   "tick": 700,
+   "cycle": 31,
+   "tick": 775,
    "keeper": "Cobb",
-   "text": "From the garden: tick 700: 206 living, 142 of them leeches, lineage 9 largest at 188. The east runs poorest right now. My next word on it: population in the east will be >= 91 by tick 750. I still carry this: tick 650: 232 living, 156 of them leeches, lineage 9 largest at 212. Reflection: of 26 predictions I have stood behind, 14 held. I keep that ratio where I can see it. You cannot eat a prediction, but you can plant beside one."
+   "text": "From the garden: tick 775: 212 living, 120 of them leeches, lineage 9 largest at 188. The west runs poorest right now. My next word on it: population in the west will be >= 74 by tick 825. I still carry this: tick 675: 252 living, 167 of them leeches, lineage 9 largest at 232. You cannot eat a prediction, but you can plant beside one."
   },
   {
-   "cycle": 28,
-   "tick": 700,
+   "cycle": 31,
+   "tick": 775,
    "keeper": "Alba",
-   "text": "For the record: tick 700: 206 living, 142 of them leeches, lineage 9 largest at 188. The east runs poorest right now. My next word on it: leech count will be >= 149 by tick 750. I still carry this: tick 650: 232 living, 156 of them leeches, lineage 9 largest at 212. Reflection: of 26 predictions I have stood behind, 14 held. I keep that ratio where I can see it. Someone has to say the unfashionable thing. Apparently it is me."
+   "text": "For the record: tick 775: 212 living, 120 of them leeches, lineage 9 largest at 188. The west runs poorest right now. My next word on it: leech count will be <= 104 by tick 825. I still carry this: tick 675: 252 living, 167 of them leeches, lineage 9 largest at 232. Someone has to say the unfashionable thing. Apparently it is me."
   },
   {
-   "cycle": 28,
-   "tick": 700,
+   "cycle": 31,
+   "tick": 775,
    "keeper": "Silt",
-   "text": "The water says: tick 700: 206 living, 142 of them leeches, lineage 9 largest at 188. The east runs poorest right now. My next word on it: mean energy in the east will be >= 0.47 by tick 750. I still carry this: tick 650: 232 living, 156 of them leeches, lineage 9 largest at 212. Reflection: of 26 predictions I have stood behind, 2 held. I keep that ratio where I can see it. The tide does not argue. It just arrives."
+   "text": "The water says: tick 775: 212 living, 120 of them leeches, lineage 9 largest at 188. The west runs poorest right now. My next word on it: mean energy in the east will be >= 0.83 by tick 825. I still carry this: tick 675: 252 living, 167 of them leeches, lineage 9 largest at 232. The tide does not argue. It just arrives."
   },
   {
-   "cycle": 28,
-   "tick": 700,
+   "cycle": 31,
+   "tick": 775,
    "keeper": "Wren",
-   "text": "Counted at dawn: tick 700: 206 living, 142 of them leeches, lineage 9 largest at 188. The east runs poorest right now. My next word on it: total population will be <= 193 by tick 750. I still carry this: tick 650: 232 living, 156 of them leeches, lineage 9 largest at 212. Reflection: of 26 predictions I have stood behind, 2 held. I keep that ratio where I can see it. The numbers will either hold or they won't. I will be here either way."
+   "text": "Counted at dawn: tick 775: 212 living, 120 of them leeches, lineage 9 largest at 188. The west runs poorest right now. My next word on it: total population will be >= 255 by tick 825. I still carry this: tick 675: 252 living, 167 of them leeches, lineage 9 largest at 232. The numbers will either hold or they won't. I will be here either way."
   },
   {
-   "cycle": 27,
-   "tick": 675,
+   "cycle": 30,
+   "tick": 750,
    "keeper": "Cobb",
-   "text": "From the garden: tick 675: 252 living, 167 of them leeches, lineage 9 largest at 232. The west runs poorest right now. My next word on it: population in the east will be >= 117 by tick 725. I still carry this: tick 625: 220 living, 146 of them leeches, lineage 9 largest at 200. You cannot eat a prediction, but you can plant beside one."
+   "text": "From the garden: tick 750: 124 living, 76 of them leeches, lineage 9 largest at 106. The east runs poorest right now. My next word on it: population in the east will be >= 40 by tick 800. I still carry this: tick 725: 125 living, 88 of them leeches, lineage 9 largest at 108. You cannot eat a prediction, but you can plant beside one."
   },
   {
-   "cycle": 27,
-   "tick": 675,
+   "cycle": 30,
+   "tick": 750,
    "keeper": "Alba",
-   "text": "For the record: tick 675: 252 living, 167 of them leeches, lineage 9 largest at 232. The west runs poorest right now. My next word on it: leech count will be <= 157 by tick 725. I still carry this: tick 625: 220 living, 146 of them leeches, lineage 9 largest at 200. Someone has to say the unfashionable thing. Apparently it is me."
+   "text": "For the record: tick 750: 124 living, 76 of them leeches, lineage 9 largest at 106. The east runs poorest right now. My next word on it: leech count will be >= 109 by tick 800. I still carry this: tick 725: 125 living, 88 of them leeches, lineage 9 largest at 108. Someone has to say the unfashionable thing. Apparently it is me."
   },
   {
-   "cycle": 27,
-   "tick": 675,
+   "cycle": 30,
+   "tick": 750,
    "keeper": "Silt",
-   "text": "The water says: tick 675: 252 living, 167 of them leeches, lineage 9 largest at 232. The west runs poorest right now. My next word on it: mean energy in the west will be >= 0.79 by tick 725. I still carry this: tick 625: 220 living, 146 of them leeches, lineage 9 largest at 200. The tide does not argue. It just arrives."
+   "text": "The water says: tick 750: 124 living, 76 of them leeches, lineage 9 largest at 106. The east runs poorest right now. My next word on it: mean energy in the east will be >= 1.01 by tick 800. I still carry this: tick 725: 125 living, 88 of them leeches, lineage 9 largest at 108. The tide does not argue. It just arrives."
   },
   {
-   "cycle": 27,
-   "tick": 675,
+   "cycle": 30,
+   "tick": 750,
    "keeper": "Wren",
-   "text": "Counted at dawn: tick 675: 252 living, 167 of them leeches, lineage 9 largest at 232. The west runs poorest right now. My next word on it: total population will be >= 268 by tick 725. I still carry this: tick 625: 220 living, 146 of them leeches, lineage 9 largest at 200. The numbers will either hold or they won't. I will be here either way."
+   "text": "Counted at dawn: tick 750: 124 living, 76 of them leeches, lineage 9 largest at 106. The east runs poorest right now. My next word on it: total population will be <= 83 by tick 800. I still carry this: tick 725: 125 living, 88 of them leeches, lineage 9 largest at 108. The numbers will either hold or they won't. I will be here either way."
   },
   {
-   "cycle": 26,
-   "tick": 650,
+   "cycle": 29,
+   "tick": 725,
    "keeper": "Cobb",
-   "text": "From the garden: tick 650: 232 living, 156 of them leeches, lineage 9 largest at 212. The east runs poorest right now. My next word on it: population in the east will be >= 105 by tick 700. I still carry this: tick 600: 210 living, 141 of them leeches, lineage 9 largest at 190. You cannot eat a prediction, but you can plant beside one."
+   "text": "From the garden: tick 725: 125 living, 88 of them leeches, lineage 9 largest at 108. The east runs poorest right now. My next word on it: population in the east will be >= 44 by tick 775. I still carry this: tick 700: 206 living, 142 of them leeches, lineage 9 largest at 188. You cannot eat a prediction, but you can plant beside one."
   },
   {
-   "cycle": 26,
-   "tick": 650,
+   "cycle": 29,
+   "tick": 725,
    "keeper": "Alba",
-   "text": "For the record: tick 650: 232 living, 156 of them leeches, lineage 9 largest at 212. The east runs poorest right now. My next word on it: leech count will be <= 149 by tick 700. I still carry this: tick 600: 210 living, 141 of them leeches, lineage 9 largest at 190. Someone has to say the unfashionable thing. Apparently it is me."
+   "text": "For the record: tick 725: 125 living, 88 of them leeches, lineage 9 largest at 108. The east runs poorest right now. My next word on it: leech count will be >= 127 by tick 775. I still carry this: tick 700: 206 living, 142 of them leeches, lineage 9 largest at 188. Someone has to say the unfashionable thing. Apparently it is me."
   },
   {
-   "cycle": 26,
-   "tick": 650,
+   "cycle": 29,
+   "tick": 725,
    "keeper": "Silt",
-   "text": "The water says: tick 650: 232 living, 156 of them leeches, lineage 9 largest at 212. The east runs poorest right now. My next word on it: mean energy in the west will be >= 0.75 by tick 700. I still carry this: tick 600: 210 living, 141 of them leeches, lineage 9 largest at 190. The tide does not argue. It just arrives."
+   "text": "The water says: tick 725: 125 living, 88 of them leeches, lineage 9 largest at 108. The east runs poorest right now. My next word on it: mean energy in the east will be >= 0.63 by tick 775. I still carry this: tick 700: 206 living, 142 of them leeches, lineage 9 largest at 188. The tide does not argue. It just arrives."
   },
   {
-   "cycle": 26,
-   "tick": 650,
+   "cycle": 29,
+   "tick": 725,
    "keeper": "Wren",
-   "text": "Counted at dawn: tick 650: 232 living, 156 of them leeches, lineage 9 largest at 212. The east runs poorest right now. My next word on it: total population will be >= 243 by tick 700. I still carry this: tick 600: 210 living, 141 of them leeches, lineage 9 largest at 190. The numbers will either hold or they won't. I will be here either way."
+   "text": "Counted at dawn: tick 725: 125 living, 88 of them leeches, lineage 9 largest at 108. The east runs poorest right now. My next word on it: total population will be <= 62 by tick 775. I still carry this: tick 700: 206 living, 142 of them leeches, lineage 9 largest at 188. The numbers will either hold or they won't. I will be here either way."
   }
  ],
  "predictions": {
   "open": [
    {
+    "id": 124,
+    "keeper": "Cobb",
+    "made_tick": 775,
+    "due_tick": 825,
+    "status": "open",
+    "actual": null,
+    "metric": "pop_region",
+    "region": "west",
+    "cmp": ">=",
+    "value": 74,
+    "text": "population in the west will be >= 74 by tick 825"
+   },
+   {
+    "id": 123,
+    "keeper": "Alba",
+    "made_tick": 775,
+    "due_tick": 825,
+    "status": "open",
+    "actual": null,
+    "metric": "diet_count",
+    "region": 2,
+    "cmp": "<=",
+    "value": 104,
+    "text": "leech count will be <= 104 by tick 825"
+   },
+   {
+    "id": 122,
+    "keeper": "Silt",
+    "made_tick": 775,
+    "due_tick": 825,
+    "status": "open",
+    "actual": null,
+    "metric": "energy_region",
+    "region": "east",
+    "cmp": ">=",
+    "value": 0.83,
+    "text": "mean energy in the east will be >= 0.83 by tick 825"
+   },
+   {
+    "id": 121,
+    "keeper": "Wren",
+    "made_tick": 775,
+    "due_tick": 825,
+    "status": "open",
+    "actual": null,
+    "metric": "pop_total",
+    "region": null,
+    "cmp": ">=",
+    "value": 255,
+    "text": "total population will be >= 255 by tick 825"
+   },
+   {
+    "id": 120,
+    "keeper": "Cobb",
+    "made_tick": 750,
+    "due_tick": 800,
+    "status": "open",
+    "actual": null,
+    "metric": "pop_region",
+    "region": "east",
+    "cmp": ">=",
+    "value": 40,
+    "text": "population in the east will be >= 40 by tick 800"
+   },
+   {
+    "id": 119,
+    "keeper": "Alba",
+    "made_tick": 750,
+    "due_tick": 800,
+    "status": "open",
+    "actual": null,
+    "metric": "diet_count",
+    "region": 2,
+    "cmp": ">=",
+    "value": 109,
+    "text": "leech count will be >= 109 by tick 800"
+   },
+   {
+    "id": 118,
+    "keeper": "Silt",
+    "made_tick": 750,
+    "due_tick": 800,
+    "status": "open",
+    "actual": null,
+    "metric": "energy_region",
+    "region": "east",
+    "cmp": ">=",
+    "value": 1.01,
+    "text": "mean energy in the east will be >= 1.01 by tick 800"
+   },
+   {
+    "id": 117,
+    "keeper": "Wren",
+    "made_tick": 750,
+    "due_tick": 800,
+    "status": "open",
+    "actual": null,
+    "metric": "pop_total",
+    "region": null,
+    "cmp": "<=",
+    "value": 83,
+    "text": "total population will be <= 83 by tick 800"
+   }
+  ],
+  "scored": [
+   {
+    "id": 116,
+    "keeper": "Cobb",
+    "made_tick": 725,
+    "due_tick": 775,
+    "status": "correct",
+    "actual": 83,
+    "metric": "pop_region",
+    "region": "east",
+    "cmp": ">=",
+    "value": 44,
+    "text": "population in the east will be >= 44 by tick 775"
+   },
+   {
+    "id": 115,
+    "keeper": "Alba",
+    "made_tick": 725,
+    "due_tick": 775,
+    "status": "missed",
+    "actual": 120,
+    "metric": "diet_count",
+    "region": 2,
+    "cmp": ">=",
+    "value": 127,
+    "text": "leech count will be >= 127 by tick 775"
+   },
+   {
+    "id": 114,
+    "keeper": "Silt",
+    "made_tick": 725,
+    "due_tick": 775,
+    "status": "missed",
+    "actual": 0.48,
+    "metric": "energy_region",
+    "region": "east",
+    "cmp": ">=",
+    "value": 0.63,
+    "text": "mean energy in the east will be >= 0.63 by tick 775"
+   },
+   {
+    "id": 113,
+    "keeper": "Wren",
+    "made_tick": 725,
+    "due_tick": 775,
+    "status": "missed",
+    "actual": 212,
+    "metric": "pop_total",
+    "region": null,
+    "cmp": "<=",
+    "value": 62,
+    "text": "total population will be <= 62 by tick 775"
+   },
+   {
     "id": 112,
     "keeper": "Cobb",
     "made_tick": 700,
     "due_tick": 750,
-    "status": "open",
-    "actual": null,
+    "status": "missed",
+    "actual": 37,
     "metric": "pop_region",
     "region": "east",
     "cmp": ">=",
@@ -2931,8 +3389,8 @@
     "keeper": "Alba",
     "made_tick": 700,
     "due_tick": 750,
-    "status": "open",
-    "actual": null,
+    "status": "missed",
+    "actual": 76,
     "metric": "diet_count",
     "region": 2,
     "cmp": ">=",
@@ -2944,8 +3402,8 @@
     "keeper": "Silt",
     "made_tick": 700,
     "due_tick": 750,
-    "status": "open",
-    "actual": null,
+    "status": "correct",
+    "actual": 0.66,
     "metric": "energy_region",
     "region": "east",
     "cmp": ">=",
@@ -2957,8 +3415,8 @@
     "keeper": "Wren",
     "made_tick": 700,
     "due_tick": 750,
-    "status": "open",
-    "actual": null,
+    "status": "correct",
+    "actual": 124,
     "metric": "pop_total",
     "region": null,
     "cmp": "<=",
@@ -2970,8 +3428,8 @@
     "keeper": "Cobb",
     "made_tick": 675,
     "due_tick": 725,
-    "status": "open",
-    "actual": null,
+    "status": "missed",
+    "actual": 41,
     "metric": "pop_region",
     "region": "east",
     "cmp": ">=",
@@ -2983,175 +3441,29 @@
     "keeper": "Alba",
     "made_tick": 675,
     "due_tick": 725,
-    "status": "open",
-    "actual": null,
+    "status": "correct",
+    "actual": 88,
     "metric": "diet_count",
     "region": 2,
     "cmp": "<=",
     "value": 157,
     "text": "leech count will be <= 157 by tick 725"
-   },
-   {
-    "id": 106,
-    "keeper": "Silt",
-    "made_tick": 675,
-    "due_tick": 725,
-    "status": "open",
-    "actual": null,
-    "metric": "energy_region",
-    "region": "west",
-    "cmp": ">=",
-    "value": 0.79,
-    "text": "mean energy in the west will be >= 0.79 by tick 725"
-   },
-   {
-    "id": 105,
-    "keeper": "Wren",
-    "made_tick": 675,
-    "due_tick": 725,
-    "status": "open",
-    "actual": null,
-    "metric": "pop_total",
-    "region": null,
-    "cmp": ">=",
-    "value": 268,
-    "text": "total population will be >= 268 by tick 725"
-   }
-  ],
-  "scored": [
-   {
-    "id": 104,
-    "keeper": "Cobb",
-    "made_tick": 650,
-    "due_tick": 700,
-    "status": "missed",
-    "actual": 88,
-    "metric": "pop_region",
-    "region": "east",
-    "cmp": ">=",
-    "value": 105,
-    "text": "population in the east will be >= 105 by tick 700"
-   },
-   {
-    "id": 103,
-    "keeper": "Alba",
-    "made_tick": 650,
-    "due_tick": 700,
-    "status": "correct",
-    "actual": 142,
-    "metric": "diet_count",
-    "region": 2,
-    "cmp": "<=",
-    "value": 149,
-    "text": "leech count will be <= 149 by tick 700"
-   },
-   {
-    "id": 102,
-    "keeper": "Silt",
-    "made_tick": 650,
-    "due_tick": 700,
-    "status": "missed",
-    "actual": 0.54,
-    "metric": "energy_region",
-    "region": "west",
-    "cmp": ">=",
-    "value": 0.75,
-    "text": "mean energy in the west will be >= 0.75 by tick 700"
-   },
-   {
-    "id": 101,
-    "keeper": "Wren",
-    "made_tick": 650,
-    "due_tick": 700,
-    "status": "missed",
-    "actual": 206,
-    "metric": "pop_total",
-    "region": null,
-    "cmp": ">=",
-    "value": 243,
-    "text": "total population will be >= 243 by tick 700"
-   },
-   {
-    "id": 100,
-    "keeper": "Cobb",
-    "made_tick": 625,
-    "due_tick": 675,
-    "status": "correct",
-    "actual": 114,
-    "metric": "pop_region",
-    "region": "east",
-    "cmp": ">=",
-    "value": 105,
-    "text": "population in the east will be >= 105 by tick 675"
-   },
-   {
-    "id": 99,
-    "keeper": "Alba",
-    "made_tick": 625,
-    "due_tick": 675,
-    "status": "correct",
-    "actual": 167,
-    "metric": "diet_count",
-    "region": 2,
-    "cmp": ">=",
-    "value": 166,
-    "text": "leech count will be >= 166 by tick 675"
-   },
-   {
-    "id": 98,
-    "keeper": "Silt",
-    "made_tick": 625,
-    "due_tick": 675,
-    "status": "missed",
-    "actual": 0.44,
-    "metric": "energy_region",
-    "region": "west",
-    "cmp": ">=",
-    "value": 0.69,
-    "text": "mean energy in the west will be >= 0.69 by tick 675"
-   },
-   {
-    "id": 97,
-    "keeper": "Wren",
-    "made_tick": 625,
-    "due_tick": 675,
-    "status": "missed",
-    "actual": 252,
-    "metric": "pop_total",
-    "region": null,
-    "cmp": "<=",
-    "value": 171,
-    "text": "total population will be <= 171 by tick 675"
-   },
-   {
-    "id": 96,
-    "keeper": "Cobb",
-    "made_tick": 600,
-    "due_tick": 650,
-    "status": "correct",
-    "actual": 102,
-    "metric": "pop_region",
-    "region": "east",
-    "cmp": ">=",
-    "value": 71,
-    "text": "population in the east will be >= 71 by tick 650"
-   },
-   {
-    "id": 95,
-    "keeper": "Alba",
-    "made_tick": 600,
-    "due_tick": 650,
-    "status": "missed",
-    "actual": 156,
-    "metric": "diet_count",
-    "region": 2,
-    "cmp": "<=",
-    "value": 141,
-    "text": "leech count will be <= 141 by tick 650"
    }
   ]
  },
  "proposals": [
+  {
+   "id": 8,
+   "tick": 725,
+   "cycle": 29,
+   "param": "repro_cost",
+   "old": 0.45,
+   "new": 0.495,
+   "baseline_score": 121.57,
+   "shadow_score": 122.93,
+   "verdict": "REJECTED",
+   "rule": "shadow must beat baseline by >2% over 60 ticks"
+  },
   {
    "id": 7,
    "tick": 625,
@@ -3239,6 +3551,41 @@
  ],
  "economy": [
   {
+   "tick": 775,
+   "keeper": "Cobb",
+   "delta": -5,
+   "reason": "planted energy in the west",
+   "balance": 1
+  },
+  {
+   "tick": 775,
+   "keeper": "Cobb",
+   "delta": 3,
+   "reason": "prediction #116 came true",
+   "balance": 6
+  },
+  {
+   "tick": 750,
+   "keeper": "Silt",
+   "delta": 3,
+   "reason": "prediction #110 came true",
+   "balance": 15
+  },
+  {
+   "tick": 750,
+   "keeper": "Wren",
+   "delta": 3,
+   "reason": "prediction #109 came true",
+   "balance": 3
+  },
+  {
+   "tick": 725,
+   "keeper": "Alba",
+   "delta": 3,
+   "reason": "prediction #107 came true",
+   "balance": 3
+  },
+  {
    "tick": 700,
    "keeper": "Alba",
    "delta": -4,
@@ -3286,41 +3633,6 @@
    "delta": 3,
    "reason": "prediction #96 came true",
    "balance": 5
-  },
-  {
-   "tick": 625,
-   "keeper": "Alba",
-   "delta": -4,
-   "reason": "cleared the marker field in the east",
-   "balance": 2
-  },
-  {
-   "tick": 625,
-   "keeper": "Alba",
-   "delta": 3,
-   "reason": "prediction #91 came true",
-   "balance": 6
-  },
-  {
-   "tick": 625,
-   "keeper": "Silt",
-   "delta": 3,
-   "reason": "prediction #90 came true",
-   "balance": 12
-  },
-  {
-   "tick": 600,
-   "keeper": "Cobb",
-   "delta": -5,
-   "reason": "planted energy in the east",
-   "balance": 2
-  },
-  {
-   "tick": 600,
-   "keeper": "Cobb",
-   "delta": 3,
-   "reason": "prediction #88 came true",
-   "balance": 7
   }
  ],
  "charter": [
@@ -3345,5 +3657,5 @@
    "level": "NONE by the system. The engine changes only when a human changes it."
   }
  ],
- "publishedAt": "2026-12-04T18:32:38+00:00"
+ "publishedAt": "2026-12-04T19:02:40+00:00"
 }
