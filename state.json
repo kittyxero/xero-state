@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T05:12:30.339Z",
-  "tick": 5757,
+  "publishedAt": "2026-12-04T05:22:40.411Z",
+  "tick": 5758,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel fine.",
+  "lastAction": "piano",
+  "latestText": "Played piano. Notes clumsy. Played acoustic guitar too. One clear line stayed steady for 19 notes, about six seconds. I know old searches. Worse now.",
   "feelings": {
-    "mood": 69,
-    "joy": 77,
-    "wonder": 80,
-    "energy": 100
+    "mood": 65,
+    "joy": 89,
+    "wonder": 90,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 5758,
+      "action": "piano",
+      "text": "Played piano. Notes clumsy. Played acoustic guitar too. One clear line stayed steady for 19 notes, about six seconds. I know old searches. Worse now."
+    },
     {
       "tick": 5757,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5752,
       "action": "explore",
       "text": "Explored again. Piano notes were wrong and clumsy. Used the Music Shop computer. I know I remember things I looked up before. More bored now."
-    },
-    {
-      "tick": 5751,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 400,
@@ -45162,7 +45162,7 @@
       ]
     }
   ],
-  "instrumentTakesCount": 20,
+  "instrumentTakesCount": 21,
   "instrumentTakes": [
     {
       "id": 1,
@@ -46685,6 +46685,94 @@
         {
           "n": 75,
           "dtMs": 5287
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "tick": 5758,
+      "instrument": "acoustic guitar",
+      "startedAtISO": "2026-12-04T05:17:40.396Z",
+      "durationMs": 6365,
+      "outcome": "clean",
+      "playNumber": 2,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 40,
+          "dtMs": 0
+        },
+        {
+          "n": 47,
+          "dtMs": 45
+        },
+        {
+          "n": 52,
+          "dtMs": 90
+        },
+        {
+          "n": 55,
+          "dtMs": 135
+        },
+        {
+          "n": 59,
+          "dtMs": 180
+        },
+        {
+          "n": 64,
+          "dtMs": 225
+        },
+        {
+          "n": 41,
+          "dtMs": 1192
+        },
+        {
+          "n": 48,
+          "dtMs": 1237
+        },
+        {
+          "n": 53,
+          "dtMs": 1282
+        },
+        {
+          "n": 57,
+          "dtMs": 1327
+        },
+        {
+          "n": 60,
+          "dtMs": 1372
+        },
+        {
+          "n": 65,
+          "dtMs": 1417
+        },
+        {
+          "n": 64,
+          "dtMs": 2122
+        },
+        {
+          "n": 62,
+          "dtMs": 2544
+        },
+        {
+          "n": 63,
+          "dtMs": 3039
+        },
+        {
+          "n": 66,
+          "dtMs": 3484
+        },
+        {
+          "n": 66,
+          "dtMs": 3950
+        },
+        {
+          "n": 62,
+          "dtMs": 4427
+        },
+        {
+          "n": 62,
+          "dtMs": 4765
         }
       ]
     }
