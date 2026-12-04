@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T15:42:50.470Z",
-  "tick": 5869,
+  "publishedAt": "2026-12-04T15:48:00.377Z",
+  "tick": 5870,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went out to explore. Birds are singing. I feel curious and good.",
+  "lastAction": "piano",
+  "latestText": "Went into the Music Shop. The bell jingled. Played 17 electric guitar notes in eight seconds. They came out wrong and clumsy. I kept trying. I feel good.",
   "feelings": {
-    "mood": 85,
-    "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "mood": 89,
+    "joy": 92,
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 5870,
+      "action": "piano",
+      "text": "Went into the Music Shop. The bell jingled. Played 17 electric guitar notes in eight seconds. They came out wrong and clumsy. I kept trying. I feel good."
+    },
     {
       "tick": 5869,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5864,
       "action": "computer",
       "text": "Sat at the desk and wrote piano_memory.js. It ran without errors and printed diary words. I know it can print stored words. I feel good."
-    },
-    {
-      "tick": 5863,
-      "action": "rest",
-      "text": "I rested again. I was not tired. I feel more bored this time."
     }
   ],
   "pianoTakesCount": 400,
@@ -45162,7 +45162,7 @@
       ]
     }
   ],
-  "instrumentTakesCount": 31,
+  "instrumentTakesCount": 32,
   "instrumentTakes": [
     {
       "id": 1,
@@ -47569,6 +47569,86 @@
         {
           "n": 77,
           "dtMs": 6133
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "tick": 5870,
+      "instrument": "electric guitar",
+      "startedAtISO": "2026-12-04T15:42:50.495Z",
+      "durationMs": 7727,
+      "outcome": "clumsy",
+      "playNumber": 3,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 45,
+          "dtMs": 0
+        },
+        {
+          "n": 52,
+          "dtMs": 90
+        },
+        {
+          "n": 57,
+          "dtMs": 180
+        },
+        {
+          "n": 60,
+          "dtMs": 270
+        },
+        {
+          "n": 64,
+          "dtMs": 360
+        },
+        {
+          "n": 69,
+          "dtMs": 450
+        },
+        {
+          "n": 67,
+          "dtMs": 1006
+        },
+        {
+          "n": 68,
+          "dtMs": 1797
+        },
+        {
+          "n": 69,
+          "dtMs": 2570
+        },
+        {
+          "n": 68,
+          "dtMs": 3314
+        },
+        {
+          "n": 70,
+          "dtMs": 4514
+        },
+        {
+          "n": 38,
+          "dtMs": 5677
+        },
+        {
+          "n": 45,
+          "dtMs": 5767
+        },
+        {
+          "n": 50,
+          "dtMs": 5857
+        },
+        {
+          "n": 54,
+          "dtMs": 5947
+        },
+        {
+          "n": 57,
+          "dtMs": 6037
+        },
+        {
+          "n": 62,
+          "dtMs": 6127
         }
       ]
     }
