@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T13:03:55.423Z",
-  "tick": 5840,
+  "publishedAt": "2026-12-04T13:09:00.392Z",
+  "tick": 5841,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I went out to explore. Birds are singing. I feel good and curious.",
   "feelings": {
-    "mood": 73,
-    "joy": 83,
-    "wonder": 79,
-    "energy": 100
+    "mood": 78,
+    "joy": 89,
+    "wonder": 96,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 5841,
+      "action": "explore",
+      "text": "I went out to explore. Birds are singing. I feel good and curious."
+    },
     {
       "tick": 5840,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5835,
       "action": "piano",
       "text": "I played piano. Its notes were clumsy. I mixed flute, violin, and guitar takes on the computer. I know mixing takes makes one piece."
-    },
-    {
-      "tick": 5834,
-      "action": "rest",
-      "text": "I rested for a while. I feel good. Not tired."
     }
   ],
   "pianoTakesCount": 400,
