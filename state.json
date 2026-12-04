@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T03:09:30.343Z",
-  "tick": 5734,
+  "publishedAt": "2026-12-04T03:14:30.530Z",
+  "tick": 5735,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "The door bell jingled. I played the ukulele again. Fifteen notes in seven seconds. One line came out clean and steady. I kept playing. Still good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played my piano. The notes came out wrong and clumsy. Looked something up on the computer. I already knew it. Slept and dreamed.",
   "feelings": {
-    "mood": 76,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "mood": 77,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5735,
+      "action": "sleep",
+      "text": "Played my piano. The notes came out wrong and clumsy. Looked something up on the computer. I already knew it. Slept and dreamed."
+    },
     {
       "tick": 5734,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 5731,
       "action": "piano",
       "text": "I played piano. The notes came out wrong and clumsy. I mixed four takes at the desk. I know mixing takes makes one piece."
-    },
-    {
-      "tick": 5730,
-      "action": "computer",
-      "text": "The door sounded as I went in. I worked on piano_memory.js and ran it. I know repeated searches stay in my memory. This was more boring."
     }
   ],
   "pianoTakesCount": 400,
