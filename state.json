@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T00:45:50.386Z",
-  "tick": 5707,
+  "publishedAt": "2026-12-04T00:51:00.406Z",
+  "tick": 5708,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored for a while. Crickets sounded outside. I feel good. Nothing new.",
+  "lastAction": "piano",
+  "latestText": "Played 23 viola notes for 15 seconds. One line was clean and steady. I know I remember things I look up again.",
   "feelings": {
-    "mood": 78,
-    "joy": 89,
-    "wonder": 97,
-    "energy": 86
+    "mood": 82,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 5708,
+      "action": "piano",
+      "text": "Played 23 viola notes for 15 seconds. One line was clean and steady. I know I remember things I look up again."
+    },
     {
       "tick": 5707,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5702,
       "action": "piano",
       "text": "The bell jingled. I played the drum kit again: 24 hits in six seconds. They were uneven and clumsy. I kept trying. More bored now."
-    },
-    {
-      "tick": 5701,
-      "action": "listen",
-      "text": "I listened outside. Crickets are sounding. I feel good."
     }
   ],
   "pianoTakesCount": 400,
@@ -45162,7 +45162,7 @@
       ]
     }
   ],
-  "instrumentTakesCount": 17,
+  "instrumentTakesCount": 18,
   "instrumentTakes": [
     {
       "id": 1,
@@ -46437,6 +46437,110 @@
         {
           "n": 36,
           "dtMs": 4074
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "tick": 5708,
+      "instrument": "viola",
+      "startedAtISO": "2026-12-04T00:45:50.374Z",
+      "durationMs": 15474,
+      "outcome": "clean",
+      "playNumber": 2,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 63,
+          "dtMs": 0
+        },
+        {
+          "n": 63,
+          "dtMs": 739
+        },
+        {
+          "n": 68,
+          "dtMs": 1241
+        },
+        {
+          "n": 66,
+          "dtMs": 1845
+        },
+        {
+          "n": 66,
+          "dtMs": 2224
+        },
+        {
+          "n": 67,
+          "dtMs": 3090
+        },
+        {
+          "n": 70,
+          "dtMs": 3992
+        },
+        {
+          "n": 75,
+          "dtMs": 4746
+        },
+        {
+          "n": 71,
+          "dtMs": 5290
+        },
+        {
+          "n": 70,
+          "dtMs": 6047
+        },
+        {
+          "n": 63,
+          "dtMs": 6609
+        },
+        {
+          "n": 65,
+          "dtMs": 7029
+        },
+        {
+          "n": 67,
+          "dtMs": 7449
+        },
+        {
+          "n": 70,
+          "dtMs": 7869
+        },
+        {
+          "n": 67,
+          "dtMs": 8289
+        },
+        {
+          "n": 65,
+          "dtMs": 8709
+        },
+        {
+          "n": 63,
+          "dtMs": 9129
+        },
+        {
+          "n": 61,
+          "dtMs": 9549
+        },
+        {
+          "n": 63,
+          "dtMs": 10644
+        },
+        {
+          "n": 61,
+          "dtMs": 11553
+        },
+        {
+          "n": 60,
+          "dtMs": 12130
+        },
+        {
+          "n": 56,
+          "dtMs": 12872
+        },
+        {
+          "n": 54,
+          "dtMs": 13874
         }
       ]
     }
