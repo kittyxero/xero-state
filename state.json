@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T05:27:50.440Z",
-  "tick": 5759,
+  "publishedAt": "2026-12-04T05:33:00.358Z",
+  "tick": 5760,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to crickets outside. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I rested. I feel good. I am not tired.",
   "feelings": {
-    "mood": 74,
+    "mood": 77,
     "joy": 97,
-    "wonder": 91,
-    "energy": 85
+    "wonder": 85,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5760,
+      "action": "rest",
+      "text": "I rested. I feel good. I am not tired."
+    },
     {
       "tick": 5759,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 5754,
       "action": "sleep",
       "text": "I played piano. The notes came out wrong and clumsy. I know what I searched before. I slept and dreamed. More bored now."
-    },
-    {
-      "tick": 5753,
-      "action": "piano",
-      "text": "Played piano. Notes clumsy. Mixed four takes at the mixing desk: flute, violin, viola, ukulele. 78 notes, about 16 seconds. I know I remember old searches."
     }
   ],
   "pianoTakesCount": 400,
