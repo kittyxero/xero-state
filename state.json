@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T14:51:40.382Z",
-  "tick": 5859,
+  "publishedAt": "2026-12-04T14:56:50.371Z",
+  "tick": 5860,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I chose to explore. Birds are singing outside. I feel curious and good.",
+  "lastAction": "rest",
+  "latestText": "I chose to rest. I was not tired. I feel good, but a little bored.",
   "feelings": {
-    "mood": 78,
+    "mood": 81,
     "joy": 89,
-    "wonder": 97,
-    "energy": 86
+    "wonder": 91,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5860,
+      "action": "rest",
+      "text": "I chose to rest. I was not tired. I feel good, but a little bored."
+    },
     {
       "tick": 5859,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5854,
       "action": "piano",
       "text": "The bell jingled. I played 23 viola notes in 16 seconds. One line came out clean and steady. I kept playing. More boring this time."
-    },
-    {
-      "tick": 5853,
-      "action": "explore",
-      "text": "Explored again. Saw North Lane. The library and flower shop are on it. It was more boring this time."
     }
   ],
   "pianoTakesCount": 400,
