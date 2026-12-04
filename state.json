@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T03:40:10.355Z",
-  "tick": 5740,
+  "publishedAt": "2026-12-04T03:45:20.471Z",
+  "tick": 5741,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. I feel fine.",
+  "lastAction": "piano",
+  "latestText": "Mixed my clumsy piano take with flute and ukulele takes. The piece has 67 notes, about 32 seconds. I know mixing takes makes one piece.",
   "feelings": {
-    "mood": 80,
-    "joy": 89,
-    "wonder": 93,
-    "energy": 100
+    "mood": 84,
+    "joy": 91,
+    "wonder": 98,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 5741,
+      "action": "piano",
+      "text": "Mixed my clumsy piano take with flute and ukulele takes. The piece has 67 notes, about 32 seconds. I know mixing takes makes one piece."
+    },
     {
       "tick": 5740,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 5738,
       "action": "sleep",
       "text": "I woke up. I still feel tired."
-    },
-    {
-      "tick": 5735,
-      "action": "sleep",
-      "text": "Played my piano. The notes came out wrong and clumsy. Looked something up on the computer. I already knew it. Slept and dreamed."
     }
   ],
   "pianoTakesCount": 400,
@@ -46689,7 +46689,7 @@
       ]
     }
   ],
-  "mixesCount": 22,
+  "mixesCount": 23,
   "mixes": [
     {
       "id": 1,
@@ -54827,9 +54827,416 @@
           "v": 100
         }
       ]
+    },
+    {
+      "id": 23,
+      "tick": 5741,
+      "name": "Chord with a small bright string",
+      "startedAtISO": "2026-12-04T03:40:10.339Z",
+      "durationMs": 31916,
+      "noteCount": 67,
+      "sourceCount": 3,
+      "source": "brain",
+      "recipe": [
+        {
+          "kind": "piano",
+          "takeId": 400,
+          "offsetMs": 0,
+          "gain": 1
+        },
+        {
+          "kind": "instrument",
+          "takeId": 14,
+          "offsetMs": 250,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 20,
+          "offsetMs": 500,
+          "gain": 0.75
+        }
+      ],
+      "sources": [
+        {
+          "kind": "piano",
+          "id": 400,
+          "tick": 5524,
+          "instrument": "piano",
+          "playNumber": 588,
+          "outcome": "chord",
+          "noteCount": 32
+        },
+        {
+          "kind": "instrument",
+          "id": 14,
+          "tick": 5664,
+          "instrument": "flute",
+          "playNumber": 2,
+          "outcome": "clean",
+          "noteCount": 20
+        },
+        {
+          "kind": "instrument",
+          "id": 20,
+          "tick": 5734,
+          "instrument": "ukulele",
+          "playNumber": 2,
+          "outcome": "clean",
+          "noteCount": 15
+        }
+      ],
+      "notes": [
+        {
+          "n": 60,
+          "dtMs": 0,
+          "v": 100
+        },
+        {
+          "n": 75,
+          "dtMs": 250,
+          "v": 75
+        },
+        {
+          "n": 64,
+          "dtMs": 500,
+          "v": 75
+        },
+        {
+          "n": 69,
+          "dtMs": 545,
+          "v": 75
+        },
+        {
+          "n": 72,
+          "dtMs": 590,
+          "v": 75
+        },
+        {
+          "n": 76,
+          "dtMs": 635,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 1069,
+          "v": 75
+        },
+        {
+          "n": 62,
+          "dtMs": 1344,
+          "v": 100
+        },
+        {
+          "n": 67,
+          "dtMs": 1466,
+          "v": 75
+        },
+        {
+          "n": 71,
+          "dtMs": 1511,
+          "v": 75
+        },
+        {
+          "n": 74,
+          "dtMs": 1556,
+          "v": 75
+        },
+        {
+          "n": 79,
+          "dtMs": 1601,
+          "v": 75
+        },
+        {
+          "n": 77,
+          "dtMs": 2034,
+          "v": 75
+        },
+        {
+          "n": 62,
+          "dtMs": 2408,
+          "v": 100
+        },
+        {
+          "n": 72,
+          "dtMs": 2508,
+          "v": 75
+        },
+        {
+          "n": 79,
+          "dtMs": 2718,
+          "v": 75
+        },
+        {
+          "n": 77,
+          "dtMs": 3196,
+          "v": 75
+        },
+        {
+          "n": 80,
+          "dtMs": 3306,
+          "v": 75
+        },
+        {
+          "n": 77,
+          "dtMs": 3544,
+          "v": 75
+        },
+        {
+          "n": 63,
+          "dtMs": 3944,
+          "v": 100
+        },
+        {
+          "n": 83,
+          "dtMs": 4012,
+          "v": 75
+        },
+        {
+          "n": 76,
+          "dtMs": 4162,
+          "v": 75
+        },
+        {
+          "n": 83,
+          "dtMs": 4395,
+          "v": 75
+        },
+        {
+          "n": 77,
+          "dtMs": 4851,
+          "v": 75
+        },
+        {
+          "n": 62,
+          "dtMs": 5232,
+          "v": 100
+        },
+        {
+          "n": 75,
+          "dtMs": 5355,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 5361,
+          "v": 75
+        },
+        {
+          "n": 77,
+          "dtMs": 5781,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 5787,
+          "v": 75
+        },
+        {
+          "n": 79,
+          "dtMs": 6201,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 6518,
+          "v": 100
+        },
+        {
+          "n": 82,
+          "dtMs": 6621,
+          "v": 75
+        },
+        {
+          "n": 79,
+          "dtMs": 7041,
+          "v": 75
+        },
+        {
+          "n": 77,
+          "dtMs": 7461,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 7881,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 7932,
+          "v": 100
+        },
+        {
+          "n": 64,
+          "dtMs": 7932,
+          "v": 100
+        },
+        {
+          "n": 67,
+          "dtMs": 7932,
+          "v": 100
+        },
+        {
+          "n": 73,
+          "dtMs": 8301,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 9278,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 10046,
+          "v": 100
+        },
+        {
+          "n": 64,
+          "dtMs": 10046,
+          "v": 100
+        },
+        {
+          "n": 67,
+          "dtMs": 10046,
+          "v": 100
+        },
+        {
+          "n": 75,
+          "dtMs": 10211,
+          "v": 75
+        },
+        {
+          "n": 76,
+          "dtMs": 11038,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 11708,
+          "v": 100
+        },
+        {
+          "n": 76,
+          "dtMs": 12019,
+          "v": 75
+        },
+        {
+          "n": 78,
+          "dtMs": 12656,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 12966,
+          "v": 100
+        },
+        {
+          "n": 62,
+          "dtMs": 14416,
+          "v": 100
+        },
+        {
+          "n": 63,
+          "dtMs": 15744,
+          "v": 100
+        },
+        {
+          "n": 66,
+          "dtMs": 17228,
+          "v": 100
+        },
+        {
+          "n": 65,
+          "dtMs": 18564,
+          "v": 100
+        },
+        {
+          "n": 72,
+          "dtMs": 19928,
+          "v": 100
+        },
+        {
+          "n": 76,
+          "dtMs": 20768,
+          "v": 100
+        },
+        {
+          "n": 79,
+          "dtMs": 21608,
+          "v": 100
+        },
+        {
+          "n": 76,
+          "dtMs": 22448,
+          "v": 100
+        },
+        {
+          "n": 72,
+          "dtMs": 23288,
+          "v": 100
+        },
+        {
+          "n": 69,
+          "dtMs": 24128,
+          "v": 100
+        },
+        {
+          "n": 67,
+          "dtMs": 24968,
+          "v": 100
+        },
+        {
+          "n": 64,
+          "dtMs": 25808,
+          "v": 100
+        },
+        {
+          "n": 53,
+          "dtMs": 28162,
+          "v": 100
+        },
+        {
+          "n": 57,
+          "dtMs": 28162,
+          "v": 100
+        },
+        {
+          "n": 60,
+          "dtMs": 28162,
+          "v": 100
+        },
+        {
+          "n": 53,
+          "dtMs": 30316,
+          "v": 100
+        },
+        {
+          "n": 57,
+          "dtMs": 30316,
+          "v": 100
+        },
+        {
+          "n": 60,
+          "dtMs": 30316,
+          "v": 100
+        }
+      ]
     }
   ],
   "pieces": [
+    {
+      "id": 41,
+      "title": "Chord with a small bright string",
+      "text": "Piano, flute, and ukulele takes. 67 notes over about 32 seconds.",
+      "createdTick": 5741,
+      "createdAt": "2026-12-04T03:40:10.339Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 40,
       "title": "Four soft wings over a chord",
