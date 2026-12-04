@@ -1,15 +1,15 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T09:39:00.339Z",
-  "tick": 5803,
+  "publishedAt": "2026-12-04T09:44:00.426Z",
+  "tick": 5804,
   "townName": null,
   "asleep": true,
   "lastAction": "sleep",
   "latestText": "I went to sleep and dreamed. I played piano; the notes came out wrong and clumsy. I know I had looked that up before. I feel good.",
   "feelings": {
-    "mood": 85,
-    "joy": 98,
-    "wonder": 97,
+    "mood": 82,
+    "joy": 93,
+    "wonder": 91,
     "energy": 100
   },
   "recentDiary": [
@@ -57664,6 +57664,16 @@
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
       "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
       "errataFix": "Not yet fixed.",
+      "errataStatus": "unfixed"
+    },
+    {
+      "tick": 5804,
+      "claimText": "postbox reply gate: zero notes in the store 24h since production start — the gate cannot open until a note arrives",
+      "kind": "stuck",
+      "errataWhy": "The postbox reply capability is built and its gate is a visitor note in the store — and the store has held zero notes for 24 hours since production start (2026-12-03T09:21:30.340000+00:00). The gate cannot open; the capability is waiting on an input that has never arrived in this store.",
+      "errataWhat": "Stuck-forever (B3): a gate whose input never arrives.",
+      "errataCause": "Intake count stuck at zero. The intake path itself (leaveNote, dispatched by the town server) exists and has a live caller — what is missing is an arriving note, or an intake break upstream that only a real note can prove out.",
+      "errataFix": "Not yet fixed — the watcher flags only; repairs belong to the fix program, and any confirmed danger slip goes to Nathan.",
       "errataStatus": "unfixed"
     }
   ],
