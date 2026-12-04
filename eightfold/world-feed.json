@@ -3,25 +3,26 @@
  "version": 1,
  "world": {
   "name": "Avelath",
-  "tick": 14,
-  "season": "Autumn",
-  "year": 223,
-  "eraLabel": "Autumn, Year 223 of the Chronicle",
-  "totalPopulation": 8183477796,
+  "tick": 16,
+  "season": "Spring",
+  "year": 224,
+  "eraLabel": "Spring, Year 224 of the Chronicle",
+  "totalPopulation": 8057434686,
   "townsAlive": 15,
-  "zombiesActive": 23689067,
-  "infectedActive": 70386549,
-  "cureProgress": 28.4,
+  "zombiesActive": 86555074,
+  "infectedActive": 195378626,
+  "cureProgress": 59.5,
   "pathogen": {
-   "name": "Crimson Shiver (the Rising) — Swift strain",
+   "name": "Crimson Shiver (the Rising) — Gilded strain",
    "kind": "zombie",
    "traits": [
-    "water-crossing"
+    "water-crossing",
+    "swift-conversion"
    ],
-   "mutations": 1,
+   "mutations": 2,
    "originTown": "Ashugard"
   },
-  "publishedAt": "2026-12-04T21:10:01+00:00"
+  "publishedAt": "2026-12-04T21:10:04+00:00"
  },
  "map": {
   "regions": [
@@ -189,10 +190,10 @@
    "region": "High steppe",
    "x": 40.9,
    "y": 11.1,
-   "population": 872480899,
-   "healthy": 865501052,
-   "infected": 6979847,
-   "zombies": 0,
+   "population": 875808347,
+   "healthy": 856222118,
+   "infected": 14174592,
+   "zombies": 5411637,
    "culture": "Emberkin",
    "specialty": "fishing",
    "government": "monarchy",
@@ -200,16 +201,18 @@
    "mood": 100,
    "moodLabel": "joyful",
    "foodMonths": 14.0,
-   "wealth": 208,
+   "wealth": 204,
    "techs": [],
    "status": "besieged",
    "foundedLabel": "founded 85 years before the Chronicle by Emberkin settlers seeking fishing",
-   "measures": [],
+   "measures": [
+    "quarantine"
+   ],
    "scars": [],
    "notableOfMoment": {
-    "name": "Tamsin Thorn",
-    "role": "merchant",
-    "line": "Came to Braneholm and took up the work of a merchant."
+    "name": "Emric Ash",
+    "role": "ruler",
+    "line": "Braneholm holds its breath: 19,586,229 afflicted, cure at 60%. I am a ruler; I do what I can."
    }
   },
   {
@@ -218,8 +221,8 @@
    "region": "Ember marsh",
    "x": 92.0,
    "y": 14.7,
-   "population": 731324796,
-   "healthy": 731324796,
+   "population": 734162434,
+   "healthy": 734162434,
    "infected": 0,
    "zombies": 0,
    "culture": "Saltborn",
@@ -228,7 +231,7 @@
    "faith": "the First Sower",
    "mood": 100,
    "moodLabel": "joyful",
-   "foodMonths": 10.1,
+   "foodMonths": 10.2,
    "wealth": 139,
    "techs": [],
    "status": "thriving",
@@ -236,9 +239,9 @@
    "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Ilsa Stone",
-    "role": "merchant",
-    "line": "Came to Rynomar and took up the work of a merchant."
+    "name": "Yara Briar",
+    "role": "agitator",
+    "line": "Came to Rynomar and took up the work of a agitator."
    }
   },
   {
@@ -247,18 +250,18 @@
    "region": "Ember reach",
    "x": 18.5,
    "y": 50.4,
-   "population": 677690742,
-   "healthy": 639528936,
-   "infected": 27517168,
-   "zombies": 10644638,
+   "population": 638233635,
+   "healthy": 520995298,
+   "infected": 81282226,
+   "zombies": 35956111,
    "culture": "Riverine",
    "specialty": "scholarship",
    "government": "elder circle",
    "faith": "the Stone Witness",
    "mood": 100,
    "moodLabel": "joyful",
-   "foodMonths": 7.7,
-   "wealth": 192,
+   "foodMonths": 3.3,
+   "wealth": 188,
    "techs": [
     "Road Crews"
    ],
@@ -270,9 +273,9 @@
    ],
    "scars": [],
    "notableOfMoment": {
-    "name": "Odette Nettle",
-    "role": "scholar",
-    "line": "Came to Ashugard and took up the work of a scholar."
+    "name": "Wend Lark",
+    "role": "ruler",
+    "line": "Came to Ashugard and took up the work of a ruler."
    }
   },
   {
@@ -281,17 +284,17 @@
    "region": "Whisper reach",
    "x": 59.8,
    "y": 49.2,
-   "population": 610513468,
-   "healthy": 610513468,
+   "population": 613205825,
+   "healthy": 613205825,
    "infected": 0,
    "zombies": 0,
    "culture": "Riverine",
    "specialty": "faith",
    "government": "monarchy",
    "faith": "the Quiet Star",
-   "mood": 84,
+   "mood": 87,
    "moodLabel": "joyful",
-   "foodMonths": 10.0,
+   "foodMonths": 10.3,
    "wealth": 62,
    "techs": [],
    "status": "thriving",
@@ -299,9 +302,9 @@
    "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Yara Lark",
-    "role": "merchant",
-    "line": "Good days in Feniley. Even the pigeons look pleased."
+    "name": "Soren Elm",
+    "role": "ruler",
+    "line": "Came to Feniley and took up the work of a ruler."
    }
   },
   {
@@ -310,8 +313,8 @@
    "region": "High wastes",
    "x": 72.7,
    "y": 42.3,
-   "population": 428340037,
-   "healthy": 428340037,
+   "population": 429996366,
+   "healthy": 429996366,
    "infected": 0,
    "zombies": 0,
    "culture": "Lowland",
@@ -320,7 +323,7 @@
    "faith": "no single faith",
    "mood": 100,
    "moodLabel": "joyful",
-   "foodMonths": 9.9,
+   "foodMonths": 10.1,
    "wealth": 77,
    "techs": [],
    "status": "thriving",
@@ -328,9 +331,9 @@
    "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Dessa Elm",
-    "role": "healer",
-    "line": "Came to Selafell and took up the work of a healer."
+    "name": "Wend Hale",
+    "role": "ruler",
+    "line": "Came to Selafell and took up the work of a ruler."
    }
   },
   {
@@ -339,10 +342,10 @@
    "region": "High steppe",
    "x": 20.6,
    "y": 8.1,
-   "population": 297053216,
-   "healthy": 296162057,
-   "infected": 891159,
-   "zombies": 0,
+   "population": 298015722,
+   "healthy": 295502029,
+   "infected": 1821825,
+   "zombies": 691868,
    "culture": "Saltborn",
    "specialty": "farming",
    "government": "monarchy",
@@ -350,16 +353,19 @@
    "mood": 100,
    "moodLabel": "joyful",
    "foodMonths": 14.0,
-   "wealth": 133,
+   "wealth": 129,
    "techs": [],
    "status": "besieged",
    "foundedLabel": "founded 97 years before the Chronicle by Saltborn settlers seeking farming",
-   "measures": [],
+   "measures": [
+    "quarantine",
+    "routes-closed"
+   ],
    "scars": [],
    "notableOfMoment": {
-    "name": "Perrin Cobble",
-    "role": "elder",
-    "line": "Came to Coroton and took up the work of a elder."
+    "name": "Ula Ink",
+    "role": "priest",
+    "line": "Came to Coroton and took up the work of a priest."
    }
   },
   {
@@ -368,8 +374,8 @@
    "region": "Ember marsh",
    "x": 82.5,
    "y": 7.7,
-   "population": 701361576,
-   "healthy": 701361576,
+   "population": 704925376,
+   "healthy": 704925376,
    "infected": 0,
    "zombies": 0,
    "culture": "Riverine",
@@ -378,17 +384,20 @@
    "faith": "the First Sower",
    "mood": 100,
    "moodLabel": "joyful",
-   "foodMonths": 9.9,
-   "wealth": 216,
+   "foodMonths": 10.6,
+   "wealth": 212,
    "techs": [],
    "status": "thriving",
    "foundedLabel": "founded 133 years before the Chronicle by Riverine settlers seeking craft",
-   "measures": [],
+   "measures": [
+    "quarantine",
+    "routes-closed"
+   ],
    "scars": [],
    "notableOfMoment": {
-    "name": "Hob Hale",
-    "role": "healer",
-    "line": "Good days in Belemar. Even the pigeons look pleased."
+    "name": "Hob Oat",
+    "role": "scholar",
+    "line": "Came to Belemar and took up the work of a scholar."
    }
   },
   {
@@ -397,18 +406,18 @@
    "region": "Ember reach",
    "x": 11.0,
    "y": 49.2,
-   "population": 443698807,
-   "healthy": 399580156,
-   "infected": 31074222,
-   "zombies": 13044429,
+   "population": 416462509,
+   "healthy": 287446243,
+   "infected": 87567339,
+   "zombies": 41448927,
    "culture": "Emberkin",
    "specialty": "healing",
    "government": "monarchy",
    "faith": "the Stone Witness",
-   "mood": 100,
+   "mood": 99,
    "moodLabel": "joyful",
-   "foodMonths": 6.9,
-   "wealth": 167,
+   "foodMonths": 2.4,
+   "wealth": 163,
    "techs": [
     "Herbalism",
     "Medicine"
@@ -420,9 +429,9 @@
    ],
    "scars": [],
    "notableOfMoment": {
-    "name": "Odette Kettle",
-    "role": "healer",
-    "line": "Came to Valiton and took up the work of a healer."
+    "name": "Ula Elm",
+    "role": "ruler",
+    "line": "Came to Valiton and took up the work of a ruler."
    }
   },
   {
@@ -431,17 +440,17 @@
    "region": "Whisper reach",
    "x": 48.7,
    "y": 47.3,
-   "population": 409502550,
-   "healthy": 409502550,
+   "population": 411067604,
+   "healthy": 411067604,
    "infected": 0,
    "zombies": 0,
    "culture": "Emberkin",
    "specialty": "healing",
    "government": "theocracy",
    "faith": "the Stone Witness",
-   "mood": 97,
+   "mood": 100,
    "moodLabel": "joyful",
-   "foodMonths": 7.5,
+   "foodMonths": 7.6,
    "wealth": 117,
    "techs": [
     "Herbalism"
@@ -451,9 +460,9 @@
    "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Elowen Pine",
-    "role": "scholar",
-    "line": "Came to Galimar and took up the work of a scholar."
+    "name": "Dessa Quarry",
+    "role": "ruler",
+    "line": "Came to Galimar and took up the work of a ruler."
    }
   },
   {
@@ -462,8 +471,8 @@
    "region": "High wastes",
    "x": 74.8,
    "y": 53.4,
-   "population": 463989925,
-   "healthy": 463989925,
+   "population": 465473764,
+   "healthy": 465473764,
    "infected": 0,
    "zombies": 0,
    "culture": "Hillfolk",
@@ -472,7 +481,7 @@
    "faith": "the Quiet Star",
    "mood": 100,
    "moodLabel": "joyful",
-   "foodMonths": 12.2,
+   "foodMonths": 12.9,
    "wealth": 197,
    "techs": [],
    "status": "thriving",
@@ -480,9 +489,9 @@
    "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Ilsa Lark",
-    "role": "merchant",
-    "line": "Came to Rynushaw and took up the work of a merchant."
+    "name": "Vera Pine",
+    "role": "ruler",
+    "line": "Came to Rynushaw and took up the work of a ruler."
    }
   },
   {
@@ -491,20 +500,20 @@
    "region": "Ember reach",
    "x": 9.6,
    "y": 53.2,
-   "population": 885224317,
-   "healthy": 885224317,
-   "infected": 0,
+   "population": 837062491,
+   "healthy": 834551304,
+   "infected": 2511187,
    "zombies": 0,
    "culture": "Thornwise",
    "specialty": "scholarship",
    "government": "elder circle",
    "faith": "the Stone Witness",
-   "mood": 99,
+   "mood": 95,
    "moodLabel": "joyful",
-   "foodMonths": 9.3,
-   "wealth": 118,
+   "foodMonths": 4.6,
+   "wealth": 114,
    "techs": [],
-   "status": "thriving",
+   "status": "besieged",
    "foundedLabel": "founded 223 years before the Chronicle by Thornwise settlers seeking scholarship",
    "measures": [
     "quarantine",
@@ -512,9 +521,9 @@
    ],
    "scars": [],
    "notableOfMoment": {
-    "name": "Vera Kettle",
-    "role": "healer",
-    "line": "Good days in Fenumar. Even the pigeons look pleased."
+    "name": "Vera Briar",
+    "role": "ruler",
+    "line": "Came to Fenumar and took up the work of a ruler."
    }
   },
   {
@@ -523,27 +532,30 @@
    "region": "High steppe",
    "x": 32.8,
    "y": 5.2,
-   "population": 757381539,
-   "healthy": 755109395,
-   "infected": 2272144,
-   "zombies": 0,
+   "population": 760066735,
+   "healthy": 753657686,
+   "infected": 4645024,
+   "zombies": 1764025,
    "culture": "Saltborn",
    "specialty": "trade",
    "government": "theocracy",
    "faith": "the First Sower",
-   "mood": 97,
+   "mood": 94,
    "moodLabel": "joyful",
    "foodMonths": 14.0,
-   "wealth": 56,
+   "wealth": 52,
    "techs": [],
    "status": "besieged",
    "foundedLabel": "founded 44 years before the Chronicle by Saltborn settlers seeking trade",
-   "measures": [],
+   "measures": [
+    "quarantine",
+    "routes-closed"
+   ],
    "scars": [],
    "notableOfMoment": {
-    "name": "Kessa Gorse",
-    "role": "scholar",
-    "line": "Came to Toruwick and took up the work of a scholar."
+    "name": "Quill Quarry",
+    "role": "ruler",
+    "line": "Came to Toruwick and took up the work of a ruler."
    }
   },
   {
@@ -552,18 +564,18 @@
    "region": "Ember reach",
    "x": 22.7,
    "y": 40.7,
-   "population": 550669837,
-   "healthy": 549017828,
-   "infected": 1652009,
-   "zombies": 0,
+   "population": 520733675,
+   "healthy": 516074736,
+   "infected": 3376433,
+   "zombies": 1282506,
    "culture": "Riverine",
    "specialty": "craft",
    "government": "council",
    "faith": "the Quiet Star",
-   "mood": 68,
+   "mood": 64,
    "moodLabel": "content",
-   "foodMonths": 10.2,
-   "wealth": 45,
+   "foodMonths": 6.0,
+   "wealth": 41,
    "techs": [],
    "status": "besieged",
    "foundedLabel": "founded 224 years before the Chronicle by Riverine settlers seeking craft",
@@ -573,9 +585,9 @@
    ],
    "scars": [],
    "notableOfMoment": {
-    "name": "Doran Ink",
-    "role": "merchant",
-    "line": "Doran Ink, merchant of Noroley, greedy to the bone, smuggles goods past the closed road into Toruwick — and carries Crimson Shiver (the Rising) with them. 2,272,144 infected."
+    "name": "Yara Kettle",
+    "role": "ruler",
+    "line": "Came to Noroley and took up the work of a ruler."
    }
   },
   {
@@ -584,17 +596,17 @@
    "region": "Whisper reach",
    "x": 60.8,
    "y": 57.0,
-   "population": 314115103,
-   "healthy": 314115103,
+   "population": 315483241,
+   "healthy": 315483241,
    "infected": 0,
    "zombies": 0,
    "culture": "Thornwise",
    "specialty": "healing",
    "government": "council",
    "faith": "the Quiet Star",
-   "mood": 84,
+   "mood": 85,
    "moodLabel": "joyful",
-   "foodMonths": 9.9,
+   "foodMonths": 10.4,
    "wealth": 73,
    "techs": [
     "Medicine"
@@ -604,9 +616,9 @@
    "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Fenn Gorse",
-    "role": "healer",
-    "line": "Came to Seliholm and took up the work of a healer."
+    "name": "Perrin Quarry",
+    "role": "ruler",
+    "line": "Came to Seliholm and took up the work of a ruler."
    }
   },
   {
@@ -615,30 +627,30 @@
    "region": "Ember reach",
    "x": 12.6,
    "y": 55.6,
-   "population": 40130984,
-   "healthy": 40130984,
+   "population": 36736962,
+   "healthy": 36736962,
    "infected": 0,
    "zombies": 0,
    "culture": "Thornwise-daughters",
    "specialty": "scholarship",
    "government": "elder circle",
    "faith": "the Stone Witness",
-   "mood": 89,
+   "mood": 80,
    "moodLabel": "joyful",
-   "foodMonths": 2.0,
+   "foodMonths": 0.2,
    "wealth": 124,
    "techs": [
     "Herbalism"
    ],
-   "status": "thriving",
+   "status": "hungry",
    "foundedLabel": "founded this year by settlers out of Fenumar",
    "measures": [],
    "scars": [
     "Meteor Scar — the Night the Sky Fell"
    ],
    "notableOfMoment": {
-    "name": "Lior Elm",
-    "role": "priest",
+    "name": "Yara Kettle",
+    "role": "merchant",
     "line": "Walked out of Fenumar to found Ashegard."
    }
   }
@@ -653,7 +665,7 @@
     "cautious"
    ],
    "followers": 0,
-   "diary": "Braneholm holds its breath: 6,979,847 afflicted, cure at 28%. I am a ruler; I do what I can."
+   "diary": "Braneholm holds its breath: 19,586,229 afflicted, cure at 60%. I am a ruler; I do what I can."
   },
   {
    "name": "Zev Elm",
@@ -1148,7 +1160,7 @@
     "smuggler"
    ],
    "followers": 0,
-   "diary": "Good days in Fenumar. Even the pigeons look pleased."
+   "diary": "Fenumar holds its breath: 2,511,187 afflicted, cure at 60%. I am a healer; I do what I can."
   },
   {
    "name": "Joren Nettle",
@@ -1236,7 +1248,7 @@
     "greedy"
    ],
    "followers": 0,
-   "diary": "Doran Ink, merchant of Noroley, greedy to the bone, smuggles goods past the closed road into Toruwick — and carries Crimson Shiver (the Rising) with them. 2,272,144 infected."
+   "diary": "Doran Ink, merchant of Noroley, greedy to the bone, smuggles goods past the closed road into Fenumar — and carries Crimson Shiver (the Rising) with them. 2,511,187 infected."
   },
   {
    "name": "Elowen Juniper",
@@ -1328,6 +1340,150 @@
   }
  ],
  "chronicle": [
+  {
+   "tick": 16,
+   "when": "Spring, Year 224 of the Chronicle",
+   "kind": "prediction",
+   "text": "Elowen Cobble of Feniley predicts: Seliholm will be afflicted by Crimson Shiver (the Rising) within 4 seasons."
+  },
+  {
+   "tick": 16,
+   "when": "Spring, Year 224 of the Chronicle",
+   "kind": "prediction",
+   "text": "Scored: Odette Nettle's prediction — \"Ashugard will be afflicted by Amber Fever (the Rising) within 4 seasons\" — was CORRECT (actual: 117,238,337 afflicted)."
+  },
+  {
+   "tick": 16,
+   "when": "Spring, Year 224 of the Chronicle",
+   "kind": "prediction",
+   "text": "Scored: Odette Nettle's prediction — \"Valiton's people will pass 455,292,753 within 2 years\" — was WRONG (actual: 416462509)."
+  },
+  {
+   "tick": 16,
+   "when": "Spring, Year 224 of the Chronicle",
+   "kind": "festival",
+   "text": "A festival in Fenumar: full granaries (4.6 months) and high hearts."
+  },
+  {
+   "tick": 16,
+   "when": "Spring, Year 224 of the Chronicle",
+   "kind": "festival",
+   "text": "A festival in Ashugard: full granaries (3.3 months) and high hearts."
+  },
+  {
+   "tick": 16,
+   "when": "Spring, Year 224 of the Chronicle",
+   "kind": "festival",
+   "text": "A festival in Rynomar: full granaries (10.2 months) and high hearts."
+  },
+  {
+   "tick": 16,
+   "when": "Spring, Year 224 of the Chronicle",
+   "kind": "outbreak",
+   "text": "Crimson Shiver (the Rising) — Gilded strain: 195,378,626 infected, 86,555,074 risen across 7 towns. Cure at 60%."
+  },
+  {
+   "tick": 16,
+   "when": "Spring, Year 224 of the Chronicle",
+   "kind": "notable",
+   "text": "Doran Ink, merchant of Noroley, greedy to the bone, smuggles goods past the closed road into Fenumar — and carries Crimson Shiver (the Rising) with them. 2,511,187 infected."
+  },
+  {
+   "tick": 16,
+   "when": "Spring, Year 224 of the Chronicle",
+   "kind": "mutation",
+   "text": "The pathogen evolves (answer to the cure at 50%): Crimson Shiver (the Rising) — Gilded strain gains swift-conversion — the infected turn faster than the bells can toll. Mutation #2."
+  },
+  {
+   "tick": 16,
+   "when": "Spring, Year 224 of the Chronicle",
+   "kind": "cure",
+   "text": "The cure reaches 50% — gathered scholars and frightened towns pour wealth into it (60% and climbing)."
+  },
+  {
+   "tick": 15,
+   "when": "Winter, Year 223 of the Chronicle",
+   "kind": "proposal",
+   "text": "Council proposal: set quarantine_trigger from 0.81 to 0.891 — ADOPTED (shadow trial 12 ticks: baseline welfare 7,682,709,926 vs trial 7,682,709,926)."
+  },
+  {
+   "tick": 15,
+   "when": "Winter, Year 223 of the Chronicle",
+   "kind": "festival",
+   "text": "A festival in Seliholm: full granaries (10.0 months) and high hearts."
+  },
+  {
+   "tick": 15,
+   "when": "Winter, Year 223 of the Chronicle",
+   "kind": "festival",
+   "text": "A festival in Toruwick: full granaries (14.0 months) and high hearts."
+  },
+  {
+   "tick": 15,
+   "when": "Winter, Year 223 of the Chronicle",
+   "kind": "festival",
+   "text": "A festival in Feniley: full granaries (9.9 months) and high hearts."
+  },
+  {
+   "tick": 15,
+   "when": "Winter, Year 223 of the Chronicle",
+   "kind": "festival",
+   "text": "A festival in Ashugard: full granaries (3.1 months) and high hearts."
+  },
+  {
+   "tick": 15,
+   "when": "Winter, Year 223 of the Chronicle",
+   "kind": "festival",
+   "text": "A festival in Rynomar: full granaries (10.1 months) and high hearts."
+  },
+  {
+   "tick": 15,
+   "when": "Winter, Year 223 of the Chronicle",
+   "kind": "outbreak",
+   "text": "Crimson Shiver (the Rising) — Swift strain: 115,342,314 infected, 47,613,683 risen across 6 towns. Cure at 44%."
+  },
+  {
+   "tick": 15,
+   "when": "Winter, Year 223 of the Chronicle",
+   "kind": "measure",
+   "text": "Quill Quarry the ruler, cautious as ever, acts in Toruwick: quarantine, routes-closed imposed as Crimson Shiver (the Rising) closes in (2,272,144 afflicted)."
+  },
+  {
+   "tick": 15,
+   "when": "Winter, Year 223 of the Chronicle",
+   "kind": "measure",
+   "text": "Bram Ink the ruler, cautious as ever, acts in Belemar: quarantine, routes-closed imposed as Crimson Shiver (the Rising) closes in (0 afflicted)."
+  },
+  {
+   "tick": 15,
+   "when": "Winter, Year 223 of the Chronicle",
+   "kind": "measure",
+   "text": "Emric Hale the ruler, cautious as ever, acts in Coroton: quarantine, routes-closed imposed as Crimson Shiver (the Rising) closes in (891,159 afflicted)."
+  },
+  {
+   "tick": 15,
+   "when": "Winter, Year 223 of the Chronicle",
+   "kind": "measure",
+   "text": "Emric Ash the ruler, cautious as ever, acts in Braneholm: quarantine imposed as Crimson Shiver (the Rising) closes in (6,979,847 afflicted)."
+  },
+  {
+   "tick": 15,
+   "when": "Winter, Year 223 of the Chronicle",
+   "kind": "god",
+   "text": "Floods drown the Ember reach country: 49,891,138 dead across the region, harvests ruined."
+  },
+  {
+   "tick": 15,
+   "when": "Winter, Year 223 of the Chronicle",
+   "kind": "god",
+   "text": "Floods drown the Ember reach country: 50,909,325 dead across the region, harvests ruined."
+  },
+  {
+   "tick": 15,
+   "when": "Winter, Year 223 of the Chronicle",
+   "kind": "god",
+   "text": "Floods drown the Ember reach country: 51,948,291 dead across the region, harvests ruined."
+  },
   {
    "tick": 14,
    "when": "Autumn, Year 223 of the Chronicle",
@@ -1423,150 +1579,6 @@
    "when": "Autumn, Year 223 of the Chronicle",
    "kind": "cure",
    "text": "The cure reaches 25% — gathered scholars and frightened towns pour wealth into it (28% and climbing)."
-  },
-  {
-   "tick": 14,
-   "when": "Autumn, Year 223 of the Chronicle",
-   "kind": "god",
-   "text": "Floods drown the Ember reach country: 52,905,898 dead across the region, harvests ruined."
-  },
-  {
-   "tick": 13,
-   "when": "Summer, Year 223 of the Chronicle",
-   "kind": "festival",
-   "text": "A festival in Toruwick: full granaries (13.7 months) and high hearts."
-  },
-  {
-   "tick": 13,
-   "when": "Summer, Year 223 of the Chronicle",
-   "kind": "festival",
-   "text": "A festival in Valiton: full granaries (7.8 months) and high hearts."
-  },
-  {
-   "tick": 13,
-   "when": "Summer, Year 223 of the Chronicle",
-   "kind": "festival",
-   "text": "A festival in Belemar: full granaries (8.7 months) and high hearts."
-  },
-  {
-   "tick": 13,
-   "when": "Summer, Year 223 of the Chronicle",
-   "kind": "festival",
-   "text": "A festival in Coroton: full granaries (13.8 months) and high hearts."
-  },
-  {
-   "tick": 13,
-   "when": "Summer, Year 223 of the Chronicle",
-   "kind": "tech",
-   "text": "Ashugard invents Road Crews. The world is quietly different now."
-  },
-  {
-   "tick": 13,
-   "when": "Summer, Year 223 of the Chronicle",
-   "kind": "outbreak",
-   "text": "Crimson Shiver (the Rising): 35,042,930 infected, 11,777,364 risen across 2 towns. Cure at 14%."
-  },
-  {
-   "tick": 13,
-   "when": "Summer, Year 223 of the Chronicle",
-   "kind": "god",
-   "text": "The sky darkens over Ashugard. What rises there will not stay there."
-  },
-  {
-   "tick": 13,
-   "when": "Summer, Year 223 of the Chronicle",
-   "kind": "god",
-   "text": "A hand from the sky seeds Crimson Shiver (the Rising) in Ashugard: 13,773,944 infected at first count. The town does not yet know what it faces."
-  },
-  {
-   "tick": 12,
-   "when": "Spring, Year 223 of the Chronicle",
-   "kind": "prediction",
-   "text": "Odette Nettle of Ashugard predicts: Ashugard will be afflicted by Amber Fever (the Rising) within 4 seasons."
-  },
-  {
-   "tick": 12,
-   "when": "Spring, Year 223 of the Chronicle",
-   "kind": "prediction",
-   "text": "Scored: Quill Thorn's prediction — \"the grain price will exceed 10.5 within 2 years\" — was CORRECT (actual: 10.81)."
-  },
-  {
-   "tick": 12,
-   "when": "Spring, Year 223 of the Chronicle",
-   "kind": "festival",
-   "text": "A festival in Rynushaw: full granaries (10.4 months) and high hearts."
-  },
-  {
-   "tick": 12,
-   "when": "Spring, Year 223 of the Chronicle",
-   "kind": "faith",
-   "text": "The faith of Belemar (the First Sower) takes root in Braneholm."
-  },
-  {
-   "tick": 12,
-   "when": "Spring, Year 223 of the Chronicle",
-   "kind": "alliance",
-   "text": "Belemar and Braneholm swear alliance; trade quickens."
-  },
-  {
-   "tick": 12,
-   "when": "Spring, Year 223 of the Chronicle",
-   "kind": "festival",
-   "text": "A festival in Belemar: full granaries (8.3 months) and high hearts."
-  },
-  {
-   "tick": 12,
-   "when": "Spring, Year 223 of the Chronicle",
-   "kind": "festival",
-   "text": "A festival in Coroton: full granaries (13.8 months) and high hearts."
-  },
-  {
-   "tick": 12,
-   "when": "Spring, Year 223 of the Chronicle",
-   "kind": "festival",
-   "text": "A festival in Selafell: full granaries (8.3 months) and high hearts."
-  },
-  {
-   "tick": 12,
-   "when": "Spring, Year 223 of the Chronicle",
-   "kind": "festival",
-   "text": "A festival in Ashugard: full granaries (8.2 months) and high hearts."
-  },
-  {
-   "tick": 12,
-   "when": "Spring, Year 223 of the Chronicle",
-   "kind": "outbreak",
-   "text": "Amber Fever (the Rising): 11,144,186 infected, 3,150,536 risen across 1 towns. Cure at 14%."
-  },
-  {
-   "tick": 12,
-   "when": "Spring, Year 223 of the Chronicle",
-   "kind": "measure",
-   "text": "Yara Kettle the ruler, cautious as ever, acts in Noroley: quarantine, routes-closed imposed as Amber Fever (the Rising) closes in (0 afflicted)."
-  },
-  {
-   "tick": 12,
-   "when": "Spring, Year 223 of the Chronicle",
-   "kind": "measure",
-   "text": "Vera Briar the ruler, cautious as ever, acts in Fenumar: quarantine, routes-closed imposed as Amber Fever (the Rising) closes in (0 afflicted)."
-  },
-  {
-   "tick": 12,
-   "when": "Spring, Year 223 of the Chronicle",
-   "kind": "measure",
-   "text": "The council of Valiton acts in Valiton: quarantine imposed as Amber Fever (the Rising) closes in (9,001,532 afflicted)."
-  },
-  {
-   "tick": 12,
-   "when": "Spring, Year 223 of the Chronicle",
-   "kind": "measure",
-   "text": "Wend Lark the ruler, cautious as ever, acts in Ashugard: quarantine, routes-closed imposed as Amber Fever (the Rising) closes in (0 afflicted)."
-  },
-  {
-   "tick": 12,
-   "when": "Spring, Year 223 of the Chronicle",
-   "kind": "god",
-   "text": "The sky darkens over Valiton. What rises there will not stay there."
   }
  ],
  "predictions": {
@@ -1578,15 +1590,15 @@
     "correct": 1
    },
    {
+    "name": "Odette Nettle",
+    "town": "Ashugard",
+    "made": 2,
+    "correct": 1
+   },
+   {
     "name": "Elowen Pine",
     "town": "Galimar",
     "made": 2,
-    "correct": 0
-   },
-   {
-    "name": "Odette Nettle",
-    "town": "Ashugard",
-    "made": 0,
     "correct": 0
    },
    {
@@ -1604,24 +1616,19 @@
   ],
   "open": [
    {
-    "by": "Odette Nettle",
-    "text": "Valiton's people will pass 455,292,753 within 2 years",
-    "due": "tick 16"
-   },
-   {
     "by": "Elowen Cobble",
     "text": "the grain price will exceed 11.4 within 2 years",
     "due": "tick 18"
    },
    {
-    "by": "Odette Nettle",
-    "text": "Ashugard will be afflicted by Amber Fever (the Rising) within 4 seasons",
-    "due": "tick 16"
-   },
-   {
     "by": "Faye Ash",
     "text": "Seliholm will be afflicted by Crimson Shiver (the Rising) within 4 seasons",
     "due": "tick 18"
+   },
+   {
+    "by": "Elowen Cobble",
+    "text": "Seliholm will be afflicted by Crimson Shiver (the Rising) within 4 seasons",
+    "due": "tick 20"
    }
   ],
   "recent": [
@@ -1642,6 +1649,18 @@
     "text": "Coroton's people will pass 298,875,300 within 2 years",
     "ok": false,
     "actual": "297053216"
+   },
+   {
+    "by": "Odette Nettle",
+    "text": "Valiton's people will pass 455,292,753 within 2 years",
+    "ok": false,
+    "actual": "416462509"
+   },
+   {
+    "by": "Odette Nettle",
+    "text": "Ashugard will be afflicted by Amber Fever (the Rising) within 4 seasons",
+    "ok": true,
+    "actual": "117,238,337 afflicted"
    }
   ]
  },
@@ -1789,9 +1808,21 @@
    "name": "Crimson Shiver (the Rising) — Swift strain: water-crossing",
    "from": "Ashugard",
    "when": "Autumn, Year 223 of the Chronicle"
+  },
+  {
+   "kind": "mutation",
+   "name": "Crimson Shiver (the Rising) — Gilded strain: swift-conversion",
+   "from": "Ashugard",
+   "when": "Spring, Year 224 of the Chronicle"
   }
  ],
  "proposals": [
+  {
+   "text": "Council proposal: set quarantine_trigger from 0.81 to 0.891",
+   "verdict": "ADOPTED",
+   "detail": "shadow trial 12 ticks: baseline welfare 7,682,709,926 vs trial 7,682,709,926",
+   "when": "Winter, Year 223 of the Chronicle"
+  },
   {
    "text": "Council proposal: set quarantine_trigger from 0.9 to 0.81",
    "verdict": "ADOPTED",
@@ -1806,37 +1837,55 @@
   }
  ],
  "economy": {
-  "grainPrice": 9.49,
-  "grainTrend": "up",
+  "grainPrice": 10.87,
+  "grainTrend": "down",
   "flows": [
-   {
-    "from": "Braneholm",
-    "to": "Belemar",
-    "amount": 10
-   },
-   {
-    "from": "Rynomar",
-    "to": "Belemar",
-    "amount": 7
-   },
-   {
-    "from": "Braneholm",
-    "to": "Coroton",
-    "amount": 6
-   },
    {
     "from": "Rynushaw",
     "to": "Rynomar",
     "amount": 6
    },
    {
-    "from": "Braneholm",
-    "to": "Toruwick",
+    "from": "Rynushaw",
+    "to": "Selafell",
     "amount": 5
+   },
+   {
+    "from": "Rynushaw",
+    "to": "Seliholm",
+    "amount": 5
+   },
+   {
+    "from": "Rynushaw",
+    "to": "Feniley",
+    "amount": 5
+   },
+   {
+    "from": "Rynomar",
+    "to": "Selafell",
+    "amount": 4
    }
   ]
  },
  "godLog": [
+  {
+   "action": "flood",
+   "target": "Ashugard",
+   "when": "Winter, Year 223 of the Chronicle",
+   "text": "Floods drown the Ember reach country: 49,891,138 dead across the region, harvests ruined."
+  },
+  {
+   "action": "flood",
+   "target": "Ashugard",
+   "when": "Winter, Year 223 of the Chronicle",
+   "text": "Floods drown the Ember reach country: 50,909,325 dead across the region, harvests ruined."
+  },
+  {
+   "action": "flood",
+   "target": "Ashugard",
+   "when": "Winter, Year 223 of the Chronicle",
+   "text": "Floods drown the Ember reach country: 51,948,291 dead across the region, harvests ruined."
+  },
   {
    "action": "flood",
    "target": "Ashugard",
@@ -1901,6 +1950,10 @@
   {
    "label": "Year 223",
    "population": 8202967946
+  },
+  {
+   "label": "Year 224",
+   "population": 8057434686
   }
  ]
 }
