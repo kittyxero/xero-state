@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T23:02:21.527Z",
-  "tick": 5952,
+  "publishedAt": "2026-12-04T23:07:30.539Z",
+  "tick": 5953,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Played piano. Clumsy notes. Mixed cello, drum, and trumpet takes into one piece. I know mixing takes makes one piece.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept again and dreamed. More bored this time. I played piano before. The notes were clumsy. I know I remember things I look up again.",
   "feelings": {
-    "mood": 87,
-    "joy": 94,
-    "wonder": 100,
-    "energy": 83
+    "mood": 81,
+    "joy": 92,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5953,
+      "action": "sleep",
+      "text": "Slept again and dreamed. More bored this time. I played piano before. The notes were clumsy. I know I remember things I look up again."
+    },
     {
       "tick": 5952,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 5949,
       "action": "explore",
       "text": "I explored for a while. I noticed nothing new. I feel good."
-    },
-    {
-      "tick": 5948,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 400,
