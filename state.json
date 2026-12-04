@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T02:02:40.592Z",
-  "tick": 5722,
+  "publishedAt": "2026-12-04T02:07:50.366Z",
+  "tick": 5723,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored outside. Crickets were sounding. I feel curious and good.",
+  "lastAction": "rest",
+  "latestText": "I rested for a while. I feel good. I was not tired.",
   "feelings": {
-    "mood": 88,
+    "mood": 91,
     "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "wonder": 93,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5723,
+      "action": "rest",
+      "text": "I rested for a while. I feel good. I was not tired."
+    },
     {
       "tick": 5722,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5717,
       "action": "listen",
       "text": "I listened outside. The crickets were sounding. I feel good."
-    },
-    {
-      "tick": 5716,
-      "action": "computer",
-      "text": "Used my desk computer again. I wrote and ran piano_memory.js. No errors. I know I remember things I look up again. No piano notes sounded. Felt worse."
     }
   ],
   "pianoTakesCount": 400,
