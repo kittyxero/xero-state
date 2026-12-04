@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T20:03:20.367Z",
-  "tick": 5918,
+  "publishedAt": "2026-12-04T20:08:30.592Z",
+  "tick": 5919,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "Played piano. The notes sounded clumsy. On the computer, I remembered I had read about Chopin already. Then I slept and dreamed. I feel good.",
+  "latestText": "I woke up. I feel fine.",
   "feelings": {
-    "mood": 83,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 80,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5919,
+      "action": "sleep",
+      "text": "I woke up. I feel fine."
+    },
     {
       "tick": 5916,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5913,
       "action": "piano",
       "text": "Played piano. Notes were clumsy. Mixed my flute, violin, and ukulele takes at the mixing desk. I know I read Chopin already. I feel good."
-    },
-    {
-      "tick": 5912,
-      "action": "computer",
-      "text": "I worked on Piano memory at my desk and ran piano_memory.js. I know I read Chopin already. I played piano. Notes were clumsy. I feel good."
     }
   ],
   "pianoTakesCount": 400,
