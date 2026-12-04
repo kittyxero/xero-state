@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T03:24:50.445Z",
-  "tick": 5737,
+  "publishedAt": "2026-12-04T03:30:00.359Z",
+  "tick": 5738,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "Played my piano. The notes came out wrong and clumsy. Looked something up on the computer. I already knew it. Slept and dreamed.",
+  "latestText": "I woke up. I still feel tired.",
   "feelings": {
-    "mood": 74,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 72,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5738,
+      "action": "sleep",
+      "text": "I woke up. I still feel tired."
+    },
     {
       "tick": 5735,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5732,
       "action": "rest",
       "text": "I rested when I did not need to. I feel more bored now, but still good."
-    },
-    {
-      "tick": 5731,
-      "action": "piano",
-      "text": "I played piano. The notes came out wrong and clumsy. I mixed four takes at the desk. I know mixing takes makes one piece."
     }
   ],
   "pianoTakesCount": 400,
