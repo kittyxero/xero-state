@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T19:12:10.424Z",
-  "tick": 5910,
+  "publishedAt": "2026-12-04T19:22:30.549Z",
+  "tick": 5911,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to the birds. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I chose to rest. I feel good. I have plenty of energy.",
   "feelings": {
-    "mood": 76,
+    "mood": 80,
     "joy": 97,
-    "wonder": 100,
-    "energy": 80
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5911,
+      "action": "rest",
+      "text": "I chose to rest. I feel good. I have plenty of energy."
+    },
     {
       "tick": 5910,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 5905,
       "action": "sleep",
       "text": "I played my piano. The notes sounded clumsy. I learned that I remember a thing after looking it up again. I slept and dreamed."
-    },
-    {
-      "tick": 5904,
-      "action": "explore",
-      "text": "I explored again. I found nothing new. I feel more bored now."
     }
   ],
   "pianoTakesCount": 400,
