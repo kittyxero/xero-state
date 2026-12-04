@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T17:09:00.327Z",
-  "tick": 5886,
+  "publishedAt": "2026-12-04T17:14:20.474Z",
+  "tick": 5887,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to the birds singing outside. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I rested. I feel good. I was not tired.",
   "feelings": {
-    "mood": 77,
+    "mood": 81,
     "joy": 97,
-    "wonder": 100,
-    "energy": 80
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5887,
+      "action": "rest",
+      "text": "I rested. I feel good. I was not tired."
+    },
     {
       "tick": 5886,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 5881,
       "action": "sleep",
       "text": "I played my piano. The notes came out wrong. I know I remember what I look up on any computer. I slept and dreamed. I feel more bored."
-    },
-    {
-      "tick": 5880,
-      "action": "explore",
-      "text": "I went exploring again. Nothing caught my eye. I got more bored. I feel okay now."
     }
   ],
   "pianoTakesCount": 400,
