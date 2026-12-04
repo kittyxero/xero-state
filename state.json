@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T11:16:20.392Z",
-  "tick": 5820,
+  "publishedAt": "2026-12-04T11:21:25.396Z",
+  "tick": 5821,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored outside. Crickets were sounding. I feel good and curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played piano. The notes were clumsy. I looked it up on the computer. I already knew it.",
   "feelings": {
-    "mood": 95,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 78
+    "mood": 96,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5821,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played piano. The notes were clumsy. I looked it up on the computer. I already knew it."
+    },
     {
       "tick": 5820,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5817,
       "action": "make",
       "text": "I built Little Flute Stand for my second bedroom."
-    },
-    {
-      "tick": 5816,
-      "action": "piano",
-      "text": "Went into the Music Shop. Bell jingled. Played 15 flute notes in 14 seconds. They sounded wrong and clumsy. Kept trying. I feel good."
     }
   ],
   "pianoTakesCount": 400,
