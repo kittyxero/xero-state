@@ -3,15 +3,15 @@
  "version": 1,
  "world": {
   "name": "Aveloria",
-  "tick": 2,
-  "season": "Autumn",
+  "tick": 3,
+  "season": "Winter",
   "year": 222,
-  "eraLabel": "Autumn, Year 222 of the Chronicle",
-  "totalPopulation": 7804741925,
+  "eraLabel": "Winter, Year 222 of the Chronicle",
+  "totalPopulation": 7733950728,
   "townsAlive": 14,
   "zombiesActive": 0,
-  "infectedActive": 27641814,
-  "cureProgress": 26.6,
+  "infectedActive": 39696230,
+  "cureProgress": 39.9,
   "pathogen": {
    "name": "Silent Shiver",
    "kind": "plague",
@@ -19,7 +19,7 @@
    "mutations": 0,
    "originTown": "Torowick"
   },
-  "publishedAt": "2026-12-04T21:39:10+00:00"
+  "publishedAt": "2026-12-04T21:39:15+00:00"
  },
  "map": {
   "regions": [
@@ -175,18 +175,18 @@
    "region": "Verdant shore",
    "x": 16.1,
    "y": 9.8,
-   "population": 752913740,
-   "healthy": 752913740,
+   "population": 754843756,
+   "healthy": 754843756,
    "infected": 0,
    "zombies": 0,
    "culture": "Ashen",
    "specialty": "fishing",
    "government": "council",
    "faith": "the Quiet Star",
-   "mood": 54,
+   "mood": 51,
    "moodLabel": "uneasy",
-   "foodMonths": 6.9,
-   "wealth": 68,
+   "foodMonths": 7.3,
+   "wealth": 66,
    "techs": [],
    "status": "stable",
    "foundedLabel": "founded 116 years before the Chronicle by Ashen settlers seeking fishing",
@@ -196,9 +196,9 @@
    ],
    "scars": [],
    "notableOfMoment": {
-    "name": "Perrin Elm",
-    "role": "merchant",
-    "line": "Came to Toroley and took up the work of a merchant."
+    "name": "Faye Oat",
+    "role": "priest",
+    "line": "Came to Toroley and took up the work of a priest."
    }
   },
   {
@@ -207,17 +207,17 @@
    "region": "Iron fields",
    "x": 90.3,
    "y": 6.4,
-   "population": 318436575,
-   "healthy": 318436575,
+   "population": 319121742,
+   "healthy": 319121742,
    "infected": 0,
    "zombies": 0,
    "culture": "Saltborn",
    "specialty": "mining",
    "government": "guild rule",
    "faith": "the Tide Mother",
-   "mood": 77,
-   "moodLabel": "content",
-   "foodMonths": 5.6,
+   "mood": 86,
+   "moodLabel": "joyful",
+   "foodMonths": 5.5,
    "wealth": 180,
    "techs": [],
    "status": "thriving",
@@ -225,9 +225,9 @@
    "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Ada Elm",
-    "role": "healer",
-    "line": "Came to Pelebrook and took up the work of a healer."
+    "name": "Dessa Stone",
+    "role": "general",
+    "line": "Came to Pelebrook and took up the work of a general."
    }
   },
   {
@@ -236,17 +236,17 @@
    "region": "Whisper wastes",
    "x": 27.5,
    "y": 46.5,
-   "population": 539821898,
-   "healthy": 539821898,
+   "population": 541112060,
+   "healthy": 541112060,
    "infected": 0,
    "zombies": 0,
    "culture": "Riverine",
    "specialty": "scholarship",
    "government": "republic",
    "faith": "the Quiet Star",
-   "mood": 83,
+   "mood": 90,
    "moodLabel": "joyful",
-   "foodMonths": 4.2,
+   "foodMonths": 4.4,
    "wealth": 196,
    "techs": [],
    "status": "thriving",
@@ -254,9 +254,9 @@
    "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Lior Briar",
-    "role": "scholar",
-    "line": "Came to Torishaw and took up the work of a scholar."
+    "name": "Vera Elm",
+    "role": "agitator",
+    "line": "Came to Torishaw and took up the work of a agitator."
    }
   },
   {
@@ -265,17 +265,17 @@
    "region": "Pale marsh",
    "x": 40.5,
    "y": 49.6,
-   "population": 469556835,
-   "healthy": 469556835,
+   "population": 470614556,
+   "healthy": 470614556,
    "infected": 0,
    "zombies": 0,
    "culture": "Lowland",
    "specialty": "faith",
    "government": "council",
    "faith": "the Ember Saint",
-   "mood": 62,
+   "mood": 60,
    "moodLabel": "content",
-   "foodMonths": 4.8,
+   "foodMonths": 4.2,
    "wealth": 125,
    "techs": [],
    "status": "stable",
@@ -283,9 +283,9 @@
    "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Tamsin Oat",
-    "role": "merchant",
-    "line": "A plain season in Ryneton. Grain at 9.97; mood 62."
+    "name": "Zev Juniper",
+    "role": "priest",
+    "line": "Came to Ryneton and took up the work of a priest."
    }
   },
   {
@@ -294,15 +294,15 @@
    "region": "High wood",
    "x": 81.7,
    "y": 51.6,
-   "population": 814172393,
-   "healthy": 814172393,
+   "population": 816237483,
+   "healthy": 816237483,
    "infected": 0,
    "zombies": 0,
    "culture": "Riverine",
    "specialty": "trade",
    "government": "council",
    "faith": "the First Sower",
-   "mood": 44,
+   "mood": 40,
    "moodLabel": "uneasy",
    "foodMonths": 4.2,
    "wealth": 62,
@@ -312,9 +312,9 @@
    "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Mira Reed",
-    "role": "healer",
-    "line": "Came to Rynomere and took up the work of a healer."
+    "name": "Yara Dune",
+    "role": "general",
+    "line": "Came to Rynomere and took up the work of a general."
    }
   },
   {
@@ -323,18 +323,18 @@
    "region": "Verdant shore",
    "x": 7.6,
    "y": 6.8,
-   "population": 437318072,
-   "healthy": 433819528,
-   "infected": 3498544,
+   "population": 437658035,
+   "healthy": 432540309,
+   "infected": 5117726,
    "zombies": 0,
    "culture": "Emberkin",
    "specialty": "farming",
    "government": "elder circle",
    "faith": "the Ember Saint",
-   "mood": 86,
+   "mood": 88,
    "moodLabel": "joyful",
-   "foodMonths": 6.6,
-   "wealth": 154,
+   "foodMonths": 7.0,
+   "wealth": 152,
    "techs": [],
    "status": "besieged",
    "foundedLabel": "founded 242 years before the Chronicle by Emberkin settlers seeking farming",
@@ -344,9 +344,9 @@
    ],
    "scars": [],
    "notableOfMoment": {
-    "name": "Bram Pine",
-    "role": "scholar",
-    "line": "Came to Beliford and took up the work of a scholar."
+    "name": "Fenn Quarry",
+    "role": "agitator",
+    "line": "Came to Beliford and took up the work of a agitator."
    }
   },
   {
@@ -355,8 +355,8 @@
    "region": "Iron fields",
    "x": 62.3,
    "y": 14.7,
-   "population": 739516210,
-   "healthy": 739516210,
+   "population": 741182622,
+   "healthy": 741182622,
    "infected": 0,
    "zombies": 0,
    "culture": "Starwatch",
@@ -365,7 +365,7 @@
    "faith": "the Tide Mother",
    "mood": 69,
    "moodLabel": "content",
-   "foodMonths": 5.6,
+   "foodMonths": 5.5,
    "wealth": 44,
    "techs": [],
    "status": "stable",
@@ -373,9 +373,9 @@
    "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Vera Hale",
-    "role": "merchant",
-    "line": "Came to Selagard and took up the work of a merchant."
+    "name": "Ilsa Reed",
+    "role": "priest",
+    "line": "A plain season in Selagard. Grain at 9.3; mood 69."
    }
   },
   {
@@ -384,27 +384,27 @@
    "region": "Whisper wastes",
    "x": 18.5,
    "y": 49.5,
-   "population": 336719790,
-   "healthy": 336719790,
+   "population": 337565066,
+   "healthy": 337565066,
    "infected": 0,
    "zombies": 0,
    "culture": "Ashen",
    "specialty": "healing",
    "government": "republic",
    "faith": "the Ember Saint",
-   "mood": 70,
+   "mood": 79,
    "moodLabel": "content",
-   "foodMonths": 3.5,
+   "foodMonths": 3.4,
    "wealth": 127,
    "techs": [],
-   "status": "stable",
+   "status": "thriving",
    "foundedLabel": "founded 167 years before the Chronicle by Ashen settlers seeking healing",
    "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Vera Briar",
-    "role": "healer",
-    "line": "Came to Coriholm and took up the work of a healer."
+    "name": "Emric Quarry",
+    "role": "general",
+    "line": "Came to Coriholm and took up the work of a general."
    }
   },
   {
@@ -413,17 +413,17 @@
    "region": "Pale marsh",
    "x": 62.5,
    "y": 44.2,
-   "population": 723474968,
-   "healthy": 723474968,
+   "population": 724983683,
+   "healthy": 724983683,
    "infected": 0,
    "zombies": 0,
    "culture": "Starwatch",
    "specialty": "trade",
    "government": "guild rule",
    "faith": "the Ember Saint",
-   "mood": 45,
-   "moodLabel": "uneasy",
-   "foodMonths": 4.8,
+   "mood": 38,
+   "moodLabel": "miserable",
+   "foodMonths": 4.3,
    "wealth": 74,
    "techs": [],
    "status": "stable",
@@ -431,9 +431,9 @@
    "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Joren Quarry",
-    "role": "scholar",
-    "line": "Came to Wynuton and took up the work of a scholar."
+    "name": "Emric Cobble",
+    "role": "agitator",
+    "line": "Came to Wynuton and took up the work of a agitator."
    }
   },
   {
@@ -442,17 +442,17 @@
    "region": "High wood",
    "x": 76.4,
    "y": 56.7,
-   "population": 470999631,
-   "healthy": 470999631,
+   "population": 387729800,
+   "healthy": 387729800,
    "infected": 0,
    "zombies": 0,
    "culture": "Ashen",
    "specialty": "farming",
    "government": "monarchy",
    "faith": "no single faith",
-   "mood": 19,
+   "mood": 5,
    "moodLabel": "desperate",
-   "foodMonths": 4.0,
+   "foodMonths": 2.4,
    "wealth": 194,
    "techs": [],
    "status": "stable",
@@ -462,9 +462,9 @@
     "Meteor Scar — the Night the Sky Fell"
    ],
    "notableOfMoment": {
-    "name": "Ula Cobble",
-    "role": "merchant",
-    "line": "Came to Lorostead and took up the work of a merchant."
+    "name": "Lior Pine",
+    "role": "priest",
+    "line": "Came to Lorostead and took up the work of a priest."
    }
   },
   {
@@ -473,27 +473,27 @@
    "region": "Iron fields",
    "x": 90.2,
    "y": 13.8,
-   "population": 261860706,
-   "healthy": 261860706,
+   "population": 262308161,
+   "healthy": 262308161,
    "infected": 0,
    "zombies": 0,
    "culture": "Thornwise",
    "specialty": "faith",
    "government": "elder circle",
    "faith": "no single faith",
-   "mood": 70,
+   "mood": 78,
    "moodLabel": "content",
-   "foodMonths": 5.9,
+   "foodMonths": 5.8,
    "wealth": 174,
    "techs": [],
-   "status": "stable",
+   "status": "thriving",
    "foundedLabel": "founded 69 years before the Chronicle by Thornwise settlers seeking faith",
    "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Ula Marsh",
-    "role": "healer",
-    "line": "Came to Lorushaw and took up the work of a healer."
+    "name": "Nils Lark",
+    "role": "general",
+    "line": "Came to Lorushaw and took up the work of a general."
    }
   },
   {
@@ -502,18 +502,18 @@
    "region": "Verdant shore",
    "x": 17.4,
    "y": 10.1,
-   "population": 573686686,
-   "healthy": 549543416,
-   "infected": 24143270,
+   "population": 570816827,
+   "healthy": 536238323,
+   "infected": 34578504,
    "zombies": 0,
    "culture": "Hillfolk",
    "specialty": "trade",
    "government": "elder circle",
    "faith": "the Quiet Star",
-   "mood": 66,
+   "mood": 67,
    "moodLabel": "content",
    "foodMonths": 4.4,
-   "wealth": 127,
+   "wealth": 125,
    "techs": [],
    "status": "besieged",
    "foundedLabel": "founded 50 years before the Chronicle by Hillfolk settlers seeking trade",
@@ -522,9 +522,9 @@
    ],
    "scars": [],
    "notableOfMoment": {
-    "name": "Ula Kettle",
-    "role": "scholar",
-    "line": "Came to Torowick and took up the work of a scholar."
+    "name": "Faye Nettle",
+    "role": "agitator",
+    "line": "Came to Torowick and took up the work of a agitator."
    }
   },
   {
@@ -533,8 +533,8 @@
    "region": "Whisper wastes",
    "x": 23.9,
    "y": 50.1,
-   "population": 721737288,
-   "healthy": 721737288,
+   "population": 723494443,
+   "healthy": 723494443,
    "infected": 0,
    "zombies": 0,
    "culture": "Saltborn",
@@ -543,7 +543,7 @@
    "faith": "no single faith",
    "mood": 54,
    "moodLabel": "uneasy",
-   "foodMonths": 5.3,
+   "foodMonths": 5.6,
    "wealth": 94,
    "techs": [],
    "status": "stable",
@@ -551,9 +551,9 @@
    "measures": [],
    "scars": [],
    "notableOfMoment": {
-    "name": "Emric Hale",
-    "role": "merchant",
-    "line": "Came to Beluton and took up the work of a merchant."
+    "name": "Celia Dune",
+    "role": "priest",
+    "line": "Came to Beluton and took up the work of a priest."
    }
   },
   {
@@ -562,18 +562,18 @@
    "region": "Verdant shore",
    "x": 32.2,
    "y": 24.7,
-   "population": 644527133,
-   "healthy": 644527133,
+   "population": 646282494,
+   "healthy": 646282494,
    "infected": 0,
    "zombies": 0,
    "culture": "Lowland",
    "specialty": "faith",
    "government": "theocracy",
    "faith": "the First Sower",
-   "mood": 81,
+   "mood": 80,
    "moodLabel": "joyful",
-   "foodMonths": 5.7,
-   "wealth": 115,
+   "foodMonths": 5.6,
+   "wealth": 113,
    "techs": [],
    "status": "thriving",
    "foundedLabel": "founded 188 years before the Chronicle by Lowland settlers seeking faith",
@@ -583,9 +583,9 @@
    ],
    "scars": [],
    "notableOfMoment": {
-    "name": "Ilsa Ash",
-    "role": "healer",
-    "line": "Came to Branashaw and took up the work of a healer."
+    "name": "Kessa Marsh",
+    "role": "general",
+    "line": "Came to Branashaw and took up the work of a general."
    }
   }
  ],
@@ -599,7 +599,7 @@
     "cautious"
    ],
    "followers": 0,
-   "diary": "A plain season in Toroley. Grain at 9.97; mood 54."
+   "diary": "A plain season in Toroley. Grain at 9.3; mood 51."
   },
   {
    "name": "Kessa Elm",
@@ -764,7 +764,7 @@
     "greedy"
    ],
    "followers": 0,
-   "diary": "A plain season in Ryneton. Grain at 9.97; mood 62."
+   "diary": "A plain season in Ryneton. Grain at 9.3; mood 60."
   },
   {
    "name": "Zev Juniper",
@@ -929,7 +929,7 @@
     "zealous"
    ],
    "followers": 0,
-   "diary": "A plain season in Selagard. Grain at 9.97; mood 69."
+   "diary": "A plain season in Selagard. Grain at 9.3; mood 69."
   },
   {
    "name": "Mira Hale",
@@ -1094,7 +1094,7 @@
     "merciful"
    ],
    "followers": 0,
-   "diary": "A plain season in Lorushaw. Grain at 9.97; mood 70."
+   "diary": "Good days in Lorushaw. Even the pigeons look pleased."
   },
   {
    "name": "Ula Marsh",
@@ -1252,6 +1252,30 @@
   }
  ],
  "chronicle": [
+  {
+   "tick": 3,
+   "when": "Winter, Year 222 of the Chronicle",
+   "kind": "festival",
+   "text": "A festival in Beliford: full granaries (7.0 months) and high hearts."
+  },
+  {
+   "tick": 3,
+   "when": "Winter, Year 222 of the Chronicle",
+   "kind": "festival",
+   "text": "A festival in Torishaw: full granaries (4.4 months) and high hearts."
+  },
+  {
+   "tick": 3,
+   "when": "Winter, Year 222 of the Chronicle",
+   "kind": "outbreak",
+   "text": "Silent Shiver: 39,696,230 infected, 0 sick across 2 towns. Cure at 40%."
+  },
+  {
+   "tick": 3,
+   "when": "Winter, Year 222 of the Chronicle",
+   "kind": "god",
+   "text": "A meteor strikes Lorostead: 84,779,933 dead, stores burned, the sky red for a night."
+  },
   {
    "tick": 2,
    "when": "Autumn, Year 222 of the Chronicle",
@@ -1516,8 +1540,8 @@
   }
  ],
  "economy": {
-  "grainPrice": 9.97,
-  "grainTrend": "up",
+  "grainPrice": 9.3,
+  "grainTrend": "down",
   "flows": [
    {
     "from": "Lorushaw",
@@ -1547,6 +1571,12 @@
   ]
  },
  "godLog": [
+  {
+   "action": "meteor",
+   "target": "Lorostead",
+   "when": "Winter, Year 222 of the Chronicle",
+   "text": "A meteor strikes Lorostead: 84,779,933 dead, stores burned, the sky red for a night."
+  },
   {
    "action": "meteor",
    "target": "Lorostead",
