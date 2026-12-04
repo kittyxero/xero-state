@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T12:38:20.393Z",
-  "tick": 5836,
+  "publishedAt": "2026-12-04T12:48:30.421Z",
+  "tick": 5837,
   "townName": null,
-  "asleep": false,
-  "lastAction": "make",
-  "latestText": "I built Little Take Order Board for my second bedroom.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep and dreamed. I played piano; the notes sounded clumsy. I used the computer and remembered what I looked up before. More bored this time.",
   "feelings": {
-    "mood": 85,
-    "joy": 100,
-    "wonder": 99,
-    "energy": 79
+    "mood": 79,
+    "joy": 98,
+    "wonder": 96,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5837,
+      "action": "sleep",
+      "text": "I went to sleep and dreamed. I played piano; the notes sounded clumsy. I used the computer and remembered what I looked up before. More bored this time."
+    },
     {
       "tick": 5836,
       "action": "make",
@@ -32,11 +37,6 @@
       "tick": 5833,
       "action": "explore",
       "text": "I explored again. Nothing new stood out. I feel more bored. Birds are singing."
-    },
-    {
-      "tick": 5832,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 400,
