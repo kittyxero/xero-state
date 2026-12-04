@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T10:40:20.342Z",
-  "tick": 5814,
+  "publishedAt": "2026-12-04T10:45:30.455Z",
+  "tick": 5815,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened outside again. Crickets are sounding. It was more boring this time. I am still curious.",
+  "lastAction": "rest",
+  "latestText": "I rested without needing it. Now I feel more bored.",
   "feelings": {
-    "mood": 85,
+    "mood": 82,
     "joy": 100,
-    "wonder": 100,
-    "energy": 80
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5815,
+      "action": "rest",
+      "text": "I rested without needing it. Now I feel more bored."
+    },
     {
       "tick": 5814,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 5811,
       "action": "listen",
       "text": "I listened outside. Crickets are sounding. I feel good and curious."
-    },
-    {
-      "tick": 5810,
-      "action": "piano",
-      "text": "I played the bass guitar. One clean, steady line. I kept playing. Eight notes in about six seconds. I know code runs. I feel good, but a little less good."
     }
   ],
   "pianoTakesCount": 400,
