@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T14:20:50.414Z",
-  "tick": 5853,
+  "publishedAt": "2026-12-04T14:26:00.367Z",
+  "tick": 5854,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. Saw North Lane. The library and flower shop are on it. It was more boring this time.",
+  "lastAction": "piano",
+  "latestText": "The bell jingled. I played 23 viola notes in 16 seconds. One line came out clean and steady. I kept playing. More boring this time.",
   "feelings": {
-    "mood": 81,
+    "mood": 77,
     "joy": 100,
     "wonder": 100,
-    "energy": 86
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 5854,
+      "action": "piano",
+      "text": "The bell jingled. I played 23 viola notes in 16 seconds. One line came out clean and steady. I kept playing. More boring this time."
+    },
     {
       "tick": 5853,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5850,
       "action": "piano",
       "text": "The bell jingled. Third time playing clarinet. One clean, steady line. I kept playing 21 notes for about 14 seconds. I feel good."
-    },
-    {
-      "tick": 5849,
-      "action": "rest",
-      "text": "Rested again. I was not tired. It felt more boring this time. I feel okay now."
     }
   ],
   "pianoTakesCount": 400,
@@ -45162,7 +45162,7 @@
       ]
     }
   ],
-  "instrumentTakesCount": 29,
+  "instrumentTakesCount": 30,
   "instrumentTakes": [
     {
       "id": 1,
@@ -47389,6 +47389,110 @@
         {
           "n": 64,
           "dtMs": 12395
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "tick": 5854,
+      "instrument": "viola",
+      "startedAtISO": "2026-12-04T14:20:50.415Z",
+      "durationMs": 16016,
+      "outcome": "clean",
+      "playNumber": 3,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 61,
+          "dtMs": 0
+        },
+        {
+          "n": 61,
+          "dtMs": 426
+        },
+        {
+          "n": 66,
+          "dtMs": 1184
+        },
+        {
+          "n": 67,
+          "dtMs": 2139
+        },
+        {
+          "n": 63,
+          "dtMs": 2801
+        },
+        {
+          "n": 63,
+          "dtMs": 3196
+        },
+        {
+          "n": 68,
+          "dtMs": 4123
+        },
+        {
+          "n": 64,
+          "dtMs": 4781
+        },
+        {
+          "n": 62,
+          "dtMs": 5813
+        },
+        {
+          "n": 61,
+          "dtMs": 6656
+        },
+        {
+          "n": 63,
+          "dtMs": 7076
+        },
+        {
+          "n": 65,
+          "dtMs": 7496
+        },
+        {
+          "n": 68,
+          "dtMs": 7916
+        },
+        {
+          "n": 65,
+          "dtMs": 8336
+        },
+        {
+          "n": 63,
+          "dtMs": 8756
+        },
+        {
+          "n": 61,
+          "dtMs": 9176
+        },
+        {
+          "n": 59,
+          "dtMs": 9596
+        },
+        {
+          "n": 61,
+          "dtMs": 10666
+        },
+        {
+          "n": 62,
+          "dtMs": 11377
+        },
+        {
+          "n": 67,
+          "dtMs": 12233
+        },
+        {
+          "n": 72,
+          "dtMs": 12907
+        },
+        {
+          "n": 72,
+          "dtMs": 13601
+        },
+        {
+          "n": 68,
+          "dtMs": 14416
         }
       ]
     }
