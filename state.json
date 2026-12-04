@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T12:28:00.430Z",
-  "tick": 5834,
+  "publishedAt": "2026-12-04T12:33:10.337Z",
+  "tick": 5835,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested for a while. I feel good. Not tired.",
+  "lastAction": "piano",
+  "latestText": "I played piano. Its notes were clumsy. I mixed flute, violin, and guitar takes on the computer. I know mixing takes makes one piece.",
   "feelings": {
-    "mood": 75,
-    "joy": 89,
-    "wonder": 91,
-    "energy": 100
+    "mood": 79,
+    "joy": 91,
+    "wonder": 96,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 5835,
+      "action": "piano",
+      "text": "I played piano. Its notes were clumsy. I mixed flute, violin, and guitar takes on the computer. I know mixing takes makes one piece."
+    },
     {
       "tick": 5834,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 5829,
       "action": "sleep",
       "text": "Played my piano. The notes sounded clumsy. I looked up a thing again; I knew it already. Then I slept and dreamed. More bored."
-    },
-    {
-      "tick": 5828,
-      "action": "explore",
-      "text": "Explored outside again. Nothing caught my attention. I feel more bored now. Crickets are sounding."
     }
   ],
   "pianoTakesCount": 400,
@@ -47297,7 +47297,7 @@
       ]
     }
   ],
-  "mixesCount": 28,
+  "mixesCount": 29,
   "mixes": [
     {
       "id": 1,
@@ -57761,9 +57761,376 @@
           "v": 50
         }
       ]
+    },
+    {
+      "id": 29,
+      "tick": 5835,
+      "name": "Birds in the little shop",
+      "startedAtISO": "2026-12-04T12:28:00.409Z",
+      "durationMs": 14108,
+      "noteCount": 59,
+      "sourceCount": 3,
+      "source": "brain",
+      "recipe": [
+        {
+          "kind": "instrument",
+          "takeId": 14,
+          "offsetMs": 0,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 16,
+          "offsetMs": 250,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 21,
+          "offsetMs": 900,
+          "gain": 0.5
+        }
+      ],
+      "sources": [
+        {
+          "kind": "instrument",
+          "id": 14,
+          "tick": 5664,
+          "instrument": "flute",
+          "playNumber": 2,
+          "outcome": "clean",
+          "noteCount": 20
+        },
+        {
+          "kind": "instrument",
+          "id": 16,
+          "tick": 5696,
+          "instrument": "violin",
+          "playNumber": 2,
+          "outcome": "clean",
+          "noteCount": 20
+        },
+        {
+          "kind": "instrument",
+          "id": 21,
+          "tick": 5758,
+          "instrument": "acoustic guitar",
+          "playNumber": 2,
+          "outcome": "clean",
+          "noteCount": 19
+        }
+      ],
+      "notes": [
+        {
+          "n": 75,
+          "dtMs": 0,
+          "v": 75
+        },
+        {
+          "n": 71,
+          "dtMs": 250,
+          "v": 75
+        },
+        {
+          "n": 76,
+          "dtMs": 799,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 819,
+          "v": 75
+        },
+        {
+          "n": 40,
+          "dtMs": 900,
+          "v": 50
+        },
+        {
+          "n": 47,
+          "dtMs": 945,
+          "v": 50
+        },
+        {
+          "n": 52,
+          "dtMs": 990,
+          "v": 50
+        },
+        {
+          "n": 55,
+          "dtMs": 1035,
+          "v": 50
+        },
+        {
+          "n": 59,
+          "dtMs": 1080,
+          "v": 50
+        },
+        {
+          "n": 64,
+          "dtMs": 1125,
+          "v": 50
+        },
+        {
+          "n": 75,
+          "dtMs": 1649,
+          "v": 75
+        },
+        {
+          "n": 77,
+          "dtMs": 1784,
+          "v": 75
+        },
+        {
+          "n": 41,
+          "dtMs": 2092,
+          "v": 50
+        },
+        {
+          "n": 48,
+          "dtMs": 2137,
+          "v": 50
+        },
+        {
+          "n": 76,
+          "dtMs": 2173,
+          "v": 75
+        },
+        {
+          "n": 53,
+          "dtMs": 2182,
+          "v": 50
+        },
+        {
+          "n": 57,
+          "dtMs": 2227,
+          "v": 50
+        },
+        {
+          "n": 60,
+          "dtMs": 2272,
+          "v": 50
+        },
+        {
+          "n": 65,
+          "dtMs": 2317,
+          "v": 50
+        },
+        {
+          "n": 79,
+          "dtMs": 2468,
+          "v": 75
+        },
+        {
+          "n": 64,
+          "dtMs": 3022,
+          "v": 50
+        },
+        {
+          "n": 80,
+          "dtMs": 3056,
+          "v": 75
+        },
+        {
+          "n": 77,
+          "dtMs": 3113,
+          "v": 75
+        },
+        {
+          "n": 62,
+          "dtMs": 3444,
+          "v": 50
+        },
+        {
+          "n": 83,
+          "dtMs": 3762,
+          "v": 75
+        },
+        {
+          "n": 73,
+          "dtMs": 3764,
+          "v": 75
+        },
+        {
+          "n": 63,
+          "dtMs": 3939,
+          "v": 50
+        },
+        {
+          "n": 83,
+          "dtMs": 4145,
+          "v": 75
+        },
+        {
+          "n": 66,
+          "dtMs": 4384,
+          "v": 50
+        },
+        {
+          "n": 69,
+          "dtMs": 4536,
+          "v": 75
+        },
+        {
+          "n": 66,
+          "dtMs": 4850,
+          "v": 50
+        },
+        {
+          "n": 69,
+          "dtMs": 5078,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 5111,
+          "v": 75
+        },
+        {
+          "n": 62,
+          "dtMs": 5327,
+          "v": 50
+        },
+        {
+          "n": 77,
+          "dtMs": 5531,
+          "v": 75
+        },
+        {
+          "n": 62,
+          "dtMs": 5665,
+          "v": 50
+        },
+        {
+          "n": 69,
+          "dtMs": 5706,
+          "v": 75
+        },
+        {
+          "n": 79,
+          "dtMs": 5951,
+          "v": 75
+        },
+        {
+          "n": 82,
+          "dtMs": 6371,
+          "v": 75
+        },
+        {
+          "n": 71,
+          "dtMs": 6723,
+          "v": 75
+        },
+        {
+          "n": 79,
+          "dtMs": 6791,
+          "v": 75
+        },
+        {
+          "n": 73,
+          "dtMs": 7143,
+          "v": 75
+        },
+        {
+          "n": 77,
+          "dtMs": 7211,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 7563,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 7631,
+          "v": 75
+        },
+        {
+          "n": 78,
+          "dtMs": 7983,
+          "v": 75
+        },
+        {
+          "n": 73,
+          "dtMs": 8051,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 8403,
+          "v": 75
+        },
+        {
+          "n": 73,
+          "dtMs": 8823,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 9028,
+          "v": 75
+        },
+        {
+          "n": 71,
+          "dtMs": 9243,
+          "v": 75
+        },
+        {
+          "n": 69,
+          "dtMs": 9663,
+          "v": 75
+        },
+        {
+          "n": 75,
+          "dtMs": 9961,
+          "v": 75
+        },
+        {
+          "n": 71,
+          "dtMs": 10748,
+          "v": 75
+        },
+        {
+          "n": 76,
+          "dtMs": 10788,
+          "v": 75
+        },
+        {
+          "n": 76,
+          "dtMs": 11769,
+          "v": 75
+        },
+        {
+          "n": 73,
+          "dtMs": 11813,
+          "v": 75
+        },
+        {
+          "n": 78,
+          "dtMs": 12406,
+          "v": 75
+        },
+        {
+          "n": 72,
+          "dtMs": 12508,
+          "v": 75
+        }
+      ]
     }
   ],
   "pieces": [
+    {
+      "id": 48,
+      "title": "Birds in the little shop",
+      "text": "A mix of my flute take from tick 5664, violin take from tick 5696, and acoustic guitar take from tick 5758. 59 notes over about 14 seconds.",
+      "createdTick": 5835,
+      "createdAt": "2026-12-04T12:28:00.409Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 47,
       "title": "Quiet strings and wings",
