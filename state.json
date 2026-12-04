@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T03:04:20.440Z",
-  "tick": 5733,
+  "publishedAt": "2026-12-04T03:09:30.343Z",
+  "tick": 5734,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. It was more boring this time. I still feel good.",
+  "lastAction": "piano",
+  "latestText": "The door bell jingled. I played the ukulele again. Fifteen notes in seven seconds. One line came out clean and steady. I kept playing. Still good.",
   "feelings": {
-    "mood": 79,
+    "mood": 76,
     "joy": 100,
     "wonder": 100,
-    "energy": 86
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 5734,
+      "action": "piano",
+      "text": "The door bell jingled. I played the ukulele again. Fifteen notes in seven seconds. One line came out clean and steady. I kept playing. Still good."
+    },
     {
       "tick": 5733,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 5730,
       "action": "computer",
       "text": "The door sounded as I went in. I worked on piano_memory.js and ran it. I know repeated searches stay in my memory. This was more boring."
-    },
-    {
-      "tick": 5729,
-      "action": "rest",
-      "text": "I rested again today. I did not need rest. I am more bored now. I still feel good."
     }
   ],
   "pianoTakesCount": 400,
@@ -45162,7 +45162,7 @@
       ]
     }
   ],
-  "instrumentTakesCount": 19,
+  "instrumentTakesCount": 20,
   "instrumentTakes": [
     {
       "id": 1,
@@ -46613,6 +46613,78 @@
         {
           "n": 51,
           "dtMs": 13063
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "tick": 5734,
+      "instrument": "ukulele",
+      "startedAtISO": "2026-12-04T03:04:20.426Z",
+      "durationMs": 6887,
+      "outcome": "clean",
+      "playNumber": 2,
+      "source": "brain",
+      "notes": [
+        {
+          "n": 64,
+          "dtMs": 0
+        },
+        {
+          "n": 69,
+          "dtMs": 45
+        },
+        {
+          "n": 72,
+          "dtMs": 90
+        },
+        {
+          "n": 76,
+          "dtMs": 135
+        },
+        {
+          "n": 67,
+          "dtMs": 966
+        },
+        {
+          "n": 71,
+          "dtMs": 1011
+        },
+        {
+          "n": 74,
+          "dtMs": 1056
+        },
+        {
+          "n": 79,
+          "dtMs": 1101
+        },
+        {
+          "n": 72,
+          "dtMs": 2008
+        },
+        {
+          "n": 77,
+          "dtMs": 2696
+        },
+        {
+          "n": 77,
+          "dtMs": 3044
+        },
+        {
+          "n": 76,
+          "dtMs": 3662
+        },
+        {
+          "n": 77,
+          "dtMs": 4351
+        },
+        {
+          "n": 75,
+          "dtMs": 4855
+        },
+        {
+          "n": 75,
+          "dtMs": 5287
         }
       ]
     }
