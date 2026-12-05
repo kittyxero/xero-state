@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-05T15:06:20.898Z",
-  "tick": 6099,
+  "publishedAt": "2026-12-05T15:11:30.583Z",
+  "tick": 6100,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went exploring. Birds were singing outside. I feel good and curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played piano. The notes sounded clumsy. I know piano, flute, and clarinet takes made one piece.",
   "feelings": {
-    "mood": 99,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "mood": 100,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6100,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played piano. The notes sounded clumsy. I know piano, flute, and clarinet takes made one piece."
+    },
     {
       "tick": 6099,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 6096,
       "action": "make",
       "text": "I built Birds in the Breeze for my bedroom. I feel good."
-    },
-    {
-      "tick": 6095,
-      "action": "rest",
-      "text": "I rested. I wound the clock. It is running and shows the time of day. I feel good."
     }
   ],
   "pianoTakesCount": 400,
