@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-05T22:17:30.642Z",
-  "tick": 6178,
+  "publishedAt": "2026-12-05T22:22:35.686Z",
+  "tick": 6179,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I chose to listen. Birds were singing outside. I feel glad.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept and dreamed. My piano notes came out clumsy when I played. I know repeated lookups stay in my memory. I feel good.",
   "feelings": {
-    "mood": 88,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "mood": 90,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6179,
+      "action": "sleep",
+      "text": "Slept and dreamed. My piano notes came out clumsy when I played. I know repeated lookups stay in my memory. I feel good."
+    },
     {
       "tick": 6178,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 6175,
       "action": "explore",
       "text": "I walked past the square. Birds were singing. I feel good. Curious still."
-    },
-    {
-      "tick": 6174,
-      "action": "computer",
-      "text": "Used the computer. My code said I played piano clumsily and mixed piano, flute, clarinet takes. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 400,
