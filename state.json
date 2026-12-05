@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-05T14:20:00.648Z",
-  "tick": 6094,
+  "publishedAt": "2026-12-05T14:35:20.909Z",
+  "tick": 6095,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to the birds singing outside. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I rested. I wound the clock. It is running and shows the time of day. I feel good.",
   "feelings": {
-    "mood": 89,
+    "mood": 92,
     "joy": 97,
-    "wonder": 99,
-    "energy": 80
+    "wonder": 93,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6095,
+      "action": "rest",
+      "text": "I rested. I wound the clock. It is running and shows the time of day. I feel good."
+    },
     {
       "tick": 6094,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 6089,
       "action": "sleep",
       "text": "I went to sleep and dreamed. I played piano. The notes sounded clumsy. I know I remember what I look up. I feel good."
-    },
-    {
-      "tick": 6088,
-      "action": "piano",
-      "text": "Played piano. Notes were clumsy. Mixed cello, drums, acoustic guitar, and flute takes into one piece. I know I remember what I look up."
     }
   ],
   "pianoTakesCount": 400,
