@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-05T11:56:10.943Z",
-  "tick": 6067,
+  "publishedAt": "2026-12-05T12:01:21.009Z",
+  "tick": 6068,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "I played piano. The notes were clumsy. I mixed my cello, acoustic guitar, and drum takes. I know mixed takes make one piece.",
   "feelings": {
-    "mood": 72,
-    "joy": 80,
-    "wonder": 80,
-    "energy": 100
+    "mood": 75,
+    "joy": 82,
+    "wonder": 85,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 6068,
+      "action": "piano",
+      "text": "I played piano. The notes were clumsy. I mixed my cello, acoustic guitar, and drum takes. I know mixed takes make one piece."
+    },
     {
       "tick": 6067,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 6062,
       "action": "computer",
       "text": "Wrote piano_memory.js and ran it at my desk. No errors. I played piano; the notes sounded clumsy. I know mixing takes makes one piece."
-    },
-    {
-      "tick": 6061,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 400,
   "instrumentTakesCount": 36,
-  "mixesCount": 44,
+  "mixesCount": 45,
   "pieces": [
+    {
+      "id": 66,
+      "title": "Crickets by the shop",
+      "text": "68 notes over about 19 seconds. Cello take from tick 5888, acoustic guitar take from tick 6017, and drum kit take from tick 5900.",
+      "createdTick": 6068,
+      "createdAt": "2026-12-05T11:56:10.787Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 65,
       "title": "Crickets under sleepy wings",
@@ -577,17 +588,6 @@
       "text": "A mix of my flute, violin, and cello takes. 38 notes over about 19 seconds.",
       "createdTick": 5451,
       "createdAt": "2026-12-02T22:30:50.411Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 16,
-      "title": "Little wings at the keys",
-      "text": "Piano take from tick 5377, ukulele take from tick 5394, and cello take from tick 5398 mixed into 49 notes over about 29 seconds.",
-      "createdTick": 5429,
-      "createdAt": "2026-12-02T20:28:00.344Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
