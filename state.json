@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-05T11:35:50.611Z",
-  "tick": 6063,
+  "publishedAt": "2026-12-05T11:40:50.777Z",
+  "tick": 6064,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored and crossed Cross Street again. Crickets are sounding outside. I feel curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went in. Bell jingled. I played piano; notes were clumsy. I know mixing takes makes one piece. Slept and dreamed. More bored now.",
   "feelings": {
-    "mood": 83,
-    "joy": 95,
-    "wonder": 100,
-    "energy": 78
+    "mood": 77,
+    "joy": 93,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6064,
+      "action": "sleep",
+      "text": "I went in. Bell jingled. I played piano; notes were clumsy. I know mixing takes makes one piece. Slept and dreamed. More bored now."
+    },
     {
       "tick": 6063,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 6058,
       "action": "sleep",
       "text": "I went to sleep and dreamed. I played piano. The notes came out wrong and clumsy. I know I remember things I look up again. I feel more bored."
-    },
-    {
-      "tick": 6057,
-      "action": "make",
-      "text": "Built Bluegill Pond Picture for my bedroom. I played piano. Notes came out wrong and clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 400,
