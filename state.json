@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-05T05:16:40.578Z",
-  "tick": 6007,
+  "publishedAt": "2026-12-05T05:21:40.972Z",
+  "tick": 6008,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I chose to sleep. I feel fine. Piano notes come out clumsy. I know I remember things I look up again.",
+  "latestText": "I woke up. I feel fine.",
   "feelings": {
-    "mood": 82,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 79,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6008,
+      "action": "sleep",
+      "text": "I woke up. I feel fine."
+    },
     {
       "tick": 6005,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 6002,
       "action": "rest",
       "text": "Rested on a bench for the fourth time. Wound my clock; it runs, showing time. I remember what I look up again. Piano notes are clumsy."
-    },
-    {
-      "tick": 6001,
-      "action": "explore",
-      "text": "Played my piano. The notes were clumsy. I know mixing instrument takes make one piece. While watching, I named the Music Shop One Piece Room."
     }
   ],
   "pianoTakesCount": 400,
