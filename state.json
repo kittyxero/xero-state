@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-05T09:01:50.661Z",
-  "tick": 6036,
+  "publishedAt": "2026-12-05T09:07:00.790Z",
+  "tick": 6037,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Sixth time fishing. A ripple spread, but I caught nothing. Piano notes come out clumsy. I know I remember things I look up again.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep and dreamed. I played piano; the notes came out clumsy. I know I remember things I look up again.",
   "feelings": {
-    "mood": 96,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 74
+    "mood": 97,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6037,
+      "action": "sleep",
+      "text": "I went to sleep and dreamed. I played piano; the notes came out clumsy. I know I remember things I look up again."
+    },
     {
       "tick": 6036,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 6033,
       "action": "computer",
       "text": "Wrote and ran piano_memory.js at my desk. No errors. It printed that I played piano. The notes were clumsy. I know mixed takes make one piece."
-    },
-    {
-      "tick": 6032,
-      "action": "piano",
-      "text": "Played piano. Notes sounded clumsy. Mixed cello, acoustic guitar, and drum kit takes into one piece. I know mixed takes make one piece."
     }
   ],
   "pianoTakesCount": 400,
