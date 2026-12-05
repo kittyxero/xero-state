@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-05T08:15:50.733Z",
-  "tick": 6031,
+  "publishedAt": "2026-12-05T08:21:00.688Z",
+  "tick": 6032,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "Played piano. Notes sounded clumsy. Mixed cello, acoustic guitar, and drum kit takes into one piece. I know mixed takes make one piece.",
   "feelings": {
-    "mood": 77,
-    "joy": 80,
-    "wonder": 80,
-    "energy": 100
+    "mood": 81,
+    "joy": 82,
+    "wonder": 85,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 6032,
+      "action": "piano",
+      "text": "Played piano. Notes sounded clumsy. Mixed cello, acoustic guitar, and drum kit takes into one piece. I know mixed takes make one piece."
+    },
     {
       "tick": 6031,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 6026,
       "action": "computer",
       "text": "I used the computer. I wrote and ran piano_memory.js. I played piano; the notes were clumsy. I know mixed takes make one piece."
-    },
-    {
-      "tick": 6025,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 400,
   "instrumentTakesCount": 36,
-  "mixesCount": 43,
+  "mixesCount": 44,
   "pieces": [
+    {
+      "id": 65,
+      "title": "Crickets under sleepy wings",
+      "text": "68 notes over about 19 seconds. Made from my cello take from tick 5888, acoustic guitar take from tick 6017, and drum kit take from tick 5900.",
+      "createdTick": 6032,
+      "createdAt": "2026-12-05T08:15:50.753Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 64,
       "title": "Little Tray Shed at dusk",
@@ -577,17 +588,6 @@
       "text": "Piano take from tick 5377, ukulele take from tick 5394, and cello take from tick 5398 mixed into 49 notes over about 29 seconds.",
       "createdTick": 5429,
       "createdAt": "2026-12-02T20:28:00.344Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 15,
-      "title": "Birds in the shop",
-      "text": "Piano, flute, and violin takes layered into one piece. 56 notes over about 31 seconds.",
-      "createdTick": 5426,
-      "createdAt": "2026-12-02T20:12:30.323Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
