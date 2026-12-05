@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-05T02:07:00.811Z",
-  "tick": 5979,
+  "publishedAt": "2026-12-05T02:12:10.689Z",
+  "tick": 5980,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Played piano again. Notes were clumsy. Mixed ukulele, cello, and drum takes: 65 notes in 20 seconds. I know mixing takes make one piece. More bored.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played piano; the notes came out clumsy. I know from the computer that mixing instrument takes makes one piece.",
   "feelings": {
-    "mood": 76,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 82
+    "mood": 78,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5980,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played piano; the notes came out clumsy. I know from the computer that mixing instrument takes makes one piece."
+    },
     {
       "tick": 5979,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 5976,
       "action": "explore",
       "text": "Explored again. Fished at the pond. Caught and released a small bass. More bored now. Played piano; notes were clumsy. Computer searches repeat facts I know."
-    },
-    {
-      "tick": 5975,
-      "action": "piano",
-      "text": "Played piano; clumsy notes. Mixed ukulele, cello, and drum takes. Computer: mixed takes make one piece. Bright wings together: 65 notes, 20 seconds."
     }
   ],
   "pianoTakesCount": 400,
