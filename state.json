@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T23:59:00.678Z",
-  "tick": 5961,
+  "publishedAt": "2026-12-05T00:04:00.666Z",
+  "tick": 5962,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I slept and dreamed. I played piano. The notes sounded clumsy. I know mixed takes make one piece. Sleeping again made me more bored this time.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 73,
-    "joy": 80,
-    "wonder": 85,
+    "mood": 71,
+    "joy": 76,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 5962,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 5959,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 5956,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 5953,
-      "action": "sleep",
-      "text": "Slept again and dreamed. More bored this time. I played piano before. The notes were clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 400,
