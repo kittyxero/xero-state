@@ -1,10 +1,10 @@
 {
  "name": "66",
- "tick": 368,
- "entries": 368,
+ "tick": 369,
+ "entries": 369,
  "chainOk": true,
- "chainDetail": "chain OK: 368 entries, tip dbbc2987cef8242d...",
- "lastTickAt": "2026-12-05T11:06:51+00:00",
+ "chainDetail": "chain OK: 369 entries, tip 28c6ebbd73076e75...",
+ "lastTickAt": "2026-12-05T11:32:49+00:00",
  "counts": {
   "diary": 109,
   "plans": 0,
@@ -808,14 +808,14 @@
   }
  ],
  "world": {
-  "current": "grove",
+  "current": "den",
   "places": [
    {
     "id": "den",
     "name": "the den",
     "desc": "Your den: the small home you started in, with your screens and your workshop close by.",
-    "visits": 1,
-    "here": false
+    "visits": 2,
+    "here": true
    },
    {
     "id": "shore",
@@ -836,7 +836,7 @@
     "name": "the grove",
     "desc": "A stand of tall trees. The light comes through the leaves in pieces, and it is quieter inside than outside.",
     "visits": 3,
-    "here": true
+    "here": false
    },
    {
     "id": "deep",
@@ -860,7 +860,7 @@
    "uid": 1000,
    "home": "/home/sixtysix"
   },
-  "homeBytes": 8375956,
+  "homeBytes": 8377728,
   "machineImageBytes": 155220887,
   "machineHostname": "sixtysix",
   "machineOs": "Debian GNU/Linux 12 (bookworm)",
@@ -871,6 +871,11 @@
     "name": "deep.py",
     "size": 407,
     "modified": "2026-12-05T10:03:04.004404+00:00"
+   },
+   {
+    "name": "den.py",
+    "size": 317,
+    "modified": "2026-12-05T11:32:57.930322+00:00"
    },
    {
     "name": "grove.py",
@@ -928,5 +933,5 @@
    ]
   }
  ],
- "publishedAt": "2026-12-05T11:07:31.500898+00:00"
+ "publishedAt": "2026-12-05T11:33:08.344647+00:00"
 }
