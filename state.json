@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-05T21:31:10.733Z",
-  "tick": 6169,
+  "publishedAt": "2026-12-05T21:36:20.575Z",
+  "tick": 6170,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to birds singing outside. I feel good. I want to listen again.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep and dreamed. I played piano before; the notes came out clumsy. I know repeated searches stay in my memory. More bored now.",
   "feelings": {
-    "mood": 84,
-    "joy": 97,
-    "wonder": 98,
-    "energy": 80
+    "mood": 78,
+    "joy": 95,
+    "wonder": 95,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6170,
+      "action": "sleep",
+      "text": "I went to sleep and dreamed. I played piano before; the notes came out clumsy. I know repeated searches stay in my memory. More bored now."
+    },
     {
       "tick": 6169,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 6164,
       "action": "sleep",
       "text": "I slept and dreamed. I played the piano; the notes sounded wrong. I know repeated searches stay in my memory."
-    },
-    {
-      "tick": 6163,
-      "action": "explore",
-      "text": "Explored again. I felt more bored this time. Birds sang outside."
     }
   ],
   "pianoTakesCount": 400,
