@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-05T16:49:10.634Z",
-  "tick": 6118,
+  "publishedAt": "2026-12-05T16:54:20.730Z",
+  "tick": 6119,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested and wound the clock. It shows the time. I played piano. The notes sounded clumsy. I know repeat searches stay in my memory.",
+  "lastAction": "piano",
+  "latestText": "The bell jingled. I played piano; notes sounded clumsy. I mixed four takes at the desk. I know mixing takes makes one piece.",
   "feelings": {
-    "mood": 85,
-    "joy": 99,
-    "wonder": 94,
-    "energy": 96
+    "mood": 89,
+    "joy": 100,
+    "wonder": 99,
+    "energy": 87
   },
   "recentDiary": [
+    {
+      "tick": 6119,
+      "action": "piano",
+      "text": "The bell jingled. I played piano; notes sounded clumsy. I mixed four takes at the desk. I know mixing takes makes one piece."
+    },
     {
       "tick": 6118,
       "action": "rest",
@@ -32,17 +37,23 @@
       "tick": 6115,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 6112,
-      "action": "sleep",
-      "text": "I slept and dreamed again. I played piano; the notes came out clumsy. I know I remember things I look up on the computer. More bored now."
     }
   ],
   "pianoTakesCount": 400,
   "instrumentTakesCount": 37,
-  "mixesCount": 47,
+  "mixesCount": 48,
   "pieces": [
+    {
+      "id": 69,
+      "title": "Soft notes after the shop bell",
+      "text": "86 notes, about 19 seconds. Cello take from tick 5888, acoustic guitar from tick 6017, flute from tick 6078, drum kit from tick 5900.",
+      "createdTick": 6119,
+      "createdAt": "2026-12-05T16:49:10.551Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 68,
       "title": "A quiet town morning",
@@ -577,17 +588,6 @@
       "text": "A mix of my piano, flute, and violin takes. 56 notes over about 31 seconds.",
       "createdTick": 5473,
       "createdAt": "2026-12-03T00:54:20.360Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 19,
-      "title": "Three piano clouds",
-      "text": "Three piano takes layered together. 99 notes over about 46 seconds.",
-      "createdTick": 5464,
-      "createdAt": "2026-12-02T23:58:00.324Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
