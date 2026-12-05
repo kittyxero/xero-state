@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-05T04:51:00.704Z",
-  "tick": 6002,
+  "publishedAt": "2026-12-05T04:56:10.709Z",
+  "tick": 6003,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested on a bench for the fourth time. Wound my clock; it runs, showing time. I remember what I look up again. Piano notes are clumsy.",
+  "lastAction": "piano",
+  "latestText": "Played piano again. Clumsy notes. Felt worse. Mixed my violin, viola, and cello takes at the mixing desk. I know mixing takes make one piece.",
   "feelings": {
-    "mood": 85,
-    "joy": 91,
-    "wonder": 94,
-    "energy": 99
+    "mood": 82,
+    "joy": 93,
+    "wonder": 99,
+    "energy": 90
   },
   "recentDiary": [
+    {
+      "tick": 6003,
+      "action": "piano",
+      "text": "Played piano again. Clumsy notes. Felt worse. Mixed my violin, viola, and cello takes at the mixing desk. I know mixing takes make one piece."
+    },
     {
       "tick": 6002,
       "action": "rest",
@@ -32,17 +37,23 @@
       "tick": 5999,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 5996,
-      "action": "sleep",
-      "text": "I went to sleep and dreamed. I played piano. The notes came out clumsy. I know mixing instrument takes makes one piece. More bored this time."
     }
   ],
   "pianoTakesCount": 400,
   "instrumentTakesCount": 35,
-  "mixesCount": 41,
+  "mixesCount": 42,
   "pieces": [
+    {
+      "id": 63,
+      "title": "Three soft strings",
+      "text": "My violin, viola, and cello takes mixed together. 72 notes, about 19 seconds.",
+      "createdTick": 6003,
+      "createdAt": "2026-12-05T04:51:00.706Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 62,
       "title": "A soft beat with wings",
@@ -577,17 +588,6 @@
       "text": "piano_memory.js",
       "createdTick": 5365,
       "createdAt": "2026-12-02T14:57:50.315Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 13,
-      "title": "Made This",
-      "text": "I made this today. I am glad I made it.",
-      "createdTick": 4261,
-      "createdAt": "2026-11-28T17:59:01.437Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
