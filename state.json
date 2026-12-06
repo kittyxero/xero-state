@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-06T04:31:30.836Z",
-  "tick": 6238,
+  "publishedAt": "2026-12-06T04:36:40.658Z",
+  "tick": 6239,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep and dreamed. I played the piano, and the notes came out clumsy. I know a piano has 88 keys.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 82,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 79,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6239,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 6236,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 6233,
       "action": "piano",
       "text": "I played my piano. Notes were clumsy. I mixed four takes into Four soft notes together. I know pianos have 88 keys."
-    },
-    {
-      "tick": 6232,
-      "action": "explore",
-      "text": "Explored again; more boring. Caught and freed a sunfish, 16th time. Planted lilac seeds. Used computer; know pianos have 88 keys. Played piano; notes clumsy."
     }
   ],
   "pianoTakesCount": 400,
