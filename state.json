@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-06T18:27:40.460Z",
-  "tick": 6371,
+  "publishedAt": "2026-12-06T18:32:50.679Z",
+  "tick": 6372,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Went into the Music Shop. Bell jingled. Played piano again; the notes were wrong and clumsy. Mixed four takes at the desk. I feel a bit worse.",
+  "lastAction": "listen",
+  "latestText": "I listened to birds singing outside. I feel good. I am curious.",
   "feelings": {
-    "mood": 84,
-    "joy": 94,
-    "wonder": 99,
-    "energy": 90
+    "mood": 92,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 84
   },
   "recentDiary": [
+    {
+      "tick": 6372,
+      "action": "listen",
+      "text": "I listened to birds singing outside. I feel good. I am curious."
+    },
     {
       "tick": 6371,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 6368,
       "action": "piano",
       "text": "Went into the Music Shop. Bell jingled. Played saxophone 14 seconds. 14 notes came out wrong and clumsy. Kept trying. Third time."
-    },
-    {
-      "tick": 6367,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 400,
