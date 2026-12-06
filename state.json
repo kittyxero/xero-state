@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-06T01:11:30.851Z",
-  "tick": 6209,
+  "publishedAt": "2026-12-06T01:16:30.712Z",
+  "tick": 6210,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I played my piano. The notes sounded clumsy. I know a standard piano has 88 keys. Then I slept and dreamed.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 84,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 81,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6210,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 6207,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 6204,
       "action": "rest",
       "text": "Rested. Wound the clock. It was running and shows the time. Piano notes sound clumsy. I remember what I look up again on the computer."
-    },
-    {
-      "tick": 6203,
-      "action": "piano",
-      "text": "Went into the Music Shop. The bell jingled. Played 24 violin notes in 16 seconds. The playing flowed. I know mixed instrument takes make one piece."
     }
   ],
   "pianoTakesCount": 400,
