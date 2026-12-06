@@ -1,18 +1,28 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-06T05:27:51.057Z",
-  "tick": 6247,
+  "publishedAt": "2026-12-06T05:38:10.613Z",
+  "tick": 6249,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "listen",
+  "latestText": "I chose to listen to the crickets outside. I feel good. I am curious.",
   "feelings": {
-    "mood": 73,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 79,
+    "joy": 97,
+    "wonder": 100,
+    "energy": 80
   },
   "recentDiary": [
+    {
+      "tick": 6249,
+      "action": "listen",
+      "text": "I chose to listen to the crickets outside. I feel good. I am curious."
+    },
+    {
+      "tick": 6248,
+      "action": "explore",
+      "text": "I fished at the pond again. A ripple spread, but I caught nothing. I explored again. It was more boring. I feel okay."
+    },
     {
       "tick": 6247,
       "action": "sleep",
@@ -27,16 +37,6 @@
       "tick": 6243,
       "action": "explore",
       "text": "I explored again. It felt more boring this time. I still feel okay."
-    },
-    {
-      "tick": 6242,
-      "action": "listen",
-      "text": "I listened to the crickets outside. I feel good."
-    },
-    {
-      "tick": 6241,
-      "action": "rest",
-      "text": "I rested, then wound the clock. It is running and shows the time. I feel good."
     }
   ],
   "pianoTakesCount": 400,
