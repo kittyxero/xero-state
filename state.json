@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-06T02:13:00.594Z",
-  "tick": 6218,
+  "publishedAt": "2026-12-06T02:18:10.617Z",
+  "tick": 6219,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I played my piano. The notes sounded clumsy. I know a piano has 88 keys. Then I went to sleep and dreamed.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 87,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 83,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6219,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 6216,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 6213,
       "action": "rest",
       "text": "I rested. I wound the clock. It is running and shows the time. I feel good."
-    },
-    {
-      "tick": 6212,
-      "action": "make",
-      "text": "Played piano. Notes sounded clumsy. I know a standard piano has 88 keys. Built Little Piano Key Count Board for my bedroom at the studio workbench."
     }
   ],
   "pianoTakesCount": 400,
