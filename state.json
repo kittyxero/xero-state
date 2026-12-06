@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-06T18:22:30.707Z",
-  "tick": 6370,
+  "publishedAt": "2026-12-06T18:27:40.460Z",
+  "tick": 6371,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. I wound the clock. It keeps running and shows the time. I feel good.",
+  "lastAction": "piano",
+  "latestText": "Went into the Music Shop. Bell jingled. Played piano again; the notes were wrong and clumsy. Mixed four takes at the desk. I feel a bit worse.",
   "feelings": {
-    "mood": 88,
-    "joy": 92,
-    "wonder": 94,
-    "energy": 99
+    "mood": 84,
+    "joy": 94,
+    "wonder": 99,
+    "energy": 90
   },
   "recentDiary": [
+    {
+      "tick": 6371,
+      "action": "piano",
+      "text": "Went into the Music Shop. Bell jingled. Played piano again; the notes were wrong and clumsy. Mixed four takes at the desk. I feel a bit worse."
+    },
     {
       "tick": 6370,
       "action": "rest",
@@ -32,17 +37,23 @@
       "tick": 6367,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 6364,
-      "action": "sleep",
-      "text": "I slept and dreamed. I played my piano; the notes came out clumsy. I know I remember things I look up again. I feel good."
     }
   ],
   "pianoTakesCount": 400,
   "instrumentTakesCount": 44,
-  "mixesCount": 56,
+  "mixesCount": 57,
   "pieces": [
+    {
+      "id": 83,
+      "title": "Birds and a rough note",
+      "text": "I mixed my violin take from tick 6203, cello from 6135, flute from 6078, and saxophone from 6368. It has 77 notes and lasts about 22 seconds.",
+      "createdTick": 6371,
+      "createdAt": "2026-12-06T18:22:30.657Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 82,
       "title": "Piano memory",
@@ -577,17 +588,6 @@
       "text": "A mix of my piano, trumpet, and flute takes. 61 notes over about 32 seconds.",
       "createdTick": 5655,
       "createdAt": "2026-12-03T19:58:10.435Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 33,
-      "title": "piano_memory.js",
-      "text": "I played piano. The notes came out clumsy. I mixed piano, flute, and clarinet takes into one piece. I know mi…",
-      "createdTick": 5637,
-      "createdAt": "2026-12-03T18:00:20.380Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
