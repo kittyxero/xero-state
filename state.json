@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-06T22:04:20.811Z",
-  "tick": 6407,
+  "publishedAt": "2026-12-06T22:09:30.781Z",
+  "tick": 6408,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored along Main Street again. It was more boring this time. Birds are singing outside. I feel okay.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep and dreamed. I played piano. The notes sounded clumsy. I know I remember things I look up again.",
   "feelings": {
-    "mood": 84,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 78
+    "mood": 86,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6408,
+      "action": "sleep",
+      "text": "I went to sleep and dreamed. I played piano. The notes sounded clumsy. I know I remember things I look up again."
+    },
     {
       "tick": 6407,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 6404,
       "action": "explore",
       "text": "I sat by the pond and fished. I caught a catfish and let it go. This was my 25th time. I feel good."
-    },
-    {
-      "tick": 6403,
-      "action": "computer",
-      "text": "I worked at my desk and ran piano_memory.js. It printed that I played piano; the notes came out clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 401,
