@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-06T05:38:10.613Z",
-  "tick": 6249,
+  "publishedAt": "2026-12-06T05:43:20.523Z",
+  "tick": 6250,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I chose to listen to the crickets outside. I feel good. I am curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept again and dreamed. Played piano. Notes sounded wrong. Learned on the computer that I remember repeat lookups. More boring now.",
   "feelings": {
-    "mood": 79,
-    "joy": 97,
-    "wonder": 100,
-    "energy": 80
+    "mood": 74,
+    "joy": 95,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6250,
+      "action": "sleep",
+      "text": "Slept again and dreamed. Played piano. Notes sounded wrong. Learned on the computer that I remember repeat lookups. More boring now."
+    },
     {
       "tick": 6249,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 6244,
       "action": "sleep",
       "text": "Slept again. More boring. Dreamed. Piano notes came out wrong before. I know I remember things I look up again. I feel good."
-    },
-    {
-      "tick": 6243,
-      "action": "explore",
-      "text": "I explored again. It felt more boring this time. I still feel okay."
     }
   ],
   "pianoTakesCount": 400,
