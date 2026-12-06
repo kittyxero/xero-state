@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-06T10:56:00.719Z",
-  "tick": 6296,
+  "publishedAt": "2026-12-06T11:06:20.610Z",
+  "tick": 6297,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Fished at the pond. A ripple spread; caught nothing. Played piano in the Music Shop; notes were clumsy. Used its computer. Moth wings have scales.",
+  "lastAction": "rest",
+  "latestText": "Rested on a bench, seventh time. Wound the clock; it shows the time. Played piano; notes came out clumsy. I know moth wings have scales.",
   "feelings": {
-    "mood": 76,
+    "mood": 79,
     "joy": 87,
-    "wonder": 99,
-    "energy": 86
+    "wonder": 93,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6297,
+      "action": "rest",
+      "text": "Rested on a bench, seventh time. Wound the clock; it shows the time. Played piano; notes came out clumsy. I know moth wings have scales."
+    },
     {
       "tick": 6296,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 6291,
       "action": "computer",
       "text": "Looked up how to play violin notes clean and steady in the browser. The violin is one of the most rewarding and beautiful instruments to play."
-    },
-    {
-      "tick": 6291,
-      "action": "listen",
-      "text": "I listened to crickets outside. I feel good."
     }
   ],
   "pianoTakesCount": 400,
@@ -997,6 +997,11 @@
       "id": 6,
       "tick": 6267,
       "sitNumber": 6
+    },
+    {
+      "id": 7,
+      "tick": 6297,
+      "sitNumber": 7
     }
   ],
   "chalkboard": {
