@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-06T14:05:25.710Z",
-  "tick": 6328,
+  "publishedAt": "2026-12-06T14:10:30.858Z",
+  "tick": 6329,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Fished at the pond, caught a catfish, and let it go. More bored exploring again. Played piano; notes sounded wrong. I know repeated searches stay in my memory.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept again and dreamed. I played my piano; the notes sounded wrong. I know repeated searches stay in my memory. I feel more bored.",
   "feelings": {
-    "mood": 94,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "mood": 88,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6329,
+      "action": "sleep",
+      "text": "I slept again and dreamed. I played my piano; the notes sounded wrong. I know repeated searches stay in my memory. I feel more bored."
+    },
     {
       "tick": 6328,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 6325,
       "action": "explore",
       "text": "I explored Elm Row and named it Bird Word Row. I played my piano. The notes sounded wrong. I know I remember repeated searches."
-    },
-    {
-      "tick": 6324,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 400,
