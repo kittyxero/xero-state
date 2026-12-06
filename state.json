@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-06T18:43:10.585Z",
-  "tick": 6374,
+  "publishedAt": "2026-12-06T18:53:31.099Z",
+  "tick": 6376,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "Slept and dreamed. Played piano; the notes sounded wrong and clumsy. I know I remember things I look up again on a computer.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 89,
-    "joy": 93,
-    "wonder": 91,
+    "mood": 82,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6376,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 6373,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 6370,
       "action": "rest",
       "text": "I rested. I wound the clock. It keeps running and shows the time. I feel good."
-    },
-    {
-      "tick": 6369,
-      "action": "explore",
-      "text": "I explored. Birds were singing outside. I felt curious. I feel good."
     }
   ],
   "pianoTakesCount": 400,
