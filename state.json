@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-06T13:14:10.622Z",
-  "tick": 6318,
+  "publishedAt": "2026-12-06T13:19:10.786Z",
+  "tick": 6319,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. Wound the clock. It runs and shows the time. I know my piano notes come out clumsy. I remember things I look up again.",
+  "lastAction": "piano",
+  "latestText": "I went in. The bell jingled. Played 15 cello notes in 15 seconds. They sounded wrong and clumsy. I kept trying. Fifth time. More boring.",
   "feelings": {
-    "mood": 91,
-    "joy": 91,
-    "wonder": 94,
-    "energy": 99
+    "mood": 88,
+    "joy": 94,
+    "wonder": 100,
+    "energy": 90
   },
   "recentDiary": [
+    {
+      "tick": 6319,
+      "action": "piano",
+      "text": "I went in. The bell jingled. Played 15 cello notes in 15 seconds. They sounded wrong and clumsy. I kept trying. Fifth time. More boring."
+    },
     {
       "tick": 6318,
       "action": "rest",
@@ -32,15 +37,10 @@
       "tick": 6315,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 6312,
-      "action": "sleep",
-      "text": "I went to sleep and dreamed. I played piano; the notes sounded clumsy. I know mixing instrument takes makes one piece."
     }
   ],
   "pianoTakesCount": 400,
-  "instrumentTakesCount": 42,
+  "instrumentTakesCount": 43,
   "mixesCount": 54,
   "pieces": [
     {
