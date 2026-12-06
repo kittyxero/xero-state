@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-06T12:33:05.803Z",
-  "tick": 6311,
+  "publishedAt": "2026-12-06T12:38:10.825Z",
+  "tick": 6312,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. More boring. Read Musical Form by Ebenezer Prout. Used library computer. Played piano; notes clumsy. Now I know forms can repeat sections.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep and dreamed. I played piano; the notes sounded clumsy. I know mixing instrument takes makes one piece.",
   "feelings": {
-    "mood": 89,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "mood": 90,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6312,
+      "action": "sleep",
+      "text": "I went to sleep and dreamed. I played piano; the notes sounded clumsy. I know mixing instrument takes makes one piece."
+    },
     {
       "tick": 6311,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 6308,
       "action": "piano",
       "text": "Went into the Music Shop. The bell jingled. Played 15 violin notes in about 14 seconds. They sounded wrong and clumsy. I kept trying. I feel good."
-    },
-    {
-      "tick": 6307,
-      "action": "explore",
-      "text": "Explored again. Saw South Lane. I felt more bored this time. Birds were singing outside."
     }
   ],
   "pianoTakesCount": 400,
