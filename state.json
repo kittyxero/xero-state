@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-06T11:47:10.601Z",
-  "tick": 6302,
+  "publishedAt": "2026-12-06T11:52:15.713Z",
+  "tick": 6303,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored. Sat watching the streets. Played my piano; the notes sounded clumsy. Took its photo and kept it. I remember things I look up again.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep and dreamed. I played my piano; the notes sounded clumsy. On the computer, I learned I remember things I look up again.",
   "feelings": {
-    "mood": 94,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 78
+    "mood": 95,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6303,
+      "action": "sleep",
+      "text": "I went to sleep and dreamed. I played my piano; the notes sounded clumsy. On the computer, I learned I remember things I look up again."
+    },
     {
       "tick": 6302,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 6299,
       "action": "listen",
       "text": "I listened to the crickets outside. I feel good."
-    },
-    {
-      "tick": 6298,
-      "action": "piano",
-      "text": "Bell jingled. Played piano. The notes were clumsy. I mixed flute, violin, cello, and violin takes into one piece. I know four takes make one piece."
     }
   ],
   "pianoTakesCount": 400,
