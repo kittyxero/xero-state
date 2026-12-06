@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-06T08:12:10.581Z",
-  "tick": 6275,
+  "publishedAt": "2026-12-06T08:17:11.021Z",
+  "tick": 6276,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored again, then sat by the pond and fished. I caught a catfish and let it go. My twentieth time. More boring this time.",
   "feelings": {
-    "mood": 77,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 75,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 6276,
+      "action": "explore",
+      "text": "I explored again, then sat by the pond and fished. I caught a catfish and let it go. My twentieth time. More boring this time."
+    },
     {
       "tick": 6275,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 6270,
       "action": "rest",
       "text": "More boring. Rested again. Wound the clock; it shows time. Played piano; notes were clumsy. I know I remember things I look up."
-    },
-    {
-      "tick": 6269,
-      "action": "computer",
-      "text": "Used my computer again. Wrote and ran piano_memory.js; no errors. It said I played piano, notes clumsy. I know mixed takes make one piece. More boring this time."
     }
   ],
   "pianoTakesCount": 400,
