@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-06T04:46:55.647Z",
-  "tick": 6240,
+  "publishedAt": "2026-12-06T04:57:10.635Z",
+  "tick": 6241,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again and felt more bored. I fished at the pond, caught a bluegill, and let it go. I still feel okay.",
+  "lastAction": "rest",
+  "latestText": "I rested, then wound the clock. It is running and shows the time. I feel good.",
   "feelings": {
-    "mood": 77,
+    "mood": 80,
     "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "wonder": 93,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6241,
+      "action": "rest",
+      "text": "I rested, then wound the clock. It is running and shows the time. I feel good."
+    },
     {
       "tick": 6240,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 6235,
       "action": "explore",
       "text": "I explored again. It was more boring this time. I still feel okay."
-    },
-    {
-      "tick": 6234,
-      "action": "rest",
-      "text": "Rested. More boring this time. Wound clock; it runs and shows the time. Played piano. Notes were clumsy. I know pianos have 88 keys."
     }
   ],
   "pianoTakesCount": 400,
