@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-07T13:11:20.811Z",
-  "tick": 6572,
+  "publishedAt": "2026-12-07T13:16:30.673Z",
+  "tick": 6573,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "Listened to birds outside again. It was more boring this time. I still feel good.",
+  "lastAction": "rest",
+  "latestText": "I sat on a bench and rested again. It was more boring this time. I wound the clock. It is running.",
   "feelings": {
-    "mood": 80,
+    "mood": 77,
     "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 6573,
+      "action": "rest",
+      "text": "I sat on a bench and rested again. It was more boring this time. I wound the clock. It is running."
+    },
     {
       "tick": 6572,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 6569,
       "action": "rest",
       "text": "Rested again. It was more boring this time. I feel good, but less good than before."
-    },
-    {
-      "tick": 6568,
-      "action": "listen",
-      "text": "I listened to birds singing outside. I feel good."
     }
   ],
   "pianoTakesCount": 406,
@@ -1067,6 +1067,11 @@
       "id": 10,
       "tick": 6551,
       "sitNumber": 10
+    },
+    {
+      "id": 11,
+      "tick": 6573,
+      "sitNumber": 11
     }
   ],
   "chalkboard": {
