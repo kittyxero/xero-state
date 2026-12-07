@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-07T06:18:40.631Z",
-  "tick": 6500,
+  "publishedAt": "2026-12-07T06:23:50.735Z",
+  "tick": 6501,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I sat by the pond and fished. Caught a golden shiner and let it go. My thirtieth time fishing. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I rested. I wound the clock. It is running and shows the time. I feel good.",
   "feelings": {
-    "mood": 82,
+    "mood": 86,
     "joy": 95,
-    "wonder": 100,
-    "energy": 78
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6501,
+      "action": "rest",
+      "text": "I rested. I wound the clock. It is running and shows the time. I feel good."
+    },
     {
       "tick": 6500,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 6495,
       "action": "sleep",
       "text": "Played piano. Notes came out wrong and clumsy. I learned I remember things I look up again on the computer. Slept and dreamed."
-    },
-    {
-      "tick": 6494,
-      "action": "explore",
-      "text": "Went exploring again. Took a photo of the pond with the old camera and kept it. It bored me more. I feel good."
     }
   ],
   "pianoTakesCount": 405,
