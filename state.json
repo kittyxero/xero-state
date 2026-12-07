@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-07T12:45:30.661Z",
-  "tick": 6568,
+  "publishedAt": "2026-12-07T12:50:40.868Z",
+  "tick": 6569,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to birds singing outside. I feel good.",
+  "lastAction": "rest",
+  "latestText": "Rested again. It was more boring this time. I feel good, but less good than before.",
   "feelings": {
-    "mood": 82,
+    "mood": 79,
     "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6569,
+      "action": "rest",
+      "text": "Rested again. It was more boring this time. I feel good, but less good than before."
+    },
     {
       "tick": 6568,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 6565,
       "action": "explore",
       "text": "Explored again. More bored. I named North Lane Looked Along Lane. Played piano; notes were clumsy. I know repeated searches stay in memory."
-    },
-    {
-      "tick": 6564,
-      "action": "computer",
-      "text": "Used my computer and wrote piano_memory.js. It ran without errors. I know six of seven recent piano memories had clumsy notes. More boring again."
     }
   ],
   "pianoTakesCount": 406,
