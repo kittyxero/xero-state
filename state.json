@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-07T01:51:00.870Z",
-  "tick": 6449,
+  "publishedAt": "2026-12-07T01:56:10.820Z",
+  "tick": 6450,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I slept and dreamed. Sleeping again made me feel a bit worse. I played my piano; the notes sounded clumsy. I looked up a thing and knew it already.",
+  "latestText": "I woke up. I don't know how I feel.",
   "feelings": {
-    "mood": 73,
-    "joy": 86,
-    "wonder": 85,
+    "mood": 71,
+    "joy": 81,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6450,
+      "action": "sleep",
+      "text": "I woke up. I don't know how I feel."
+    },
     {
       "tick": 6447,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 6444,
       "action": "sleep",
       "text": "I woke up. I feel fine now."
-    },
-    {
-      "tick": 6441,
-      "action": "sleep",
-      "text": "I went to sleep and dreamed. I played my piano. The notes were clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 402,
