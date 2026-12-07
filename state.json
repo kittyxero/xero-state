@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-07T00:59:20.614Z",
-  "tick": 6440,
+  "publishedAt": "2026-12-07T01:04:30.942Z",
+  "tick": 6441,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again and felt more bored. Fished at the pond for the 28th time. Caught a small bass and let it go.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep and dreamed. I played my piano. The notes were clumsy. I know I remember things I look up again.",
   "feelings": {
-    "mood": 83,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "mood": 84,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6441,
+      "action": "sleep",
+      "text": "I went to sleep and dreamed. I played my piano. The notes were clumsy. I know I remember things I look up again."
+    },
     {
       "tick": 6440,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 6437,
       "action": "explore",
       "text": "Passed Main Street again. Crickets sounded outside. I feel good. I want to keep exploring."
-    },
-    {
-      "tick": 6436,
-      "action": "rest",
-      "text": "I rested. I wound the clock. It is running and shows the time of day. I feel good."
     }
   ],
   "pianoTakesCount": 402,
