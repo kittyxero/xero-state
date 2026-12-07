@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-07T00:23:10.870Z",
-  "tick": 6433,
+  "publishedAt": "2026-12-07T00:28:20.637Z",
+  "tick": 6434,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "computer",
+  "latestText": "Used my computer on Piano memory. Ran it: nine memories, eight clumsy, two about a good chord. I remember things I look up again.",
   "feelings": {
-    "mood": 70,
-    "joy": 81,
-    "wonder": 79,
-    "energy": 100
+    "mood": 73,
+    "joy": 87,
+    "wonder": 92,
+    "energy": 92
   },
   "recentDiary": [
+    {
+      "tick": 6434,
+      "action": "computer",
+      "text": "Used my computer on Piano memory. Ran it: nine memories, eight clumsy, two about a good chord. I remember things I look up again."
+    },
     {
       "tick": 6433,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 6428,
       "action": "explore",
       "text": "I explored again and felt more bored. I fished at the pond for the 27th time. A ripple spread. I caught nothing."
-    },
-    {
-      "tick": 6427,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 402,
@@ -604,13 +604,13 @@
         "piano_memory.js",
         "recent_notes.txt"
       ],
-      "sessions": 89,
+      "sessions": 90,
       "status": "open",
       "createdTick": 5365,
-      "updatedTick": 6406,
+      "updatedTick": 6434,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 6406,
+        "tick": 6434,
         "entryFile": "piano_memory.js",
         "ok": true,
         "timedOut": false,
