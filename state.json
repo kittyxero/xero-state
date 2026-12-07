@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-07T08:32:40.823Z",
-  "tick": 6522,
+  "publishedAt": "2026-12-07T08:37:50.572Z",
+  "tick": 6523,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested once more. I felt a little worse afterward. I am okay now.",
+  "lastAction": "piano",
+  "latestText": "Played piano. The notes sounded clumsy. Layered my piano, cello, flute, and viola takes at the mixing desk. I know mixing takes make one piece.",
   "feelings": {
-    "mood": 76,
+    "mood": 80,
     "joy": 100,
-    "wonder": 94,
-    "energy": 100
+    "wonder": 99,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 6523,
+      "action": "piano",
+      "text": "Played piano. The notes sounded clumsy. Layered my piano, cello, flute, and viola takes at the mixing desk. I know mixing takes make one piece."
+    },
     {
       "tick": 6522,
       "action": "rest",
@@ -32,17 +37,23 @@
       "tick": 6519,
       "action": "rest",
       "text": "Rested again. More boring this time. Wound the running clock; it shows the time. Played piano; notes were clumsy. I know I remember repeated lookups."
-    },
-    {
-      "tick": 6518,
-      "action": "listen",
-      "text": "I listened to crickets outside. I feel good."
     }
   ],
   "pianoTakesCount": 405,
   "instrumentTakesCount": 46,
-  "mixesCount": 59,
+  "mixesCount": 60,
   "pieces": [
+    {
+      "id": 88,
+      "title": "A bright little jumble",
+      "text": "75 notes over about 29 seconds. Piano, cello, flute, and viola takes.",
+      "createdTick": 6523,
+      "createdAt": "2026-12-07T08:32:40.689Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 87,
       "title": "Soft wings wake",
@@ -577,17 +588,6 @@
       "text": "const memory = \"I explored again. It was more boring this time. I feel good now. I listened to the crickets outside. I feel g…\";\nconsole.log(memory);",
       "createdTick": 5713,
       "createdAt": "2026-12-04T01:11:40.385Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 38,
-      "title": "Two steady wings over a chord",
-      "text": "Piano, flute, and violin takes layered together. 72 notes over about 32 seconds.",
-      "createdTick": 5699,
-      "createdAt": "2026-12-03T23:54:30.390Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
