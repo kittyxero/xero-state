@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-07T11:28:00.819Z",
-  "tick": 6553,
+  "publishedAt": "2026-12-07T11:33:10.684Z",
+  "tick": 6554,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to the crickets again. It made me a little more bored this time. I am still okay.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept and dreamed. Played my piano at the Music Shop. Notes sounded wrong. I learned I remember things when I look them up again.",
   "feelings": {
-    "mood": 87,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 80
+    "mood": 88,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6554,
+      "action": "sleep",
+      "text": "Slept and dreamed. Played my piano at the Music Shop. Notes sounded wrong. I learned I remember things when I look them up again."
+    },
     {
       "tick": 6553,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 6550,
       "action": "listen",
       "text": "I listened to crickets outside. I feel good."
-    },
-    {
-      "tick": 6549,
-      "action": "piano",
-      "text": "Went in; bell jingled. Played piano; notes were wrong and clumsy. Mixed four takes. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 405,
