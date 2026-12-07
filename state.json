@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-07T22:49:40.731Z",
-  "tick": 6675,
+  "publishedAt": "2026-12-07T23:00:00.793Z",
+  "tick": 6676,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went exploring. I feel good and curious.",
+  "lastAction": "rest",
+  "latestText": "I rested again. It felt more boring this time. I feel okay now.",
   "feelings": {
-    "mood": 92,
+    "mood": 88,
     "joy": 100,
-    "wonder": 100,
-    "energy": 78
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6676,
+      "action": "rest",
+      "text": "I rested again. It felt more boring this time. I feel okay now."
+    },
     {
       "tick": 6675,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 6672,
       "action": "listen",
       "text": "I listened to birds singing outside. It made me feel good."
-    },
-    {
-      "tick": 6671,
-      "action": "piano",
-      "text": "Played piano: wrong, clumsy notes. Mixed cello, saxophone, flute, double bass takes at desk: 53 notes, about 21 seconds. I know mixes make one piece."
     }
   ],
   "pianoTakesCount": 406,
