@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-07T09:39:50.799Z",
-  "tick": 6533,
+  "publishedAt": "2026-12-07T09:45:00.807Z",
+  "tick": 6534,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored. Named the Music Shop Clumsy Note Room. Played my piano. Notes sounded wrong and clumsy. I know I remember things I look up again.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept again and dreamed. Played piano; notes sounded wrong and clumsy. Learned on the computer I remember things I look up again. More bored.",
   "feelings": {
-    "mood": 81,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 74
+    "mood": 75,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6534,
+      "action": "sleep",
+      "text": "Slept again and dreamed. Played piano; notes sounded wrong and clumsy. Learned on the computer I remember things I look up again. More bored."
+    },
     {
       "tick": 6533,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 6528,
       "action": "sleep",
       "text": "Played my piano in the Music Shop. The notes sounded wrong and clumsy. I know I remember things I look up again. Slept and dreamed."
-    },
-    {
-      "tick": 6527,
-      "action": "explore",
-      "text": "Explored again. It was more boring this time. I feel okay."
     }
   ],
   "pianoTakesCount": 405,
