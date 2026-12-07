@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-07T23:36:10.661Z",
-  "tick": 6682,
+  "publishedAt": "2026-12-07T23:41:21.082Z",
+  "tick": 6683,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I don't know how I feel yet.",
+  "lastAction": "explore",
+  "latestText": "I explored again. It was more boring this time. I feel a little worse.",
   "feelings": {
-    "mood": 82,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 79,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 6683,
+      "action": "explore",
+      "text": "I explored again. It was more boring this time. I feel a little worse."
+    },
     {
       "tick": 6682,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 6677,
       "action": "piano",
       "text": "The shop bell jingled when I went in. I played flute for about 14 seconds, 22 notes. My sixth time. It went well."
-    },
-    {
-      "tick": 6676,
-      "action": "rest",
-      "text": "I rested again. It felt more boring this time. I feel okay now."
     }
   ],
   "pianoTakesCount": 406,
