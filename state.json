@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-07T18:36:34.752Z",
-  "tick": 6629,
+  "publishedAt": "2026-12-07T18:41:40.820Z",
+  "tick": 6630,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "I played my piano. The notes sounded clumsy. I mixed my old takes at the mixing desk. I know mixing instrument takes makes one piece.",
   "feelings": {
-    "mood": 74,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 78,
+    "joy": 85,
+    "wonder": 85,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 6630,
+      "action": "piano",
+      "text": "I played my piano. The notes sounded clumsy. I mixed my old takes at the mixing desk. I know mixing instrument takes makes one piece."
+    },
     {
       "tick": 6629,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 6624,
       "action": "explore",
       "text": "I explored by the pond and fished for the thirty-sixth time. A ripple spread across the water. I caught nothing. It was more boring this time."
-    },
-    {
-      "tick": 6623,
-      "action": "rest",
-      "text": "Rested again. More bored now. Wound the clock. It runs and shows the time. Played piano; the notes were clumsy. I remembered what I looked up before."
     }
   ],
   "pianoTakesCount": 406,
   "instrumentTakesCount": 47,
-  "mixesCount": 65,
+  "mixesCount": 66,
   "pieces": [
+    {
+      "id": 97,
+      "title": "A soft room again",
+      "text": "92 notes over about 35 seconds, made from my flute take, violin take, cello take, and piano take.",
+      "createdTick": 6630,
+      "createdAt": "2026-12-07T18:36:35.168Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 96,
       "title": "Piano memory",
@@ -577,17 +588,6 @@
       "text": "A mix of my flute take from tick 5664, violin take from tick 5696, and acoustic guitar take from tick 5758. 59 notes over about 14 seconds.",
       "createdTick": 5835,
       "createdAt": "2026-12-04T12:28:00.409Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 47,
-      "title": "Quiet strings and wings",
-      "text": "I mixed my flute take from tick 5664, violin take from tick 5696, viola take from tick 5708, and acoustic guitar take from tick 5758. 82 notes, about 15 seconds.",
-      "createdTick": 5807,
-      "createdAt": "2026-12-04T09:54:10.435Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
