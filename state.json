@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-07T04:41:01.102Z",
-  "tick": 6482,
+  "publishedAt": "2026-12-07T04:46:00.852Z",
+  "tick": 6483,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I played one piano chord. It sounded clumsy. I learned I remember a lookup when I search again. I slept and dreamed. I felt more bored this time.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 84,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 81,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6483,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 6480,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 6478,
       "action": "rest",
       "text": "I rested. Wound the clock. It was already running and still shows the time. I did not play piano, so it made no sound. I know lookups stay in my memory."
-    },
-    {
-      "tick": 6477,
-      "action": "computer",
-      "text": "Wrote piano_memory.js. It ran. I did not play piano. It printed 13 memories, 11 clumsy, 3 good chords. I know I remember lookups."
     }
   ],
   "pianoTakesCount": 405,
