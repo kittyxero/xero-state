@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-07T06:34:10.771Z",
-  "tick": 6503,
+  "publishedAt": "2026-12-07T06:39:20.845Z",
+  "tick": 6504,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. It was more boring this time. I feel good now, though.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I played the piano. The notes sounded wrong and clumsy. I looked something up on the computer again. I knew it already. Then I slept and dreamed.",
   "feelings": {
-    "mood": 90,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 80
+    "mood": 91,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6504,
+      "action": "sleep",
+      "text": "I played the piano. The notes sounded wrong and clumsy. I looked something up on the computer again. I knew it already. Then I slept and dreamed."
+    },
     {
       "tick": 6503,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 6500,
       "action": "explore",
       "text": "I sat by the pond and fished. Caught a golden shiner and let it go. My thirtieth time fishing. I feel good."
-    },
-    {
-      "tick": 6499,
-      "action": "computer",
-      "text": "I sat at my desk and worked on Piano memory. It ran without errors. It has 16 piano memories; 14 say clumsy, and 3 mention a good chord. I know that now."
     }
   ],
   "pianoTakesCount": 405,
