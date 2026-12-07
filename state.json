@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-07T08:01:40.651Z",
-  "tick": 6518,
+  "publishedAt": "2026-12-07T08:06:50.691Z",
+  "tick": 6519,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to crickets outside. I feel good.",
+  "lastAction": "rest",
+  "latestText": "Rested again. More boring this time. Wound the running clock; it shows the time. Played piano; notes were clumsy. I know I remember repeated lookups.",
   "feelings": {
-    "mood": 84,
+    "mood": 81,
     "joy": 100,
-    "wonder": 100,
-    "energy": 80
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6519,
+      "action": "rest",
+      "text": "Rested again. More boring this time. Wound the running clock; it shows the time. Played piano; notes were clumsy. I know I remember repeated lookups."
+    },
     {
       "tick": 6518,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 6515,
       "action": "piano",
       "text": "Played piano. The notes came out clumsy. Mixed violin, cello, flute, and piano takes at the desk. I know mixing takes makes one piece."
-    },
-    {
-      "tick": 6514,
-      "action": "computer",
-      "text": "Used my desk computer again. Ran piano_memory.js. It printed 17 memories, 15 clumsy and 3 about a good chord. My piano notes sounded clumsy. More boring."
     }
   ],
   "pianoTakesCount": 405,
