@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-08T10:25:51.127Z",
-  "tick": 6800,
+  "publishedAt": "2026-12-08T10:31:01.262Z",
+  "tick": 6801,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Explored again. More boring this time. Planted tulip seeds. Used the flower shop computer; I knew the thing already. Played piano. Notes came out wrong.",
   "feelings": {
-    "mood": 78,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 76,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 6801,
+      "action": "explore",
+      "text": "Explored again. More boring this time. Planted tulip seeds. Used the flower shop computer; I knew the thing already. Played piano. Notes came out wrong."
+    },
     {
       "tick": 6800,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 6795,
       "action": "listen",
       "text": "Listened to the crickets outside. I feel good."
-    },
-    {
-      "tick": 6794,
-      "action": "rest",
-      "text": "Rested again. More boring. Played piano; notes came out clumsy. Looked up the same thing again. I knew it already. Wound the clock; it shows time."
     }
   ],
   "pianoTakesCount": 406,
