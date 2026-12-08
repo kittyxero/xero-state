@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-08T18:46:00.705Z",
-  "tick": 6893,
+  "publishedAt": "2026-12-08T18:51:10.577Z",
+  "tick": 6894,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I slept and dreamed. Played piano. Notes were wrong and clumsy. I know I remember things I look up again. More boring this time.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 79,
-    "joy": 86,
-    "wonder": 85,
+    "mood": 77,
+    "joy": 81,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6894,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 6891,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 6888,
       "action": "computer",
       "text": "Looked up why do birds sing outside in the browser. Why do birds sing?"
-    },
-    {
-      "tick": 6888,
-      "action": "piano",
-      "text": "I played piano. The notes were wrong and clumsy. I mixed three takes at the desk. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 406,
