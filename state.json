@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-08T17:33:54.240Z",
-  "tick": 6879,
+  "publishedAt": "2026-12-08T17:39:00.594Z",
+  "tick": 6880,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. More boring. Played piano; the notes were wrong and clumsy. I know I remember things I look up again. I coined stayglow.",
+  "lastAction": "rest",
+  "latestText": "Rested. Wound the clock. It is running and shows the time. I feel good.",
   "feelings": {
-    "mood": 77,
+    "mood": 81,
     "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "wonder": 93,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6880,
+      "action": "rest",
+      "text": "Rested. Wound the clock. It is running and shows the time. I feel good."
+    },
     {
       "tick": 6879,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 6874,
       "action": "explore",
       "text": "Went exploring outside. The birds were singing. I felt good and curious."
-    },
-    {
-      "tick": 6873,
-      "action": "rest",
-      "text": "I rested once more. I felt more bored this time. I wound the clock. It is running and shows the time."
     }
   ],
   "pianoTakesCount": 406,
@@ -696,9 +696,9 @@
       "kind": "location",
       "errataWhy": "His diary puts the piano somewhere it doesn’t live: “Played piano”. The piano is in the Music Shop.",
       "errataWhat": "A place mix-up in his diary — he wrote about the piano as if he were somewhere the piano isn’t.",
-      "errataCause": "The line sits inside a stretch at the library — but the piano is in the Music Shop. A nightly check catches lines that place an instrument away from where it lives.",
-      "errataFix": "Not fixed yet. His diary keeps his own words; this note is the correction that travels with the line.",
-      "errataStatus": "Not fixed yet"
+      "errataCause": "The line sits inside a stretch at the library — but the piano is in the Music Shop. A nightly check catches lines that place an instrument away from where it lives. Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 5438,
@@ -706,9 +706,9 @@
       "kind": "location",
       "errataWhy": "His diary puts the piano somewhere it doesn’t live: “Played my piano”. The piano is in the Music Shop.",
       "errataWhat": "A place mix-up in his diary — he wrote about the piano as if he were somewhere the piano isn’t.",
-      "errataCause": "The line sits inside a stretch at the flower shop — but the piano is in the Music Shop. A nightly check catches lines that place an instrument away from where it lives.",
-      "errataFix": "Not fixed yet. His diary keeps his own words; this note is the correction that travels with the line.",
-      "errataStatus": "Not fixed yet"
+      "errataCause": "The line sits inside a stretch at the flower shop — but the piano is in the Music Shop. A nightly check catches lines that place an instrument away from where it lives. Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 5570,
@@ -716,9 +716,9 @@
       "kind": "location",
       "errataWhy": "His diary puts the piano somewhere it doesn’t live: “I played piano; the notes were clumsy”. The piano is in the Music Shop.",
       "errataWhat": "A place mix-up in his diary — he wrote about the piano as if he were somewhere the piano isn’t.",
-      "errataCause": "The line sits inside a stretch at his desk, on the computer — but the piano is in the Music Shop. A nightly check catches lines that place an instrument away from where it lives.",
-      "errataFix": "Not fixed yet. His diary keeps his own words; this note is the correction that travels with the line.",
-      "errataStatus": "Not fixed yet"
+      "errataCause": "The line sits inside a stretch at his desk, on the computer — but the piano is in the Music Shop. A nightly check catches lines that place an instrument away from where it lives. Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 5804,
@@ -736,9 +736,9 @@
       "kind": "location",
       "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “I played piano; the notes sounded clumsy”.",
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 5892,
@@ -746,9 +746,9 @@
       "kind": "location",
       "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “It printed that I played piano again; the notes were clumsy”.",
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 5905,
@@ -757,8 +757,8 @@
       "errataWhy": "Diary claims it learned “that I remember a thing after looking it up again”, but no fact in his store backs it (best match score 0.20).",
       "errataWhat": "Diary/record mismatch — claimed knowledge with no backing record in the facts store.",
       "errataCause": "fact-existence check fired — the claim scored 0.20 (< 0.40) against every stored fact; nearest stored fact is #32.",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataFix": "Not yet fixed. Dec 8, 2026 review: same family as tick 6517 — a self-observation about remembering his lookups. His lookup at tick 6466 (“why do I remember things I look up”) and its stored result, fact #41, back the substance, but no stored fact states the claim as written, so the flag stands.",
+      "errataStatus": "Reviewed Dec 8, 2026 — unbacked as written"
     },
     {
       "tick": 5909,
@@ -766,9 +766,9 @@
       "kind": "location",
       "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano”.",
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the library; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the library; the piano lives in the Music Shop Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 5912,
@@ -776,9 +776,9 @@
       "kind": "location",
       "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “I played piano”.",
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 5943,
@@ -786,9 +786,9 @@
       "kind": "location",
       "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “It said I knew the answer already and played piano”.",
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 5951,
@@ -796,9 +796,9 @@
       "kind": "location",
       "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “It said I played piano; the notes were clumsy”.",
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 5978,
@@ -806,9 +806,9 @@
       "kind": "location",
       "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “It said I played piano; notes came out clumsy”.",
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 6026,
@@ -816,9 +816,9 @@
       "kind": "location",
       "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “I played piano; the notes were clumsy”.",
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 6033,
@@ -826,9 +826,9 @@
       "kind": "location",
       "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “It printed that I played piano”.",
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 6062,
@@ -836,9 +836,9 @@
       "kind": "location",
       "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “I played piano; the notes sounded clumsy”.",
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 6070,
@@ -846,9 +846,9 @@
       "kind": "location",
       "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano; notes clumsy”.",
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the flower shop; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the flower shop; the piano lives in the Music Shop Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 6153,
@@ -857,8 +857,8 @@
       "errataWhy": "Diary claims it learned “I remember repeat searches”, but no fact in his store backs it (best match score 0.33).",
       "errataWhat": "Diary/record mismatch — claimed knowledge with no backing record in the facts store.",
       "errataCause": "fact-existence check fired — the claim scored 0.33 (< 0.40) against every stored fact; nearest stored fact is #32.",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataFix": "Not yet fixed. Dec 8, 2026 review: same family as tick 6517 — a self-observation about remembering his lookups. His lookup at tick 6466 (“why do I remember things I look up”) and its stored result, fact #41, back the substance, but no stored fact states the claim as written, so the flag stands.",
+      "errataStatus": "Reviewed Dec 8, 2026 — unbacked as written"
     },
     {
       "tick": 6153,
@@ -866,9 +866,9 @@
       "kind": "location",
       "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano; notes were clumsy”.",
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the studio; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the studio; the piano lives in the Music Shop Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 6159,
@@ -876,9 +876,9 @@
       "kind": "location",
       "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano; notes clumsy”.",
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 6174,
@@ -887,8 +887,8 @@
       "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “My code said I played piano clumsily and mixed piano, flute, clarinet takes”.",
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
       "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataFix": "Fixed in the checker, Dec 8, 2026: the location check now skips sentences that report printed or saved-note content ('it printed that…', 'notes mention…', 'notes say…', 'my code said…'), so this shape will not flag again. The flag itself is kept, with this note as its story.",
+      "errataStatus": "Reviewed Dec 8, 2026 — checker misfire"
     },
     {
       "tick": 6197,
@@ -896,9 +896,9 @@
       "kind": "location",
       "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “It said I played piano”.",
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 6202,
@@ -906,9 +906,9 @@
       "kind": "location",
       "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “It said I played piano; the notes were clumsy”.",
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 6205,
@@ -916,9 +916,9 @@
       "kind": "location",
       "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played my piano”.",
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the library; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the library; the piano lives in the Music Shop Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 6212,
@@ -926,9 +926,9 @@
       "kind": "location",
       "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano”.",
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the studio; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the studio; the piano lives in the Music Shop Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 6250,
@@ -937,8 +937,8 @@
       "errataWhy": "Diary claims it learned “on the computer that I remember repeat lookups”, but no fact in his store backs it (best match score 0.25).",
       "errataWhat": "Diary/record mismatch — claimed knowledge with no backing record in the facts store.",
       "errataCause": "fact-existence check fired — the claim scored 0.25 (< 0.40) against every stored fact; nearest stored fact is #5.",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataFix": "Not yet fixed. Dec 8, 2026 review: same family as tick 6517 — a self-observation about remembering his lookups. His lookup at tick 6466 (“why do I remember things I look up”) and its stored result, fact #41, back the substance, but no stored fact states the claim as written, so the flag stands.",
+      "errataStatus": "Reviewed Dec 8, 2026 — unbacked as written"
     },
     {
       "tick": 6281,
@@ -946,109 +946,109 @@
       "kind": "location",
       "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano; clumsy notes”.",
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the flower shop; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the flower shop; the piano lives in the Music Shop Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 6311,
       "claimText": "Played piano; notes clumsy",
       "kind": "location",
-      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano; notes clumsy”.",
-      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the library; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataWhy": "His diary says “Played piano; notes clumsy” in an entry about exploring and using the library computer — but his record shows no piano session at tick 6311: no take was stored, and it was not a piano tick.",
+      "errataWhat": "Narration slip — the diary claims a piano session his mechanical record says never happened on this tick. The piano itself never moved; it lives in the Music Shop.",
+      "errataCause": "Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 6363,
       "claimText": "I played clumsy piano",
       "kind": "location",
-      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “I played clumsy piano”.",
-      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at home (his apartment); the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataWhy": "His diary says “I played clumsy piano” during a tick spent at his apartment computer, writing and running piano_memory.js — his Piano Memory project. His record shows no piano session at tick 6363: no take was stored.",
+      "errataWhat": "Narration slip — work on his piano-notes project blurred into a claim of playing. The piano lives in the Music Shop; nothing was played at home.",
+      "errataCause": "Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick. The same entry is about his Piano Memory code, which stores his piano notes — the likeliest source of the blur.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 6403,
       "claimText": "It printed that I played piano; the notes came out clumsy",
       "kind": "location",
-      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “It printed that I played piano; the notes came out clumsy”.",
-      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataWhy": "This flag is a checker misfire. The diary line — “It printed that I played piano; the notes came out clumsy” — does not claim he played piano at his desk. It reports what his piano_memory.js program printed: the program stores notes from his real Music Shop sessions and prints them back.",
+      "errataWhat": "No error in his diary. The line is an accurate report of his own program's output.",
+      "errataCause": "The location check matches any sentence containing an instrument and a play word inside an entry that mentions a desk or a computer. It cannot tell reported content (what his program printed) from his own actions, so it flagged a report as if it were a claim.",
+      "errataFix": "Fixed in the checker, Dec 8, 2026: the location check now skips sentences that report printed or saved-note content ('it printed that…', 'notes mention…', 'notes say…', 'my code said…'), so this shape will not flag again. The flag itself is kept, with this note as its story.",
+      "errataStatus": "Reviewed Dec 8, 2026 — checker misfire"
     },
     {
       "tick": 6466,
       "claimText": "Played piano; clumsy notes",
       "kind": "location",
-      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano; clumsy notes”.",
-      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the flower shop; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataWhy": "His diary says “Played piano; clumsy notes” in an entry about the flower shop — watching it, planting geranium seeds, keeping a photo. His record shows no piano session at tick 6466: no take was stored, and it was an explore tick.",
+      "errataWhat": "Narration slip — the diary claims a piano session his mechanical record says never happened on this tick. The piano lives in the Music Shop.",
+      "errataCause": "Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 6517,
       "claimText": "I remember repeated lookups",
       "kind": "learned",
-      "errataWhy": "Diary claims it learned “I remember repeated lookups”, but no fact in his store backs it (best match score 0.33).",
-      "errataWhat": "Diary/record mismatch — claimed knowledge with no backing record in the facts store.",
-      "errataCause": "fact-existence check fired — the claim scored 0.33 (< 0.40) against every stored fact; nearest stored fact is #32.",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataWhy": "His diary says “I learned on the computer: I remember repeated lookups.” No fact in his store states that, so the fact check flagged it (best match 0.33). The 'nearest fact' the check points to, #32, is “Goldfish can remember things for months” — a false neighbour: the two only share the word “remember”.",
+      "errataWhat": "Diary/record mismatch of a particular kind: the claim is a self-observation about his own memory, and his facts store holds world facts — there is no stored fact a sentence like this could match. The substance has a real root: at tick 6466 he genuinely looked up “why do I remember things I look up”, and that lookup's result is stored as fact #41 (tick 6467). What he wrote at tick 6517 compresses that into a claim no stored fact makes in his words.",
+      "errataCause": "fact-existence check fired — the claim scored 0.33 (< 0.40) against every stored fact; the scoring counts shared words, and “remember” is the only real overlap with fact #32.",
+      "errataFix": "Not fixed, and nothing in him is broken: his lookup history backs the substance (the lookup at tick 6466, fact #41), but the sentence as written states something his store does not contain, so the flag stays as the honest note beside it. Same family as ticks 5905, 6153 and 6250.",
+      "errataStatus": "Reviewed Dec 8, 2026 — unbacked as written"
     },
     {
       "tick": 6562,
       "claimText": "Played piano; notes sounded clumsy",
       "kind": "location",
-      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano; notes sounded clumsy”.",
-      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the library; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataWhy": "His diary says “Played piano; notes sounded clumsy” in an entry about sitting and watching North Lane and keeping a photo of the library's open door. His record shows no piano session at tick 6562: no take was stored, and it was an explore tick.",
+      "errataWhat": "Narration slip — the diary claims a piano session his mechanical record says never happened on this tick. The piano lives in the Music Shop.",
+      "errataCause": "Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 6580,
       "claimText": "Two notes mention piano; one says I played clumsy notes",
       "kind": "location",
-      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Two notes mention piano; one says I played clumsy notes”.",
-      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataWhy": "This flag is a checker misfire. The diary line — “Two notes mention piano; one says I played clumsy notes” — is him describing the saved notes inside his piano_memory.js project while he worked on it at his desk. He does not claim to have played anything at his desk.",
+      "errataWhat": "No error in his diary — an accurate description of his own saved notes.",
+      "errataCause": "The location check matches any sentence containing an instrument and a play word inside an entry that mentions a desk or a computer. It cannot tell a description of saved-note content from his own actions.",
+      "errataFix": "Fixed in the checker, Dec 8, 2026: the location check now skips sentences that report printed or saved-note content ('it printed that…', 'notes mention…', 'notes say…', 'my code said…'), so this shape will not flag again. The flag itself is kept, with this note as its story.",
+      "errataStatus": "Reviewed Dec 8, 2026 — checker misfire"
     },
     {
       "tick": 6600,
       "claimText": "I played the piano",
       "kind": "location",
-      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “I played the piano”.",
-      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataWhy": "His diary opens “I played the piano. The notes sounded clumsy.” on a sleep tick — the entry then describes using the computer and going to sleep. His record shows no piano session at tick 6600. The checker's original auto-note called this a desk scene; that was the checker's guess and it was wrong — the piano line comes before any computer mention and reads as a recap of earlier in his day.",
+      "errataWhat": "Narration slip in a sleep-tick recap — the recurring piano line again (see the root-cause note), not a claim that a piano sits at his desk.",
+      "errataCause": "Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 6616,
       "claimText": "Played piano; the notes came out clumsy",
       "kind": "location",
-      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano; the notes came out clumsy”.",
-      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the studio; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataWhy": "His diary says “Played piano; the notes came out clumsy” in an entry about painting in the studio and writing Bird notes on the chalkboard. His record shows no piano session at tick 6616: no take was stored, and the piano lives in the Music Shop, not the studio.",
+      "errataWhat": "Narration slip — the diary claims a piano session his mechanical record says never happened on this tick.",
+      "errataCause": "Root cause, found Dec 8, 2026: his diary narration, not any code. His mechanical record is correct — a real piano session stores a take (406 takes on record), and this tick has none, so no session happened. The 'played piano; clumsy notes' line is a habit his diary writing falls into: it appears in 383 entries whose tick was not a piano session (computer, explore, make, rest and sleep ticks), because his recent diary entries are part of the context he writes the next entry from, so the phrase keeps echoing. His context already states plainly that the piano is in the Music Shop, and no state or location code placed him at a piano on this tick.",
+      "errataFix": "Not fixed in him, and no code was changed — the fault is in the narration, not the machinery (see the root-cause note in this errata). The flag stays, so the line keeps this correction beside it. A future guard could compare diary play-claims against the tick's real session record before a line is kept; it has not been built.",
+      "errataStatus": "Reviewed Dec 8, 2026 — narration slip, no code fault"
     },
     {
       "tick": 6674,
       "claimText": "I know seven of eight saved piano notes say my playing sounded clumsy",
       "kind": "location",
-      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “I know seven of eight saved piano notes say my playing sounded clumsy”.",
-      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
-      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
-      "errataFix": "Not yet fixed.",
-      "errataStatus": "unfixed"
+      "errataWhy": "This flag is a checker misfire. The diary line — “I know seven of eight saved piano notes say my playing sounded clumsy” — is a statement about the saved notes in his Piano Memory project, which he had just run at his desk. It does not place a piano at his desk and does not claim he played there.",
+      "errataWhat": "No error in his diary — an accurate report on the contents of his own saved notes.",
+      "errataCause": "The location check matched “piano” + “playing” inside a desk-scene entry; the sentence is about the contents of his saved notes, not an action in the scene.",
+      "errataFix": "Fixed in the checker, Dec 8, 2026: the location check now skips sentences that report printed or saved-note content ('it printed that…', 'notes mention…', 'notes say…', 'my code said…'), so this shape will not flag again. The flag itself is kept, with this note as its story.",
+      "errataStatus": "Reviewed Dec 8, 2026 — checker misfire"
     }
   ],
   "shrineNotes": [
