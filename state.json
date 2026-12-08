@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-08T02:10:50.800Z",
-  "tick": 6711,
+  "publishedAt": "2026-12-08T02:15:50.806Z",
+  "tick": 6712,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I chose to explore. I feel good. Curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano. Notes came out wrong and clumsy. I know I remember things when I look them up again. Slept and dreamed. More bored this time.",
   "feelings": {
-    "mood": 85,
-    "joy": 95,
-    "wonder": 100,
-    "energy": 78
+    "mood": 79,
+    "joy": 93,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6712,
+      "action": "sleep",
+      "text": "Played piano. Notes came out wrong and clumsy. I know I remember things when I look them up again. Slept and dreamed. More bored this time."
+    },
     {
       "tick": 6711,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 6706,
       "action": "sleep",
       "text": "Played piano. The notes sounded wrong and clumsy. I learned I remember things I look up again. Then I slept and dreamed."
-    },
-    {
-      "tick": 6705,
-      "action": "explore",
-      "text": "Played piano. Notes were wrong and clumsy. I remember things I look up again. I named the edge dirt plot Far Little Dirt Patch."
     }
   ],
   "pianoTakesCount": 406,
