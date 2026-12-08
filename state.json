@@ -1,18 +1,28 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-08T22:17:50.557Z",
-  "tick": 6925,
+  "publishedAt": "2026-12-08T22:23:00.727Z",
+  "tick": 6926,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. More boring. Played piano; notes sounded wrong. Looked up bird identification on the studio computer. I know birds are singing outside.",
+  "lastAction": "listen",
+  "latestText": "I listened to the birds outside. I feel good.",
   "feelings": {
-    "mood": 82,
+    "mood": 89,
     "joy": 100,
     "wonder": 100,
-    "energy": 86
+    "energy": 80
   },
   "recentDiary": [
+    {
+      "tick": 6926,
+      "action": "computer",
+      "text": "Looked up how to tell which birds are singing outside in the browser. Which birds sing at night, and how to tell them apart The bird sounds at night that puzzle most listeners usually come from a short list of species."
+    },
+    {
+      "tick": 6926,
+      "action": "listen",
+      "text": "I listened to the birds outside. I feel good."
+    },
     {
       "tick": 6925,
       "action": "explore",
@@ -27,16 +37,6 @@
       "tick": 6923,
       "action": "computer",
       "text": "Used my desk computer again. Felt worse. Wrote bird_listening.js; it ran cleanly: seven listens, five good, six curious. I know birdsong makes me feel good."
-    },
-    {
-      "tick": 6922,
-      "action": "explore",
-      "text": "Watched Main Street. Photographed the flower shop's open door. Kept the photo. Played piano; notes sounded wrong. I remember what I look up again."
-    },
-    {
-      "tick": 6921,
-      "action": "rest",
-      "text": "Rested. Wound the clock; it shows the time. Played piano. Notes came out wrong. I remember things I look up again."
     }
   ],
   "pianoTakesCount": 406,
