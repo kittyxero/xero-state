@@ -1,18 +1,28 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-08T18:15:00.680Z",
-  "tick": 6887,
+  "publishedAt": "2026-12-08T18:20:10.573Z",
+  "tick": 6888,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I looked up why birds sing outside in the art studio. I don't know why yet. Birds are singing outside.",
+  "lastAction": "piano",
+  "latestText": "I played piano. The notes were wrong and clumsy. I mixed three takes at the desk. I know I remember things I look up again.",
   "feelings": {
-    "mood": 81,
-    "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "mood": 84,
+    "joy": 91,
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 6888,
+      "action": "computer",
+      "text": "Looked up why do birds sing outside in the browser. Why do birds sing?"
+    },
+    {
+      "tick": 6888,
+      "action": "piano",
+      "text": "I played piano. The notes were wrong and clumsy. I mixed three takes at the desk. I know I remember things I look up again."
+    },
     {
       "tick": 6887,
       "action": "explore",
@@ -27,22 +37,23 @@
       "tick": 6883,
       "action": "sleep",
       "text": "Went to sleep and dreamed. Played piano; the notes sounded wrong and clumsy. I know I remember things I look up again. Felt a little worse doing that again."
-    },
-    {
-      "tick": 6882,
-      "action": "make",
-      "text": "Painted a few lines. Played piano; the notes were wrong and clumsy. Looked up a thing again. I knew it already. Wrote stayglow on the chalkboard."
-    },
-    {
-      "tick": 6881,
-      "action": "piano",
-      "text": "Bell jingled. Played piano. Notes were wrong and clumsy. Mixed takes. I know I remember things I look up again on the computer."
     }
   ],
   "pianoTakesCount": 406,
   "instrumentTakesCount": 54,
-  "mixesCount": 81,
+  "mixesCount": 82,
   "pieces": [
+    {
+      "id": 116,
+      "title": "Birds singing again",
+      "text": "A mix of my clarinet take from tick 5850, violin take from tick 6203, and flute take from tick 6728. 66 notes, about 17 seconds.",
+      "createdTick": 6888,
+      "createdAt": "2026-12-08T18:15:00.522Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 115,
       "title": "A small bright room",
@@ -577,17 +588,6 @@
       "text": "Cello take from tick 5888, drum kit take from tick 5900, acoustic guitar take from tick 6017, flute take from tick 6078. 86 notes over about 19 seconds.",
       "createdTick": 6088,
       "createdAt": "2026-12-05T13:44:00.975Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 66,
-      "title": "Crickets by the shop",
-      "text": "68 notes over about 19 seconds. Cello take from tick 5888, acoustic guitar take from tick 6017, and drum kit take from tick 5900.",
-      "createdTick": 6068,
-      "createdAt": "2026-12-05T11:56:10.787Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
