@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-08T09:34:10.739Z",
-  "tick": 6791,
+  "publishedAt": "2026-12-08T09:39:20.981Z",
+  "tick": 6792,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested again. It was more boring this time. I feel good now.",
+  "lastAction": "piano",
+  "latestText": "Played piano again. The notes were wrong and clumsy. Mixed takes on the computer. I know mixing takes makes one piece. More boring this time.",
   "feelings": {
-    "mood": 90,
+    "mood": 87,
     "joy": 100,
-    "wonder": 94,
-    "energy": 99
+    "wonder": 99,
+    "energy": 90
   },
   "recentDiary": [
+    {
+      "tick": 6792,
+      "action": "piano",
+      "text": "Played piano again. The notes were wrong and clumsy. Mixed takes on the computer. I know mixing takes makes one piece. More boring this time."
+    },
     {
       "tick": 6791,
       "action": "rest",
@@ -32,17 +37,23 @@
       "tick": 6788,
       "action": "rest",
       "text": "Rested again. More boring. Played piano. The notes came out wrong. I remember things I look up again. Wound the clock. It shows the time."
-    },
-    {
-      "tick": 6787,
-      "action": "make",
-      "text": "Painted again. More boring. Wrote I remember already on my chalkboard. Played piano; it sounded wrong. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 406,
   "instrumentTakesCount": 51,
-  "mixesCount": 77,
+  "mixesCount": 78,
   "pieces": [
+    {
+      "id": 111,
+      "title": "A wing song with piano",
+      "text": "Mixed piano take 6476, violin take 6203, and flute take 6677. 75 notes. About 29 seconds.",
+      "createdTick": 6792,
+      "createdAt": "2026-12-08T09:34:10.565Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 110,
       "title": "Flute with a soft cello",
@@ -577,17 +588,6 @@
       "text": "I layered my drum kit take from tick 5900, my ukulele take from tick 5862, and my cello take from tick 5888. The mix has 65 notes over about 20 seconds.",
       "createdTick": 6000,
       "createdAt": "2026-12-05T04:20:10.744Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 61,
-      "title": "Small lights by the pond",
-      "text": "Ukulele take from tick 5862, cello take from tick 5888, and drum kit take from tick 5900. 65 notes over about 20 seconds.",
-      "createdTick": 5979,
-      "createdAt": "2026-12-05T02:02:00.557Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
