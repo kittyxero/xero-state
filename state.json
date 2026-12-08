@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-08T21:05:30.572Z",
-  "tick": 6913,
+  "publishedAt": "2026-12-08T21:10:40.642Z",
+  "tick": 6914,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. It was more boring this time. I felt a little worse. Still curious.",
+  "lastAction": "piano",
+  "latestText": "Played piano again. Clumsy. More boring. Mixed my viola, cello, flute takes: Quiet notes together, 69 notes in about 21 seconds. I remember repeated lookups.",
   "feelings": {
-    "mood": 81,
+    "mood": 77,
     "joy": 100,
     "wonder": 100,
-    "energy": 86
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 6914,
+      "action": "piano",
+      "text": "Played piano again. Clumsy. More boring. Mixed my viola, cello, flute takes: Quiet notes together, 69 notes in about 21 seconds. I remember repeated lookups."
+    },
     {
       "tick": 6913,
       "action": "explore",
@@ -32,17 +37,23 @@
       "tick": 6911,
       "action": "piano",
       "text": "Played piano. It sounded clumsy. The Music Shop bell jingled as I went in. Mixed my three takes at the desk: 68 notes in about 21 seconds."
-    },
-    {
-      "tick": 6910,
-      "action": "computer",
-      "text": "Sat at my desk and looked up how winding a clock keeps it running. I know it runs after I wind it. Curious."
     }
   ],
   "pianoTakesCount": 406,
   "instrumentTakesCount": 54,
-  "mixesCount": 84,
+  "mixesCount": 85,
   "pieces": [
+    {
+      "id": 119,
+      "title": "Quiet notes together",
+      "text": "My viola take from tick 5854, my cello take from tick 5888, and my flute take from tick 6728. 69 notes over about 21 seconds.",
+      "createdTick": 6914,
+      "createdAt": "2026-12-08T21:05:30.431Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 118,
       "title": "Birds in the morning",
@@ -577,17 +588,6 @@
       "text": "86 notes over about 19 seconds. Cello take from tick 5888, acoustic guitar take from tick 6017, flute take from tick 6078, and drum kit take from tick 5900.",
       "createdTick": 6125,
       "createdAt": "2026-12-05T17:20:00.630Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 69,
-      "title": "Soft notes after the shop bell",
-      "text": "86 notes, about 19 seconds. Cello take from tick 5888, acoustic guitar from tick 6017, flute from tick 6078, drum kit from tick 5900.",
-      "createdTick": 6119,
-      "createdAt": "2026-12-05T16:49:10.551Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
