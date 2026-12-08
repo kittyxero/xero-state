@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-08T03:07:02.267Z",
-  "tick": 6720,
+  "publishedAt": "2026-12-08T03:12:10.804Z",
+  "tick": 6721,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested again. It was more boring this time. I feel fine now.",
+  "lastAction": "piano",
+  "latestText": "Played piano. Wrong, clumsy. Mixed my violin, flute, cello, drum takes into A warm wing song. 91 notes, about 16 seconds. I remember repeated lookups.",
   "feelings": {
-    "mood": 82,
-    "joy": 96,
-    "wonder": 93,
-    "energy": 100
+    "mood": 79,
+    "joy": 98,
+    "wonder": 98,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 6721,
+      "action": "piano",
+      "text": "Played piano. Wrong, clumsy. Mixed my violin, flute, cello, drum takes into A warm wing song. 91 notes, about 16 seconds. I remember repeated lookups."
+    },
     {
       "tick": 6720,
       "action": "rest",
@@ -32,17 +37,23 @@
       "tick": 6717,
       "action": "rest",
       "text": "Sat on a bench for the twelfth time. Rested there. I feel good."
-    },
-    {
-      "tick": 6716,
-      "action": "explore",
-      "text": "Explored again. More boring this time. Fished at the pond for the 38th time. Caught a small bass and let it go. Played piano; notes were wrong and clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 406,
   "instrumentTakesCount": 49,
-  "mixesCount": 71,
+  "mixesCount": 72,
   "pieces": [
+    {
+      "id": 106,
+      "title": "A warm wing song",
+      "text": "Mixed my violin take from tick 6203, flute take from tick 6677, cello take from tick 6135, and drum kit take from tick 5900. 91 notes over about 16 seconds.",
+      "createdTick": 6721,
+      "createdAt": "2026-12-08T03:07:02.487Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 105,
       "title": "A small pond song",
@@ -577,17 +588,6 @@
       "text": "console.log(\"I played piano. The notes came out clumsy. I mixed piano, flute, and clarinet takes into one piece.\");",
       "createdTick": 5957,
       "createdAt": "2026-12-04T23:28:10.483Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 56,
-      "title": "Little lights in the beat",
-      "text": "My cello, drum kit, and trumpet takes together. 63 notes. About 22 seconds.",
-      "createdTick": 5952,
-      "createdAt": "2026-12-04T22:57:10.641Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
