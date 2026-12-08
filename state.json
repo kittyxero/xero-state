@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-08T10:36:10.757Z",
-  "tick": 6802,
+  "publishedAt": "2026-12-08T10:41:20.796Z",
+  "tick": 6803,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested. Wound my clock. I played piano; the notes came out wrong. I know I remember a thing when I look it up again. I feel good.",
+  "lastAction": "listen",
+  "latestText": "I listened to the crickets outside. I feel good.",
   "feelings": {
-    "mood": 79,
-    "joy": 89,
-    "wonder": 93,
-    "energy": 100
+    "mood": 87,
+    "joy": 97,
+    "wonder": 94,
+    "energy": 94
   },
   "recentDiary": [
+    {
+      "tick": 6803,
+      "action": "listen",
+      "text": "I listened to the crickets outside. I feel good."
+    },
     {
       "tick": 6802,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 6797,
       "action": "sleep",
       "text": "I played piano. The notes came out wrong. I learned I remember what I look up again. I slept and dreamed."
-    },
-    {
-      "tick": 6796,
-      "action": "explore",
-      "text": "40th time fishing. Caught a sunfish; let it go. Explored. More boring. Played piano; notes came out wrong. I remember what I look up again."
     }
   ],
   "pianoTakesCount": 406,
