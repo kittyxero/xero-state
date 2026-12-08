@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-08T03:17:20.915Z",
-  "tick": 6722,
+  "publishedAt": "2026-12-08T03:22:31.040Z",
+  "tick": 6723,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "Listened to the crickets again. It was less good this time. I feel fine.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I know my piano notes come out wrong and clumsy. I know I remember a thing when I look it up again.",
   "feelings": {
-    "mood": 80,
-    "joy": 100,
-    "wonder": 99,
-    "energy": 85
+    "mood": 81,
+    "joy": 98,
+    "wonder": 96,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6723,
+      "action": "sleep",
+      "text": "I slept and dreamed. I know my piano notes come out wrong and clumsy. I know I remember a thing when I look it up again."
+    },
     {
       "tick": 6722,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 6719,
       "action": "listen",
       "text": "I listened to the crickets outside. I feel good."
-    },
-    {
-      "tick": 6718,
-      "action": "piano",
-      "text": "Bell jingled. Played piano. Notes sounded wrong, clumsy. Mixed cello, piano, flute, and drum kit takes at the desk. I know I remember lookups."
     }
   ],
   "pianoTakesCount": 406,
