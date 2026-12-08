@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-08T11:22:21.086Z",
-  "tick": 6810,
+  "publishedAt": "2026-12-08T11:27:30.729Z",
+  "tick": 6811,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored again. It was less interesting this time. I feel a bit worse, but I am okay.",
   "feelings": {
-    "mood": 77,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 75,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 6811,
+      "action": "explore",
+      "text": "I explored again. It was less interesting this time. I feel a bit worse, but I am okay."
+    },
     {
       "tick": 6810,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 6805,
       "action": "rest",
       "text": "Rested again. More bored. Wound my clock; it shows time. Played piano; notes clumsy. I remember a thing when I look it up again."
-    },
-    {
-      "tick": 6804,
-      "action": "piano",
-      "text": "Played piano; the notes came out clumsy. Mixed drum take 5900, flute take 6677, cello take 6135: 67 notes in about 15 seconds. Crickets under wings. I know mixing instrument takes makes one piece."
     }
   ],
   "pianoTakesCount": 406,
