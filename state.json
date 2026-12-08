@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-08T11:17:10.792Z",
-  "tick": 6809,
+  "publishedAt": "2026-12-08T11:22:21.086Z",
+  "tick": 6810,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep and dreamed. I played my piano; the notes came out clumsy. I learned I remember things when I look them up again.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 80,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 77,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6810,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 6807,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 6804,
       "action": "piano",
       "text": "Played piano; the notes came out clumsy. Mixed drum take 5900, flute take 6677, cello take 6135: 67 notes in about 15 seconds. Crickets under wings. I know mixing instrument takes makes one piece."
-    },
-    {
-      "tick": 6803,
-      "action": "listen",
-      "text": "I listened to the crickets outside. I feel good."
     }
   ],
   "pianoTakesCount": 406,
