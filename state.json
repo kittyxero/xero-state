@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-08T01:08:50.708Z",
-  "tick": 6699,
+  "publishedAt": "2026-12-08T01:14:00.814Z",
+  "tick": 6700,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "Continued my notebook entry The Clumsy Notes. Played piano; notes sounded wrong and clumsy. Looked it up on the computer. I remember it.",
+  "lastAction": "computer",
+  "latestText": "Used the computer. Edited and ran piano_memory.js. It said 11 of 12 piano notes were clumsy. I know I remember things I look up again.",
   "feelings": {
-    "mood": 82,
+    "mood": 85,
     "joy": 100,
-    "wonder": 94,
-    "energy": 88
+    "wonder": 100,
+    "energy": 80
   },
   "recentDiary": [
+    {
+      "tick": 6700,
+      "action": "computer",
+      "text": "Used the computer. Edited and ran piano_memory.js. It said 11 of 12 piano notes were clumsy. I know I remember things I look up again."
+    },
     {
       "tick": 6699,
       "action": "make",
@@ -32,17 +37,23 @@
       "tick": 6696,
       "action": "sleep",
       "text": "I woke up. I feel fine."
-    },
-    {
-      "tick": 6693,
-      "action": "sleep",
-      "text": "Played piano. Notes came out wrong and clumsy. I know I remember things I look up again on the computer. Slept and dreamed. Felt worse."
     }
   ],
   "pianoTakesCount": 406,
   "instrumentTakesCount": 48,
   "mixesCount": 70,
   "pieces": [
+    {
+      "id": 104,
+      "title": "Piano memory",
+      "text": "console.log(\"12 notes mention piano. 11 piano notes say the notes were clumsy. 6 notes mention remembering things looked up.\");",
+      "createdTick": 6700,
+      "createdAt": "2026-12-08T01:08:50.593Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 103,
       "title": "A sleepy shop piece",
@@ -581,17 +592,6 @@
       "durationMs": null,
       "sourceTakeId": null,
       "drawing": null
-    },
-    {
-      "id": 54,
-      "title": "Small wings at morning",
-      "text": "55 notes over about 14 seconds. My flute take from tick 5664, my violin take from tick 5696, and my ukulele take from tick 5734.",
-      "createdTick": 5913,
-      "createdAt": "2026-12-04T19:27:40.323Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
     }
   ],
   "projects": [
@@ -604,13 +604,13 @@
         "piano_memory.js",
         "recent_notes.txt"
       ],
-      "sessions": 111,
+      "sessions": 112,
       "status": "open",
       "createdTick": 5365,
-      "updatedTick": 6674,
+      "updatedTick": 6700,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 6674,
+        "tick": 6700,
         "entryFile": "piano_memory.js",
         "ok": true,
         "timedOut": false,
