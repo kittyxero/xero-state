@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-08T22:23:00.727Z",
-  "tick": 6926,
+  "publishedAt": "2026-12-08T22:33:20.645Z",
+  "tick": 6927,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to the birds outside. I feel good.",
+  "lastAction": "rest",
+  "latestText": "Rested again. It was more boring this time. I feel fine now.",
   "feelings": {
-    "mood": 89,
+    "mood": 85,
     "joy": 100,
-    "wonder": 100,
-    "energy": 80
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6927,
+      "action": "rest",
+      "text": "Rested again. It was more boring this time. I feel fine now."
+    },
     {
       "tick": 6926,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 6924,
       "action": "rest",
       "text": "Rested again. More boring now. Wound the clock; it shows the time. Played piano. Notes sounded wrong. I know I remember what I look up again."
-    },
-    {
-      "tick": 6923,
-      "action": "computer",
-      "text": "Used my desk computer again. Felt worse. Wrote bird_listening.js; it ran cleanly: seven listens, five good, six curious. I know birdsong makes me feel good."
     }
   ],
   "pianoTakesCount": 406,
