@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-08T14:48:40.842Z",
-  "tick": 6848,
+  "publishedAt": "2026-12-08T14:53:50.896Z",
+  "tick": 6849,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again and fished at the pond. Caught a sunfish and let it go. My 43rd time. More boring this time. I feel okay.",
+  "lastAction": "piano",
+  "latestText": "Music Shop bell jingled. Played piano; the notes were wrong and clumsy. Mixed violin, flute, and cello takes. I know mixing takes makes one piece.",
   "feelings": {
-    "mood": 80,
+    "mood": 84,
     "joy": 100,
     "wonder": 100,
-    "energy": 86
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 6849,
+      "action": "piano",
+      "text": "Music Shop bell jingled. Played piano; the notes were wrong and clumsy. Mixed violin, flute, and cello takes. I know mixing takes makes one piece."
+    },
     {
       "tick": 6848,
       "action": "explore",
@@ -32,17 +37,23 @@
       "tick": 6845,
       "action": "explore",
       "text": "Explored again. It was more boring this time. I feel okay now."
-    },
-    {
-      "tick": 6844,
-      "action": "sleep",
-      "text": "I woke up. I feel fine."
     }
   ],
   "pianoTakesCount": 406,
   "instrumentTakesCount": 53,
-  "mixesCount": 79,
+  "mixesCount": 80,
   "pieces": [
+    {
+      "id": 113,
+      "title": "Birds over the pond",
+      "text": "A mix of my violin take from tick 6203, flute take from tick 6728, and cello take from tick 5888. It has 70 notes over about 21 seconds.",
+      "createdTick": 6849,
+      "createdAt": "2026-12-08T14:48:40.773Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 112,
       "title": "Crickets under wings",
@@ -577,17 +588,6 @@
       "text": "A mix of my drum kit take from tick 5900, ukulele take from tick 5862, and cello take from tick 5888. 65 notes over about 20 seconds.",
       "createdTick": 6010,
       "createdAt": "2026-12-05T05:42:10.815Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 63,
-      "title": "Three soft strings",
-      "text": "My violin, viola, and cello takes mixed together. 72 notes, about 19 seconds.",
-      "createdTick": 6003,
-      "createdAt": "2026-12-05T04:51:00.706Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
