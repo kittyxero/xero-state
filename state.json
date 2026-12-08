@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-08T02:36:21.063Z",
-  "tick": 6716,
+  "publishedAt": "2026-12-08T02:41:29.975Z",
+  "tick": 6717,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. More boring this time. Fished at the pond for the 38th time. Caught a small bass and let it go. Played piano; notes were wrong and clumsy. I know I remember things I look up again.",
+  "lastAction": "rest",
+  "latestText": "Sat on a bench for the twelfth time. Rested there. I feel good.",
   "feelings": {
-    "mood": 71,
+    "mood": 75,
     "joy": 86,
-    "wonder": 99,
-    "energy": 86
+    "wonder": 93,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6717,
+      "action": "rest",
+      "text": "Sat on a bench for the twelfth time. Rested there. I feel good."
+    },
     {
       "tick": 6716,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 6711,
       "action": "explore",
       "text": "I chose to explore. I feel good. Curious."
-    },
-    {
-      "tick": 6710,
-      "action": "computer",
-      "text": "I did not play piano. Sat at my desk and used the computer. I know I remember things when I look them up again. Curious."
     }
   ],
   "pianoTakesCount": 406,
@@ -1122,6 +1122,11 @@
       "id": 11,
       "tick": 6573,
       "sitNumber": 11
+    },
+    {
+      "id": 12,
+      "tick": 6717,
+      "sitNumber": 12
     }
   ],
   "chalkboard": {
