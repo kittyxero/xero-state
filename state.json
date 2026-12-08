@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-08T19:22:10.589Z",
-  "tick": 6900,
+  "publishedAt": "2026-12-08T19:27:20.690Z",
+  "tick": 6901,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I named my apartment Rested Wake Home. I played piano. The notes sounded wrong and clumsy. I know I remember things I look up again.",
   "feelings": {
-    "mood": 72,
-    "joy": 75,
-    "wonder": 79,
-    "energy": 100
+    "mood": 76,
+    "joy": 81,
+    "wonder": 98,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 6901,
+      "action": "explore",
+      "text": "I named my apartment Rested Wake Home. I played piano. The notes sounded wrong and clumsy. I know I remember things I look up again."
+    },
     {
       "tick": 6900,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 6895,
       "action": "piano",
       "text": "Bell jingled. Piano notes were wrong and clumsy. I mixed my flute, violin, and cello takes. I know mixed takes make one piece."
-    },
-    {
-      "tick": 6894,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 406,
