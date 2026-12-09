@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-09T03:27:50.549Z",
-  "tick": 6975,
+  "publishedAt": "2026-12-09T03:33:00.659Z",
+  "tick": 6976,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened again. I felt worse after. I feel okay now.",
+  "lastAction": "explore",
+  "latestText": "Explored. Fished at the pond for the 50th time. A ripple spread. Caught nothing. Piano notes come out wrong. I remember repeated lookups.",
   "feelings": {
-    "mood": 82,
+    "mood": 87,
     "joy": 100,
-    "wonder": 95,
-    "energy": 93
+    "wonder": 100,
+    "energy": 79
   },
   "recentDiary": [
+    {
+      "tick": 6976,
+      "action": "explore",
+      "text": "Explored. Fished at the pond for the 50th time. A ripple spread. Caught nothing. Piano notes come out wrong. I remember repeated lookups."
+    },
     {
       "tick": 6975,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 6972,
       "action": "listen",
       "text": "I listened once more. I got bored sooner. I feel fine now."
-    },
-    {
-      "tick": 6971,
-      "action": "computer",
-      "text": "I used my computer and changed piano_memory.js. It ran without errors. Ten notes say my piano sounded wrong or clumsy. I learned I remember repeated lookups."
     }
   ],
   "pianoTakesCount": 406,
