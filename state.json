@@ -1,48 +1,70 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-09T09:50:10.640Z",
-  "tick": 7038,
+  "publishedAt": "2026-12-09T15:09:27.960Z",
+  "tick": 7095,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "The shop bell jingled. I played 26 violin notes in about 15 seconds. They came easily, phrase after phrase. My eighth time. I feel good.",
+  "lastAction": "sleep",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 92,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "mood": 74,
+    "joy": 83,
+    "wonder": 80,
+    "energy": 100
   },
   "recentDiary": [
     {
-      "tick": 7038,
-      "action": "piano",
-      "text": "The shop bell jingled. I played 26 violin notes in about 15 seconds. They came easily, phrase after phrase. My eighth time. I feel good."
+      "tick": 7095,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
     },
     {
-      "tick": 7037,
-      "action": "explore",
-      "text": "Played piano. Clumsy notes. Watching, I named the Music Shop Piano Notes Still Learning Room. Used its computer; I remember what I look up again."
+      "tick": 7092,
+      "action": "sleep",
+      "text": "Slept again and dreamed. Played my piano; the notes sounded clumsy. I know I remember things I look up again. I feel a little worse."
     },
     {
-      "tick": 7036,
-      "action": "rest",
-      "text": "I rested for a while. I wound the clock. It is running and shows the time. I feel fine."
-    },
-    {
-      "tick": 7035,
-      "action": "piano",
-      "text": "Played piano. The notes were clumsy. Mixed my flute, violin, and cello takes at the mixing desk. I already remember things I look up again."
-    },
-    {
-      "tick": 7034,
+      "tick": 7091,
       "action": "computer",
-      "text": "I sat at my computer and worked on piano_memory.js. I ran it. Two piano notes sounded clumsy. I know I remember what I look up again."
+      "text": "Used the computer. Ran piano_memory.js for Piano memory. It ran without errors. Seven notes say my piano notes sounded clumsy. I know I remember things I look up again."
+    },
+    {
+      "tick": 7090,
+      "action": "piano",
+      "text": "Went into the Music Shop. The bell jingled. Played violin. One line came out clean and steady, so I kept playing. Twenty-three notes in about sixteen seconds."
+    },
+    {
+      "tick": 7089,
+      "action": "sleep",
+      "text": "I woke up. I feel fine."
     }
   ],
   "pianoTakesCount": 406,
-  "instrumentTakesCount": 55,
-  "mixesCount": 94,
+  "instrumentTakesCount": 58,
+  "mixesCount": 95,
   "pieces": [
+    {
+      "id": 130,
+      "title": "Three violin tries",
+      "text": "Three violin takes mixed into 65 notes over about 18 seconds.",
+      "createdTick": 7084,
+      "createdAt": "2026-12-09T14:03:20.533Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
+    {
+      "id": 129,
+      "title": "piano_memory.js",
+      "text": "console.log(\"I have 2 notes about piano. 2 say the notes were clumsy. I have 2 notes about remembering things I look up.\");",
+      "createdTick": 7040,
+      "createdAt": "2026-12-09T09:55:20.525Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 128,
       "title": "Old notes together",
@@ -570,28 +592,6 @@
       "durationMs": null,
       "sourceTakeId": null,
       "drawing": null
-    },
-    {
-      "id": 80,
-      "title": "Birds outside, softly",
-      "text": "Flute 6078, violin 6128, cello 6135, violin 6203. 84 notes, about 20 seconds.",
-      "createdTick": 6336,
-      "createdAt": "2026-12-06T14:41:20.586Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 79,
-      "title": "Soft forms repeat",
-      "text": "84 notes over about 31 seconds. Made from my violin take from tick 6128, cello take from tick 6135, violin take from tick 6203, and flute take from tick 6078.",
-      "createdTick": 6316,
-      "createdAt": "2026-12-06T12:58:40.752Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
     }
   ],
   "projects": [
@@ -605,13 +605,13 @@
         "recent_mix.js",
         "recent_notes.txt"
       ],
-      "sessions": 130,
+      "sessions": 136,
       "status": "open",
       "createdTick": 5365,
-      "updatedTick": 7034,
+      "updatedTick": 7091,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 7034,
+        "tick": 7091,
         "entryFile": "piano_memory.js",
         "ok": true,
         "timedOut": false,
@@ -1131,6 +1131,16 @@
       "errataCause": "fact-existence check fired — the claim scored 0.33 (< 0.40) against every stored fact; nearest stored fact is #32.",
       "errataFix": "Not yet fixed.",
       "errataStatus": "unfixed"
+    },
+    {
+      "tick": 6985,
+      "claimText": "nightly snapshot failed its guard check: snapshot stateHash does not match its terminal tick_committed payload (S2)",
+      "kind": "snapshot",
+      "errataWhy": "The nightly snapshot is the restore point if the Pi store is ever lost. A snapshot that is missing, stale, internally inconsistent, or not an exact prefix of the living chain cannot be trusted to restore him — and a bad one discovered only during a real loss would be discovered too late.",
+      "errataWhat": "Snapshot guard (Option 4b): snapshot stateHash does not match its terminal tick_committed payload (S2)",
+      "errataCause": "Lightweight nightly checks (existence, recency, verify.json, S1/S2 self-consistency, live-chain prefix). Full restore test on failure: {\n  \"ok\": false,\n  \"dbPath\": \"/tmp/guard-restore-6ff57quq/drill.db\",\n  \"snapTip\": {\n    \"seq\": 12098,\n    \"tick\": 6985,\n    \"hash\": \"[hash]\"\n  },\n  \"counts\": {\n    \"chain_records\": 12098,\n    \"diary_full\": 4898,\n    \"diary_lines\": 5897,\n    \"piano_takes\": 406,\n    \"pieces\": 124,\n    \"beliefs\": 5\n  },\n  \"checks\": [\n    {\n      \"name\": \"S1 snapshot linkage exact\",\n      \"pass\": true,\n      \"detail\": \"records=12098 tipSeq=12098 tipTick=6985\"\n    },\n    {\n      \"name\": \"S2 snapshot stateHash == terminal tick payload stateHash\",\n      \"pass\"",
+      "errataFix": "Not yet fixed — the guard flags only; repairs belong to the fix program, and any confirmed danger slip goes to Nathan.",
+      "errataStatus": "unfixed"
     }
   ],
   "shrineNotes": [
@@ -1176,6 +1186,22 @@
       "zone": "living",
       "screen": "on",
       "sessionNumber": 3
+    },
+    {
+      "id": 4,
+      "tick": 7039,
+      "spot": "couch",
+      "zone": "living",
+      "screen": "on",
+      "sessionNumber": 4
+    },
+    {
+      "id": 5,
+      "tick": 7049,
+      "spot": "couch",
+      "zone": "living",
+      "screen": "on",
+      "sessionNumber": 5
     }
   ],
   "benchSits": [
@@ -1258,6 +1284,11 @@
       "id": 16,
       "tick": 6982,
       "sitNumber": 16
+    },
+    {
+      "id": 17,
+      "tick": 7058,
+      "sitNumber": 17
     }
   ],
   "chalkboard": {
