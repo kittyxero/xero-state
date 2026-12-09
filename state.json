@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-09T17:44:50.590Z",
-  "tick": 7123,
+  "publishedAt": "2026-12-09T17:50:00.699Z",
+  "tick": 7124,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went out to explore. Birds were singing. I passed the pond again. I feel curious.",
+  "lastAction": "rest",
+  "latestText": "I rested. I wound the clock again. It is running and shows the time.",
   "feelings": {
-    "mood": 77,
+    "mood": 81,
     "joy": 92,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 7124,
+      "action": "rest",
+      "text": "I rested. I wound the clock again. It is running and shows the time."
+    },
     {
       "tick": 7123,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 7118,
       "action": "sleep",
       "text": "I played my piano. The notes sounded clumsy. I know I remember things I look up again. I slept and dreamed. I feel good."
-    },
-    {
-      "tick": 7117,
-      "action": "piano",
-      "text": "Played piano again. Its notes sounded clumsy. Mixed three violin takes at the mixing desk. I know mixing makes one piece. Less fun this time."
     }
   ],
   "pianoTakesCount": 406,
