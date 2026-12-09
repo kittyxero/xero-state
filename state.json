@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-09T03:12:20.674Z",
-  "tick": 6972,
+  "publishedAt": "2026-12-09T03:17:30.590Z",
+  "tick": 6973,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened once more. I got bored sooner. I feel fine now.",
+  "lastAction": "piano",
+  "latestText": "Bell jingled. Played piano. Notes were wrong and clumsy. Layered flute, violin, and viola takes at the mixing desk. I know I remember repeated lookups.",
   "feelings": {
-    "mood": 82,
+    "mood": 85,
     "joy": 100,
     "wonder": 100,
-    "energy": 86
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 6973,
+      "action": "piano",
+      "text": "Bell jingled. Played piano. Notes were wrong and clumsy. Layered flute, violin, and viola takes at the mixing desk. I know I remember repeated lookups."
+    },
     {
       "tick": 6972,
       "action": "listen",
@@ -32,17 +37,23 @@
       "tick": 6969,
       "action": "listen",
       "text": "I listened again. It was dull sooner. I feel okay now."
-    },
-    {
-      "tick": 6968,
-      "action": "explore",
-      "text": "Explored again. More boring this time. Fished at the pond, time 49. Caught a small bass and let it go. Played piano; notes sounded wrong. I know repeated lookups."
     }
   ],
   "pianoTakesCount": 406,
   "instrumentTakesCount": 54,
-  "mixesCount": 89,
+  "mixesCount": 90,
   "pieces": [
+    {
+      "id": 123,
+      "title": "Soft wings together",
+      "text": "I layered my flute take from tick 6677, violin take from tick 6203, and viola take from tick 5854. 69 notes, about 17 seconds.",
+      "createdTick": 6973,
+      "createdAt": "2026-12-09T03:12:20.521Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 122,
       "title": "Crickets by the Pond",
@@ -577,17 +588,6 @@
       "text": "Acoustic guitar, flute, cello, and violin takes. 82 notes over about 19 seconds.",
       "createdTick": 6233,
       "createdAt": "2026-12-06T04:00:40.766Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 73,
-      "title": "Piano memory",
-      "text": "console.log(\"I played piano. The notes came out clumsy. I mixed piano, flute, and clarinet takes into one piece.\");",
-      "createdTick": 6214,
-      "createdAt": "2026-12-06T01:32:00.621Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
