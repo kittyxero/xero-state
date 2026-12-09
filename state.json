@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-09T00:37:20.646Z",
-  "tick": 6946,
+  "publishedAt": "2026-12-09T00:42:30.566Z",
+  "tick": 6947,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested. Wound the clock. It runs and shows the time. Played piano. Notes were clumsy. I remember things I look up again.",
+  "lastAction": "piano",
+  "latestText": "Played piano. The notes came out clumsy. I mixed my flute, violin, and viola takes. I know mixing takes makes one piece.",
   "feelings": {
-    "mood": 80,
-    "joy": 89,
-    "wonder": 93,
-    "energy": 100
+    "mood": 84,
+    "joy": 91,
+    "wonder": 98,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 6947,
+      "action": "piano",
+      "text": "Played piano. The notes came out clumsy. I mixed my flute, violin, and viola takes. I know mixing takes makes one piece."
+    },
     {
       "tick": 6946,
       "action": "computer",
@@ -32,17 +37,23 @@
       "tick": 6944,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 6941,
-      "action": "sleep",
-      "text": "I slept and dreamed. I played piano. The notes came out clumsy. On the computer, I learned I remember things I look up again."
     }
   ],
   "pianoTakesCount": 406,
   "instrumentTakesCount": 54,
-  "mixesCount": 86,
+  "mixesCount": 87,
   "pieces": [
+    {
+      "id": 120,
+      "title": "Flute violin viola song",
+      "text": "Flute take from tick 6078, violin take from tick 6203, and viola take from tick 5854. 65 notes over about 17 seconds.",
+      "createdTick": 6947,
+      "createdAt": "2026-12-09T00:37:20.499Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 119,
       "title": "Quiet notes together",
@@ -577,17 +588,6 @@
       "text": "I played piano. The notes came out clumsy. I mixed piano, flute, and clarinet takes into one piece.",
       "createdTick": 6138,
       "createdAt": "2026-12-05T18:26:40.884Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 70,
-      "title": "Soft wings over town",
-      "text": "86 notes over about 19 seconds. Cello take from tick 5888, acoustic guitar take from tick 6017, flute take from tick 6078, and drum kit take from tick 5900.",
-      "createdTick": 6125,
-      "createdAt": "2026-12-05T17:20:00.630Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
