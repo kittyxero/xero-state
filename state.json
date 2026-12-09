@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-09T01:03:10.560Z",
-  "tick": 6951,
+  "publishedAt": "2026-12-09T01:13:30.585Z",
+  "tick": 6952,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Played piano again. The notes sounded clumsy. Felt worse this time. Mixed three takes. I know I remember things I look up again.",
+  "lastAction": "rest",
+  "latestText": "Rested on the couch again. Watched the screen. Wound clock 116; it shows time. Felt worse. My piano notes come out clumsy. I remember things I look up again.",
   "feelings": {
-    "mood": 79,
+    "mood": 76,
     "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 6952,
+      "action": "rest",
+      "text": "Rested on the couch again. Watched the screen. Wound clock 116; it shows time. Felt worse. My piano notes come out clumsy. I remember things I look up again."
+    },
     {
       "tick": 6951,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 6948,
       "action": "make",
       "text": "Painted. Played piano; notes were clumsy. I learned I remember things I look up again. Wrote soft notes, try again on the chalkboard."
-    },
-    {
-      "tick": 6947,
-      "action": "piano",
-      "text": "Played piano. The notes came out clumsy. I mixed my flute, violin, and viola takes. I know mixing takes makes one piece."
     }
   ],
   "pianoTakesCount": 406,
@@ -1086,6 +1086,14 @@
       "zone": "living",
       "screen": "on",
       "sessionNumber": 2
+    },
+    {
+      "id": 3,
+      "tick": 6952,
+      "spot": "couch",
+      "zone": "living",
+      "screen": "on",
+      "sessionNumber": 3
     }
   ],
   "benchSits": [
