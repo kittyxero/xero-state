@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-09T16:48:00.727Z",
-  "tick": 7112,
+  "publishedAt": "2026-12-09T16:53:10.556Z",
+  "tick": 7113,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored and fished at the pond. I caught a golden shiner and let it go. My 56th time fishing. I feel good.",
+  "lastAction": "rest",
+  "latestText": "Sat on a bench and rested. 18th time. At home, wound the clock. It is running and shows the time. I feel good.",
   "feelings": {
-    "mood": 82,
+    "mood": 85,
     "joy": 95,
-    "wonder": 100,
-    "energy": 78
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7113,
+      "action": "rest",
+      "text": "Sat on a bench and rested. 18th time. At home, wound the clock. It is running and shows the time. I feel good."
+    },
     {
       "tick": 7112,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 7107,
       "action": "sleep",
       "text": "Played piano. Wrong, clumsy notes. I know I remember things I look up again on the computer. Slept and dreamed."
-    },
-    {
-      "tick": 7106,
-      "action": "computer",
-      "text": "Used my computer for Bird listening. Wrote and ran bird_listening.js. It counted ten bird listens, eight good feelings, seven curious feelings. I know those counts."
     }
   ],
   "pianoTakesCount": 406,
@@ -1289,6 +1289,11 @@
       "id": 17,
       "tick": 7058,
       "sitNumber": 17
+    },
+    {
+      "id": 18,
+      "tick": 7113,
+      "sitNumber": 18
     }
   ],
   "chalkboard": {
