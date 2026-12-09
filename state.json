@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-09T21:42:30.609Z",
-  "tick": 7166,
+  "publishedAt": "2026-12-09T21:47:40.663Z",
+  "tick": 7167,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "Slept and dreamed. Played piano; the notes came out clumsy. I know looking up a thing twice helps me remember. Sleeping again made me feel a little worse.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 82,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 79,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7167,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 7164,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 7161,
       "action": "computer",
       "text": "Looked up how to make my piano memory program remember notes in the browser. The piano is a beautiful and versatile instrument that can be a lot of fun to learn."
-    },
-    {
-      "tick": 7161,
-      "action": "rest",
-      "text": "Rested. Wound the clock; it runs and shows time. Played piano. Notes sounded wrong and clumsy. I know looking things up again helps me remember."
     }
   ],
   "pianoTakesCount": 406,
