@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-09T03:33:00.659Z",
-  "tick": 6976,
+  "publishedAt": "2026-12-09T03:38:10.541Z",
+  "tick": 6977,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored. Fished at the pond for the 50th time. A ripple spread. Caught nothing. Piano notes come out wrong. I remember repeated lookups.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played my piano. The notes sounded wrong and clumsy. I know I remember things when I look them up again on a computer. Then I slept and dreamed.",
   "feelings": {
-    "mood": 87,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 79
+    "mood": 88,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6977,
+      "action": "sleep",
+      "text": "Played my piano. The notes sounded wrong and clumsy. I know I remember things when I look them up again on a computer. Then I slept and dreamed."
+    },
     {
       "tick": 6976,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 6973,
       "action": "piano",
       "text": "Bell jingled. Played piano. Notes were wrong and clumsy. Layered flute, violin, and viola takes at the mixing desk. I know I remember repeated lookups."
-    },
-    {
-      "tick": 6972,
-      "action": "listen",
-      "text": "I listened once more. I got bored sooner. I feel fine now."
     }
   ],
   "pianoTakesCount": 406,
