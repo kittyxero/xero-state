@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-09T02:56:50.590Z",
-  "tick": 6969,
+  "publishedAt": "2026-12-09T03:02:00.693Z",
+  "tick": 6970,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened again. It was dull sooner. I feel okay now.",
+  "lastAction": "rest",
+  "latestText": "I rested again. I got bored sooner. I feel okay now.",
   "feelings": {
-    "mood": 80,
+    "mood": 77,
     "joy": 100,
-    "wonder": 100,
-    "energy": 80
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6970,
+      "action": "rest",
+      "text": "I rested again. I got bored sooner. I feel okay now."
+    },
     {
       "tick": 6969,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 6966,
       "action": "listen",
       "text": "I listened again. It was more boring this time. I feel okay now."
-    },
-    {
-      "tick": 6965,
-      "action": "computer",
-      "text": "Sat in my chair. Wrote piano_memory.js and ran it. Eight of nine piano notes said it sounded wrong or clumsy. I remember lookups."
     }
   ],
   "pianoTakesCount": 406,
