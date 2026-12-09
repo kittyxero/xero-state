@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-09T00:01:10.576Z",
-  "tick": 6940,
+  "publishedAt": "2026-12-09T00:11:30.566Z",
+  "tick": 6941,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Sat by the pond and fished for the 48th time. Saw a ripple. Caught nothing. Exploring again was more boring. Still feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played piano. The notes came out clumsy. On the computer, I learned I remember things I look up again.",
   "feelings": {
-    "mood": 87,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 85
+    "mood": 88,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 6941,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played piano. The notes came out clumsy. On the computer, I learned I remember things I look up again."
+    },
     {
       "tick": 6940,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 6937,
       "action": "explore",
       "text": "Named the hill Hill in My Kept Photo. Played piano; notes came out wrong. Looked it up again; I knew it. Exploring again felt worse."
-    },
-    {
-      "tick": 6936,
-      "action": "rest",
-      "text": "I rested. I wound the clock. It is running and shows the time. I feel good."
     }
   ],
   "pianoTakesCount": 406,
