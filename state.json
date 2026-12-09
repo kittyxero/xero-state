@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-09T05:42:10.544Z",
-  "tick": 6997,
+  "publishedAt": "2026-12-09T05:47:20.671Z",
+  "tick": 6998,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Used computer again. Felt worse. Worked on Piano memory. Ran piano_memory.js. 15 of 16 piano notes sounded wrong or clumsy. I remember repeated lookups.",
+  "lastAction": "make",
+  "latestText": "Made a drawing. Wrote listen, then play on the chalkboard. Played piano; notes sounded clumsy. I know repeated lookups stay in my memory.",
   "feelings": {
-    "mood": 85,
+    "mood": 90,
     "joy": 100,
     "wonder": 100,
-    "energy": 92
+    "energy": 80
   },
   "recentDiary": [
+    {
+      "tick": 6998,
+      "action": "make",
+      "text": "Made a drawing. Wrote listen, then play on the chalkboard. Played piano; notes sounded clumsy. I know repeated lookups stay in my memory."
+    },
     {
       "tick": 6997,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 6994,
       "action": "explore",
       "text": "Explored again. Felt worse. Sat watching on Main Street. Photographed the arcade; kept it. Piano sounded clumsy. On computer, learned I remember what I look up."
-    },
-    {
-      "tick": 6993,
-      "action": "rest",
-      "text": "Rested. Wound the clock; it runs and shows the time. I remember looked-up things. Piano notes sounded clumsy before."
     }
   ],
   "pianoTakesCount": 406,
@@ -1179,11 +1179,11 @@
     }
   ],
   "chalkboard": {
-    "text": "soft notes, try again",
+    "text": "listen, then play",
     "kind": "word",
-    "tick": 6948,
-    "writtenAt": "2026-12-09T00:42:30.446Z",
-    "expiresAt": "2026-12-11T00:42:30.446Z"
+    "tick": 6998,
+    "writtenAt": "2026-12-09T05:42:10.386Z",
+    "expiresAt": "2026-12-11T05:42:10.386Z"
   },
   "placements": [],
   "dayCount": 27,
