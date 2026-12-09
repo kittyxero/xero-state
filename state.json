@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-09T17:08:40.677Z",
-  "tick": 7116,
+  "publishedAt": "2026-12-09T17:13:50.577Z",
+  "tick": 7117,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested again. It felt more boring this time. I wound the running clock. It still shows the time.",
+  "lastAction": "piano",
+  "latestText": "Played piano again. Its notes sounded clumsy. Mixed three violin takes at the mixing desk. I know mixing makes one piece. Less fun this time.",
   "feelings": {
-    "mood": 83,
+    "mood": 80,
     "joy": 100,
-    "wonder": 94,
-    "energy": 99
+    "wonder": 99,
+    "energy": 90
   },
   "recentDiary": [
+    {
+      "tick": 7117,
+      "action": "piano",
+      "text": "Played piano again. Its notes sounded clumsy. Mixed three violin takes at the mixing desk. I know mixing makes one piece. Less fun this time."
+    },
     {
       "tick": 7116,
       "action": "rest",
@@ -32,17 +37,23 @@
       "tick": 7113,
       "action": "rest",
       "text": "Sat on a bench and rested. 18th time. At home, wound the clock. It is running and shows the time. I feel good."
-    },
-    {
-      "tick": 7112,
-      "action": "explore",
-      "text": "I explored and fished at the pond. I caught a golden shiner and let it go. My 56th time fishing. I feel good."
     }
   ],
   "pianoTakesCount": 406,
   "instrumentTakesCount": 59,
-  "mixesCount": 96,
+  "mixesCount": 97,
   "pieces": [
+    {
+      "id": 133,
+      "title": "Three violin tries again",
+      "text": "I mixed my violin takes from ticks 7050, 7090, and 7114. The piece has 61 notes over about 23 seconds.",
+      "createdTick": 7117,
+      "createdAt": "2026-12-09T17:08:40.515Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 132,
       "title": "bird_listening.js",
@@ -577,17 +588,6 @@
       "text": "I played piano. The notes came out clumsy. I mixed piano, flute, and clarinet takes into one piece. I played …",
       "createdTick": 6403,
       "createdAt": "2026-12-06T21:38:30.743Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 83,
-      "title": "Birds and a rough note",
-      "text": "I mixed my violin take from tick 6203, cello from 6135, flute from 6078, and saxophone from 6368. It has 77 notes and lasts about 22 seconds.",
-      "createdTick": 6371,
-      "createdAt": "2026-12-06T18:22:30.657Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
