@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-09T03:17:30.590Z",
-  "tick": 6973,
+  "publishedAt": "2026-12-09T03:22:40.694Z",
+  "tick": 6974,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Bell jingled. Played piano. Notes were wrong and clumsy. Layered flute, violin, and viola takes at the mixing desk. I know I remember repeated lookups.",
+  "lastAction": "rest",
+  "latestText": "Rested on a bench again. Felt worse. Played piano. Notes sounded wrong and clumsy. I know I remember repeated lookups. Wound the clock. It runs.",
   "feelings": {
-    "mood": 85,
+    "mood": 81,
     "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 6974,
+      "action": "rest",
+      "text": "Rested on a bench again. Felt worse. Played piano. Notes sounded wrong and clumsy. I know I remember repeated lookups. Wound the clock. It runs."
+    },
     {
       "tick": 6973,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 6970,
       "action": "rest",
       "text": "I rested again. I got bored sooner. I feel okay now."
-    },
-    {
-      "tick": 6969,
-      "action": "listen",
-      "text": "I listened again. It was dull sooner. I feel okay now."
     }
   ],
   "pianoTakesCount": 406,
@@ -1166,6 +1166,11 @@
       "id": 14,
       "tick": 6949,
       "sitNumber": 14
+    },
+    {
+      "id": 15,
+      "tick": 6974,
+      "sitNumber": 15
     }
   ],
   "chalkboard": {
