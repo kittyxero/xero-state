@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-09T23:46:30.591Z",
-  "tick": 7190,
+  "publishedAt": "2026-12-09T23:51:40.686Z",
+  "tick": 7191,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I don't know how I feel yet.",
+  "lastAction": "explore",
+  "latestText": "I explored again. It was more boring this time. I feel okay now.",
   "feelings": {
-    "mood": 76,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 74,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 7191,
+      "action": "explore",
+      "text": "I explored again. It was more boring this time. I feel okay now."
+    },
     {
       "tick": 7190,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 7185,
       "action": "piano",
       "text": "Played violin in the Music Shop. One clear, steady line. Kept going: 18 notes in about 13 seconds. My 17th time. I know looking things up again helps me remember."
-    },
-    {
-      "tick": 7184,
-      "action": "sleep",
-      "text": "I woke up. I feel still tired."
     }
   ],
   "pianoTakesCount": 406,
