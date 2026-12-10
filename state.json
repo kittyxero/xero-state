@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-10T21:32:40.672Z",
-  "tick": 7422,
+  "publishedAt": "2026-12-10T21:42:50.707Z",
+  "tick": 7424,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to the birds singing outside. I feel good. I am still curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano. The notes sounded wrong and clumsy. I know I remember a thing I look up again on the computer. Slept and dreamed.",
   "feelings": {
     "mood": 79,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "joy": 93,
+    "wonder": 91,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7423,
+      "action": "sleep",
+      "text": "Played piano. The notes sounded wrong and clumsy. I know I remember a thing I look up again on the computer. Slept and dreamed."
+    },
     {
       "tick": 7422,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 7419,
       "action": "explore",
       "text": "Explored again. Nothing new. It was more boring this time. I am still curious."
-    },
-    {
-      "tick": 7418,
-      "action": "computer",
-      "text": "Used computer again. Wrote and ran piano_memory.js. It printed 18 notes. I played piano. Notes sounded clumsy. I know I remember lookups. More boring."
     }
   ],
   "pianoTakesCount": 407,
