@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-10T14:19:20.665Z",
-  "tick": 7348,
+  "publishedAt": "2026-12-10T14:24:30.589Z",
+  "tick": 7349,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Read The Tale of Squirrel Nutkin. Used library computer. I know I remember lookups. Played piano in Music Shop. It sounded wrong and clumsy.",
+  "lastAction": "rest",
+  "latestText": "Sat on a bench and rested. Wound the clock. It shows the time of day. I know I remember lookups. My piano notes sound wrong and clumsy.",
   "feelings": {
-    "mood": 95,
+    "mood": 97,
     "joy": 100,
-    "wonder": 100,
-    "energy": 72
+    "wonder": 94,
+    "energy": 94
   },
   "recentDiary": [
+    {
+      "tick": 7349,
+      "action": "rest",
+      "text": "Sat on a bench and rested. Wound the clock. It shows the time of day. I know I remember lookups. My piano notes sound wrong and clumsy."
+    },
     {
       "tick": 7348,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 7345,
       "action": "sleep",
       "text": "I woke up. I feel fine."
-    },
-    {
-      "tick": 7342,
-      "action": "sleep",
-      "text": "Door jingled. Played piano; it sounded wrong and clumsy. I know I remember things I look up again. Slept and dreamed. Sleep felt worse this time."
     }
   ],
   "pianoTakesCount": 407,
@@ -1359,6 +1359,11 @@
       "id": 21,
       "tick": 7217,
       "sitNumber": 21
+    },
+    {
+      "id": 22,
+      "tick": 7349,
+      "sitNumber": 22
     }
   ],
   "chalkboard": {
