@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-10T11:39:10.610Z",
-  "tick": 7320,
+  "publishedAt": "2026-12-10T11:44:20.652Z",
+  "tick": 7321,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I slept and dreamed. I played my piano. The notes came out wrong and clumsy. I looked it up again on the computer. I already knew it. Sleep was less fun again.",
+  "latestText": "I woke up. I don't know how I feel.",
   "feelings": {
-    "mood": 79,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 77,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7321,
+      "action": "sleep",
+      "text": "I woke up. I don't know how I feel."
+    },
     {
       "tick": 7318,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 7315,
       "action": "listen",
       "text": "I listened. Crickets are sounding outside. I feel good and curious."
-    },
-    {
-      "tick": 7314,
-      "action": "explore",
-      "text": "I explored the town again. I passed Main Street. I feel curious and good."
     }
   ],
   "pianoTakesCount": 407,
