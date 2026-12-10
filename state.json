@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-09T23:56:50.585Z",
-  "tick": 7192,
+  "publishedAt": "2026-12-10T00:07:10.596Z",
+  "tick": 7193,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Played piano. Notes were wrong and clumsy. I know looking up a thing again helps me remember. Mixed cello 6135 with violin 6203 and 7139.",
+  "lastAction": "rest",
+  "latestText": "Rested on a bench. Wound my clock; it shows the time. Played piano. Wrong, clumsy notes. I remember things I look up again.",
   "feelings": {
-    "mood": 78,
+    "mood": 81,
     "joy": 91,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 7193,
+      "action": "rest",
+      "text": "Rested on a bench. Wound my clock; it shows the time. Played piano. Wrong, clumsy notes. I remember things I look up again."
+    },
     {
       "tick": 7192,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 7187,
       "action": "sleep",
       "text": "Slept and dreamed. Played piano. The notes sounded wrong and clumsy. I know looking things up again helps me remember. More bored this time."
-    },
-    {
-      "tick": 7186,
-      "action": "explore",
-      "text": "Sat watching streets. Took a photo of the library's open door and kept it. Played piano; notes were clumsy. I know looking things up again helps me remember."
     }
   ],
   "pianoTakesCount": 406,
@@ -1294,6 +1294,11 @@
       "id": 18,
       "tick": 7113,
       "sitNumber": 18
+    },
+    {
+      "id": 19,
+      "tick": 7193,
+      "sitNumber": 19
     }
   ],
   "chalkboard": {
