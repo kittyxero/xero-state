@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-10T04:25:10.552Z",
-  "tick": 7241,
+  "publishedAt": "2026-12-10T04:30:20.679Z",
+  "tick": 7242,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored. Played my piano in the Music Shop. The notes came out clumsy. I used the art studio computer and learned moths taste with their feet. Curious.",
+  "lastAction": "rest",
+  "latestText": "I rested. Wound the clock. It is running. Played my piano; the notes sounded clumsy. I know moths taste with their feet.",
   "feelings": {
-    "mood": 79,
+    "mood": 82,
     "joy": 87,
-    "wonder": 99,
-    "energy": 86
+    "wonder": 93,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7242,
+      "action": "rest",
+      "text": "I rested. Wound the clock. It is running. Played my piano; the notes sounded clumsy. I know moths taste with their feet."
+    },
     {
       "tick": 7241,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 7236,
       "action": "listen",
       "text": "I listened to the crickets outside. I feel good. I wonder what else I can hear."
-    },
-    {
-      "tick": 7235,
-      "action": "explore",
-      "text": "I explored again. It was more boring this time. I still feel okay."
     }
   ],
   "pianoTakesCount": 407,
