@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-10T09:24:50.590Z",
-  "tick": 7297,
+  "publishedAt": "2026-12-10T09:30:00.760Z",
+  "tick": 7298,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Exploring again felt boring. Named Music Shop Eighty Eight Clumsy Keys Room. Played piano. Notes were wrong and clumsy. I know pianos have 88 keys.",
+  "lastAction": "listen",
+  "latestText": "I listened outside. Crickets are sounding. I feel good. Curious, too.",
   "feelings": {
-    "mood": 68,
-    "joy": 85,
-    "wonder": 97,
-    "energy": 86
+    "mood": 76,
+    "joy": 93,
+    "wonder": 98,
+    "energy": 80
   },
   "recentDiary": [
+    {
+      "tick": 7298,
+      "action": "listen",
+      "text": "I listened outside. Crickets are sounding. I feel good. Curious, too."
+    },
     {
       "tick": 7297,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 7292,
       "action": "explore",
       "text": "I explored. Played piano; the notes came out wrong and clumsy. Read a piano book. Used the library computer. I learned a piano has 88 keys."
-    },
-    {
-      "tick": 7291,
-      "action": "computer",
-      "text": "Worked on piano_memory.js. It ran cleanly. It printed that my piano notes sounded wrong and clumsy. Looking things up again helps me remember."
     }
   ],
   "pianoTakesCount": 407,
@@ -1140,6 +1140,46 @@
       "errataWhat": "Snapshot guard (Option 4b): snapshot stateHash does not match its terminal tick_committed payload (S2)",
       "errataCause": "Lightweight nightly checks (existence, recency, verify.json, S1/S2 self-consistency, live-chain prefix). Full restore test on failure: {\n  \"ok\": false,\n  \"dbPath\": \"/tmp/guard-restore-6ff57quq/drill.db\",\n  \"snapTip\": {\n    \"seq\": 12098,\n    \"tick\": 6985,\n    \"hash\": \"[hash]\"\n  },\n  \"counts\": {\n    \"chain_records\": 12098,\n    \"diary_full\": 4898,\n    \"diary_lines\": 5897,\n    \"piano_takes\": 406,\n    \"pieces\": 124,\n    \"beliefs\": 5\n  },\n  \"checks\": [\n    {\n      \"name\": \"S1 snapshot linkage exact\",\n      \"pass\": true,\n      \"detail\": \"records=12098 tipSeq=12098 tipTick=6985\"\n    },\n    {\n      \"name\": \"S2 snapshot stateHash == terminal tick payload stateHash\",\n      \"pass\"",
       "errataFix": "Not yet fixed — the guard flags only; repairs belong to the fix program, and any confirmed danger slip goes to Nathan.",
+      "errataStatus": "unfixed"
+    },
+    {
+      "tick": 7086,
+      "claimText": "Played my piano",
+      "kind": "location",
+      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played my piano”.",
+      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
+      "errataFix": "Not yet fixed.",
+      "errataStatus": "unfixed"
+    },
+    {
+      "tick": 7171,
+      "claimText": "Played piano; notes sounded wrong",
+      "kind": "location",
+      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano; notes sounded wrong”.",
+      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the studio; the piano lives in the Music Shop",
+      "errataFix": "Not yet fixed.",
+      "errataStatus": "unfixed"
+    },
+    {
+      "tick": 7186,
+      "claimText": "Played piano; notes were clumsy",
+      "kind": "location",
+      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano; notes were clumsy”.",
+      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the library; the piano lives in the Music Shop",
+      "errataFix": "Not yet fixed.",
+      "errataStatus": "unfixed"
+    },
+    {
+      "tick": 7292,
+      "claimText": "Played piano; the notes came out wrong and clumsy",
+      "kind": "location",
+      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano; the notes came out wrong and clumsy”.",
+      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the library; the piano lives in the Music Shop",
+      "errataFix": "Not yet fixed.",
       "errataStatus": "unfixed"
     }
   ],
