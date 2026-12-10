@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-10T12:51:30.606Z",
-  "tick": 7332,
+  "publishedAt": "2026-12-10T12:56:40.678Z",
+  "tick": 7333,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored and fished at the pond. A ripple spread. I caught nothing. That was my 64th time fishing. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I rested. I wound the clock. It is running and shows the time. I feel good.",
   "feelings": {
-    "mood": 90,
+    "mood": 93,
     "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 7333,
+      "action": "rest",
+      "text": "I rested. I wound the clock. It is running and shows the time. I feel good."
+    },
     {
       "tick": 7332,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 7327,
       "action": "sleep",
       "text": "Slept and dreamed. Played piano in the Music Shop. It sounded wrong and clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 7326,
-      "action": "computer",
-      "text": "Used the computer again. Worked on Bird listening and wrote bird_listening.js. It ran without errors. I know its counts: 10 bird listens, 2 cricket listens, 8 curious, 9 good. More boring this time."
     }
   ],
   "pianoTakesCount": 407,
