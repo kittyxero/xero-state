@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-10T22:54:40.672Z",
-  "tick": 7438,
+  "publishedAt": "2026-12-10T23:05:00.647Z",
+  "tick": 7439,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel fine.",
+  "lastAction": "listen",
+  "latestText": "I listened. Birds were singing outside. I feel good.",
   "feelings": {
-    "mood": 67,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 75,
+    "joy": 91,
+    "wonder": 81,
+    "energy": 94
   },
   "recentDiary": [
+    {
+      "tick": 7439,
+      "action": "listen",
+      "text": "I listened. Birds were singing outside. I feel good."
+    },
     {
       "tick": 7438,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 7433,
       "action": "explore",
       "text": "Explored again. More boring. Named the pond Pond Where I Let Bass Go. Played piano. Wrong, clumsy notes. I remember things I look up again."
-    },
-    {
-      "tick": 7432,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 407,
