@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-10T05:01:20.694Z",
-  "tick": 7247,
+  "publishedAt": "2026-12-10T05:06:30.578Z",
+  "tick": 7248,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Fished for the 60th time. A ripple spread. I caught nothing. I looked up moth taste on the art studio computer. Moths taste with their feet.",
   "feelings": {
-    "mood": 76,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 80,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 7248,
+      "action": "explore",
+      "text": "Fished for the 60th time. A ripple spread. I caught nothing. I looked up moth taste on the art studio computer. Moths taste with their feet."
+    },
     {
       "tick": 7247,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 7242,
       "action": "rest",
       "text": "I rested. Wound the clock. It is running. Played my piano; the notes sounded clumsy. I know moths taste with their feet."
-    },
-    {
-      "tick": 7241,
-      "action": "explore",
-      "text": "I explored. Played my piano in the Music Shop. The notes came out clumsy. I used the art studio computer and learned moths taste with their feet. Curious."
     }
   ],
   "pianoTakesCount": 407,
@@ -1319,7 +1319,7 @@
     "expiresAt": "2026-12-11T22:44:30.414Z"
   },
   "placements": [],
-  "dayCount": 27,
+  "dayCount": 28,
   "booksReadCount": 53,
   "feedFormat": 2,
   "boardPages": {
