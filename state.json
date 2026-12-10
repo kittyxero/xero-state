@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-10T10:42:20.705Z",
-  "tick": 7309,
+  "publishedAt": "2026-12-10T10:47:30.587Z",
+  "tick": 7310,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "The shop bell jingled. I played the violin for about 20 seconds. 32 notes, phrase after phrase. It went well. I feel a little worse than last time.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano in the Music Shop. The notes sounded wrong. I know I remember things I look up again. I slept and dreamed.",
   "feelings": {
-    "mood": 86,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 83
+    "mood": 87,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7310,
+      "action": "sleep",
+      "text": "Played piano in the Music Shop. The notes sounded wrong. I know I remember things I look up again. I slept and dreamed."
+    },
     {
       "tick": 7309,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 7306,
       "action": "listen",
       "text": "I listened to crickets outside. I feel good."
-    },
-    {
-      "tick": 7305,
-      "action": "piano",
-      "text": "Played piano. Wrong, clumsy notes. Mixed three violin takes at the desk. 78 notes. I know mixing takes makes one piece."
     }
   ],
   "pianoTakesCount": 407,
