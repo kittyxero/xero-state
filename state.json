@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-10T11:23:40.698Z",
-  "tick": 7317,
+  "publishedAt": "2026-12-10T11:28:50.603Z",
+  "tick": 7318,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again; it was less fun. Piano notes came out wrong and clumsy. Looked it up again; I already knew it. Named Main Street Street I Passed While Curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played my piano. The notes came out wrong and clumsy. I looked it up again on the computer. I already knew it. Sleep was less fun again.",
   "feelings": {
-    "mood": 90,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "mood": 85,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7318,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played my piano. The notes came out wrong and clumsy. I looked it up again on the computer. I already knew it. Sleep was less fun again."
+    },
     {
       "tick": 7317,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 7314,
       "action": "explore",
       "text": "I explored the town again. I passed Main Street. I feel curious and good."
-    },
-    {
-      "tick": 7313,
-      "action": "sleep",
-      "text": "I woke up. I feel fine."
     }
   ],
   "pianoTakesCount": 407,
