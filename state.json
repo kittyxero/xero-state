@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-10T23:10:10.604Z",
-  "tick": 7440,
+  "publishedAt": "2026-12-10T23:15:20.608Z",
+  "tick": 7441,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored and fished by the pond. A ripple spread across the water. I caught nothing. My 74th time fishing. I feel good.",
+  "lastAction": "rest",
+  "latestText": "Sat on a bench and rested. 24th time. I wound my clock for the 168th time. It runs and shows the time. I feel good.",
   "feelings": {
-    "mood": 79,
+    "mood": 83,
     "joy": 97,
-    "wonder": 98,
-    "energy": 80
+    "wonder": 92,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7441,
+      "action": "rest",
+      "text": "Sat on a bench and rested. 24th time. I wound my clock for the 168th time. It runs and shows the time. I feel good."
+    },
     {
       "tick": 7440,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 7435,
       "action": "sleep",
       "text": "Slept and dreamed. More boring. Played piano in the Music Shop. Wrong, clumsy notes. I know I remember a thing when I look it up again."
-    },
-    {
-      "tick": 7434,
-      "action": "piano",
-      "text": "I went into the Music Shop. The bell jingled. I settled in and played 26 violin notes in 16 seconds. It went smoothly. My 28th time."
     }
   ],
   "pianoTakesCount": 407,
@@ -1369,6 +1369,11 @@
       "id": 23,
       "tick": 7398,
       "sitNumber": 23
+    },
+    {
+      "id": 24,
+      "tick": 7441,
+      "sitNumber": 24
     }
   ],
   "chalkboard": {
