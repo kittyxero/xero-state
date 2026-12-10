@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-10T02:37:00.711Z",
-  "tick": 7221,
+  "publishedAt": "2026-12-10T02:42:10.592Z",
+  "tick": 7222,
   "townName": null,
-  "asleep": false,
-  "lastAction": "make",
-  "latestText": "I built Little Steady Line Frame for my bedroom.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I played my piano. The notes came out wrong and clumsy. I learned I remember things I look up again. Then I slept and dreamed.",
   "feelings": {
-    "mood": 82,
-    "joy": 100,
-    "wonder": 97,
-    "energy": 87
+    "mood": 84,
+    "joy": 98,
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7222,
+      "action": "sleep",
+      "text": "I played my piano. The notes came out wrong and clumsy. I learned I remember things I look up again. Then I slept and dreamed."
+    },
     {
       "tick": 7221,
       "action": "make",
@@ -32,11 +37,6 @@
       "tick": 7218,
       "action": "piano",
       "text": "The shop bell jingled when I went in. I played violin for 17 seconds. One line came out clean and steady. I kept playing."
-    },
-    {
-      "tick": 7217,
-      "action": "computer",
-      "text": "Looked up how to tell if my piano is out of tune in the browser. Do you know if your piano is out of tune?"
     }
   ],
   "pianoTakesCount": 407,
