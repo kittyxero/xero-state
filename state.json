@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-10T07:10:30.603Z",
-  "tick": 7272,
+  "publishedAt": "2026-12-10T07:15:40.689Z",
+  "tick": 7273,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. It was more boring this time. Caught a catfish at the pond and let it go. My piano sounds clumsy when I play. I know I remember things I look up again.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I played my piano. The notes came out wrong and clumsy. I know I remember things I look up again. Then I went to sleep and dreamed.",
   "feelings": {
-    "mood": 91,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "mood": 92,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7273,
+      "action": "sleep",
+      "text": "I played my piano. The notes came out wrong and clumsy. I know I remember things I look up again. Then I went to sleep and dreamed."
+    },
     {
       "tick": 7272,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 7269,
       "action": "explore",
       "text": "Named Music Shop Clumsy Piano and Clear Violin Room. Played piano; notes were wrong and clumsy. Looked it up again. I know I remember it."
-    },
-    {
-      "tick": 7268,
-      "action": "piano",
-      "text": "The bell jingled as I went in. I played violin for 18 seconds, 24 notes. One line came out clear and steady. I kept playing."
     }
   ],
   "pianoTakesCount": 407,
