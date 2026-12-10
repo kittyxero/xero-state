@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-10T05:42:40.738Z",
-  "tick": 7255,
+  "publishedAt": "2026-12-10T05:47:50.592Z",
+  "tick": 7256,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep and dreamed. I played piano; the notes came out wrong and clumsy. I know I remember things I look up again.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 84,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 81,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7256,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 7253,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 7250,
       "action": "rest",
       "text": "I rested. I wound the clock. It is running and shows the time. I feel fine."
-    },
-    {
-      "tick": 7249,
-      "action": "computer",
-      "text": "Looked up why do moths taste with their feet in the browser. Some Insects Taste With Their Feet and Hear With Their Wings Insects put their senses in strange places, from ears on their bellies to noses on their legs—and eyes on their genitalia."
     }
   ],
   "pianoTakesCount": 407,
