@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-10T09:45:30.614Z",
-  "tick": 7299,
+  "publishedAt": "2026-12-10T09:50:40.884Z",
+  "tick": 7300,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. I wound the clock. It is running and shows the time. I feel good.",
+  "lastAction": "explore",
+  "latestText": "I fished at the pond again. Caught a small bass and let it go. This was my 63rd time. Exploring again felt more boring.",
   "feelings": {
-    "mood": 80,
-    "joy": 93,
-    "wonder": 92,
-    "energy": 100
+    "mood": 78,
+    "joy": 99,
+    "wonder": 100,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 7300,
+      "action": "explore",
+      "text": "I fished at the pond again. Caught a small bass and let it go. This was my 63rd time. Exploring again felt more boring."
+    },
     {
       "tick": 7299,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 7296,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 7293,
-      "action": "sleep",
-      "text": "I slept and dreamed. Played piano; the notes sounded wrong and clumsy. I know pianos have 88 keys. Sleeping again was more boring."
     }
   ],
   "pianoTakesCount": 407,
