@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-10T16:23:00.657Z",
-  "tick": 7371,
+  "publishedAt": "2026-12-10T16:28:10.580Z",
+  "tick": 7372,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored again, then fished at the pond. I caught a small bass and let it go. My 68th fishing time. Exploring felt worse this time.",
   "feelings": {
-    "mood": 75,
-    "joy": 80,
-    "wonder": 80,
-    "energy": 100
+    "mood": 72,
+    "joy": 86,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 7372,
+      "action": "explore",
+      "text": "I explored again, then fished at the pond. I caught a small bass and let it go. My 68th fishing time. Exploring felt worse this time."
+    },
     {
       "tick": 7371,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 7366,
       "action": "computer",
       "text": "Used my desk computer. Ran piano_memory.js. It printed: piano notes sounded wrong and clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 7365,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 407,
