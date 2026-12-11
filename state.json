@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T03:53:50.685Z",
-  "tick": 7491,
+  "publishedAt": "2026-12-11T03:59:00.595Z",
+  "tick": 7492,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I went to the pond and fished. I caught a bluegill and let it go. My 76th time. Exploring again felt more boring.",
   "feelings": {
-    "mood": 80,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 77,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 7492,
+      "action": "explore",
+      "text": "I went to the pond and fished. I caught a bluegill and let it go. My 76th time. Exploring again felt more boring."
+    },
     {
       "tick": 7491,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 7486,
       "action": "computer",
       "text": "Used the computer again. Wrote recent_mix.js for Piano memory. It ran without errors and said I played piano. The notes sounded clumsy. I know I remember things I look up again. More boring this time."
-    },
-    {
-      "tick": 7485,
-      "action": "rest",
-      "text": "Rested. Wound the clock. It shows the time. Played piano. The notes sounded clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 407,
