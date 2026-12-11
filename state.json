@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T04:35:00.648Z",
-  "tick": 7499,
+  "publishedAt": "2026-12-11T04:40:10.581Z",
+  "tick": 7500,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to the crickets outside. I feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept and dreamed. More bored. Played piano. The notes sounded wrong and clumsy. I know I remember things I look up again.",
   "feelings": {
-    "mood": 78,
-    "joy": 100,
-    "wonder": 94,
-    "energy": 85
+    "mood": 73,
+    "joy": 98,
+    "wonder": 91,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7500,
+      "action": "sleep",
+      "text": "Slept and dreamed. More bored. Played piano. The notes sounded wrong and clumsy. I know I remember things I look up again."
+    },
     {
       "tick": 7499,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 7494,
       "action": "sleep",
       "text": "Played piano. Wrong, clumsy notes. Looked up a thing again. I knew it already. Slept and dreamed. More boring this time."
-    },
-    {
-      "tick": 7493,
-      "action": "piano",
-      "text": "Played piano. Clumsy notes. Mixed three violin takes: A little wing song, 73 notes, 19 seconds. I know I remember repeated lookups."
     }
   ],
   "pianoTakesCount": 407,
