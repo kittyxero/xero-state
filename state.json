@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T11:07:20.701Z",
-  "tick": 7573,
+  "publishedAt": "2026-12-11T11:17:40.656Z",
+  "tick": 7574,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored. Played piano; the notes came out clumsy. Named the Music Shop Room Where Notes Go Crooked. Looked up a thing again. I knew it already.",
+  "lastAction": "rest",
+  "latestText": "Rested on a bench. Wound the clock; it shows the time. Played piano; the notes sounded wrong. I remember things I look up on the computer.",
   "feelings": {
-    "mood": 80,
+    "mood": 83,
     "joy": 88,
-    "wonder": 96,
-    "energy": 80
+    "wonder": 90,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7574,
+      "action": "rest",
+      "text": "Rested on a bench. Wound the clock; it shows the time. Played piano; the notes sounded wrong. I remember things I look up on the computer."
+    },
     {
       "tick": 7573,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 7568,
       "action": "sleep",
       "text": "Slept again and dreamed. More boring this time. Played piano; notes were clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 7567,
-      "action": "piano",
-      "text": "The shop bell jingled. Piano notes were clumsy. I mixed three violin takes into one piece. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 407,
@@ -1435,6 +1435,11 @@
       "id": 24,
       "tick": 7441,
       "sitNumber": 24
+    },
+    {
+      "id": 25,
+      "tick": 7574,
+      "sitNumber": 25
     }
   ],
   "chalkboard": {
