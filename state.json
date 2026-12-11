@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T00:17:20.689Z",
-  "tick": 7452,
+  "publishedAt": "2026-12-11T00:22:30.577Z",
+  "tick": 7453,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I played piano. The notes sounded wrong and clumsy. I know mixing instrument takes makes one piece. I went to sleep and dreamed.",
+  "latestText": "I woke up. I feel fine.",
   "feelings": {
-    "mood": 78,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 75,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7453,
+      "action": "sleep",
+      "text": "I woke up. I feel fine."
+    },
     {
       "tick": 7450,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 7447,
       "action": "rest",
       "text": "Resting again was more boring. Played piano; the notes were wrong and clumsy. Looked up a thing again. I knew it already. Wound my clock; it shows the time."
-    },
-    {
-      "tick": 7446,
-      "action": "explore",
-      "text": "Sat and watched from the street. Took and kept a photo of the library's open door. This outing was duller than the last one. I feel good."
     }
   ],
   "pianoTakesCount": 407,
