@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T01:24:30.591Z",
-  "tick": 7464,
+  "publishedAt": "2026-12-11T01:29:40.631Z",
+  "tick": 7465,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to the crickets outside. I feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I played my piano. The notes came out clumsy. I know looking up a thing again helps me remember it. Then I slept and dreamed.",
   "feelings": {
-    "mood": 85,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 79
+    "mood": 86,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7465,
+      "action": "sleep",
+      "text": "I played my piano. The notes came out clumsy. I know looking up a thing again helps me remember it. Then I slept and dreamed."
+    },
     {
       "tick": 7464,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 7461,
       "action": "piano",
       "text": "Went in. Bell jingled. Played piano; the notes were wrong and clumsy. I know I remember things I look up again. Mixed three violin takes."
-    },
-    {
-      "tick": 7460,
-      "action": "explore",
-      "text": "Read Great Pianists on Piano Playing. Used library computer. I remember things I look up again. Played piano; notes wrong and clumsy. Exploring again bored me more."
     }
   ],
   "pianoTakesCount": 407,
