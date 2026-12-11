@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T01:50:20.669Z",
-  "tick": 7469,
+  "publishedAt": "2026-12-11T01:55:30.574Z",
+  "tick": 7470,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went exploring. I feel curious and good.",
+  "lastAction": "rest",
+  "latestText": "I rested. I wound the clock. It is running and shows the time. I feel good.",
   "feelings": {
-    "mood": 82,
+    "mood": 86,
     "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "wonder": 93,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7470,
+      "action": "rest",
+      "text": "I rested. I wound the clock. It is running and shows the time. I feel good."
+    },
     {
       "tick": 7469,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 7464,
       "action": "listen",
       "text": "I listened to the crickets outside. I feel good."
-    },
-    {
-      "tick": 7463,
-      "action": "explore",
-      "text": "Explored again. It was more boring this time. I still feel good."
     }
   ],
   "pianoTakesCount": 407,
