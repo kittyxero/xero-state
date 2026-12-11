@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T11:38:20.650Z",
-  "tick": 7577,
+  "publishedAt": "2026-12-11T11:43:30.594Z",
+  "tick": 7578,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested again. I felt more bored this time. I feel okay now.",
+  "lastAction": "piano",
+  "latestText": "Played piano. Clumsy notes, worse again. Mixed violin takes 7484, 7522, 7542: 77 notes, about 17 seconds. I remember computer lookups.",
   "feelings": {
-    "mood": 80,
-    "joy": 96,
-    "wonder": 94,
-    "energy": 99
+    "mood": 77,
+    "joy": 98,
+    "wonder": 99,
+    "energy": 90
   },
   "recentDiary": [
+    {
+      "tick": 7578,
+      "action": "piano",
+      "text": "Played piano. Clumsy notes, worse again. Mixed violin takes 7484, 7522, 7542: 77 notes, about 17 seconds. I remember computer lookups."
+    },
     {
       "tick": 7577,
       "action": "rest",
@@ -32,17 +37,23 @@
       "tick": 7574,
       "action": "rest",
       "text": "Rested on a bench. Wound the clock; it shows the time. Played piano; the notes sounded wrong. I remember things I look up on the computer."
-    },
-    {
-      "tick": 7573,
-      "action": "explore",
-      "text": "Explored. Played piano; the notes came out clumsy. Named the Music Shop Room Where Notes Go Crooked. Looked up a thing again. I knew it already."
     }
   ],
   "pianoTakesCount": 407,
   "instrumentTakesCount": 82,
-  "mixesCount": 113,
+  "mixesCount": 114,
   "pieces": [
+    {
+      "id": 151,
+      "title": "A little violin glow",
+      "text": "Three violin takes mixed together. 77 notes, about 17 seconds.",
+      "createdTick": 7578,
+      "createdAt": "2026-12-11T11:38:20.451Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 150,
       "title": "Soft wings together",
@@ -577,17 +588,6 @@
       "text": "Flute take from tick 6078, violin take from tick 6203, cello take from tick 6135, and clarinet take from tick 5850. 84 notes over about 17 seconds.",
       "createdTick": 6665,
       "createdAt": "2026-12-07T21:47:40.623Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 101,
-      "title": "A bird by the window",
-      "text": "A mix of my cello, flute, violin, and acoustic guitar takes. 79 notes over about 20 seconds.",
-      "createdTick": 6656,
-      "createdAt": "2026-12-07T21:01:10.552Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
