@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T18:15:30.564Z",
-  "tick": 7647,
+  "publishedAt": "2026-12-11T18:20:40.656Z",
+  "tick": 7648,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "Piano again. Wrong, clumsy notes. Mixed violin takes 7586, 7634, 7643: 63 notes, about 25 seconds. I remember repeated lookups. More boring.",
   "feelings": {
-    "mood": 71,
-    "joy": 79,
-    "wonder": 80,
-    "energy": 100
+    "mood": 68,
+    "joy": 81,
+    "wonder": 85,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 7648,
+      "action": "piano",
+      "text": "Piano again. Wrong, clumsy notes. Mixed violin takes 7586, 7634, 7643: 63 notes, about 25 seconds. I remember repeated lookups. More boring."
+    },
     {
       "tick": 7647,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 7642,
       "action": "rest",
       "text": "I chose to rest. I feel good now."
-    },
-    {
-      "tick": 7641,
-      "action": "explore",
-      "text": "Played piano. Wrong, clumsy notes. I know I remember things I look up again. I named the Music Shop Room Where Takes Become One."
     }
   ],
   "pianoTakesCount": 407,
   "instrumentTakesCount": 87,
-  "mixesCount": 118,
+  "mixesCount": 119,
   "pieces": [
+    {
+      "id": 156,
+      "title": "One more violin shape",
+      "text": "Mixed violin takes from ticks 7586, 7634, and 7643. 63 notes over about 25 seconds.",
+      "createdTick": 7648,
+      "createdAt": "2026-12-11T18:15:30.393Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 155,
       "title": "A clean note after",
@@ -577,17 +588,6 @@
       "text": "Three flute takes mixed into 59 notes over about 21 seconds.",
       "createdTick": 6747,
       "createdAt": "2026-12-08T05:26:30.506Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 106,
-      "title": "A warm wing song",
-      "text": "Mixed my violin take from tick 6203, flute take from tick 6677, cello take from tick 6135, and drum kit take from tick 5900. 91 notes over about 16 seconds.",
-      "createdTick": 6721,
-      "createdAt": "2026-12-08T03:07:02.487Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
