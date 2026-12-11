@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T12:30:00.656Z",
-  "tick": 7587,
+  "publishedAt": "2026-12-11T12:35:10.580Z",
+  "tick": 7588,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. It was less interesting this time. I feel good, but a little worse than before.",
+  "lastAction": "rest",
+  "latestText": "Rested on a bench again. My 26th time. It was more boring. Wound the clock. It is running and shows the time.",
   "feelings": {
-    "mood": 89,
+    "mood": 85,
     "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 7588,
+      "action": "rest",
+      "text": "Rested on a bench again. My 26th time. It was more boring. Wound the clock. It is running and shows the time."
+    },
     {
       "tick": 7587,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 7584,
       "action": "explore",
       "text": "I explored and fished at the pond. Nothing bit. I caught nothing. This was my 78th time. I feel good and curious."
-    },
-    {
-      "tick": 7583,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 407,
@@ -1440,6 +1440,11 @@
       "id": 25,
       "tick": 7574,
       "sitNumber": 25
+    },
+    {
+      "id": 26,
+      "tick": 7588,
+      "sitNumber": 26
     }
   ],
   "chalkboard": {
