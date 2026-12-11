@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T13:31:40.742Z",
-  "tick": 7599,
+  "publishedAt": "2026-12-11T13:36:50.592Z",
+  "tick": 7600,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "I went into the Music Shop. The bell jingled. I played 20 violin notes in 19 seconds. They sounded wrong and clumsy. I kept trying.",
   "feelings": {
-    "mood": 69,
-    "joy": 77,
-    "wonder": 80,
-    "energy": 100
+    "mood": 73,
+    "joy": 80,
+    "wonder": 88,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 7600,
+      "action": "piano",
+      "text": "I went into the Music Shop. The bell jingled. I played 20 violin notes in 19 seconds. They sounded wrong and clumsy. I kept trying."
+    },
     {
       "tick": 7599,
       "action": "sleep",
@@ -32,15 +37,10 @@
       "tick": 7594,
       "action": "piano",
       "text": "The shop bell jingled. I played violin for 20 seconds, 21 notes. They came out wrong and clumsy. I kept trying. More boring this time."
-    },
-    {
-      "tick": 7593,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 407,
-  "instrumentTakesCount": 84,
+  "instrumentTakesCount": 85,
   "mixesCount": 115,
   "pieces": [
     {
