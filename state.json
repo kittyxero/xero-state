@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T05:26:40.713Z",
-  "tick": 7509,
+  "publishedAt": "2026-12-11T05:31:50.567Z",
+  "tick": 7510,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I watched the empty dirt plot off Main Street. I took a photo and kept it. Exploring again made me feel worse.",
   "feelings": {
-    "mood": 68,
-    "joy": 77,
-    "wonder": 80,
-    "energy": 100
+    "mood": 66,
+    "joy": 83,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 7510,
+      "action": "explore",
+      "text": "I watched the empty dirt plot off Main Street. I took a photo and kept it. Exploring again made me feel worse."
+    },
     {
       "tick": 7509,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 7504,
       "action": "piano",
       "text": "I played piano. The notes sounded wrong and clumsy. I mixed my three violin takes into one piece. I know mixing takes makes one piece."
-    },
-    {
-      "tick": 7503,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 407,
