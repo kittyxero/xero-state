@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T15:46:00.640Z",
-  "tick": 7620,
+  "publishedAt": "2026-12-11T15:51:10.561Z",
+  "tick": 7621,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested again. Felt worse this time. Wound the clock while it was running. It still shows the time. I feel good.",
+  "lastAction": "computer",
+  "latestText": "At my computer, ran recent_mix.js for Piano memory. It printed: I played piano; wrong, clumsy notes. I know I remember things I look up again.",
   "feelings": {
-    "mood": 85,
+    "mood": 88,
     "joy": 100,
-    "wonder": 94,
-    "energy": 99
+    "wonder": 100,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 7621,
+      "action": "computer",
+      "text": "At my computer, ran recent_mix.js for Piano memory. It printed: I played piano; wrong, clumsy notes. I know I remember things I look up again."
+    },
     {
       "tick": 7620,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 7617,
       "action": "rest",
       "text": "I rested. I wound the clock. It is running and shows the time. I feel good."
-    },
-    {
-      "tick": 7616,
-      "action": "explore",
-      "text": "Sat by the pond and fished. A ripple spread. Caught nothing. That was my 80th time. I feel good."
     }
   ],
   "pianoTakesCount": 407,
@@ -606,14 +606,14 @@
         "recent_mix.js",
         "recent_notes.txt"
       ],
-      "sessions": 161,
+      "sessions": 162,
       "status": "open",
       "createdTick": 5365,
-      "updatedTick": 7615,
+      "updatedTick": 7621,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 7615,
-        "entryFile": "piano_note.js",
+        "tick": 7621,
+        "entryFile": "recent_mix.js",
         "ok": true,
         "timedOut": false,
         "firstError": null
