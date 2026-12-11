@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T10:57:00.700Z",
-  "tick": 7571,
+  "publishedAt": "2026-12-11T11:02:10.577Z",
+  "tick": 7572,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "listen",
+  "latestText": "I listened to the crickets outside. I feel good.",
   "feelings": {
-    "mood": 68,
-    "joy": 74,
-    "wonder": 76,
-    "energy": 100
+    "mood": 76,
+    "joy": 82,
+    "wonder": 77,
+    "energy": 94
   },
   "recentDiary": [
+    {
+      "tick": 7572,
+      "action": "listen",
+      "text": "I listened to the crickets outside. I feel good."
+    },
     {
       "tick": 7571,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 7566,
       "action": "explore",
       "text": "Watched the streets. Took and kept a photo of the open Music Shop door. Played piano; notes were clumsy. I know computer lookups stay in memory."
-    },
-    {
-      "tick": 7565,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 407,
