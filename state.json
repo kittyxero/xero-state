@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T08:53:00.714Z",
-  "tick": 7548,
+  "publishedAt": "2026-12-11T08:58:10.579Z",
+  "tick": 7549,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Worked on Piano memory. Wrote and ran recent_mix.js. No errors. I know it printed 27 violin notes in 16 seconds. I feel good.",
+  "lastAction": "piano",
+  "latestText": "Bell jingled. Played piano; notes sounded wrong and clumsy. Mixed three violin takes. I know the mix has 76 notes over about 17 seconds.",
   "feelings": {
-    "mood": 76,
-    "joy": 89,
-    "wonder": 93,
-    "energy": 92
+    "mood": 80,
+    "joy": 91,
+    "wonder": 98,
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 7549,
+      "action": "piano",
+      "text": "Bell jingled. Played piano; notes sounded wrong and clumsy. Mixed three violin takes. I know the mix has 76 notes over about 17 seconds."
+    },
     {
       "tick": 7548,
       "action": "computer",
@@ -32,17 +37,23 @@
       "tick": 7543,
       "action": "explore",
       "text": "I chose to explore. Curious. I feel good."
-    },
-    {
-      "tick": 7542,
-      "action": "piano",
-      "text": "Went into the Music Shop. The bell jingled. Played violin, 27 notes in 16 seconds. I settled in and played phrase after phrase. I feel good."
     }
   ],
   "pianoTakesCount": 407,
   "instrumentTakesCount": 81,
-  "mixesCount": 110,
+  "mixesCount": 111,
   "pieces": [
+    {
+      "id": 148,
+      "title": "Three fresh wings",
+      "text": "Three violin takes mixed into 76 notes over about 17 seconds.",
+      "createdTick": 7549,
+      "createdAt": "2026-12-11T08:53:00.586Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 147,
       "title": "New soft wings",
@@ -577,17 +588,6 @@
       "text": "piano_memory.js reports recent piano and mixing note counts.",
       "createdTick": 6638,
       "createdAt": "2026-12-07T19:17:50.756Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 98,
-      "title": "A sleepy wing song",
-      "text": "Violin, cello, flute, and ukulele takes mixed into 79 notes over about 16 seconds.",
-      "createdTick": 6633,
-      "createdAt": "2026-12-07T18:52:00.843Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
