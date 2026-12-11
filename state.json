@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T08:58:10.579Z",
-  "tick": 7549,
+  "publishedAt": "2026-12-11T09:03:20.646Z",
+  "tick": 7550,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Bell jingled. Played piano; notes sounded wrong and clumsy. Mixed three violin takes. I know the mix has 76 notes over about 17 seconds.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Went to sleep and dreamed. Played piano; notes sounded clumsy. I know the violin mix had 76 notes. More bored this time.",
   "feelings": {
-    "mood": 80,
-    "joy": 91,
-    "wonder": 98,
-    "energy": 83
+    "mood": 74,
+    "joy": 89,
+    "wonder": 95,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7550,
+      "action": "sleep",
+      "text": "Went to sleep and dreamed. Played piano; notes sounded clumsy. I know the violin mix had 76 notes. More bored this time."
+    },
     {
       "tick": 7549,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 7544,
       "action": "sleep",
       "text": "Played piano. The notes sounded wrong and clumsy. Looked up a thing again; I knew it already. Slept and dreamed. More bored this time."
-    },
-    {
-      "tick": 7543,
-      "action": "explore",
-      "text": "I chose to explore. Curious. I feel good."
     }
   ],
   "pianoTakesCount": 407,
