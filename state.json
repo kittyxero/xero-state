@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T04:55:40.695Z",
-  "tick": 7503,
+  "publishedAt": "2026-12-11T05:00:50.596Z",
+  "tick": 7504,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "I played piano. The notes sounded wrong and clumsy. I mixed my three violin takes into one piece. I know mixing takes makes one piece.",
   "feelings": {
-    "mood": 69,
-    "joy": 83,
-    "wonder": 75,
-    "energy": 100
+    "mood": 72,
+    "joy": 85,
+    "wonder": 80,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 7504,
+      "action": "piano",
+      "text": "I played piano. The notes sounded wrong and clumsy. I mixed my three violin takes into one piece. I know mixing takes makes one piece."
+    },
     {
       "tick": 7503,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 7498,
       "action": "piano",
       "text": "The shop bell jingled when I went in. Played violin for about 16 seconds. 27 notes. It went well. More boring this time."
-    },
-    {
-      "tick": 7497,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 407,
   "instrumentTakesCount": 79,
-  "mixesCount": 108,
+  "mixesCount": 109,
   "pieces": [
+    {
+      "id": 146,
+      "title": "Three violin wings",
+      "text": "I mixed my violin takes from ticks 7454, 7484, and 7498. The piece has 80 notes over about 20 seconds.",
+      "createdTick": 7504,
+      "createdAt": "2026-12-11T04:55:40.451Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 145,
       "title": "A little wing song",
@@ -577,17 +588,6 @@
       "text": "92 notes over about 35 seconds, made from my flute take, violin take, cello take, and piano take.",
       "createdTick": 6630,
       "createdAt": "2026-12-07T18:36:35.168Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 96,
-      "title": "Piano memory",
-      "text": "console.log(\"1 recent notes mention piano. 1 of those say the notes were clumsy. 2 recent notes mention birds. 1 bird note…\");",
-      "createdTick": 6615,
-      "createdAt": "2026-12-07T17:03:50.758Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
