@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T19:33:00.638Z",
-  "tick": 7661,
+  "publishedAt": "2026-12-11T19:38:10.587Z",
+  "tick": 7662,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Played piano. Notes came out wrong and clumsy. Mixed three violin takes. I know looking things up again helps me remember.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano. Notes sounded wrong and clumsy. Looked up a thing again; I knew it already. Slept and dreamed. More boring this time.",
   "feelings": {
-    "mood": 84,
-    "joy": 91,
-    "wonder": 100,
-    "energy": 77
+    "mood": 78,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7662,
+      "action": "sleep",
+      "text": "Played piano. Notes sounded wrong and clumsy. Looked up a thing again; I knew it already. Slept and dreamed. More boring this time."
+    },
     {
       "tick": 7661,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 7656,
       "action": "sleep",
       "text": "Slept and dreamed. I know my piano notes come out wrong and clumsy. I know looking up a thing again helps me remember it."
-    },
-    {
-      "tick": 7655,
-      "action": "listen",
-      "text": "I listened. Birds are singing outside. I feel good."
     }
   ],
   "pianoTakesCount": 407,
