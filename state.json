@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T00:32:50.593Z",
-  "tick": 7455,
+  "publishedAt": "2026-12-11T00:38:00.593Z",
+  "tick": 7456,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I walked along North Lane again. Crickets sounded outside. I was glad to explore.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I played piano. The notes sounded wrong and clumsy. I learned I remember things I look up. I slept and dreamed. More boring.",
   "feelings": {
-    "mood": 86,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "mood": 81,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7456,
+      "action": "sleep",
+      "text": "I played piano. The notes sounded wrong and clumsy. I learned I remember things I look up. I slept and dreamed. More boring."
+    },
     {
       "tick": 7455,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 7450,
       "action": "sleep",
       "text": "I played piano. The notes sounded wrong and clumsy. I know mixing instrument takes makes one piece. I went to sleep and dreamed."
-    },
-    {
-      "tick": 7449,
-      "action": "computer",
-      "text": "Used computer again. More boring. Wrote and ran piano_note.js. Piano notes sounded wrong, clumsy. Now I know mixing piano, flute, clarinet made one piece."
     }
   ],
   "pianoTakesCount": 407,
