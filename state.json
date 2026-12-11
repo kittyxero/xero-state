@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T15:25:20.690Z",
-  "tick": 7618,
+  "publishedAt": "2026-12-11T15:35:40.630Z",
+  "tick": 7619,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Played piano. Notes were wrong and clumsy. Mixed four violin takes at the desk: 92 notes, 43 seconds. I know a piano has 88 keys.",
+  "lastAction": "explore",
+  "latestText": "Explored again. It felt worse this time. I still feel good.",
   "feelings": {
-    "mood": 92,
-    "joy": 97,
-    "wonder": 99,
-    "energy": 91
+    "mood": 89,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 7619,
+      "action": "explore",
+      "text": "Explored again. It felt worse this time. I still feel good."
+    },
     {
       "tick": 7618,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 7615,
       "action": "computer",
       "text": "Used my computer. I know my piano has 88 keys. piano_note.js ran and said my notes sounded wrong and clumsy when I played. I feel good."
-    },
-    {
-      "tick": 7614,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 407,
