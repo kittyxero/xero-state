@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T14:18:10.575Z",
-  "tick": 7607,
+  "publishedAt": "2026-12-11T14:23:20.687Z",
+  "tick": 7608,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. It was more boring this time. I feel good now.",
+  "lastAction": "rest",
+  "latestText": "Rested again. It felt worse. Wound my clock; it shows the time. Played piano; the notes sounded wrong and clumsy. I learned a piano has 88 keys. I feel good.",
   "feelings": {
-    "mood": 87,
+    "mood": 83,
     "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 7608,
+      "action": "rest",
+      "text": "Rested again. It felt worse. Wound my clock; it shows the time. Played piano; the notes sounded wrong and clumsy. I learned a piano has 88 keys. I feel good."
+    },
     {
       "tick": 7607,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 7604,
       "action": "explore",
       "text": "I sat by the pond and fished. Nothing bit. I caught nothing. My 79th try. I feel good. Still curious."
-    },
-    {
-      "tick": 7603,
-      "action": "computer",
-      "text": "Ran piano_note.js. It worked. I learned a piano has 88 keys. It printed that I played a few piano notes. They sounded wrong."
     }
   ],
   "pianoTakesCount": 407,
