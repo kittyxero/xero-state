@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-11T09:49:50.574Z",
-  "tick": 7559,
+  "publishedAt": "2026-12-11T09:55:00.667Z",
+  "tick": 7560,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "I went into the Music Shop. The bell jingled. I played 18 violin notes in 17 seconds. They came out wrong and clumsy. I kept trying.",
   "feelings": {
-    "mood": 71,
-    "joy": 76,
-    "wonder": 79,
-    "energy": 100
+    "mood": 75,
+    "joy": 79,
+    "wonder": 87,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 7560,
+      "action": "piano",
+      "text": "I went into the Music Shop. The bell jingled. I played 18 violin notes in 17 seconds. They came out wrong and clumsy. I kept trying."
+    },
     {
       "tick": 7559,
       "action": "sleep",
@@ -32,15 +37,10 @@
       "tick": 7554,
       "action": "explore",
       "text": "Sat watching Main Street. At the Music Shop, played piano; notes sounded clumsy. Took its photo and kept it. Learned I remember things I look up again."
-    },
-    {
-      "tick": 7553,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 407,
-  "instrumentTakesCount": 81,
+  "instrumentTakesCount": 82,
   "mixesCount": 111,
   "pieces": [
     {
@@ -1241,6 +1241,16 @@
       "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
       "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
       "errataFix": "Not yet fixed.",
+      "errataStatus": "unfixed"
+    },
+    {
+      "tick": 7558,
+      "claimText": "published board does not match the record: asterisk mismatch — errata fields altered in the feed for: tick 6985",
+      "kind": "feed",
+      "errataWhy": "What visitors see must be exactly his record — the diary minus the god beats, with flagged beats carrying their asterisks and errata. If the board and the record disagree, visitors are reading something that is not his life as recorded.",
+      "errataWhat": "Feed truth check (Option 5): asterisk mismatch — errata fields altered in the feed for: tick 6985",
+      "errataCause": "asterisk mismatch — errata fields altered in the feed for: tick 6985",
+      "errataFix": "Not yet fixed — the guard flags only; repairs belong to the fix program, and any confirmed danger slip goes to Nathan.",
       "errataStatus": "unfixed"
     }
   ],
