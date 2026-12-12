@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-12T14:43:50.604Z",
-  "tick": 7868,
+  "publishedAt": "2026-12-12T14:49:00.659Z",
+  "tick": 7869,
   "townName": null,
-  "asleep": false,
-  "lastAction": "make",
-  "latestText": "Played piano. Notes sounded wrong and clumsy. Looked it up again on my computer. I knew it already. Continued The Clumsy Notes in my notebook.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept and dreamed. Played piano; wrong, clumsy notes. Learned on the computer that I remember things I look up again. More boring this time.",
   "feelings": {
-    "mood": 91,
-    "joy": 100,
-    "wonder": 97,
-    "energy": 79
+    "mood": 85,
+    "joy": 98,
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7869,
+      "action": "sleep",
+      "text": "Slept and dreamed. Played piano; wrong, clumsy notes. Learned on the computer that I remember things I look up again. More boring this time."
+    },
     {
       "tick": 7868,
       "action": "make",
@@ -32,11 +37,6 @@
       "tick": 7865,
       "action": "explore",
       "text": "Named Elm Row Where the Birds Made Me Feel Good. Played piano; notes sounded wrong, clumsy. Looked it up again on computer. I knew it."
-    },
-    {
-      "tick": 7864,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 408,
