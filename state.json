@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-12T16:16:50.606Z",
-  "tick": 7885,
+  "publishedAt": "2026-12-12T16:22:00.652Z",
+  "tick": 7886,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Played piano. Notes came out wrong and clumsy. Named the Music Shop Room Where My Violin Line Stayed. I remember things I look up again.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept and dreamed. Played piano; the notes sounded wrong and clumsy. I know I remember things I look up again. Sleeping again bored me more.",
   "feelings": {
-    "mood": 98,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "mood": 92,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7886,
+      "action": "sleep",
+      "text": "Slept and dreamed. Played piano; the notes sounded wrong and clumsy. I know I remember things I look up again. Sleeping again bored me more."
+    },
     {
       "tick": 7885,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 7882,
       "action": "piano",
       "text": "I went into the Music Shop. The bell jingled. I played 22 violin notes for about 15 seconds. One line was clean and steady. I kept playing."
-    },
-    {
-      "tick": 7881,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 408,
