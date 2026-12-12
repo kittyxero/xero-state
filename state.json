@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-12T23:30:10.562Z",
-  "tick": 7966,
+  "publishedAt": "2026-12-12T23:35:20.668Z",
+  "tick": 7967,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Played piano. Notes were clumsy. Watched the town streets. Took and kept a photo of the small hill. I remember things I look up again.",
+  "lastAction": "rest",
+  "latestText": "Sat on a bench and rested. Wound the clock at home. It was running and still shows the time. I feel good.",
   "feelings": {
-    "mood": 78,
+    "mood": 81,
     "joy": 93,
-    "wonder": 100,
-    "energy": 71
+    "wonder": 94,
+    "energy": 93
   },
   "recentDiary": [
+    {
+      "tick": 7967,
+      "action": "rest",
+      "text": "Sat on a bench and rested. Wound the clock at home. It was running and still shows the time. I feel good."
+    },
     {
       "tick": 7966,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 7963,
       "action": "sleep",
       "text": "I woke up. I feel still tired."
-    },
-    {
-      "tick": 7960,
-      "action": "sleep",
-      "text": "Slept again. Dreamed. More boring this time. Played my piano. The notes were clumsy. On the computer, I learned I remember old searches."
     }
   ],
   "pianoTakesCount": 408,
@@ -1520,6 +1520,11 @@
       "id": 29,
       "tick": 7875,
       "sitNumber": 29
+    },
+    {
+      "id": 30,
+      "tick": 7967,
+      "sitNumber": 30
     }
   ],
   "chalkboard": {
