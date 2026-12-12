@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-12T06:13:00.671Z",
-  "tick": 7778,
+  "publishedAt": "2026-12-12T06:18:10.581Z",
+  "tick": 7779,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Explored again. I did this recently. It was more boring this time. I feel okay.",
   "feelings": {
-    "mood": 72,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 69,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 7779,
+      "action": "explore",
+      "text": "Explored again. I did this recently. It was more boring this time. I feel okay."
+    },
     {
       "tick": 7778,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 7773,
       "action": "piano",
       "text": "The bell jingled when I went in. I played the violin for 16 seconds. Twenty-six notes, phrase after phrase. It flowed. I feel good."
-    },
-    {
-      "tick": 7772,
-      "action": "sleep",
-      "text": "I woke up. I feel fine."
     }
   ],
   "pianoTakesCount": 407,
