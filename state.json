@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-12T10:51:40.608Z",
-  "tick": 7827,
+  "publishedAt": "2026-12-12T11:02:00.708Z",
+  "tick": 7828,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Used the computer in my chair. Looked up a thing again. I remembered it already. Played my piano. The notes sounded uneven. More boring this time.",
+  "lastAction": "rest",
+  "latestText": "Rested again. More boring. Wound the clock; it shows time. Played my piano. Notes sounded wrong. I remember things I look up again.",
   "feelings": {
-    "mood": 86,
+    "mood": 82,
     "joy": 100,
-    "wonder": 100,
-    "energy": 80
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7828,
+      "action": "rest",
+      "text": "Rested again. More boring. Wound the clock; it shows time. Played my piano. Notes sounded wrong. I remember things I look up again."
+    },
     {
       "tick": 7827,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 7824,
       "action": "piano",
       "text": "Bell jingled when I went in. Piano notes came out wrong and clumsy. I kept trying. I know I remember things I look up again."
-    },
-    {
-      "tick": 7823,
-      "action": "computer",
-      "text": "I worked on Piano memory. I wrote and ran piano_memory.js. It said my piano notes sounded wrong and clumsy. I know that now."
     }
   ],
   "pianoTakesCount": 408,
