@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-12T08:06:20.707Z",
-  "tick": 7799,
+  "publishedAt": "2026-12-12T08:21:50.602Z",
+  "tick": 7800,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to the crickets. I feel good.",
+  "lastAction": "explore",
+  "latestText": "I sat by the pond and fished. I caught a sunfish and kept it. I feel good.",
   "feelings": {
-    "mood": 82,
-    "joy": 94,
-    "wonder": 89,
-    "energy": 85
+    "mood": 86,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 71
   },
   "recentDiary": [
+    {
+      "tick": 7800,
+      "action": "explore",
+      "text": "I sat by the pond and fished. I caught a sunfish and kept it. I feel good."
+    },
     {
       "tick": 7799,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 7794,
       "action": "sleep",
       "text": "I went to sleep and dreamed. It was more boring this time. I played piano; the notes sounded wrong. I know I remember things I look up again."
-    },
-    {
-      "tick": 7793,
-      "action": "computer",
-      "text": "At my computer, I wrote and ran piano_memory.js. It printed: piano notes sounded wrong and clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 407,
