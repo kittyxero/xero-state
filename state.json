@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-12T15:04:30.614Z",
-  "tick": 7872,
+  "publishedAt": "2026-12-12T15:09:40.689Z",
+  "tick": 7873,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel fine.",
+  "lastAction": "piano",
+  "latestText": "Played piano. Notes sounded wrong and clumsy. Mixed my violin and piano takes at the desk. I know mixing takes make one piece.",
   "feelings": {
-    "mood": 77,
-    "joy": 83,
-    "wonder": 78,
-    "energy": 100
+    "mood": 80,
+    "joy": 85,
+    "wonder": 83,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 7873,
+      "action": "piano",
+      "text": "Played piano. Notes sounded wrong and clumsy. Mixed my violin and piano takes at the desk. I know mixing takes make one piece."
+    },
     {
       "tick": 7872,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 7867,
       "action": "piano",
       "text": "Went into the Music Shop. The bell jingled. Played 18 violin notes in about 17 seconds. They sounded wrong and clumsy. Kept trying. I feel good."
-    },
-    {
-      "tick": 7866,
-      "action": "rest",
-      "text": "Rested. Wound the clock; it runs and shows the time. Played piano; notes came out wrong and clumsy. I remember things I look up again."
     }
   ],
   "pianoTakesCount": 408,
   "instrumentTakesCount": 98,
-  "mixesCount": 125,
+  "mixesCount": 126,
   "pieces": [
+    {
+      "id": 169,
+      "title": "Clumsy piano under violin",
+      "text": "My violin take from tick 7846, piano take from tick 7824, and violin take from tick 7853. 70 notes, about 40 seconds.",
+      "createdTick": 7873,
+      "createdAt": "2026-12-12T15:04:30.414Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 168,
       "title": "piano_memory.js",
@@ -577,17 +588,6 @@
       "text": "Flute take from tick 6078, violin take from tick 6203, and viola take from tick 5854. 65 notes over about 17 seconds.",
       "createdTick": 6947,
       "createdAt": "2026-12-09T00:37:20.499Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 119,
-      "title": "Quiet notes together",
-      "text": "My viola take from tick 5854, my cello take from tick 5888, and my flute take from tick 6728. 69 notes over about 21 seconds.",
-      "createdTick": 6914,
-      "createdAt": "2026-12-08T21:05:30.431Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
