@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-12T21:00:40.710Z",
-  "tick": 7937,
+  "publishedAt": "2026-12-12T21:05:50.593Z",
+  "tick": 7938,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I played piano. The notes were wrong and clumsy. I know mixing instrument takes makes one piece. I slept and dreamed.",
+  "latestText": "I woke up. I don't know how I feel.",
   "feelings": {
-    "mood": 80,
-    "joy": 87,
-    "wonder": 85,
+    "mood": 78,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7938,
+      "action": "sleep",
+      "text": "I woke up. I don't know how I feel."
+    },
     {
       "tick": 7935,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 7932,
       "action": "rest",
       "text": "I rested. I feel good now. I have plenty of energy."
-    },
-    {
-      "tick": 7931,
-      "action": "piano",
-      "text": "Played piano; notes were wrong and clumsy. Mixed that take and two violin takes. Piano and two violin tries: 60 notes, about 37 seconds. I know mixing takes makes one piece."
     }
   ],
   "pianoTakesCount": 408,
