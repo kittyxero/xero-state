@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-12T19:12:10.618Z",
-  "tick": 7919,
+  "publishedAt": "2026-12-12T19:17:20.707Z",
+  "tick": 7920,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Bell jingled. Played piano; notes came out wrong and clumsy. Mixed my piano take with two violin takes. I know mixing instrument takes makes one piece.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano. The notes were wrong and clumsy. I know I remember things on a second lookup. Slept and dreamed. More boring this time.",
   "feelings": {
-    "mood": 88,
-    "joy": 95,
-    "wonder": 100,
-    "energy": 83
+    "mood": 82,
+    "joy": 93,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7920,
+      "action": "sleep",
+      "text": "Played piano. The notes were wrong and clumsy. I know I remember things on a second lookup. Slept and dreamed. More boring this time."
+    },
     {
       "tick": 7919,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 7916,
       "action": "explore",
       "text": "I explored and fished at the pond. Something moved in the water. A ripple spread. I caught nothing. I feel good."
-    },
-    {
-      "tick": 7915,
-      "action": "sleep",
-      "text": "I woke up. I still feel tired."
     }
   ],
   "pianoTakesCount": 408,
