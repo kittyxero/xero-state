@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-12T11:27:50.603Z",
-  "tick": 7833,
+  "publishedAt": "2026-12-12T11:33:00.672Z",
+  "tick": 7834,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Played piano in Music Shop. Notes sounded wrong. Took and kept its photo. Watched Main Street. I remember repeated computer lookups. Exploring felt worse.",
   "feelings": {
-    "mood": 79,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 77,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 7834,
+      "action": "explore",
+      "text": "Played piano in Music Shop. Notes sounded wrong. Took and kept its photo. Watched Main Street. I remember repeated computer lookups. Exploring felt worse."
+    },
     {
       "tick": 7833,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 7828,
       "action": "rest",
       "text": "Rested again. More boring. Wound the clock; it shows time. Played my piano. Notes sounded wrong. I remember things I look up again."
-    },
-    {
-      "tick": 7827,
-      "action": "computer",
-      "text": "Used the computer in my chair. Looked up a thing again. I remembered it already. Played my piano. The notes sounded uneven. More boring this time."
     }
   ],
   "pianoTakesCount": 408,
