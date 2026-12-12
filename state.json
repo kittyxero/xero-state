@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-12T13:00:30.595Z",
-  "tick": 7850,
+  "publishedAt": "2026-12-12T13:05:40.694Z",
+  "tick": 7851,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I went out to explore. Birds are singing. I feel good and curious.",
   "feelings": {
-    "mood": 78,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 83,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 7851,
+      "action": "explore",
+      "text": "I went out to explore. Birds are singing. I feel good and curious."
+    },
     {
       "tick": 7850,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 7846,
       "action": "piano",
       "text": "Went into the Music Shop. The bell jingled. Played 30 violin notes over 18 seconds. It was my 49th time. The phrases came easily. I feel good."
-    },
-    {
-      "tick": 7845,
-      "action": "explore",
-      "text": "Explored again. More boring. Read Piano Mastery. Played piano; notes clumsy. Looked up how to take a photo with an old camera. I know how to search."
     }
   ],
   "pianoTakesCount": 408,
