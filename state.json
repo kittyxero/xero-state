@@ -1,18 +1,28 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-12T12:04:00.654Z",
-  "tick": 7840,
+  "publishedAt": "2026-12-12T12:14:10.631Z",
+  "tick": 7842,
   "townName": null,
-  "asleep": true,
-  "lastAction": "sleep",
-  "latestText": "I slept and dreamed. I played piano. The notes came out clumsy. I know I remember things I look up again. Sleeping again felt worse.",
+  "asleep": false,
+  "lastAction": "explore",
+  "latestText": "Exploring again felt worse. Sat at edge plot, took and kept a photo. Played piano; notes sounded clumsy. On computer, I knew repeated lookups already.",
   "feelings": {
-    "mood": 74,
-    "joy": 88,
-    "wonder": 85,
-    "energy": 100
+    "mood": 70,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 7842,
+      "action": "explore",
+      "text": "Exploring again felt worse. Sat at edge plot, took and kept a photo. Played piano; notes sounded clumsy. On computer, I knew repeated lookups already."
+    },
+    {
+      "tick": 7841,
+      "action": "sleep",
+      "text": "I woke up. I feel fine."
+    },
     {
       "tick": 7838,
       "action": "sleep",
@@ -27,16 +37,6 @@
       "tick": 7836,
       "action": "rest",
       "text": "I rested. I wound the clock. It is running and shows the time. I played my piano; the notes came out clumsy. I know I remember repeated lookups."
-    },
-    {
-      "tick": 7835,
-      "action": "make",
-      "text": "I played my piano. The notes sounded wrong. I know I remember things I look up again. I continued The Clumsy Notes."
-    },
-    {
-      "tick": 7834,
-      "action": "explore",
-      "text": "Played piano in Music Shop. Notes sounded wrong. Took and kept its photo. Watched Main Street. I remember repeated computer lookups. Exploring felt worse."
     }
   ],
   "pianoTakesCount": 408,
