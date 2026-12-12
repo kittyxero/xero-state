@@ -1,18 +1,28 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-12T09:13:30.585Z",
-  "tick": 7810,
+  "publishedAt": "2026-12-12T09:23:50.760Z",
+  "tick": 7812,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I still feel tired.",
+  "lastAction": "listen",
+  "latestText": "I listened. I feel good. Still curious.",
   "feelings": {
-    "mood": 73,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 79,
+    "joy": 97,
+    "wonder": 100,
+    "energy": 80
   },
   "recentDiary": [
+    {
+      "tick": 7812,
+      "action": "listen",
+      "text": "I listened. I feel good. Still curious."
+    },
+    {
+      "tick": 7811,
+      "action": "explore",
+      "text": "Explored around town again. It felt more boring this time. I am still curious."
+    },
     {
       "tick": 7810,
       "action": "sleep",
@@ -27,16 +37,6 @@
       "tick": 7806,
       "action": "explore",
       "text": "I explored around town. I passed the arcade again. I feel good and curious."
-    },
-    {
-      "tick": 7805,
-      "action": "piano",
-      "text": "Went into the Music Shop. The bell jingled. Played violin for fifteen seconds, 26 notes. It flowed, phrase after phrase. I feel good."
-    },
-    {
-      "tick": 7804,
-      "action": "sleep",
-      "text": "I woke up. I feel fine."
     }
   ],
   "pianoTakesCount": 407,
