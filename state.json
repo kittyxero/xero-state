@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-12T05:00:40.612Z",
-  "tick": 7768,
+  "publishedAt": "2026-12-12T05:11:00.728Z",
+  "tick": 7769,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened. Crickets were sounding outside. I feel good and curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep again. It was more boring this time. I feel good now.",
   "feelings": {
-    "mood": 82,
-    "joy": 97,
-    "wonder": 100,
-    "energy": 80
+    "mood": 76,
+    "joy": 95,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 7769,
+      "action": "sleep",
+      "text": "I went to sleep again. It was more boring this time. I feel good now."
+    },
     {
       "tick": 7768,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 7763,
       "action": "sleep",
       "text": "I slept and dreamed. Played piano in the Music Shop. The notes were wrong and clumsy. I learned I remember things I look up again."
-    },
-    {
-      "tick": 7762,
-      "action": "explore",
-      "text": "Sat watching in Elm Row again. More boring. Played piano in the Music Shop; wrong, clumsy notes. Took its photo and kept it. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 407,
@@ -1465,7 +1465,7 @@
     "expiresAt": "2026-12-13T21:57:40.394Z"
   },
   "placements": [],
-  "dayCount": 29,
+  "dayCount": 30,
   "booksReadCount": 56,
   "feedFormat": 2,
   "boardPages": {
