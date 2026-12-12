@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-12T10:36:10.586Z",
-  "tick": 7825,
+  "publishedAt": "2026-12-12T10:41:20.652Z",
+  "tick": 7826,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. Wound the clock; it shows the time. Played my piano. The notes were wrong and clumsy. I know I remember things I look up again.",
+  "lastAction": "make",
+  "latestText": "Drew. Wrote keep trying on the chalkboard. Played my piano; notes sounded wrong and clumsy. I know I remember things I look up again.",
   "feelings": {
-    "mood": 84,
-    "joy": 92,
-    "wonder": 94,
-    "energy": 100
+    "mood": 90,
+    "joy": 100,
+    "wonder": 97,
+    "energy": 88
   },
   "recentDiary": [
+    {
+      "tick": 7826,
+      "action": "make",
+      "text": "Drew. Wrote keep trying on the chalkboard. Played my piano; notes sounded wrong and clumsy. I know I remember things I look up again."
+    },
     {
       "tick": 7825,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 7822,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 7819,
-      "action": "sleep",
-      "text": "I slept and dreamed. Played piano in the Music Shop; the notes were wrong and clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 408,
@@ -1518,11 +1518,11 @@
     }
   ],
   "chalkboard": {
-    "text": "clumsy notes",
+    "text": "keep trying",
     "kind": "word",
-    "tick": 7690,
-    "writtenAt": "2026-12-11T21:57:40.394Z",
-    "expiresAt": "2026-12-13T21:57:40.394Z"
+    "tick": 7826,
+    "writtenAt": "2026-12-12T10:36:10.410Z",
+    "expiresAt": "2026-12-14T10:36:10.410Z"
   },
   "placements": [],
   "dayCount": 30,
