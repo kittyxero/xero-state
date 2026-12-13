@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-13T22:22:50.621Z",
-  "tick": 8215,
+  "publishedAt": "2026-12-13T22:33:10.620Z",
+  "tick": 8216,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. It felt duller this time. I still feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I played piano. Notes came out wrong and clumsy. I learned I remember things I look up again. Then I slept and dreamed.",
   "feelings": {
-    "mood": 83,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 73
+    "mood": 84,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 8216,
+      "action": "sleep",
+      "text": "I played piano. Notes came out wrong and clumsy. I learned I remember things I look up again. Then I slept and dreamed."
+    },
     {
       "tick": 8215,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 8212,
       "action": "piano",
       "text": "Went in. Bell jingled. Played 17 violin notes. Wrong and clumsy. Kept trying. I know I remember things when I look them up again."
-    },
-    {
-      "tick": 8211,
-      "action": "explore",
-      "text": "I explored again. It was duller this time. I feel okay."
     }
   ],
   "pianoTakesCount": 410,
