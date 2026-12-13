@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-13T07:19:40.658Z",
-  "tick": 8054,
+  "publishedAt": "2026-12-13T07:24:50.586Z",
+  "tick": 8055,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "Piano notes were clumsy. I mixed my piano take and two violin takes at the mixing desk. I know mixed takes make one piece.",
   "feelings": {
-    "mood": 70,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 74,
+    "joy": 85,
+    "wonder": 85,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 8055,
+      "action": "piano",
+      "text": "Piano notes were clumsy. I mixed my piano take and two violin takes at the mixing desk. I know mixed takes make one piece."
+    },
     {
       "tick": 8054,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 8049,
       "action": "explore",
       "text": "Explored again. More boring. Named the pond Pond Where I Kept a Sunfish. Played piano; the notes were clumsy. I remember repeated computer lookups."
-    },
-    {
-      "tick": 8048,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 409,
   "instrumentTakesCount": 103,
-  "mixesCount": 138,
+  "mixesCount": 139,
   "pieces": [
+    {
+      "id": 191,
+      "title": "Clumsy notes together",
+      "text": "57 notes over about 30 seconds. My piano take and two violin takes.",
+      "createdTick": 8055,
+      "createdAt": "2026-12-13T07:19:40.430Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 190,
       "title": "Piano and violin together",
@@ -577,17 +588,6 @@
       "text": "console.log('piano: the notes sounded wrong and clumsy. mixing takes: piano, flute, and clarinet made one piece.');",
       "createdTick": 7449,
       "createdAt": "2026-12-10T23:56:40.512Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 141,
-      "title": "New violin wings",
-      "text": "Three violin takes layered together. 85 notes. About 23 seconds.",
-      "createdTick": 7389,
-      "createdAt": "2026-12-10T18:01:10.408Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
