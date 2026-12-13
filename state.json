@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-13T16:26:40.667Z",
-  "tick": 8149,
+  "publishedAt": "2026-12-13T16:31:50.592Z",
+  "tick": 8150,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "Slept and dreamed. Played my piano; the notes were wrong. Learned on the computer: I remember what I look up again. More bored this time.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 82,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 80,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8150,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 8147,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 8144,
       "action": "make",
       "text": "Played my piano. The notes sounded wrong. I know I remember what I look up again. Continued my notebook entry, The Clumsy Notes. I feel good."
-    },
-    {
-      "tick": 8143,
-      "action": "computer",
-      "text": "Wrote and ran piano_memory.js. It said piano notes were clumsy and playing again was more boring. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
