@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-13T17:08:00.657Z",
-  "tick": 8157,
+  "publishedAt": "2026-12-13T17:13:10.591Z",
+  "tick": 8158,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I named the Music Shop Room Where Takes Became One. Piano notes were wrong and clumsy. I know I remember things I look up again.",
+  "lastAction": "piano",
+  "latestText": "Played piano; the notes were wrong and clumsy. Mixed my piano take with two violin takes: 72 notes, 35 seconds. I know mixes make one piece.",
   "feelings": {
-    "mood": 75,
-    "joy": 83,
-    "wonder": 97,
-    "energy": 86
+    "mood": 78,
+    "joy": 85,
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 8158,
+      "action": "piano",
+      "text": "Played piano; the notes were wrong and clumsy. Mixed my piano take with two violin takes: 72 notes, 35 seconds. I know mixes make one piece."
+    },
     {
       "tick": 8157,
       "action": "explore",
@@ -32,17 +37,23 @@
       "tick": 8152,
       "action": "piano",
       "text": "Played piano. Wrong, clumsy notes. Mixed my piano take with three violin takes at the mixing desk. I know I remember things I look up again."
-    },
-    {
-      "tick": 8151,
-      "action": "explore",
-      "text": "I explored again. It was duller this time. I feel okay."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 104,
-  "mixesCount": 149,
+  "mixesCount": 150,
   "pieces": [
+    {
+      "id": 205,
+      "title": "A chord with sleepy wings",
+      "text": "72 notes over about 35 seconds: my piano take from tick 8111, with violin takes from ticks 8041 and 8070.",
+      "createdTick": 8158,
+      "createdAt": "2026-12-13T17:08:00.454Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 204,
       "title": "A small bright room",
@@ -577,17 +588,6 @@
       "text": "Mixed violin takes from ticks 7586, 7634, and 7643. 63 notes over about 25 seconds.",
       "createdTick": 7648,
       "createdAt": "2026-12-11T18:15:30.393Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 155,
-      "title": "A clean note after",
-      "text": "67 notes over about 19 seconds, made from my violin takes from ticks 7586, 7600, and 7634.",
-      "createdTick": 7640,
-      "createdAt": "2026-12-11T17:34:20.396Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
