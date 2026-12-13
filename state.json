@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-13T15:40:20.594Z",
-  "tick": 8141,
+  "publishedAt": "2026-12-13T15:45:30.711Z",
+  "tick": 8142,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep and dreamed. My piano notes were clumsy when I played. I know I remember things I look up again.",
+  "latestText": "I woke up. I feel fine now.",
   "feelings": {
-    "mood": 81,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 79,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8142,
+      "action": "sleep",
+      "text": "I woke up. I feel fine now."
+    },
     {
       "tick": 8139,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 8136,
       "action": "piano",
       "text": "Played piano; notes were clumsy. I layered my piano take and two violin takes at the mixing desk. I know mixed takes make one piece."
-    },
-    {
-      "tick": 8135,
-      "action": "computer",
-      "text": "Used my computer again. More boring. Ran piano_memory.js. It says my piano notes were clumsy, and playing again was more boring. I know this."
     }
   ],
   "pianoTakesCount": 410,
