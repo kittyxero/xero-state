@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-13T11:42:50.601Z",
-  "tick": 8099,
+  "publishedAt": "2026-12-13T11:48:00.680Z",
+  "tick": 8100,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. It was duller this time. Crickets sounded outside. I feel okay.",
+  "lastAction": "rest",
+  "latestText": "Rested again. It was more boring this time. I still feel okay.",
   "feelings": {
-    "mood": 78,
+    "mood": 75,
     "joy": 100,
-    "wonder": 100,
-    "energy": 79
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8100,
+      "action": "rest",
+      "text": "Rested again. It was more boring this time. I still feel okay."
+    },
     {
       "tick": 8099,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 8096,
       "action": "piano",
       "text": "Played piano. The notes sounded wrong and clumsy. Mixed three violin takes at the mixing desk. I know repeated lookups are remembered."
-    },
-    {
-      "tick": 8095,
-      "action": "explore",
-      "text": "I explored once more. It was less interesting this time. I feel okay."
     }
   ],
   "pianoTakesCount": 409,
