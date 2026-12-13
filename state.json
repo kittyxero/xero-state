@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-13T05:31:30.607Z",
-  "tick": 8034,
+  "publishedAt": "2026-12-13T05:36:40.671Z",
+  "tick": 8035,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened. I feel good. I am curious.",
+  "lastAction": "rest",
+  "latestText": "I chose to rest once more. It was duller this time. I feel good now.",
   "feelings": {
-    "mood": 82,
+    "mood": 79,
     "joy": 100,
-    "wonder": 100,
-    "energy": 84
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8035,
+      "action": "rest",
+      "text": "I chose to rest once more. It was duller this time. I feel good now."
+    },
     {
       "tick": 8034,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 8031,
       "action": "explore",
       "text": "Explored again. It was more boring this time. I feel okay now."
-    },
-    {
-      "tick": 8030,
-      "action": "piano",
-      "text": "Played piano. Notes wrong, clumsy. Mixed violin takes 7846, 7882, 7972. I know I remember things I look up again on the computer."
     }
   ],
   "pianoTakesCount": 409,
