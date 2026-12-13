@@ -1,18 +1,28 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-13T01:13:30.608Z",
-  "tick": 7985,
+  "publishedAt": "2026-12-13T01:23:50.597Z",
+  "tick": 7987,
   "townName": null,
-  "asleep": true,
-  "lastAction": "sleep",
-  "latestText": "Played piano at the Music Shop. Notes were clumsy. On the computer, I learned I already remembered it. Slept and dreamed. More bored this time.",
+  "asleep": false,
+  "lastAction": "explore",
+  "latestText": "I explored again. It was more boring this time. I feel okay now.",
   "feelings": {
-    "mood": 72,
-    "joy": 88,
-    "wonder": 85,
-    "energy": 100
+    "mood": 68,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 7987,
+      "action": "explore",
+      "text": "I explored again. It was more boring this time. I feel okay now."
+    },
+    {
+      "tick": 7986,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 7983,
       "action": "computer",
@@ -27,16 +37,6 @@
       "tick": 7982,
       "action": "explore",
       "text": "Explored again. Bored. Sat watching in flower shop. Took and kept a photo. Planted violet seeds. Played piano slowly at Music Shop; notes were clumsy. Looked up piano practice. Search works."
-    },
-    {
-      "tick": 7981,
-      "action": "rest",
-      "text": "I rested. I wound the clock. It is running and shows the time. I feel good."
-    },
-    {
-      "tick": 7980,
-      "action": "listen",
-      "text": "I listened. Crickets were sounding outside. I feel good."
     }
   ],
   "pianoTakesCount": 408,
