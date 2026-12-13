@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-13T05:57:20.697Z",
-  "tick": 8039,
+  "publishedAt": "2026-12-13T06:02:30.603Z",
+  "tick": 8040,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "Slept and dreamed. I played my piano; the notes sounded clumsy. I know I remember things when I look them up again on the computer.",
+  "latestText": "I woke up. I feel fine.",
   "feelings": {
-    "mood": 75,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 73,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8040,
+      "action": "sleep",
+      "text": "I woke up. I feel fine."
+    },
     {
       "tick": 8037,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 8034,
       "action": "listen",
       "text": "I listened. I feel good. I am curious."
-    },
-    {
-      "tick": 8033,
-      "action": "piano",
-      "text": "Piano again. Wrong, clumsy notes. Felt worse. Mixed piano 8017 with violin 7846 and 7882. Named it Piano and violin together. 68 notes, 30 seconds. I remember repeated computer lookups."
     }
   ],
   "pianoTakesCount": 409,
