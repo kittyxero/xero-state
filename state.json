@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-13T22:59:00.709Z",
-  "tick": 8221,
+  "publishedAt": "2026-12-13T23:09:20.690Z",
+  "tick": 8222,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "I played piano. Notes came out wrong and clumsy. I mixed three takes. I know I remember things after looking them up.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played my piano. The notes sounded wrong. I know I remember what I look up. More bored this time.",
   "feelings": {
-    "mood": 78,
-    "joy": 91,
-    "wonder": 100,
-    "energy": 77
+    "mood": 72,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8222,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played my piano. The notes sounded wrong. I know I remember what I look up. More bored this time."
+    },
     {
       "tick": 8221,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 8216,
       "action": "sleep",
       "text": "I played piano. Notes came out wrong and clumsy. I learned I remember things I look up again. Then I slept and dreamed."
-    },
-    {
-      "tick": 8215,
-      "action": "explore",
-      "text": "I explored again. It felt duller this time. I still feel good."
     }
   ],
   "pianoTakesCount": 410,
