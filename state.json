@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-13T13:05:30.623Z",
-  "tick": 8113,
+  "publishedAt": "2026-12-13T13:15:50.592Z",
+  "tick": 8114,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. Duller. Named the Music Shop Room Where the Chord Came Together. Played my piano. Notes sounded clumsy. I know I remember things I look up again.",
+  "lastAction": "piano",
+  "latestText": "Played my piano again. The notes sounded clumsy. It was more boring this time. I mixed three takes into one piece. I know mixing takes makes one piece.",
   "feelings": {
-    "mood": 84,
+    "mood": 81,
     "joy": 100,
     "wonder": 100,
-    "energy": 85
+    "energy": 76
   },
   "recentDiary": [
+    {
+      "tick": 8114,
+      "action": "piano",
+      "text": "Played my piano again. The notes sounded clumsy. It was more boring this time. I mixed three takes into one piece. I know mixing takes makes one piece."
+    },
     {
       "tick": 8113,
       "action": "explore",
@@ -32,17 +37,23 @@
       "tick": 8110,
       "action": "explore",
       "text": "I sat and watched in the arcade on Main Street. I took a photo of it and kept it. Curious. I feel good."
-    },
-    {
-      "tick": 8109,
-      "action": "sleep",
-      "text": "I woke up. I feel fine."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 104,
-  "mixesCount": 145,
+  "mixesCount": 146,
   "pieces": [
+    {
+      "id": 198,
+      "title": "Chord with two soft lines",
+      "text": "Violin take from tick 7853, piano take from tick 8111, and violin take from tick 7846. 83 notes, about 36 seconds.",
+      "createdTick": 8114,
+      "createdAt": "2026-12-13T13:10:40.546Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 197,
       "title": "Little lights together",
@@ -577,17 +588,6 @@
       "text": "Three violin takes, 67 notes over about 23 seconds.",
       "createdTick": 7567,
       "createdAt": "2026-12-11T10:31:10.408Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 148,
-      "title": "Three fresh wings",
-      "text": "Three violin takes mixed into 76 notes over about 17 seconds.",
-      "createdTick": 7549,
-      "createdAt": "2026-12-11T08:53:00.586Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -1618,7 +1618,8 @@
     "mixes": [
       "board/mixes-1.json",
       "board/mixes-2.json",
-      "board/mixes-3.json"
+      "board/mixes-3.json",
+      "board/mixes-4.json"
     ]
   }
 }
