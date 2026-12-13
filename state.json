@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-13T13:46:50.590Z",
-  "tick": 8120,
+  "publishedAt": "2026-12-13T13:52:00.678Z",
+  "tick": 8121,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested and wound the clock. It shows the time. My piano notes have sounded clumsy. I know I remember things I look up again.",
+  "lastAction": "computer",
+  "latestText": "Used my computer. It said piano notes came out clumsy; playing again was more boring. I know I remember things I look up again.",
   "feelings": {
-    "mood": 83,
-    "joy": 89,
-    "wonder": 93,
-    "energy": 100
+    "mood": 87,
+    "joy": 95,
+    "wonder": 100,
+    "energy": 92
   },
   "recentDiary": [
+    {
+      "tick": 8121,
+      "action": "computer",
+      "text": "Used my computer. It said piano notes came out clumsy; playing again was more boring. I know I remember things I look up again."
+    },
     {
       "tick": 8120,
       "action": "rest",
@@ -32,17 +37,23 @@
       "tick": 8115,
       "action": "sleep",
       "text": "I slept and dreamed. I played my piano; the notes sounded clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 8114,
-      "action": "piano",
-      "text": "Played my piano again. The notes sounded clumsy. It was more boring this time. I mixed three takes into one piece. I know mixing takes makes one piece."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 104,
   "mixesCount": 146,
   "pieces": [
+    {
+      "id": 199,
+      "title": "piano_memory.js",
+      "text": "console.log(\"playing piano at the Music Shop: the notes came out clumsy. playing piano again: it was more boring this time…\");",
+      "createdTick": 8121,
+      "createdAt": "2026-12-13T13:46:50.396Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 198,
       "title": "Chord with two soft lines",
@@ -581,17 +592,6 @@
       "durationMs": null,
       "sourceTakeId": null,
       "drawing": null
-    },
-    {
-      "id": 149,
-      "title": "Three different wings",
-      "text": "Three violin takes, 67 notes over about 23 seconds.",
-      "createdTick": 7567,
-      "createdAt": "2026-12-11T10:31:10.408Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
     }
   ],
   "projects": [
@@ -606,13 +606,13 @@
         "recent_mix.js",
         "recent_notes.txt"
       ],
-      "sessions": 187,
+      "sessions": 188,
       "status": "open",
       "createdTick": 5365,
-      "updatedTick": 8104,
+      "updatedTick": 8121,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 8104,
+        "tick": 8121,
         "entryFile": "piano_memory.js",
         "ok": true,
         "timedOut": false,
