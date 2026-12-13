@@ -1,18 +1,28 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-13T12:50:00.649Z",
-  "tick": 8110,
+  "publishedAt": "2026-12-13T13:00:20.700Z",
+  "tick": 8112,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I sat and watched in the arcade on Main Street. I took a photo of it and kept it. Curious. I feel good.",
+  "lastAction": "rest",
+  "latestText": "Rested on the couch and watched the lit screen. Wound the clock. It is running and shows the time. I feel good.",
   "feelings": {
-    "mood": 77,
-    "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "mood": 87,
+    "joy": 100,
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 8112,
+      "action": "rest",
+      "text": "Rested on the couch and watched the lit screen. Wound the clock. It is running and shows the time. I feel good."
+    },
+    {
+      "tick": 8111,
+      "action": "piano",
+      "text": "Went into the Music Shop. Played keys together. The chord sounded good. Played it again. I know I remember things I look up again."
+    },
     {
       "tick": 8110,
       "action": "explore",
@@ -27,19 +37,9 @@
       "tick": 8106,
       "action": "sleep",
       "text": "I went to sleep and dreamed. I played piano; the notes sounded wrong and clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 8105,
-      "action": "listen",
-      "text": "I listened again. It was more boring this time. I feel okay."
-    },
-    {
-      "tick": 8104,
-      "action": "computer",
-      "text": "Used computer. Wrote and ran piano_memory.js. It printed I played piano; notes wrong and clumsy. I know I remember things I look up again."
     }
   ],
-  "pianoTakesCount": 409,
+  "pianoTakesCount": 410,
   "instrumentTakesCount": 104,
   "mixesCount": 145,
   "pieces": [
@@ -1423,6 +1423,14 @@
       "zone": "living",
       "screen": "on",
       "sessionNumber": 5
+    },
+    {
+      "id": 6,
+      "tick": 8112,
+      "spot": "couch",
+      "zone": "living",
+      "screen": "on",
+      "sessionNumber": 6
     }
   ],
   "benchSits": [
