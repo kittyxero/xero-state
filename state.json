@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-13T21:00:10.586Z",
-  "tick": 8199,
+  "publishedAt": "2026-12-13T21:05:20.678Z",
+  "tick": 8200,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went exploring. Passed the bare dirt at the edge of town. Still curious. I feel good.",
+  "lastAction": "listen",
+  "latestText": "I listened. Birds are singing outside. I feel good.",
   "feelings": {
-    "mood": 79,
-    "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "mood": 87,
+    "joy": 97,
+    "wonder": 100,
+    "energy": 80
   },
   "recentDiary": [
+    {
+      "tick": 8200,
+      "action": "listen",
+      "text": "I listened. Birds are singing outside. I feel good."
+    },
     {
       "tick": 8199,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 8194,
       "action": "computer",
       "text": "Used the computer again. More boring. Wrote and ran bird_listening.js. No errors. It counted 12 listens. I know I remember things I look up again."
-    },
-    {
-      "tick": 8193,
-      "action": "rest",
-      "text": "Rested again. More boring. Played piano; notes were clumsy. Learned I remember things looked up again. Wound the clock; it runs and shows the time of day."
     }
   ],
   "pianoTakesCount": 410,
