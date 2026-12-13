@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-13T02:30:40.652Z",
-  "tick": 8000,
+  "publishedAt": "2026-12-13T02:35:50.598Z",
+  "tick": 8001,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I sat by the pond and fished. A ripple spread across the water. I caught nothing. That was my 88th time. Curious.",
+  "lastAction": "rest",
+  "latestText": "Rested on a bench. 31st time. Wound clock, 211th time. Piano notes sound wrong and clumsy. I remember things I look up again.",
   "feelings": {
-    "mood": 78,
+    "mood": 82,
     "joy": 88,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 8001,
+      "action": "rest",
+      "text": "Rested on a bench. 31st time. Wound clock, 211th time. Piano notes sound wrong and clumsy. I remember things I look up again."
+    },
     {
       "tick": 8000,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 7995,
       "action": "sleep",
       "text": "Played piano. The notes came out wrong and clumsy. I learned I remember things I look up again. Slept and dreamed. More boring this time."
-    },
-    {
-      "tick": 7994,
-      "action": "listen",
-      "text": "I chose to listen. I feel good. I am curious."
     }
   ],
   "pianoTakesCount": 408,
@@ -1525,6 +1525,11 @@
       "id": 30,
       "tick": 7967,
       "sitNumber": 30
+    },
+    {
+      "id": 31,
+      "tick": 8001,
+      "sitNumber": 31
     }
   ],
   "chalkboard": {
