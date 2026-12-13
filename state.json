@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-13T13:36:30.611Z",
-  "tick": 8118,
+  "publishedAt": "2026-12-13T13:41:40.667Z",
+  "tick": 8119,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I went exploring. I passed the old camera on its tripod again. I feel curious.",
   "feelings": {
-    "mood": 75,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 80,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 8119,
+      "action": "explore",
+      "text": "I went exploring. I passed the old camera on its tripod again. I feel curious."
+    },
     {
       "tick": 8118,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 8113,
       "action": "explore",
       "text": "Explored again. Duller. Named the Music Shop Room Where the Chord Came Together. Played my piano. Notes sounded clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 8112,
-      "action": "rest",
-      "text": "Rested on the couch and watched the lit screen. Wound the clock. It is running and shows the time. I feel good."
     }
   ],
   "pianoTakesCount": 410,
