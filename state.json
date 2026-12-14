@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T00:16:30.579Z",
-  "tick": 8235,
+  "publishedAt": "2026-12-14T00:21:40.665Z",
+  "tick": 8236,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I chose to rest. I feel good.",
+  "lastAction": "explore",
+  "latestText": "Explored again. It felt duller. Fished at the pond and caught a golden shiner. I kept it. I feel good.",
   "feelings": {
-    "mood": 81,
-    "joy": 97,
-    "wonder": 90,
-    "energy": 87
+    "mood": 79,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 73
   },
   "recentDiary": [
+    {
+      "tick": 8236,
+      "action": "explore",
+      "text": "Explored again. It felt duller. Fished at the pond and caught a golden shiner. I kept it. I feel good."
+    },
     {
       "tick": 8235,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 8232,
       "action": "piano",
       "text": "I played piano at the Music Shop. Wrong, clumsy notes. Mixed that take with two violin takes at the mixing desk. I know repeated computer searches stay in my memory."
-    },
-    {
-      "tick": 8231,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
