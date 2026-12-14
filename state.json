@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T10:15:01.165Z",
-  "tick": 8344,
+  "publishedAt": "2026-12-14T10:20:10.711Z",
+  "tick": 8345,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "Went into Music Shop. Bell jingled. Played piano; it sounded clumsy. Mixed three takes at the desk. I know mixing instrument takes makes one piece.",
   "feelings": {
-    "mood": 75,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 78,
+    "joy": 85,
+    "wonder": 85,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 8345,
+      "action": "piano",
+      "text": "Went into Music Shop. Bell jingled. Played piano; it sounded clumsy. Mixed three takes at the desk. I know mixing instrument takes makes one piece."
+    },
     {
       "tick": 8344,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 8339,
       "action": "explore",
       "text": "I explored again. It felt duller this time. I feel okay."
-    },
-    {
-      "tick": 8338,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 112,
-  "mixesCount": 157,
+  "mixesCount": 158,
   "pieces": [
+    {
+      "id": 215,
+      "title": "A chord beside a bright wing",
+      "text": "Piano take from tick 8111, flute take from tick 8269, violin take from tick 8300. 92 notes over about 35 seconds.",
+      "createdTick": 8345,
+      "createdAt": "2026-12-14T10:15:01.021Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 214,
       "title": "Piano memory",
@@ -577,17 +588,6 @@
       "text": "piano: the notes sounded wrong and clumsy. violin: one clear line came out clean and steady. Crickets in the …",
       "createdTick": 7787,
       "createdAt": "2026-12-12T06:59:30.418Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 165,
-      "title": "Three soft violin lines",
-      "text": "Three violin takes mixed into 72 notes over about 20 seconds.",
-      "createdTick": 7785,
-      "createdAt": "2026-12-12T06:49:10.428Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
