@@ -1,18 +1,28 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T16:00:40.650Z",
-  "tick": 8407,
+  "publishedAt": "2026-12-14T16:05:50.629Z",
+  "tick": 8408,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored in the library. Read Stories of Symphonic Music. Looked up why a ripple spread across the pond. I know this computer can search.",
+  "lastAction": "piano",
+  "latestText": "Played piano; the notes came out wrong and clumsy. Mixed my piano, violin, and flute takes on the computer. I know mixing makes one piece.",
   "feelings": {
-    "mood": 89,
-    "joy": 89,
-    "wonder": 97,
-    "energy": 86
+    "mood": 92,
+    "joy": 91,
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 8408,
+      "action": "computer",
+      "text": "Looked up why did a ripple spread across the pond in the browser. What Does \"Ripple\" Mean?"
+    },
+    {
+      "tick": 8408,
+      "action": "piano",
+      "text": "Played piano; the notes came out wrong and clumsy. Mixed my piano, violin, and flute takes on the computer. I know mixing makes one piece."
+    },
     {
       "tick": 8407,
       "action": "explore",
@@ -27,22 +37,23 @@
       "tick": 8403,
       "action": "sleep",
       "text": "I went to sleep and dreamed. I played piano; the notes came out wrong and clumsy. I know I remember things on a second lookup."
-    },
-    {
-      "tick": 8402,
-      "action": "make",
-      "text": "Built Little Pond Ripple Board for my bedroom at the art studio workbench. Played piano. Clumsy notes. Looked it up again. Knew it already."
-    },
-    {
-      "tick": 8401,
-      "action": "rest",
-      "text": "Rested again. More boring. Wound clock; it runs and shows the time. Played piano. Clumsy notes. I know I remember things on a second lookup."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 114,
-  "mixesCount": 163,
+  "mixesCount": 164,
   "pieces": [
+    {
+      "id": 221,
+      "title": "A ripple beside the chord",
+      "text": "83 notes over about 35 seconds. Piano, violin, and flute takes mixed together.",
+      "createdTick": 8408,
+      "createdAt": "2026-12-14T16:00:40.506Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 220,
       "title": "piano_memory.js",
@@ -577,17 +588,6 @@
       "text": "My piano take and two violin takes. 73 notes over about 39 seconds.",
       "createdTick": 7893,
       "createdAt": "2026-12-12T16:52:50.545Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 171,
-      "title": "Piano memory",
-      "text": "Wrote the code file piano_memory.js.",
-      "createdTick": 7883,
-      "createdAt": "2026-12-12T16:01:20.467Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
