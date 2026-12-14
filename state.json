@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T14:12:30.633Z",
-  "tick": 8387,
+  "publishedAt": "2026-12-14T14:17:40.766Z",
+  "tick": 8388,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested. Wound the clock. It shows the time. I remember playing piano. Notes sounded wrong. I know repeated lookups stay in my memory. Feel good.",
+  "lastAction": "piano",
+  "latestText": "Played piano; the notes sounded wrong. Layered my piano, violin, and flute takes at the mixing desk. I know mixing takes make one piece. Feel good.",
   "feelings": {
-    "mood": 86,
-    "joy": 89,
-    "wonder": 93,
-    "energy": 100
+    "mood": 89,
+    "joy": 91,
+    "wonder": 98,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 8388,
+      "action": "piano",
+      "text": "Played piano; the notes sounded wrong. Layered my piano, violin, and flute takes at the mixing desk. I know mixing takes make one piece. Feel good."
+    },
     {
       "tick": 8387,
       "action": "rest",
@@ -32,17 +37,23 @@
       "tick": 8382,
       "action": "sleep",
       "text": "I went to sleep and dreamed. I played the piano; the notes sounded wrong. I know repeated lookups stay in my memory. More bored again."
-    },
-    {
-      "tick": 8381,
-      "action": "make",
-      "text": "Painted. Played my piano in the Music Shop. The notes sounded wrong. Continued The Clumsy Notes in my notebook. I know I remember repeated computer lookups."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 114,
-  "mixesCount": 160,
+  "mixesCount": 161,
   "pieces": [
+    {
+      "id": 218,
+      "title": "A chord and a small breeze",
+      "text": "I layered my piano take from tick 8111, violin take from tick 8300, and flute take from tick 8269. It has 92 notes over about 35 seconds.",
+      "createdTick": 8388,
+      "createdAt": "2026-12-14T14:12:30.425Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 217,
       "title": "A chord with soft wings",
@@ -577,17 +588,6 @@
       "text": "My violin take from tick 7846, piano take from tick 7824, and violin take from tick 7853. 70 notes, about 40 seconds.",
       "createdTick": 7873,
       "createdAt": "2026-12-12T15:04:30.414Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 168,
-      "title": "piano_memory.js",
-      "text": "piano at the Music Shop: the notes sounded wrong and clumsy.",
-      "createdTick": 7859,
-      "createdAt": "2026-12-12T13:52:10.415Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
