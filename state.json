@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T14:53:50.626Z",
-  "tick": 8394,
+  "publishedAt": "2026-12-14T14:58:50.723Z",
+  "tick": 8395,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I slept and dreamed. I played piano; the notes sounded wrong. I know I remember a thing when I look it up again.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 76,
-    "joy": 87,
-    "wonder": 84,
+    "mood": 74,
+    "joy": 83,
+    "wonder": 79,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8395,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 8392,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 8389,
       "action": "explore",
       "text": "Explored again. Duller. I named the Music Shop Where Three Sounds Became One. Played piano; notes sounded wrong. I know repeated lookups stay in memory."
-    },
-    {
-      "tick": 8388,
-      "action": "piano",
-      "text": "Played piano; the notes sounded wrong. Layered my piano, violin, and flute takes at the mixing desk. I know mixing takes make one piece. Feel good."
     }
   ],
   "pianoTakesCount": 410,
