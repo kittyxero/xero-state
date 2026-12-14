@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T19:32:30.597Z",
-  "tick": 8441,
+  "publishedAt": "2026-12-14T19:37:40.703Z",
+  "tick": 8442,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to birds singing outside. I feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept and dreamed. More boring again. Played my piano. It sounded wrong and clumsy. Looked it up again on computer. I knew it already.",
   "feelings": {
-    "mood": 86,
-    "joy": 89,
-    "wonder": 99,
-    "energy": 80
+    "mood": 80,
+    "joy": 87,
+    "wonder": 96,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8442,
+      "action": "sleep",
+      "text": "Slept and dreamed. More boring again. Played my piano. It sounded wrong and clumsy. Looked it up again on computer. I knew it already."
+    },
     {
       "tick": 8441,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 8436,
       "action": "sleep",
       "text": "Slept and dreamed. More boring again. Played piano; notes wrong and clumsy. I learned I remember things I look up on my computer."
-    },
-    {
-      "tick": 8435,
-      "action": "computer",
-      "text": "Looked up what can I paint on a blank canvas in the browser. Taking a brush to canvas is an amazing way to express yourself."
     }
   ],
   "pianoTakesCount": 410,
