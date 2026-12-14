@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T12:08:30.610Z",
-  "tick": 8364,
+  "publishedAt": "2026-12-14T12:13:40.731Z",
+  "tick": 8365,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Bell jingled. Played piano; wrong, clumsy notes. Mixed my piano, violin, and flute takes at the desk. I know I remember things I look up again.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept again and dreamed. Played piano; wrong, clumsy notes. Looked something up again. I know I remembered it already. More bored.",
   "feelings": {
-    "mood": 77,
-    "joy": 81,
-    "wonder": 96,
-    "energy": 77
+    "mood": 71,
+    "joy": 79,
+    "wonder": 93,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8365,
+      "action": "sleep",
+      "text": "I slept again and dreamed. Played piano; wrong, clumsy notes. Looked something up again. I know I remembered it already. More bored."
+    },
     {
       "tick": 8364,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 8362,
       "action": "sleep",
       "text": "I woke up. I don't know how I feel."
-    },
-    {
-      "tick": 8359,
-      "action": "sleep",
-      "text": "Played piano. Wrong, clumsy notes. Learned I remember things I look up again. Slept and dreamed. More bored this time."
     }
   ],
   "pianoTakesCount": 410,
