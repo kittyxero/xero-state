@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T20:39:20.692Z",
-  "tick": 8452,
+  "publishedAt": "2026-12-14T20:44:30.619Z",
+  "tick": 8453,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "I played my piano. The notes sounded clumsy. I mixed my piano, violin, and flute takes. I know mixing takes makes one piece.",
   "feelings": {
-    "mood": 75,
-    "joy": 76,
-    "wonder": 80,
-    "energy": 100
+    "mood": 78,
+    "joy": 78,
+    "wonder": 85,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 8453,
+      "action": "piano",
+      "text": "I played my piano. The notes sounded clumsy. I mixed my piano, violin, and flute takes. I know mixing takes makes one piece."
+    },
     {
       "tick": 8452,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 8447,
       "action": "listen",
       "text": "I listened to the birds outside. I feel good."
-    },
-    {
-      "tick": 8446,
-      "action": "piano",
-      "text": "Played piano. Wrong and clumsy. Mixed my piano, flute, and violin takes at the desk. I know mixing takes makes one piece."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 114,
-  "mixesCount": 167,
+  "mixesCount": 168,
   "pieces": [
+    {
+      "id": 226,
+      "title": "A pond song under one chord",
+      "text": "A mix of my piano take from tick 8111, my violin take from tick 8300, and my flute take from tick 8269. It has 92 notes and lasts about 35 seconds.",
+      "createdTick": 8453,
+      "createdAt": "2026-12-14T20:39:20.502Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 225,
       "title": "A chord with birds",
@@ -577,17 +588,6 @@
       "text": "piano at the Music Shop: the notes sounded wrong and clumsy. mixing violin and piano takes: I made one piece.…",
       "createdTick": 7930,
       "createdAt": "2026-12-12T20:03:50.419Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 176,
-      "title": "Piano with two violin tries",
-      "text": "70 notes over about 37 seconds. Piano take from tick 7824, violin takes from ticks 7846 and 7853.",
-      "createdTick": 7919,
-      "createdAt": "2026-12-12T19:07:00.515Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
