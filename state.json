@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T13:41:30.599Z",
-  "tick": 8381,
+  "publishedAt": "2026-12-14T13:46:40.683Z",
+  "tick": 8382,
   "townName": null,
-  "asleep": false,
-  "lastAction": "make",
-  "latestText": "Painted. Played my piano in the Music Shop. The notes sounded wrong. Continued The Clumsy Notes in my notebook. I know I remember repeated computer lookups.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep and dreamed. I played the piano; the notes sounded wrong. I know repeated lookups stay in my memory. More bored again.",
   "feelings": {
-    "mood": 93,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 79
+    "mood": 87,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8382,
+      "action": "sleep",
+      "text": "I went to sleep and dreamed. I played the piano; the notes sounded wrong. I know repeated lookups stay in my memory. More bored again."
+    },
     {
       "tick": 8381,
       "action": "make",
@@ -32,11 +37,6 @@
       "tick": 8378,
       "action": "explore",
       "text": "Watched Main Street. Photographed and kept my Music Shop piano’s photo. It made no sound. I know I remember computer lookups."
-    },
-    {
-      "tick": 8377,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
