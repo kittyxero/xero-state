@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T17:49:10.589Z",
-  "tick": 8427,
+  "publishedAt": "2026-12-14T17:54:20.753Z",
+  "tick": 8428,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Played piano. Notes sounded wrong and clumsy. Sat at my desk chair and used my computer. I know I remember what I look up again.",
+  "lastAction": "rest",
+  "latestText": "Sat on the couch and watched the screen. Wound the clock. Last time, piano notes sounded wrong and clumsy. I know I remember things I look up again.",
   "feelings": {
-    "mood": 89,
+    "mood": 92,
     "joy": 91,
-    "wonder": 98,
-    "energy": 83
+    "wonder": 92,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8428,
+      "action": "rest",
+      "text": "Sat on the couch and watched the screen. Wound the clock. Last time, piano notes sounded wrong and clumsy. I know I remember things I look up again."
+    },
     {
       "tick": 8427,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 8422,
       "action": "sleep",
       "text": "I played piano. The notes sounded wrong and clumsy. I know I remember what I look up again. I went to sleep and dreamed."
-    },
-    {
-      "tick": 8421,
-      "action": "computer",
-      "text": "I sat at the desk and wrote ripple_keep.js. It ran without errors. I know it prints visits about catching and releasing fish, then a ripple."
     }
   ],
   "pianoTakesCount": 410,
@@ -1471,6 +1471,14 @@
       "zone": "living",
       "screen": "on",
       "sessionNumber": 6
+    },
+    {
+      "id": 7,
+      "tick": 8428,
+      "spot": "couch",
+      "zone": "living",
+      "screen": "on",
+      "sessionNumber": 7
     }
   ],
   "benchSits": [
