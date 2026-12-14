@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T05:31:20.691Z",
-  "tick": 8293,
+  "publishedAt": "2026-12-14T05:36:30.616Z",
+  "tick": 8294,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I don't know how I feel yet.",
+  "lastAction": "listen",
+  "latestText": "I listened. Crickets sounded outside. I feel good.",
   "feelings": {
-    "mood": 68,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 76,
+    "joy": 91,
+    "wonder": 81,
+    "energy": 94
   },
   "recentDiary": [
+    {
+      "tick": 8294,
+      "action": "listen",
+      "text": "I listened. Crickets sounded outside. I feel good."
+    },
     {
       "tick": 8293,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 8288,
       "action": "piano",
       "text": "Went into the Music Shop. The bell jingled. Played violin for about 15 seconds, 21 notes. One line was clean and steady. I kept playing."
-    },
-    {
-      "tick": 8287,
-      "action": "sleep",
-      "text": "I woke up. I don't know how I feel."
     }
   ],
   "pianoTakesCount": 410,
