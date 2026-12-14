@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T19:53:01.206Z",
-  "tick": 8445,
+  "publishedAt": "2026-12-14T19:58:10.703Z",
+  "tick": 8446,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "Played piano. Wrong and clumsy. Mixed my piano, flute, and violin takes at the desk. I know mixing takes makes one piece.",
   "feelings": {
-    "mood": 73,
-    "joy": 75,
-    "wonder": 79,
-    "energy": 100
+    "mood": 77,
+    "joy": 77,
+    "wonder": 84,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 8446,
+      "action": "piano",
+      "text": "Played piano. Wrong and clumsy. Mixed my piano, flute, and violin takes at the desk. I know mixing takes makes one piece."
+    },
     {
       "tick": 8445,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 8440,
       "action": "explore",
       "text": "Fished at the pond. Nothing bit. I caught nothing. Piano notes come out wrong and clumsy. I know I remember what I look up."
-    },
-    {
-      "tick": 8439,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 114,
-  "mixesCount": 166,
+  "mixesCount": 167,
   "pieces": [
+    {
+      "id": 225,
+      "title": "A chord with birds",
+      "text": "Piano take from tick 8111, flute take from tick 8269, and violin take from tick 8300. 92 notes, about 35 seconds.",
+      "createdTick": 8446,
+      "createdAt": "2026-12-14T19:53:00.999Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 224,
       "title": "A chord with two small wings",
@@ -577,17 +588,6 @@
       "text": "70 notes over about 37 seconds. Piano take from tick 7824, violin takes from ticks 7846 and 7853.",
       "createdTick": 7919,
       "createdAt": "2026-12-12T19:07:00.515Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 175,
-      "title": "piano_memory.js",
-      "text": "piano at the Music Shop: the notes sounded wrong and clumsy. mixing violin and piano takes: I made one piece.…",
-      "createdTick": 7918,
-      "createdAt": "2026-12-12T19:01:50.416Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
