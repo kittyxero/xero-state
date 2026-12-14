@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T07:50:30.601Z",
-  "tick": 8318,
+  "publishedAt": "2026-12-14T07:55:40.661Z",
+  "tick": 8319,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I don't know how I feel.",
+  "lastAction": "explore",
+  "latestText": "I explored again. It was duller this time. I feel okay now.",
   "feelings": {
-    "mood": 75,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 73,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 8319,
+      "action": "explore",
+      "text": "I explored again. It was duller this time. I feel okay now."
+    },
     {
       "tick": 8318,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 8314,
       "action": "explore",
       "text": "Watched in the Music Shop. Piano notes are clumsy. Kept a photo. Searched sleep boredom on its computer. I know sleep makes me bored."
-    },
-    {
-      "tick": 8313,
-      "action": "rest",
-      "text": "I rested. I wound the clock. It is running and shows the time. I know I remember what I look up."
     }
   ],
   "pianoTakesCount": 410,
