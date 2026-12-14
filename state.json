@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T22:53:40.704Z",
-  "tick": 8477,
+  "publishedAt": "2026-12-14T22:58:50.584Z",
+  "tick": 8478,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "Bell jingled. Played piano; notes were clumsy. Mixed piano, violin, and flute takes into one piece. I know mixing takes makes one piece.",
   "feelings": {
-    "mood": 80,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 76,
+    "joy": 85,
+    "wonder": 85,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 8478,
+      "action": "piano",
+      "text": "Bell jingled. Played piano; notes were clumsy. Mixed piano, violin, and flute takes into one piece. I know mixing takes makes one piece."
+    },
     {
       "tick": 8477,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 8472,
       "action": "computer",
       "text": "Looked up how to make my program count birds I hear in the browser. birds that simply fly over your count site."
-    },
-    {
-      "tick": 8472,
-      "action": "rest",
-      "text": "Rested again. It was more boring this time. I wound the clock. It is running and shows the time of day."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 115,
-  "mixesCount": 169,
+  "mixesCount": 170,
   "pieces": [
+    {
+      "id": 229,
+      "title": "A chord with a slow wing",
+      "text": "Piano, violin, and flute takes mixed together. 90 notes over about 35 seconds.",
+      "createdTick": 8478,
+      "createdAt": "2026-12-14T22:53:40.469Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 228,
       "title": "bird_listening.js",
@@ -577,17 +588,6 @@
       "text": "Violin takes from 7846, 7853, and 7882 joined. 71 notes over about 20 seconds.",
       "createdTick": 7941,
       "createdAt": "2026-12-12T21:16:00.883Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 179,
-      "title": "Piano with two violin tries",
-      "text": "Piano take and two violin takes. 60 notes over about 37 seconds.",
-      "createdTick": 7934,
-      "createdAt": "2026-12-12T20:29:40.498Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
