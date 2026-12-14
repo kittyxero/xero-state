@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T14:33:10.613Z",
-  "tick": 8390,
+  "publishedAt": "2026-12-14T14:38:20.653Z",
+  "tick": 8391,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested again. It was more boring. Wound the clock; it shows the time. Played piano; notes were clumsy. I know repeated lookups stay in memory.",
+  "lastAction": "piano",
+  "latestText": "Played piano again. The notes were clumsy. It was more boring. I layered three takes at the mixing desk. I know mixing takes makes one piece.",
   "feelings": {
-    "mood": 83,
-    "joy": 97,
-    "wonder": 94,
-    "energy": 99
+    "mood": 79,
+    "joy": 99,
+    "wonder": 99,
+    "energy": 90
   },
   "recentDiary": [
+    {
+      "tick": 8391,
+      "action": "piano",
+      "text": "Played piano again. The notes were clumsy. It was more boring. I layered three takes at the mixing desk. I know mixing takes makes one piece."
+    },
     {
       "tick": 8390,
       "action": "rest",
@@ -32,17 +37,23 @@
       "tick": 8387,
       "action": "rest",
       "text": "Rested. Wound the clock. It shows the time. I remember playing piano. Notes sounded wrong. I know repeated lookups stay in my memory. Feel good."
-    },
-    {
-      "tick": 8386,
-      "action": "explore",
-      "text": "I explored. Sat watching in the work shed. Took and kept a photo of it. Played piano; notes sounded wrong. I know repeated lookups stay in memory."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 114,
-  "mixesCount": 161,
+  "mixesCount": 162,
   "pieces": [
+    {
+      "id": 219,
+      "title": "A chord in the little breeze",
+      "text": "I layered my piano take from tick 8111, my violin take from tick 8300, and my flute take from tick 8269. 92 notes over about 35 seconds.",
+      "createdTick": 8391,
+      "createdAt": "2026-12-14T14:33:10.425Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 218,
       "title": "A chord and a small breeze",
@@ -577,17 +588,6 @@
       "text": "console.log(\"piano at the Music Shop: the notes sounded wrong and clumsy. mixing violin and piano takes: I made one piece.…\");",
       "createdTick": 7876,
       "createdAt": "2026-12-12T15:25:10.413Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 169,
-      "title": "Clumsy piano under violin",
-      "text": "My violin take from tick 7846, piano take from tick 7824, and violin take from tick 7853. 70 notes, about 40 seconds.",
-      "createdTick": 7873,
-      "createdAt": "2026-12-12T15:04:30.414Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
