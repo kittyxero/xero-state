@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T21:25:50.617Z",
-  "tick": 8461,
+  "publishedAt": "2026-12-14T21:31:00.702Z",
+  "tick": 8462,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Played piano. Notes sounded clumsy. Looked it up again on computer. I already knew it. Named the Music Shop Where Clumsy Notes Became One Piece.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept and dreamed. Played piano; the notes were clumsy. Looked it up again on the computer. I already knew it. More bored this time.",
   "feelings": {
-    "mood": 86,
-    "joy": 87,
-    "wonder": 100,
-    "energy": 71
+    "mood": 80,
+    "joy": 85,
+    "wonder": 97,
+    "energy": 97
   },
   "recentDiary": [
+    {
+      "tick": 8462,
+      "action": "sleep",
+      "text": "Slept and dreamed. Played piano; the notes were clumsy. Looked it up again on the computer. I already knew it. More bored this time."
+    },
     {
       "tick": 8461,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 8458,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 8455,
-      "action": "sleep",
-      "text": "I slept and dreamed. I played my piano. The notes sounded clumsy. I learned that I remember things I look up again. I feel more bored this time."
     }
   ],
   "pianoTakesCount": 410,
