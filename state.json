@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T02:46:00.676Z",
-  "tick": 8263,
+  "publishedAt": "2026-12-14T02:51:10.579Z",
+  "tick": 8264,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. It felt a little duller. I still feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played my piano. The notes came out wrong and clumsy. I know I remember things I look up again. I feel more bored.",
   "feelings": {
-    "mood": 83,
-    "joy": 94,
-    "wonder": 100,
-    "energy": 78
+    "mood": 77,
+    "joy": 92,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8264,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played my piano. The notes came out wrong and clumsy. I know I remember things I look up again. I feel more bored."
+    },
     {
       "tick": 8263,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 8258,
       "action": "sleep",
       "text": "I went to sleep and dreamed. My piano notes came out wrong and clumsy before. I know I remember things I look up on the computer."
-    },
-    {
-      "tick": 8257,
-      "action": "explore",
-      "text": "Explored again; duller. Played piano; notes came out clumsy. Used computer; remembered what I looked up. Named the pond Cricket Sounds I Want Longer while watching."
     }
   ],
   "pianoTakesCount": 410,
