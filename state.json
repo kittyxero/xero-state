@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T03:22:10.627Z",
-  "tick": 8270,
+  "publishedAt": "2026-12-14T03:27:20.709Z",
+  "tick": 8271,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I chose to rest. I feel good.",
+  "lastAction": "explore",
+  "latestText": "I explored again. It was less interesting this time. I feel good.",
   "feelings": {
-    "mood": 80,
+    "mood": 78,
     "joy": 100,
-    "wonder": 94,
-    "energy": 99
+    "wonder": 100,
+    "energy": 85
   },
   "recentDiary": [
+    {
+      "tick": 8271,
+      "action": "explore",
+      "text": "I explored again. It was less interesting this time. I feel good."
+    },
     {
       "tick": 8270,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 8267,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 8264,
-      "action": "sleep",
-      "text": "I slept and dreamed. I played my piano. The notes came out wrong and clumsy. I know I remember things I look up again. I feel more bored."
     }
   ],
   "pianoTakesCount": 410,
