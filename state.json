@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T16:42:00.664Z",
-  "tick": 8415,
+  "publishedAt": "2026-12-14T16:47:10.602Z",
+  "tick": 8416,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I sat by the pond and fished. Caught a sunfish and kept it. I feel good. Still curious.",
   "feelings": {
-    "mood": 86,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 90,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 8416,
+      "action": "explore",
+      "text": "I sat by the pond and fished. Caught a sunfish and kept it. I feel good. Still curious."
+    },
     {
       "tick": 8415,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 8410,
       "action": "explore",
       "text": "I explored again. Sat and watched in the town streets. Took a photo of the pond and kept it. It felt duller this time."
-    },
-    {
-      "tick": 8409,
-      "action": "rest",
-      "text": "I rested. I wound the clock. It is still running and shows the time."
     }
   ],
   "pianoTakesCount": 410,
