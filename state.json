@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T10:51:00.747Z",
-  "tick": 8350,
+  "publishedAt": "2026-12-14T10:56:10.609Z",
+  "tick": 8351,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Explored again. It was duller this time. I feel okay, but more bored.",
   "feelings": {
-    "mood": 71,
-    "joy": 77,
-    "wonder": 80,
-    "energy": 100
+    "mood": 69,
+    "joy": 83,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 8351,
+      "action": "explore",
+      "text": "Explored again. It was duller this time. I feel okay, but more bored."
+    },
     {
       "tick": 8350,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 8345,
       "action": "piano",
       "text": "Went into Music Shop. Bell jingled. Played piano; it sounded clumsy. Mixed three takes at the desk. I know mixing instrument takes makes one piece."
-    },
-    {
-      "tick": 8344,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
