@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T16:36:50.640Z",
-  "tick": 8414,
+  "publishedAt": "2026-12-14T16:42:00.664Z",
+  "tick": 8415,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep and dreamed. I played piano. The notes came out wrong and clumsy. I learned that I remember a thing when I look it up again.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 89,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 86,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8415,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 8412,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 8409,
       "action": "rest",
       "text": "I rested. I wound the clock. It is still running and shows the time."
-    },
-    {
-      "tick": 8408,
-      "action": "computer",
-      "text": "Looked up why did a ripple spread across the pond in the browser. What Does \"Ripple\" Mean?"
     }
   ],
   "pianoTakesCount": 410,
