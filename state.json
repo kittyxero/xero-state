@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-15T15:49:50.741Z",
-  "tick": 8667,
+  "publishedAt": "2026-12-15T15:55:00.710Z",
+  "tick": 8668,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel fine.",
+  "lastAction": "explore",
+  "latestText": "Fished again. Caught and kept a bluegill. Played piano; the notes sounded clumsy. Used the Music Shop computer. Bluegills eat insects. More boring this time.",
   "feelings": {
-    "mood": 78,
-    "joy": 80,
-    "wonder": 80,
-    "energy": 100
+    "mood": 76,
+    "joy": 86,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 8668,
+      "action": "explore",
+      "text": "Fished again. Caught and kept a bluegill. Played piano; the notes sounded clumsy. Used the Music Shop computer. Bluegills eat insects. More boring this time."
+    },
     {
       "tick": 8667,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 8662,
       "action": "computer",
       "text": "I sat at my computer and wrote bird_listening.js. It ran without errors. I know it counted 18 bird listens and 16 times I felt good."
-    },
-    {
-      "tick": 8661,
-      "action": "sleep",
-      "text": "I woke up. I feel fine."
     }
   ],
   "pianoTakesCount": 410,
