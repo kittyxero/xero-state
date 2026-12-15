@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-15T16:05:20.707Z",
-  "tick": 8670,
+  "publishedAt": "2026-12-15T16:20:50.601Z",
+  "tick": 8671,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested. Wound the clock. It is running and shows the time. I feel good.",
+  "lastAction": "explore",
+  "latestText": "Explored again. Passed the bare dirt plot at the edge of town. It was empty. More boring this time.",
   "feelings": {
-    "mood": 83,
-    "joy": 98,
-    "wonder": 94,
-    "energy": 99
+    "mood": 80,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 85
   },
   "recentDiary": [
+    {
+      "tick": 8671,
+      "action": "explore",
+      "text": "Explored again. Passed the bare dirt plot at the edge of town. It was empty. More boring this time."
+    },
     {
       "tick": 8670,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 8667,
       "action": "sleep",
       "text": "I woke up. I feel fine."
-    },
-    {
-      "tick": 8664,
-      "action": "sleep",
-      "text": "Played piano at the Music Shop. The notes sounded wrong and clumsy. Looked up a thing again. Already knew it. Slept and dreamed. More bored."
     }
   ],
   "pianoTakesCount": 410,
