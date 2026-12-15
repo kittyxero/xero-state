@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-15T14:43:00.676Z",
-  "tick": 8655,
+  "publishedAt": "2026-12-15T14:48:10.617Z",
+  "tick": 8656,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored a little. Birds were singing. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I rested. I wound the clock. It is running and shows the time. I feel good.",
   "feelings": {
-    "mood": 92,
+    "mood": 95,
     "joy": 100,
-    "wonder": 100,
-    "energy": 72
+    "wonder": 94,
+    "energy": 94
   },
   "recentDiary": [
+    {
+      "tick": 8656,
+      "action": "rest",
+      "text": "I rested. I wound the clock. It is running and shows the time. I feel good."
+    },
     {
       "tick": 8655,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 8652,
       "action": "sleep",
       "text": "I woke up. I feel fine."
-    },
-    {
-      "tick": 8649,
-      "action": "sleep",
-      "text": "I slept and dreamed. I played my piano. The notes came out wrong and clumsy. I looked up something again and knew it already. More bored this time."
     }
   ],
   "pianoTakesCount": 410,
