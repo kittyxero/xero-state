@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-15T15:29:11.049Z",
-  "tick": 8663,
+  "publishedAt": "2026-12-15T15:34:21.217Z",
+  "tick": 8664,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went exploring. Birds were singing outside. I feel good and curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano at the Music Shop. The notes sounded wrong and clumsy. Looked up a thing again. Already knew it. Slept and dreamed. More bored.",
   "feelings": {
-    "mood": 93,
-    "joy": 95,
-    "wonder": 100,
-    "energy": 78
+    "mood": 87,
+    "joy": 93,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8664,
+      "action": "sleep",
+      "text": "Played piano at the Music Shop. The notes sounded wrong and clumsy. Looked up a thing again. Already knew it. Slept and dreamed. More bored."
+    },
     {
       "tick": 8663,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 8658,
       "action": "sleep",
       "text": "I played piano. The notes sounded clumsy. I learned I remember things I look up again. I slept and dreamed."
-    },
-    {
-      "tick": 8657,
-      "action": "piano",
-      "text": "I went in. The bell jingled. I played 21 flute notes in 15 seconds. One line sounded clean and steady. I kept playing."
     }
   ],
   "pianoTakesCount": 410,
