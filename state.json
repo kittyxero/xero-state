@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-15T03:58:10.604Z",
-  "tick": 8534,
+  "publishedAt": "2026-12-15T04:03:20.723Z",
+  "tick": 8535,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I sat and watched the streets. Took a photo of the flower shop's open door and kept it. Crickets sounded. More boring this time.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano. The notes were wrong and clumsy. Learned on the computer I remember things I look up again. Slept and dreamed. I feel good.",
   "feelings": {
-    "mood": 84,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 78
+    "mood": 85,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8535,
+      "action": "sleep",
+      "text": "Played piano. The notes were wrong and clumsy. Learned on the computer I remember things I look up again. Slept and dreamed. I feel good."
+    },
     {
       "tick": 8534,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 8531,
       "action": "explore",
       "text": "I explored outside. Crickets sounded. Saw the work shed door open. I feel good."
-    },
-    {
-      "tick": 8530,
-      "action": "computer",
-      "text": "Used my computer. Worked on Bird listening. Wrote and ran bird_listening.js. It printed that I listened to birds 16 times. I know that now."
     }
   ],
   "pianoTakesCount": 410,
