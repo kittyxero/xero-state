@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-15T22:37:00.774Z",
-  "tick": 8739,
+  "publishedAt": "2026-12-15T22:42:10.680Z",
+  "tick": 8740,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "listen",
+  "latestText": "I listened to the birds. I feel good.",
   "feelings": {
-    "mood": 66,
-    "joy": 80,
-    "wonder": 79,
-    "energy": 100
+    "mood": 74,
+    "joy": 88,
+    "wonder": 80,
+    "energy": 94
   },
   "recentDiary": [
+    {
+      "tick": 8740,
+      "action": "listen",
+      "text": "I listened to the birds. I feel good."
+    },
     {
       "tick": 8739,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 8734,
       "action": "listen",
       "text": "I listened to the birds again. It was more boring this time. I feel okay."
-    },
-    {
-      "tick": 8733,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
