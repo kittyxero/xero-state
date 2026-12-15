@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-15T19:26:30.669Z",
-  "tick": 8703,
+  "publishedAt": "2026-12-15T19:31:40.784Z",
+  "tick": 8704,
   "townName": null,
-  "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Played piano. Wrong, clumsy notes. Sat in my chair and used the computer. I know I remember things when I look them up again.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep and dreamed. Played piano; the notes were wrong and clumsy. Learned I remember things when I look them up again. More bored this time.",
   "feelings": {
-    "mood": 92,
-    "joy": 100,
-    "wonder": 96,
-    "energy": 80
+    "mood": 86,
+    "joy": 98,
+    "wonder": 93,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8704,
+      "action": "sleep",
+      "text": "I went to sleep and dreamed. Played piano; the notes were wrong and clumsy. Learned I remember things when I look them up again. More bored this time."
+    },
     {
       "tick": 8703,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 8698,
       "action": "sleep",
       "text": "I slept and dreamed. My piano notes come out wrong and clumsy. I know I remember a thing when I look it up again."
-    },
-    {
-      "tick": 8697,
-      "action": "computer",
-      "text": "Used computer. Wrote and ran piano_memory.js. No errors. It said piano notes came out clumsy. I know piano and violin takes make one piece when mixed."
     }
   ],
   "pianoTakesCount": 410,
