@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-15T11:21:50.628Z",
-  "tick": 8617,
+  "publishedAt": "2026-12-15T11:27:00.671Z",
+  "tick": 8618,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Played piano. Notes sounded wrong and clumsy. I know I remember things looked up twice. I named the Music Shop Room Where Takes Become One.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played my piano. The notes sounded wrong and clumsy. I know I remember things I look up again.",
   "feelings": {
     "mood": 95,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 80
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8618,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played my piano. The notes sounded wrong and clumsy. I know I remember things I look up again."
+    },
     {
       "tick": 8617,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 8614,
       "action": "piano",
       "text": "Piano notes sounded wrong and clumsy. I mixed my piano take with two violin takes. I know mixing takes makes one piece."
-    },
-    {
-      "tick": 8613,
-      "action": "computer",
-      "text": "Wrote and ran piano_memory.js. No errors. It says my shop piano notes were clumsy. Mixing piano and violin takes makes one piece. I know this."
     }
   ],
   "pianoTakesCount": 410,
