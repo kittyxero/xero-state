@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-15T21:29:50.699Z",
-  "tick": 8726,
+  "publishedAt": "2026-12-15T21:35:00.750Z",
+  "tick": 8727,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I slept and dreamed again. I feel more bored. My piano notes come out wrong and clumsy. I know listening to birds outside makes me feel good.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 75,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 73,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8727,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 8724,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 8721,
       "action": "computer",
       "text": "I used my computer and wrote bird_today.js. It ran without errors. I know it prints that I listened to birds outside and feel good."
-    },
-    {
-      "tick": 8720,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
