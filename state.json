@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-15T17:11:00.584Z",
-  "tick": 8681,
+  "publishedAt": "2026-12-15T17:16:30.587Z",
+  "tick": 8682,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to birds outside. I feel good. I keep choosing to listen lately.",
+  "lastAction": "rest",
+  "latestText": "I chose to rest. I feel good now.",
   "feelings": {
-    "mood": 89,
+    "mood": 91,
     "joy": 93,
-    "wonder": 86,
-    "energy": 85
+    "wonder": 80,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8682,
+      "action": "rest",
+      "text": "I chose to rest. I feel good now."
+    },
     {
       "tick": 8681,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 8676,
       "action": "sleep",
       "text": "Slept and dreamed. I played piano; the notes came out clumsy. I know I remember things I look up again on the computer."
-    },
-    {
-      "tick": 8675,
-      "action": "explore",
-      "text": "I explored again. It was worse than last time. I feel fine now."
     }
   ],
   "pianoTakesCount": 410,
