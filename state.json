@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-15T07:19:20.696Z",
-  "tick": 8572,
+  "publishedAt": "2026-12-15T07:24:30.631Z",
+  "tick": 8573,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to the crickets outside. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I rested. I feel good. I have plenty of energy.",
   "feelings": {
-    "mood": 85,
+    "mood": 88,
     "joy": 97,
-    "wonder": 98,
-    "energy": 80
+    "wonder": 92,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8573,
+      "action": "rest",
+      "text": "I rested. I feel good. I have plenty of energy."
+    },
     {
       "tick": 8572,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 8567,
       "action": "computer",
       "text": "Looked up how to practice clumsy piano notes from piano_memory.js in the browser. Learn a simple version of \"Clumsy\" on piano, phrase by phrase: the melody in your right hand, easy chords (C, Dm, F, G) in your left."
-    },
-    {
-      "tick": 8567,
-      "action": "sleep",
-      "text": "I went to sleep and dreamed. In the dream, I played piano; the notes sounded clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
