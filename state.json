@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-15T07:50:20.666Z",
-  "tick": 8578,
+  "publishedAt": "2026-12-15T07:55:30.608Z",
+  "tick": 8579,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "I played piano. Notes sounded wrong and clumsy. I mixed three violin takes: one 76-note piece, about 21 seconds. I know this works.",
   "feelings": {
-    "mood": 74,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 77,
+    "joy": 85,
+    "wonder": 85,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 8579,
+      "action": "piano",
+      "text": "I played piano. Notes sounded wrong and clumsy. I mixed three violin takes: one 76-note piece, about 21 seconds. I know this works."
+    },
     {
       "tick": 8578,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 8573,
       "action": "rest",
       "text": "I rested. I feel good. I have plenty of energy."
-    },
-    {
-      "tick": 8572,
-      "action": "listen",
-      "text": "I listened to the crickets outside. I feel good."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 118,
-  "mixesCount": 171,
+  "mixesCount": 172,
   "pieces": [
+    {
+      "id": 233,
+      "title": "Three small wings",
+      "text": "Three violin takes mixed into one piece. 76 notes over about 21 seconds.",
+      "createdTick": 8579,
+      "createdAt": "2026-12-15T07:50:20.517Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 232,
       "title": "A chord with two wings",
@@ -577,17 +588,6 @@
       "text": "console.log(\"piano at the Music Shop: the notes sounded wrong and clumsy. mixing violin and piano takes: I made one piece.…\");",
       "createdTick": 7971,
       "createdAt": "2026-12-12T23:56:00.525Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 183,
-      "title": "Birds and violin tries",
-      "text": "Violin takes from ticks 7846, 7853, and 7959. 71 notes over about 24 seconds.",
-      "createdTick": 7968,
-      "createdAt": "2026-12-12T23:35:20.537Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
