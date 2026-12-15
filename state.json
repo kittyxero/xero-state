@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-15T18:14:10.688Z",
-  "tick": 8691,
+  "publishedAt": "2026-12-15T18:19:24.927Z",
+  "tick": 8692,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to the birds outside. I feel good.",
+  "lastAction": "piano",
+  "latestText": "Piano notes came out wrong and clumsy. Mixed violin, flute, and piano takes at the desk. I know: one piece, 86 notes, about 37 seconds.",
   "feelings": {
-    "mood": 94,
-    "joy": 97,
-    "wonder": 94,
-    "energy": 94
+    "mood": 97,
+    "joy": 99,
+    "wonder": 99,
+    "energy": 85
   },
   "recentDiary": [
+    {
+      "tick": 8692,
+      "action": "piano",
+      "text": "Piano notes came out wrong and clumsy. Mixed violin, flute, and piano takes at the desk. I know: one piece, 86 notes, about 37 seconds."
+    },
     {
       "tick": 8691,
       "action": "listen",
@@ -32,17 +37,23 @@
       "tick": 8688,
       "action": "sleep",
       "text": "I woke up. I feel fine."
-    },
-    {
-      "tick": 8685,
-      "action": "sleep",
-      "text": "I played my piano. The notes came out wrong. I know I remember things I look up again. I slept and dreamed."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 121,
-  "mixesCount": 176,
+  "mixesCount": 177,
   "pieces": [
+    {
+      "id": 240,
+      "title": "A bird and two wings",
+      "text": "I mixed my violin take from tick 8539, my flute take from tick 8669, and my piano take from tick 8111. The piece has 86 notes and lasts about 37 seconds.",
+      "createdTick": 8692,
+      "createdAt": "2026-12-15T18:14:10.402Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 239,
       "title": "A bird over the string",
@@ -577,17 +588,6 @@
       "text": "57 notes over about 30 seconds. My piano take and two violin takes.",
       "createdTick": 8055,
       "createdAt": "2026-12-13T07:19:40.430Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 190,
-      "title": "Piano and violin together",
-      "text": "Mixed piano take 8017 with violin takes 7846 and 7882 at the desk. 68 notes, about 30 seconds.",
-      "createdTick": 8033,
-      "createdAt": "2026-12-13T05:21:10.418Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
