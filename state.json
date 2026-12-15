@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-15T16:37:50.322Z",
-  "tick": 8675,
+  "publishedAt": "2026-12-15T16:42:17.759Z",
+  "tick": 8676,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. It was worse than last time. I feel fine now.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept and dreamed. I played piano; the notes came out clumsy. I know I remember things I look up again on the computer.",
   "feelings": {
-    "mood": 85,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 78
+    "mood": 86,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8676,
+      "action": "sleep",
+      "text": "Slept and dreamed. I played piano; the notes came out clumsy. I know I remember things I look up again on the computer."
+    },
     {
       "tick": 8675,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 8672,
       "action": "listen",
       "text": "Listened to the birds outside. I feel good."
-    },
-    {
-      "tick": 8671,
-      "action": "explore",
-      "text": "Explored again. Passed the bare dirt plot at the edge of town. It was empty. More boring this time."
     }
   ],
   "pianoTakesCount": 410,
