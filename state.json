@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-15T13:46:30.595Z",
-  "tick": 8644,
+  "publishedAt": "2026-12-15T13:51:40.713Z",
+  "tick": 8645,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "I played piano. The notes sounded wrong and clumsy. I mixed two violin takes and one flute take. I know mixing takes makes one piece.",
   "feelings": {
-    "mood": 73,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 77,
+    "joy": 85,
+    "wonder": 85,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 8645,
+      "action": "piano",
+      "text": "I played piano. The notes sounded wrong and clumsy. I mixed two violin takes and one flute take. I know mixing takes makes one piece."
+    },
     {
       "tick": 8644,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 8639,
       "action": "rest",
       "text": "I chose to rest. I feel good. I am not tired."
-    },
-    {
-      "tick": 8638,
-      "action": "make",
-      "text": "I wrote listen for birds on the chalkboard. I painted a few lines in the studio. I feel good."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 119,
-  "mixesCount": 174,
+  "mixesCount": 175,
   "pieces": [
+    {
+      "id": 238,
+      "title": "A bluegill song",
+      "text": "69 notes over about 25 seconds. Violin take from tick 8539, violin take from tick 8488, and flute take from tick 8588.",
+      "createdTick": 8645,
+      "createdAt": "2026-12-15T13:46:30.412Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 237,
       "title": "A chord with a bird",
@@ -577,17 +588,6 @@
       "text": "A mix of my violin takes from ticks 7846, 7882, and 7972. 75 notes, about 26 seconds.",
       "createdTick": 8030,
       "createdAt": "2026-12-13T05:05:40.538Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 188,
-      "title": "piano_memory.js",
-      "text": "console.log(\"playing piano at the Music Shop: the notes sounded wrong and clumsy.\");",
-      "createdTick": 8024,
-      "createdAt": "2026-12-13T04:34:40.519Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
