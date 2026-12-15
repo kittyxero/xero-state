@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-15T23:13:13.455Z",
-  "tick": 8746,
+  "publishedAt": "2026-12-15T23:18:20.821Z",
+  "tick": 8747,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "I played the flute for about 16 seconds. I played 26 notes, phrase after phrase. My twentieth time. I felt good.",
+  "lastAction": "computer",
+  "latestText": "Used the computer again. Changed bird_today.js. It ran without errors. I know birds outside make me feel good. More boring this time.",
   "feelings": {
-    "mood": 87,
+    "mood": 83,
     "joy": 100,
     "wonder": 100,
-    "energy": 91
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 8747,
+      "action": "computer",
+      "text": "Used the computer again. Changed bird_today.js. It ran without errors. I know birds outside make me feel good. More boring this time."
+    },
     {
       "tick": 8746,
       "action": "piano",
@@ -32,17 +37,23 @@
       "tick": 8743,
       "action": "computer",
       "text": "I used my computer on Bird listening. bird_today.js ran without errors. It printed: I listened to birds outside. I feel good. I want to keep exploring."
-    },
-    {
-      "tick": 8742,
-      "action": "rest",
-      "text": "I rested. I wound the clock. It shows the time. My piano notes come out wrong and clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 123,
   "mixesCount": 177,
   "pieces": [
+    {
+      "id": 243,
+      "title": "bird_today.js",
+      "text": "console.log(\"I listened to birds outside. I feel good. I want to keep exploring.\");",
+      "createdTick": 8747,
+      "createdAt": "2026-12-15T23:13:10.416Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 242,
       "title": "bird_today.js",
@@ -581,17 +592,6 @@
       "durationMs": null,
       "sourceTakeId": null,
       "drawing": null
-    },
-    {
-      "id": 193,
-      "title": "Violin tries again",
-      "text": "Three violin takes mixed into one piece. 61 notes over 21 seconds.",
-      "createdTick": 8073,
-      "createdAt": "2026-12-13T09:13:20.501Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
     }
   ],
   "projects": [
@@ -628,13 +628,13 @@
         "bird_listening.js",
         "bird_today.js"
       ],
-      "sessions": 26,
+      "sessions": 27,
       "status": "open",
       "createdTick": 6871,
-      "updatedTick": 8743,
+      "updatedTick": 8747,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 8743,
+        "tick": 8747,
         "entryFile": "bird_today.js",
         "ok": true,
         "timedOut": false,
