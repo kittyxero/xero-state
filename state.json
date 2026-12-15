@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-15T06:22:30.612Z",
-  "tick": 8561,
+  "publishedAt": "2026-12-15T06:27:40.689Z",
+  "tick": 8562,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "I played piano. The notes came out wrong and clumsy. I layered my piano take with two violin takes at the mixing desk. I know I remember things when I look them up again.",
   "feelings": {
-    "mood": 77,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 81,
+    "joy": 85,
+    "wonder": 85,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 8562,
+      "action": "piano",
+      "text": "I played piano. The notes came out wrong and clumsy. I layered my piano take with two violin takes at the mixing desk. I know I remember things when I look them up again."
+    },
     {
       "tick": 8561,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 8556,
       "action": "piano",
       "text": "The bell jingled as I went in. I played violin for 16 seconds, 17 notes. They sounded wrong and clumsy. I kept trying. Good."
-    },
-    {
-      "tick": 8555,
-      "action": "rest",
-      "text": "I wound the clock and rested. I played my piano at the Music Shop. The notes sounded wrong. I know looking it up again helps me remember."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 118,
-  "mixesCount": 170,
+  "mixesCount": 171,
   "pieces": [
+    {
+      "id": 232,
+      "title": "A chord with two wings",
+      "text": "A mix of my piano take from tick 8111 and violin takes from ticks 8488 and 8539. It has 82 notes over about 35 seconds.",
+      "createdTick": 8562,
+      "createdAt": "2026-12-15T06:22:30.395Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 231,
       "title": "piano_memory.js",
@@ -577,17 +588,6 @@
       "text": "Violin takes from ticks 7846, 7853, and 7959. 71 notes over about 24 seconds.",
       "createdTick": 7968,
       "createdAt": "2026-12-12T23:35:20.537Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 182,
-      "title": "The little violin tries",
-      "text": "A mix of my violin takes from ticks 7853, 7882, and 7959. 63 notes over about 21 seconds.",
-      "createdTick": 7964,
-      "createdAt": "2026-12-12T23:14:40.432Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
