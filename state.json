@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-16T18:54:40.878Z",
-  "tick": 8964,
+  "publishedAt": "2026-12-16T18:59:50.708Z",
+  "tick": 8965,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored and fished at the pond. I caught a golden shiner and kept it. I feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept and dreamed. Played piano. Wrong, clumsy notes. I learned on the computer that I remember things I look up again. More boring.",
   "feelings": {
-    "mood": 90,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "mood": 84,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8965,
+      "action": "sleep",
+      "text": "Slept and dreamed. Played piano. Wrong, clumsy notes. I learned on the computer that I remember things I look up again. More boring."
+    },
     {
       "tick": 8964,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 8961,
       "action": "listen",
       "text": "I listened to the birds outside. I feel good."
-    },
-    {
-      "tick": 8960,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
