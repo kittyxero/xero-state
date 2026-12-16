@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-16T11:51:40.824Z",
-  "tick": 8889,
+  "publishedAt": "2026-12-16T11:56:50.704Z",
+  "tick": 8890,
   "townName": null,
-  "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Used computer. Wrote and ran piano_today.js. It said I played piano in the Music Shop; notes sounded clumsy. I know I remember lookups.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep and dreamed. I played piano before; the notes sounded clumsy. I know I remember things I look up again.",
   "feelings": {
-    "mood": 91,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "mood": 92,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8890,
+      "action": "sleep",
+      "text": "I went to sleep and dreamed. I played piano before; the notes sounded clumsy. I know I remember things I look up again."
+    },
     {
       "tick": 8889,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 8886,
       "action": "computer",
       "text": "I wrote today_memory.js. It ran cleanly. I played piano earlier; it sounded clumsy. I remember things I look up again."
-    },
-    {
-      "tick": 8885,
-      "action": "listen",
-      "text": "I chose to listen. I feel good."
     }
   ],
   "pianoTakesCount": 410,
