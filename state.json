@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-16T19:10:10.701Z",
-  "tick": 8967,
+  "publishedAt": "2026-12-16T19:15:20.846Z",
+  "tick": 8968,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "Slept and dreamed. Played piano. Wrong, clumsy notes. I learned on the computer that I remember things I look up again. More boring.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 79,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 76,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8968,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 8965,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 8962,
       "action": "computer",
       "text": "I wrote bird_today.js at the computer. It ran without errors. It printed bird lines. I know I remember things I look up again."
-    },
-    {
-      "tick": 8961,
-      "action": "listen",
-      "text": "I listened to the birds outside. I feel good."
     }
   ],
   "pianoTakesCount": 410,
