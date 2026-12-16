@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-16T09:27:20.853Z",
-  "tick": 8863,
+  "publishedAt": "2026-12-16T09:32:30.701Z",
+  "tick": 8864,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep and dreamed. I played piano; the notes were wrong and clumsy. I know I remember things I look up again. More bored this time.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 71,
-    "joy": 81,
-    "wonder": 85,
+    "mood": 69,
+    "joy": 77,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8864,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 8861,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 8858,
       "action": "sleep",
       "text": "I woke up. I feel fine."
-    },
-    {
-      "tick": 8855,
-      "action": "sleep",
-      "text": "Played piano. The notes came out wrong and clumsy. I learned I remember things I look up again. Then I slept and dreamed."
     }
   ],
   "pianoTakesCount": 410,
@@ -1434,6 +1434,56 @@
       "errataWhat": "Feed truth check (Option 5): asterisk mismatch — errata fields altered in the feed for: tick 6985",
       "errataCause": "asterisk mismatch — errata fields altered in the feed for: tick 6985",
       "errataFix": "Not yet fixed — the guard flags only; repairs belong to the fix program, and any confirmed danger slip goes to Nathan.",
+      "errataStatus": "unfixed"
+    },
+    {
+      "tick": 8641,
+      "claimText": "I played my piano",
+      "kind": "location",
+      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “I played my piano”.",
+      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
+      "errataFix": "Not yet fixed.",
+      "errataStatus": "unfixed"
+    },
+    {
+      "tick": 8695,
+      "claimText": "Played piano",
+      "kind": "location",
+      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano”.",
+      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the studio; the piano lives in the Music Shop",
+      "errataFix": "Not yet fixed.",
+      "errataStatus": "unfixed"
+    },
+    {
+      "tick": 8703,
+      "claimText": "Played piano",
+      "kind": "location",
+      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano”.",
+      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
+      "errataFix": "Not yet fixed.",
+      "errataStatus": "unfixed"
+    },
+    {
+      "tick": 8736,
+      "claimText": "I played my piano",
+      "kind": "location",
+      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “I played my piano”.",
+      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
+      "errataFix": "Not yet fixed.",
+      "errataStatus": "unfixed"
+    },
+    {
+      "tick": 8825,
+      "claimText": "Played piano",
+      "kind": "location",
+      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano”.",
+      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at home (his apartment); the piano lives in the Music Shop",
+      "errataFix": "Not yet fixed.",
       "errataStatus": "unfixed"
     }
   ],
