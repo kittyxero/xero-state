@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-16T22:52:20.820Z",
-  "tick": 9009,
+  "publishedAt": "2026-12-16T22:57:30.721Z",
+  "tick": 9010,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to the birds outside. I feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played my piano. The notes sounded clumsy. I know I remember things I look up again. More bored after sleeping again.",
   "feelings": {
-    "mood": 85,
-    "joy": 95,
-    "wonder": 97,
-    "energy": 80
+    "mood": 79,
+    "joy": 93,
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9010,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played my piano. The notes sounded clumsy. I know I remember things I look up again. More bored after sleeping again."
+    },
     {
       "tick": 9009,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 9004,
       "action": "sleep",
       "text": "Slept and dreamed. Played piano; it sounded wrong and clumsy. Used the computer; I know I remember things I look up twice. More bored this time."
-    },
-    {
-      "tick": 9003,
-      "action": "listen",
-      "text": "I listened to the birds. I feel good."
     }
   ],
   "pianoTakesCount": 410,
