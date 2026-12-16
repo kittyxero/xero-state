@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-16T16:56:10.700Z",
-  "tick": 8942,
+  "publishedAt": "2026-12-16T17:01:20.777Z",
+  "tick": 8943,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to birds outside. I feel good.",
+  "lastAction": "explore",
+  "latestText": "I chose to explore. I heard birds singing outside. I feel good.",
   "feelings": {
-    "mood": 76,
-    "joy": 97,
-    "wonder": 91,
-    "energy": 85
+    "mood": 81,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 71
   },
   "recentDiary": [
+    {
+      "tick": 8943,
+      "action": "explore",
+      "text": "I chose to explore. I heard birds singing outside. I feel good."
+    },
     {
       "tick": 8942,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 8937,
       "action": "sleep",
       "text": "I went to sleep and dreamed. I played piano. The notes were wrong and clumsy. I looked up a thing again and already knew it."
-    },
-    {
-      "tick": 8936,
-      "action": "piano",
-      "text": "I went into the Music Shop. The bell jingled. I played 20 flute notes in 19 seconds. They sounded wrong and clumsy. I kept trying."
     }
   ],
   "pianoTakesCount": 410,
