@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-16T02:03:20.804Z",
-  "tick": 8778,
+  "publishedAt": "2026-12-16T02:08:30.722Z",
+  "tick": 8779,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "Played piano. Clumsy notes. I know repeat lookups stay in memory. Built Little Three-Take Song Stand for my second bedroom.",
+  "lastAction": "rest",
+  "latestText": "Rested on a bench. Wound my clock; it shows the time. My piano notes come out clumsy. Repeated computer lookups stay in my memory.",
   "feelings": {
-    "mood": 87,
+    "mood": 90,
     "joy": 98,
-    "wonder": 88,
-    "energy": 79
+    "wonder": 82,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8779,
+      "action": "rest",
+      "text": "Rested on a bench. Wound my clock; it shows the time. My piano notes come out clumsy. Repeated computer lookups stay in my memory."
+    },
     {
       "tick": 8778,
       "action": "make",
@@ -32,11 +37,6 @@
       "tick": 8773,
       "action": "sleep",
       "text": "I slept and dreamed. I played my piano. The notes sounded clumsy. I know I remember things I look up again. Sleeping again made me more bored."
-    },
-    {
-      "tick": 8772,
-      "action": "explore",
-      "text": "Fished at the pond. A ripple spread. Caught nothing. Played my piano; the notes were clumsy. I know looked-up facts stay in my memory."
     }
   ],
   "pianoTakesCount": 410,
@@ -1690,6 +1690,11 @@
       "id": 34,
       "tick": 8693,
       "sitNumber": 34
+    },
+    {
+      "id": 35,
+      "tick": 8779,
+      "sitNumber": 35
     }
   ],
   "chalkboard": {
