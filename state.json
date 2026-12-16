@@ -1,18 +1,28 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-16T00:10:00.812Z",
-  "tick": 8757,
+  "publishedAt": "2026-12-16T00:20:23.690Z",
+  "tick": 8759,
   "townName": null,
-  "asleep": true,
-  "lastAction": "sleep",
-  "latestText": "Went to sleep and dreamed. Played piano. Notes came out wrong and clumsy. I learned I remember what I look up again. Sleep was more boring.",
+  "asleep": false,
+  "lastAction": "piano",
+  "latestText": "Went into the Music Shop. The bell jingled. Played 30 flute notes over 18 seconds. The phrases came easily. I feel good.",
   "feelings": {
-    "mood": 79,
-    "joy": 88,
-    "wonder": 85,
-    "energy": 100
+    "mood": 83,
+    "joy": 100,
+    "wonder": 93,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 8759,
+      "action": "piano",
+      "text": "Went into the Music Shop. The bell jingled. Played 30 flute notes over 18 seconds. The phrases came easily. I feel good."
+    },
+    {
+      "tick": 8758,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 8755,
       "action": "sleep",
@@ -27,20 +37,10 @@
       "tick": 8753,
       "action": "explore",
       "text": "I explored around town. I passed the empty plot off Main Street again. I feel curious."
-    },
-    {
-      "tick": 8752,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 8749,
-      "action": "sleep",
-      "text": "I went to sleep and dreamed. My piano notes came out wrong and clumsy. I know I remember things when I look them up again."
     }
   ],
   "pianoTakesCount": 410,
-  "instrumentTakesCount": 123,
+  "instrumentTakesCount": 124,
   "mixesCount": 177,
   "pieces": [
     {
