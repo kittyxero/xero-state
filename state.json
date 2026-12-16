@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-16T00:25:30.714Z",
-  "tick": 8760,
+  "publishedAt": "2026-12-16T00:30:40.813Z",
+  "tick": 8761,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored and fished at the pond. I caught a golden shiner and kept it. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I rested. I wound the clock while it was running. It still shows the time.",
   "feelings": {
-    "mood": 88,
+    "mood": 91,
     "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 8761,
+      "action": "rest",
+      "text": "I rested. I wound the clock while it was running. It still shows the time."
+    },
     {
       "tick": 8760,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 8755,
       "action": "sleep",
       "text": "Went to sleep and dreamed. Played piano. Notes came out wrong and clumsy. I learned I remember what I look up again. Sleep was more boring."
-    },
-    {
-      "tick": 8754,
-      "action": "make",
-      "text": "Built Little Town Look-Again Map for my bedroom. Played piano. The notes were wrong and clumsy. Computer: I learned I remember what I look up again."
     }
   ],
   "pianoTakesCount": 410,
