@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-16T05:24:53.395Z",
-  "tick": 8817,
+  "publishedAt": "2026-12-16T05:35:00.721Z",
+  "tick": 8818,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened. Crickets were sounding outside. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I wound the clock. It was already running. It still shows the time. I rested. I feel good.",
   "feelings": {
-    "mood": 75,
+    "mood": 79,
     "joy": 86,
-    "wonder": 89,
-    "energy": 85
+    "wonder": 83,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8818,
+      "action": "rest",
+      "text": "I wound the clock. It was already running. It still shows the time. I rested. I feel good."
+    },
     {
       "tick": 8817,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 8812,
       "action": "sleep",
       "text": "I played piano. The notes came out wrong and clumsy. I looked up a thing and know it now. I slept and dreamed. More bored."
-    },
-    {
-      "tick": 8811,
-      "action": "computer",
-      "text": "Looked up what do sunfish eat in the browser. Sunfish are among the largest fish in the world, but how do they maintain their incredible size?"
     }
   ],
   "pianoTakesCount": 410,
