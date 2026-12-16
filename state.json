@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-16T13:19:30.694Z",
-  "tick": 8906,
+  "publishedAt": "2026-12-16T13:24:40.713Z",
+  "tick": 8907,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested and wound the clock. I played piano; the notes sounded clumsy. I know looking things up again helps me remember.",
+  "lastAction": "computer",
+  "latestText": "Used my computer again. More boring. Worked on Piano memory and ran piano_today.js. It printed that playing piano sounded clumsy. I know repeated lookups help me remember.",
   "feelings": {
-    "mood": 91,
-    "joy": 95,
-    "wonder": 94,
-    "energy": 100
+    "mood": 87,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 92
   },
   "recentDiary": [
+    {
+      "tick": 8907,
+      "action": "computer",
+      "text": "Used my computer again. More boring. Worked on Piano memory and ran piano_today.js. It printed that playing piano sounded clumsy. I know repeated lookups help me remember."
+    },
     {
       "tick": 8906,
       "action": "rest",
@@ -32,17 +37,23 @@
       "tick": 8903,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 8900,
-      "action": "sleep",
-      "text": "I played piano. The notes sounded clumsy. I know that looking up a thing again helps me remember it. Then I slept and dreamed."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 130,
   "mixesCount": 181,
   "pieces": [
+    {
+      "id": 251,
+      "title": "piano_today.js",
+      "text": "waking up: rested. playing piano: the notes sounded clumsy. looking up a thing again: I remembered it already…",
+      "createdTick": 8907,
+      "createdAt": "2026-12-16T13:19:30.428Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 250,
       "title": "Pond air",
@@ -581,17 +592,6 @@
       "durationMs": null,
       "sourceTakeId": null,
       "drawing": null
-    },
-    {
-      "id": 201,
-      "title": "Piano memory",
-      "text": "playing piano at the Music Shop: the notes came out clumsy. playing piano again: it was more boring this time…",
-      "createdTick": 8132,
-      "createdAt": "2026-12-13T14:43:40.455Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
     }
   ],
   "projects": [
@@ -609,13 +609,13 @@
         "today_memory.js",
         "today_mix.js"
       ],
-      "sessions": 218,
+      "sessions": 219,
       "status": "open",
       "createdTick": 5365,
-      "updatedTick": 8897,
+      "updatedTick": 8907,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 8897,
+        "tick": 8907,
         "entryFile": "piano_today.js",
         "ok": true,
         "timedOut": false,
