@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-16T13:55:40.772Z",
-  "tick": 8913,
+  "publishedAt": "2026-12-16T14:00:50.689Z",
+  "tick": 8914,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored. I feel good and curious.",
+  "lastAction": "rest",
+  "latestText": "Rested. Wound the clock. It shows the time. Played my piano. Notes sounded clumsy. I know I remember things when I look them up again.",
   "feelings": {
-    "mood": 88,
+    "mood": 91,
     "joy": 89,
-    "wonder": 97,
-    "energy": 86
+    "wonder": 91,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8914,
+      "action": "rest",
+      "text": "Rested. Wound the clock. It shows the time. Played my piano. Notes sounded clumsy. I know I remember things when I look them up again."
+    },
     {
       "tick": 8913,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 8908,
       "action": "listen",
       "text": "I listened to the birds outside. I feel good."
-    },
-    {
-      "tick": 8907,
-      "action": "computer",
-      "text": "Used my computer again. More boring. Worked on Piano memory and ran piano_today.js. It printed that playing piano sounded clumsy. I know repeated lookups help me remember."
     }
   ],
   "pianoTakesCount": 410,
