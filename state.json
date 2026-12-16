@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-16T11:46:30.693Z",
-  "tick": 8888,
+  "publishedAt": "2026-12-16T11:51:40.824Z",
+  "tick": 8889,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested. Wound the clock. It shows time. Played piano in the Music Shop. The notes sounded clumsy. I remember things I look up again.",
+  "lastAction": "computer",
+  "latestText": "Used computer. Wrote and ran piano_today.js. It said I played piano in the Music Shop; notes sounded clumsy. I know I remember lookups.",
   "feelings": {
-    "mood": 95,
+    "mood": 91,
     "joy": 100,
-    "wonder": 94,
-    "energy": 94
+    "wonder": 100,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 8889,
+      "action": "computer",
+      "text": "Used computer. Wrote and ran piano_today.js. It said I played piano in the Music Shop; notes sounded clumsy. I know I remember lookups."
+    },
     {
       "tick": 8888,
       "action": "rest",
@@ -32,17 +37,23 @@
       "tick": 8885,
       "action": "listen",
       "text": "I chose to listen. I feel good."
-    },
-    {
-      "tick": 8884,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 130,
   "mixesCount": 180,
   "pieces": [
+    {
+      "id": 249,
+      "title": "piano_today.js",
+      "text": "playing piano in the Music Shop: the notes sounded clumsy. looking up something I already know: I remembered …",
+      "createdTick": 8889,
+      "createdAt": "2026-12-16T11:46:30.424Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 248,
       "title": "today_memory.js",
@@ -581,17 +592,6 @@
       "durationMs": null,
       "sourceTakeId": null,
       "drawing": null
-    },
-    {
-      "id": 199,
-      "title": "piano_memory.js",
-      "text": "console.log(\"playing piano at the Music Shop: the notes came out clumsy. playing piano again: it was more boring this time…\");",
-      "createdTick": 8121,
-      "createdAt": "2026-12-13T13:46:50.396Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
     }
   ],
   "projects": [
@@ -603,19 +603,20 @@
       "files": [
         "piano_memory.js",
         "piano_note.js",
+        "piano_today.js",
         "recent_mix.js",
         "recent_notes.txt",
         "today_memory.js",
         "today_mix.js"
       ],
-      "sessions": 216,
+      "sessions": 217,
       "status": "open",
       "createdTick": 5365,
-      "updatedTick": 8886,
+      "updatedTick": 8889,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 8886,
-        "entryFile": "today_memory.js",
+        "tick": 8889,
+        "entryFile": "piano_today.js",
         "ok": true,
         "timedOut": false,
         "firstError": null
