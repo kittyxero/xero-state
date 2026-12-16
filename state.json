@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-16T13:29:50.711Z",
-  "tick": 8908,
+  "publishedAt": "2026-12-16T13:35:00.755Z",
+  "tick": 8909,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to the birds outside. I feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played piano; the notes were clumsy. I know I remember a thing when I look it up again.",
   "feelings": {
-    "mood": 94,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "mood": 95,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8909,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played piano; the notes were clumsy. I know I remember a thing when I look it up again."
+    },
     {
       "tick": 8908,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 8905,
       "action": "explore",
       "text": "Played piano. Notes sounded clumsy. I know looking things up again helps me remember. I named the Music Shop Room Where My Piano Notes Trip."
-    },
-    {
-      "tick": 8904,
-      "action": "computer",
-      "text": "Sat in the chair and used my computer. I learned that looking things up again helps me remember them. Curious."
     }
   ],
   "pianoTakesCount": 410,
