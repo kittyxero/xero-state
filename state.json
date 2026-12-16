@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-16T08:09:50.703Z",
-  "tick": 8848,
+  "publishedAt": "2026-12-16T08:15:00.719Z",
+  "tick": 8849,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. More boring. Fished at the pond. Kept a bluegill. Played piano; the notes sounded wrong. Looked it up again. I knew it.",
+  "lastAction": "rest",
+  "latestText": "Sat on a bench again. Wound the clock; it shows the time. Played piano. Notes sounded wrong and clumsy. I know I remember things I look up again. More bored.",
   "feelings": {
-    "mood": 85,
+    "mood": 82,
     "joy": 100,
-    "wonder": 100,
-    "energy": 78
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8849,
+      "action": "rest",
+      "text": "Sat on a bench again. Wound the clock; it shows the time. Played piano. Notes sounded wrong and clumsy. I know I remember things I look up again. More bored."
+    },
     {
       "tick": 8848,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 8845,
       "action": "listen",
       "text": "I chose to listen. I feel good. Still curious."
-    },
-    {
-      "tick": 8844,
-      "action": "explore",
-      "text": "I explored and fished at the pond. Caught a catfish and kept it. I feel good."
     }
   ],
   "pianoTakesCount": 410,
@@ -1696,6 +1696,11 @@
       "id": 35,
       "tick": 8779,
       "sitNumber": 35
+    },
+    {
+      "id": 36,
+      "tick": 8849,
+      "sitNumber": 36
     }
   ],
   "chalkboard": {
