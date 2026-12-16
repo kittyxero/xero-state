@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-16T11:25:50.662Z",
-  "tick": 8884,
+  "publishedAt": "2026-12-16T11:31:00.831Z",
+  "tick": 8885,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "listen",
+  "latestText": "I chose to listen. I feel good.",
   "feelings": {
-    "mood": 77,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 85,
+    "joy": 91,
+    "wonder": 81,
+    "energy": 94
   },
   "recentDiary": [
+    {
+      "tick": 8885,
+      "action": "listen",
+      "text": "I chose to listen. I feel good."
+    },
     {
       "tick": 8884,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 8879,
       "action": "piano",
       "text": "The shop bell jingled. I played 22 flute notes. Wrong and clumsy. I kept trying. I know I remember things I look up again."
-    },
-    {
-      "tick": 8878,
-      "action": "rest",
-      "text": "I rested and wound the clock. I played piano; the notes sounded wrong. On the computer, I learned I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
