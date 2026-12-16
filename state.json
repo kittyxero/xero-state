@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-16T16:04:30.711Z",
-  "tick": 8933,
+  "publishedAt": "2026-12-16T16:09:40.797Z",
+  "tick": 8934,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I played piano. The notes were wrong and clumsy. I know I remember things I look up again. I went to sleep and dreamed.",
+  "latestText": "I woke up. I still feel tired.",
   "feelings": {
-    "mood": 85,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 81,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8934,
+      "action": "sleep",
+      "text": "I woke up. I still feel tired."
+    },
     {
       "tick": 8931,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 8928,
       "action": "rest",
       "text": "I rested and wound the clock. It is running and shows the time. I know piano notes can come out wrong and clumsy. I remember what I look up again."
-    },
-    {
-      "tick": 8927,
-      "action": "piano",
-      "text": "Went into the Music Shop. The bell jingled. Played 29 flute notes over 18 seconds. The phrases came easily."
     }
   ],
   "pianoTakesCount": 410,
