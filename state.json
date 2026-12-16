@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-16T09:48:00.748Z",
-  "tick": 8866,
+  "publishedAt": "2026-12-16T09:53:00.862Z",
+  "tick": 8867,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to crickets outside. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I rested. I wound the clock. It is running and shows the time. I feel good.",
   "feelings": {
-    "mood": 82,
+    "mood": 85,
     "joy": 91,
-    "wonder": 100,
-    "energy": 80
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 8867,
+      "action": "rest",
+      "text": "I rested. I wound the clock. It is running and shows the time. I feel good."
+    },
     {
       "tick": 8866,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 8861,
       "action": "sleep",
       "text": "I went to sleep and dreamed. I played piano; the notes were wrong and clumsy. I know I remember things I look up again. More bored this time."
-    },
-    {
-      "tick": 8860,
-      "action": "computer",
-      "text": "Sat at my desk and ran today_memory.js. It printed that the piano notes were wrong and clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
