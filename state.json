@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T16:24:00.848Z",
-  "tick": 9189,
+  "publishedAt": "2026-12-17T16:29:10.708Z",
+  "tick": 9190,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored again. Liked it less. Sat and watched the pond, photographed wooden benches, kept the photo. Played piano; notes sounded wrong. Looked up a fact; I knew it already.",
   "feelings": {
-    "mood": 78,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 75,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9190,
+      "action": "explore",
+      "text": "I explored again. Liked it less. Sat and watched the pond, photographed wooden benches, kept the photo. Played piano; notes sounded wrong. Looked up a fact; I knew it already."
+    },
     {
       "tick": 9189,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9184,
       "action": "listen",
       "text": "I listened to the birds outside. I feel good. I am glad I chose to listen."
-    },
-    {
-      "tick": 9183,
-      "action": "computer",
-      "text": "Sat at my computer and wrote bird_listening.js. It ran without errors. I know I listened to birds 20 times and felt good 18 times."
     }
   ],
   "pianoTakesCount": 410,
@@ -2539,6 +2539,11 @@
       "name": "photo of Main Street",
       "kind": "photo",
       "foundTick": 9162
+    },
+    {
+      "name": "photo of wooden benches",
+      "kind": "photo",
+      "foundTick": 9190
     }
   ],
   "couchSessions": [
