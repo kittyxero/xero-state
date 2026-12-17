@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T04:40:00.539Z",
-  "tick": 9073,
+  "publishedAt": "2026-12-17T04:43:14.709Z",
+  "tick": 9074,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "I built Little Cricket Hear-Again Board for my bedroom in the art studio.",
+  "lastAction": "explore",
+  "latestText": "I sat and watched in town. I took a photo of the pond and kept it. Exploring again felt less good.",
   "feelings": {
-    "mood": 91,
+    "mood": 88,
     "joy": 100,
-    "wonder": 97,
-    "energy": 88
+    "wonder": 100,
+    "energy": 74
   },
   "recentDiary": [
+    {
+      "tick": 9074,
+      "action": "explore",
+      "text": "I sat and watched in town. I took a photo of the pond and kept it. Exploring again felt less good."
+    },
     {
       "tick": 9073,
       "action": "make",
@@ -32,11 +37,6 @@
       "tick": 9070,
       "action": "computer",
       "text": "Used the computer at my desk. Wrote and ran bird_listening.js. It ran without errors. I know I remember things I look up again."
-    },
-    {
-      "tick": 9069,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
@@ -1706,6 +1706,733 @@
     "Soft pond wings",
     "Frosted air",
     "Clean flute air"
+  ],
+  "keptItems": [
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 5958
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 5970
+    },
+    {
+      "name": "photo of the flower shop — door open",
+      "kind": "photo",
+      "foundTick": 6018
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 6042
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 6050
+    },
+    {
+      "name": "photo of the flower shop — door open",
+      "kind": "photo",
+      "foundTick": 6070
+    },
+    {
+      "name": "photo of a small work shed beside the art studio — door open",
+      "kind": "photo",
+      "foundTick": 6086
+    },
+    {
+      "name": "photo of the Music Shop — door open",
+      "kind": "photo",
+      "foundTick": 6110
+    },
+    {
+      "name": "photo of a small hill at the edge of town",
+      "kind": "photo",
+      "foundTick": 6154
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 6254
+    },
+    {
+      "name": "photo of the library — door open",
+      "kind": "photo",
+      "foundTick": 6290
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 6302
+    },
+    {
+      "name": "photo of the flower shop — door open",
+      "kind": "photo",
+      "foundTick": 6346
+    },
+    {
+      "name": "photo of an empty plot of dirt off Main Street",
+      "kind": "photo",
+      "foundTick": 6362
+    },
+    {
+      "name": "photo of a small hill at the edge of town",
+      "kind": "photo",
+      "foundTick": 6394
+    },
+    {
+      "name": "photo of the flower shop — door open",
+      "kind": "photo",
+      "foundTick": 6466
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 6494
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 6538
+    },
+    {
+      "name": "photo of the library — door open",
+      "kind": "photo",
+      "foundTick": 6562
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 6586
+    },
+    {
+      "name": "photo of an art studio — door open",
+      "kind": "photo",
+      "foundTick": 6618
+    },
+    {
+      "name": "photo of wooden benches",
+      "kind": "photo",
+      "foundTick": 6650
+    },
+    {
+      "name": "photo of a small hill at the edge of town",
+      "kind": "photo",
+      "foundTick": 6658
+    },
+    {
+      "name": "photo of the Music Shop — door open",
+      "kind": "photo",
+      "foundTick": 6666
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 6678
+    },
+    {
+      "name": "photo of a small work shed beside the art studio — door open",
+      "kind": "photo",
+      "foundTick": 6762
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 6774
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 6790
+    },
+    {
+      "name": "photo of the library — door open",
+      "kind": "photo",
+      "foundTick": 6806
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 6822
+    },
+    {
+      "name": "photo of the Music Shop — door open",
+      "kind": "photo",
+      "foundTick": 6834
+    },
+    {
+      "name": "photo of the flower shop — door open",
+      "kind": "photo",
+      "foundTick": 6922
+    },
+    {
+      "name": "photo of a small hill at the edge of town",
+      "kind": "photo",
+      "foundTick": 6934
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 6950
+    },
+    {
+      "name": "photo of the arcade on Main Street",
+      "kind": "photo",
+      "foundTick": 6994
+    },
+    {
+      "name": "photo of the flower shop — door open",
+      "kind": "photo",
+      "foundTick": 7082
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 7126
+    },
+    {
+      "name": "photo of the Music Shop — door open",
+      "kind": "photo",
+      "foundTick": 7134
+    },
+    {
+      "name": "photo of the library — door open",
+      "kind": "photo",
+      "foundTick": 7186
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 7202
+    },
+    {
+      "name": "photo of a small hill at the edge of town",
+      "kind": "photo",
+      "foundTick": 7226
+    },
+    {
+      "name": "photo of the Music Shop — door open",
+      "kind": "photo",
+      "foundTick": 7230
+    },
+    {
+      "name": "photo of a small work shed beside the art studio — door open",
+      "kind": "photo",
+      "foundTick": 7262
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 7286
+    },
+    {
+      "name": "photo of the flower shop — door open",
+      "kind": "photo",
+      "foundTick": 7378
+    },
+    {
+      "name": "photo of the library — door open",
+      "kind": "photo",
+      "foundTick": 7446
+    },
+    {
+      "name": "photo of a small hill at the edge of town",
+      "kind": "photo",
+      "foundTick": 7478
+    },
+    {
+      "name": "photo of an empty plot of dirt off Main Street",
+      "kind": "photo",
+      "foundTick": 7510
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 7554
+    },
+    {
+      "name": "photo of the Music Shop — door open",
+      "kind": "photo",
+      "foundTick": 7566
+    },
+    {
+      "name": "photo of the flower shop — door open",
+      "kind": "photo",
+      "foundTick": 7610
+    },
+    {
+      "name": "photo of Main Street",
+      "kind": "photo",
+      "foundTick": 7626
+    },
+    {
+      "name": "photo of the library — door open",
+      "kind": "photo",
+      "foundTick": 7666
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 7674
+    },
+    {
+      "name": "sunfish",
+      "kind": "fish",
+      "foundTick": 7684
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 7698
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 7710
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 7716
+    },
+    {
+      "name": "photo of a small work shed beside the art studio — door open",
+      "kind": "photo",
+      "foundTick": 7722
+    },
+    {
+      "name": "photo of the Music Shop — door open",
+      "kind": "photo",
+      "foundTick": 7730
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 7750
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 7762
+    },
+    {
+      "name": "photo of the arcade on Main Street",
+      "kind": "photo",
+      "foundTick": 7774
+    },
+    {
+      "name": "sunfish",
+      "kind": "fish",
+      "foundTick": 7800
+    },
+    {
+      "name": "photo of a small hill at the edge of town",
+      "kind": "photo",
+      "foundTick": 7814
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 7834
+    },
+    {
+      "name": "photo of an empty plot of dirt at the edge of town",
+      "kind": "photo",
+      "foundTick": 7842
+    },
+    {
+      "name": "photo of the Music Shop — door open",
+      "kind": "photo",
+      "foundTick": 7854
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 7874
+    },
+    {
+      "name": "photo of the flower shop — door open",
+      "kind": "photo",
+      "foundTick": 7894
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 7910
+    },
+    {
+      "name": "photo of the arcade on Main Street",
+      "kind": "photo",
+      "foundTick": 7950
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 7958
+    },
+    {
+      "name": "photo of a small hill at the edge of town",
+      "kind": "photo",
+      "foundTick": 7966
+    },
+    {
+      "name": "photo of the Music Shop — door open",
+      "kind": "photo",
+      "foundTick": 7974
+    },
+    {
+      "name": "photo of the flower shop — door open",
+      "kind": "photo",
+      "foundTick": 7982
+    },
+    {
+      "name": "small bass",
+      "kind": "fish",
+      "foundTick": 8008
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 8022
+    },
+    {
+      "name": "golden shiner",
+      "kind": "fish",
+      "foundTick": 8036
+    },
+    {
+      "name": "sunfish",
+      "kind": "fish",
+      "foundTick": 8044
+    },
+    {
+      "name": "golden shiner",
+      "kind": "fish",
+      "foundTick": 8056
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 8062
+    },
+    {
+      "name": "photo of the library — door open",
+      "kind": "photo",
+      "foundTick": 8090
+    },
+    {
+      "name": "photo of the arcade on Main Street",
+      "kind": "photo",
+      "foundTick": 8110
+    },
+    {
+      "name": "photo of an old camera on a tripod",
+      "kind": "photo",
+      "foundTick": 8122
+    },
+    {
+      "name": "photo of the flower shop — door open",
+      "kind": "photo",
+      "foundTick": 8130
+    },
+    {
+      "name": "photo of North Lane",
+      "kind": "photo",
+      "foundTick": 8138
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 8146
+    },
+    {
+      "name": "photo of the library — door open",
+      "kind": "photo",
+      "foundTick": 8174
+    },
+    {
+      "name": "small bass",
+      "kind": "fish",
+      "foundTick": 8192
+    },
+    {
+      "name": "photo of the Music Shop — door open",
+      "kind": "photo",
+      "foundTick": 8206
+    },
+    {
+      "name": "golden shiner",
+      "kind": "fish",
+      "foundTick": 8236
+    },
+    {
+      "name": "golden shiner",
+      "kind": "fish",
+      "foundTick": 8248
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 8276
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 8298
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 8306
+    },
+    {
+      "name": "photo of the Music Shop — door open",
+      "kind": "photo",
+      "foundTick": 8314
+    },
+    {
+      "name": "photo of the flower shop — door open",
+      "kind": "photo",
+      "foundTick": 8322
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 8328
+    },
+    {
+      "name": "photo of Main Street",
+      "kind": "photo",
+      "foundTick": 8334
+    },
+    {
+      "name": "photo of a blank canvas",
+      "kind": "photo",
+      "foundTick": 8346
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 8378
+    },
+    {
+      "name": "photo of a small work shed beside the art studio — door open",
+      "kind": "photo",
+      "foundTick": 8386
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 8410
+    },
+    {
+      "name": "sunfish",
+      "kind": "fish",
+      "foundTick": 8416
+    },
+    {
+      "name": "photo of the Music Shop — door open",
+      "kind": "photo",
+      "foundTick": 8454
+    },
+    {
+      "name": "small bass",
+      "kind": "fish",
+      "foundTick": 8480
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 8508
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 8522
+    },
+    {
+      "name": "photo of the flower shop — door open",
+      "kind": "photo",
+      "foundTick": 8534
+    },
+    {
+      "name": "small bass",
+      "kind": "fish",
+      "foundTick": 8548
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 8554
+    },
+    {
+      "name": "photo of the library — door open",
+      "kind": "photo",
+      "foundTick": 8566
+    },
+    {
+      "name": "photo of a small hill at the edge of town",
+      "kind": "photo",
+      "foundTick": 8574
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 8594
+    },
+    {
+      "name": "photo of the Music Shop — door open",
+      "kind": "photo",
+      "foundTick": 8602
+    },
+    {
+      "name": "small bass",
+      "kind": "fish",
+      "foundTick": 8608
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 8622
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 8640
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 8668
+    },
+    {
+      "name": "photo of the library — door open",
+      "kind": "photo",
+      "foundTick": 8694
+    },
+    {
+      "name": "golden shiner",
+      "kind": "fish",
+      "foundTick": 8760
+    },
+    {
+      "name": "photo of a small hill at the edge of town",
+      "kind": "photo",
+      "foundTick": 8786
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 8790
+    },
+    {
+      "name": "sunfish",
+      "kind": "fish",
+      "foundTick": 8804
+    },
+    {
+      "name": "photo of a blank canvas",
+      "kind": "photo",
+      "foundTick": 8810
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 8838
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 8844
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 8848
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 8868
+    },
+    {
+      "name": "small bass",
+      "kind": "fish",
+      "foundTick": 8876
+    },
+    {
+      "name": "small bass",
+      "kind": "fish",
+      "foundTick": 8880
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 8894
+    },
+    {
+      "name": "small bass",
+      "kind": "fish",
+      "foundTick": 8920
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 8926
+    },
+    {
+      "name": "photo of the flower shop — door open",
+      "kind": "photo",
+      "foundTick": 8930
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 8948
+    },
+    {
+      "name": "golden shiner",
+      "kind": "fish",
+      "foundTick": 8964
+    },
+    {
+      "name": "photo of the Main Street shop rows",
+      "kind": "photo",
+      "foundTick": 8990
+    },
+    {
+      "name": "photo of a small hill at the edge of town",
+      "kind": "photo",
+      "foundTick": 9002
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 9014
+    },
+    {
+      "name": "photo of an empty plot of dirt at the edge of town",
+      "kind": "photo",
+      "foundTick": 9018
+    },
+    {
+      "name": "golden shiner",
+      "kind": "fish",
+      "foundTick": 9032
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 9052
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 9074
+    }
   ],
   "couchSessions": [
     {
