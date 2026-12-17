@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T23:42:50.722Z",
-  "tick": 9255,
+  "publishedAt": "2026-12-17T23:53:10.722Z",
+  "tick": 9256,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I fished at the pond. A ripple spread across the water. I caught nothing. I liked exploring less again. I still feel good.",
   "feelings": {
-    "mood": 74,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 71,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9256,
+      "action": "explore",
+      "text": "I fished at the pond. A ripple spread across the water. I caught nothing. I liked exploring less again. I still feel good."
+    },
     {
       "tick": 9255,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9250,
       "action": "rest",
       "text": "I rested once more. It was duller this time. I feel good now."
-    },
-    {
-      "tick": 9249,
-      "action": "computer",
-      "text": "Looked up is 61 notes too many for a short piece in the browser. 61, 76, or 88 keys?"
     }
   ],
   "pianoTakesCount": 410,
