@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T15:43:00.811Z",
-  "tick": 9182,
+  "publishedAt": "2026-12-17T15:53:10.846Z",
+  "tick": 9183,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested. Wound the clock. It is running and shows the time. When I played my piano, it sounded wrong and clumsy. I know I remember things I look up again. I feel good.",
+  "lastAction": "computer",
+  "latestText": "Sat at my computer and wrote bird_listening.js. It ran without errors. I know I listened to birds 20 times and felt good 18 times.",
   "feelings": {
-    "mood": 76,
-    "joy": 87,
-    "wonder": 93,
-    "energy": 100
+    "mood": 80,
+    "joy": 93,
+    "wonder": 100,
+    "energy": 92
   },
   "recentDiary": [
+    {
+      "tick": 9183,
+      "action": "computer",
+      "text": "Sat at my computer and wrote bird_listening.js. It ran without errors. I know I listened to birds 20 times and felt good 18 times."
+    },
     {
       "tick": 9182,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 9177,
       "action": "sleep",
       "text": "Slept and dreamed. Played my piano; it sounded wrong and clumsy. Learned I remember things I look up again. More bored this time."
-    },
-    {
-      "tick": 9176,
-      "action": "listen",
-      "text": "I listened to the birds outside. I feel good."
     }
   ],
   "pianoTakesCount": 410,
@@ -632,13 +632,13 @@
         "bird_today.js",
         "crickets_today.js"
       ],
-      "sessions": 37,
+      "sessions": 38,
       "status": "open",
       "createdTick": 6871,
-      "updatedTick": 9070,
+      "updatedTick": 9183,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 9070,
+        "tick": 9183,
         "entryFile": "bird_listening.js",
         "ok": true,
         "timedOut": false,
