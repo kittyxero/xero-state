@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T10:49:00.729Z",
-  "tick": 9133,
+  "publishedAt": "2026-12-17T10:59:10.701Z",
+  "tick": 9134,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened outside. Crickets were sounding. I feel good.",
+  "lastAction": "explore",
+  "latestText": "Sat on the hill and watched the town below. Took a photo of the hill. Kept it. I feel good.",
   "feelings": {
-    "mood": 73,
-    "joy": 88,
-    "wonder": 89,
-    "energy": 85
+    "mood": 78,
+    "joy": 94,
+    "wonder": 100,
+    "energy": 71
   },
   "recentDiary": [
+    {
+      "tick": 9134,
+      "action": "explore",
+      "text": "Sat on the hill and watched the town below. Took a photo of the hill. Kept it. I feel good."
+    },
     {
       "tick": 9133,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 9128,
       "action": "sleep",
       "text": "I slept and dreamed. I played piano. The notes were wrong and clumsy. I know repeated lookups stay in my memory. More bored this time."
-    },
-    {
-      "tick": 9127,
-      "action": "piano",
-      "text": "Piano notes came out wrong and clumsy. Mixed flute 9059, 9076, violin 9120: Blue wing song, 65 notes, 22 seconds. I know repeated computer lookups stay in memory."
     }
   ],
   "pianoTakesCount": 410,
@@ -2519,6 +2519,11 @@
       "name": "photo of his piano, in the Music Shop",
       "kind": "photo",
       "foundTick": 9106
+    },
+    {
+      "name": "photo of a small hill at the edge of town",
+      "kind": "photo",
+      "foundTick": 9134
     }
   ],
   "couchSessions": [
