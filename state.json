@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T11:35:00.810Z",
-  "tick": 9141,
+  "publishedAt": "2026-12-17T11:40:10.672Z",
+  "tick": 9142,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel still tired.",
+  "lastAction": "explore",
+  "latestText": "I sat by the pond. Took a photo and kept it. My piano notes sound wrong and clumsy. I remember things I look up again.",
   "feelings": {
-    "mood": 78,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 82,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9142,
+      "action": "explore",
+      "text": "I sat by the pond. Took a photo and kept it. My piano notes sound wrong and clumsy. I remember things I look up again."
+    },
     {
       "tick": 9141,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9136,
       "action": "listen",
       "text": "I listened to crickets again. I liked it less this time. I feel good."
-    },
-    {
-      "tick": 9135,
-      "action": "rest",
-      "text": "I rested and wound the clock. It was already running. It still shows the time. I feel good."
     }
   ],
   "pianoTakesCount": 410,
@@ -2524,6 +2524,11 @@
       "name": "photo of a small hill at the edge of town",
       "kind": "photo",
       "foundTick": 9134
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 9142
     }
   ],
   "couchSessions": [
