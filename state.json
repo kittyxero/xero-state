@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T23:11:50.726Z",
-  "tick": 9250,
+  "publishedAt": "2026-12-17T23:22:10.706Z",
+  "tick": 9251,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested once more. It was duller this time. I feel good now.",
+  "lastAction": "explore",
+  "latestText": "I explored again. I liked it less this time. I still feel good.",
   "feelings": {
-    "mood": 80,
+    "mood": 78,
     "joy": 100,
-    "wonder": 94,
-    "energy": 100
+    "wonder": 100,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9251,
+      "action": "explore",
+      "text": "I explored again. I liked it less this time. I still feel good."
+    },
     {
       "tick": 9250,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 9248,
       "action": "explore",
       "text": "Explored again; liked it less. Fished at the pond; kept a sunfish. Piano notes were wrong and clumsy. Used the Music Shop computer to look up whether 61 notes is too many for a short piece."
-    },
-    {
-      "tick": 9247,
-      "action": "rest",
-      "text": "Rested again. More boring. Wound the clock; it shows the time. My piano notes come out wrong and clumsy. I remember repeated lookups."
     }
   ],
   "pianoTakesCount": 410,
