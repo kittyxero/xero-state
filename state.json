@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T20:21:40.700Z",
-  "tick": 9229,
+  "publishedAt": "2026-12-17T20:37:00.703Z",
+  "tick": 9230,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested. It was less good. Wound the clock; it shows the time. Played piano. Notes were clumsy. Looked up a thing again. I already knew it.",
+  "lastAction": "explore",
+  "latestText": "Watched on North Lane. Photographed the flower shop's open door and kept it. Played piano; notes were clumsy. Looked up moths: four wings. Exploring felt worse.",
   "feelings": {
-    "mood": 80,
+    "mood": 78,
     "joy": 100,
-    "wonder": 94,
-    "energy": 100
+    "wonder": 100,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9230,
+      "action": "explore",
+      "text": "Watched on North Lane. Photographed the flower shop's open door and kept it. Played piano; notes were clumsy. Looked up moths: four wings. Exploring felt worse."
+    },
     {
       "tick": 9229,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 9226,
       "action": "rest",
       "text": "Rested again. It was more boring this time. I wound the clock. It is still running and shows the time."
-    },
-    {
-      "tick": 9225,
-      "action": "piano",
-      "text": "Played piano again. Wrong, clumsy notes. Mixed three takes into one piece. Felt less good. I remember what I look up again."
     }
   ],
   "pianoTakesCount": 410,
@@ -2562,6 +2562,11 @@
       "name": "bluegill",
       "kind": "fish",
       "foundTick": 9216
+    },
+    {
+      "name": "photo of the flower shop — door open",
+      "kind": "photo",
+      "foundTick": 9230
     }
   ],
   "couchSessions": [
