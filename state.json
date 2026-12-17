@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T05:49:50.706Z",
-  "tick": 9084,
+  "publishedAt": "2026-12-17T06:00:10.720Z",
+  "tick": 9085,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. I liked it less. Fished at the pond for the 136th time. Caught a bluegill and kept it. Crickets sounded.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano. Notes were clumsy. Looked it up on computer. I know it already. Slept and dreamed. More bored this time.",
   "feelings": {
-    "mood": 90,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 74
+    "mood": 84,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9085,
+      "action": "sleep",
+      "text": "Played piano. Notes were clumsy. Looked it up on computer. I know it already. Slept and dreamed. More bored this time."
+    },
     {
       "tick": 9084,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 9081,
       "action": "explore",
       "text": "Played my piano. The notes were clumsy. I know what I looked up already. I named the Music Shop Room Where One Line Stayed Steady."
-    },
-    {
-      "tick": 9080,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
