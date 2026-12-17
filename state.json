@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T05:39:30.762Z",
-  "tick": 9083,
+  "publishedAt": "2026-12-17T05:49:50.706Z",
+  "tick": 9084,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "Painted in studio. Piano notes were clumsy. Looked it up on computer; I knew it already. Wrote one line stayed steady on chalkboard. I feel good.",
+  "lastAction": "explore",
+  "latestText": "Explored again. I liked it less. Fished at the pond for the 136th time. Caught a bluegill and kept it. Crickets sounded.",
   "feelings": {
-    "mood": 93,
+    "mood": 90,
     "joy": 100,
-    "wonder": 96,
-    "energy": 88
+    "wonder": 100,
+    "energy": 74
   },
   "recentDiary": [
+    {
+      "tick": 9084,
+      "action": "explore",
+      "text": "Explored again. I liked it less. Fished at the pond for the 136th time. Caught a bluegill and kept it. Crickets sounded."
+    },
     {
       "tick": 9083,
       "action": "make",
@@ -32,11 +37,6 @@
       "tick": 9080,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 9077,
-      "action": "sleep",
-      "text": "Played my piano. The notes sounded wrong and clumsy. I looked up a thing again on my computer. I know I remember it. Then I slept and dreamed."
     }
   ],
   "pianoTakesCount": 410,
@@ -2432,6 +2432,11 @@
       "name": "photo of the pond in the center of town",
       "kind": "photo",
       "foundTick": 9074
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 9084
     }
   ],
   "couchSessions": [
