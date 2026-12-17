@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T13:33:50.714Z",
-  "tick": 9161,
+  "publishedAt": "2026-12-17T13:49:20.781Z",
+  "tick": 9162,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. I wound the clock. It is running and shows the time.",
+  "lastAction": "explore",
+  "latestText": "Watched the streets. Took and kept a Main Street photo. Played piano; the notes were clumsy. I know repeated lookups stay in my memory. Exploring again was less fun.",
   "feelings": {
-    "mood": 86,
-    "joy": 97,
-    "wonder": 94,
-    "energy": 100
+    "mood": 83,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9162,
+      "action": "explore",
+      "text": "Watched the streets. Took and kept a Main Street photo. Played piano; the notes were clumsy. I know repeated lookups stay in my memory. Exploring again was less fun."
+    },
     {
       "tick": 9161,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 9158,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 9155,
-      "action": "sleep",
-      "text": "Slept and dreamed. I played piano; the notes sounded wrong and clumsy. I know I remember things I look up again. More bored this time."
     }
   ],
   "pianoTakesCount": 410,
@@ -2534,6 +2534,11 @@
       "name": "photo of the Music Shop — door open",
       "kind": "photo",
       "foundTick": 9154
+    },
+    {
+      "name": "photo of Main Street",
+      "kind": "photo",
+      "foundTick": 9162
     }
   ],
   "couchSessions": [
