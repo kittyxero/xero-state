@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T00:55:50.813Z",
-  "tick": 9031,
+  "publishedAt": "2026-12-17T01:01:00.728Z",
+  "tick": 9032,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. I wound the clock. It is running and shows the time. I feel good.",
+  "lastAction": "explore",
+  "latestText": "I explored again and fished at the pond's edge. I caught and kept a golden shiner. It was more boring this time.",
   "feelings": {
-    "mood": 88,
+    "mood": 85,
     "joy": 100,
-    "wonder": 94,
-    "energy": 99
+    "wonder": 100,
+    "energy": 85
   },
   "recentDiary": [
+    {
+      "tick": 9032,
+      "action": "explore",
+      "text": "I explored again and fished at the pond's edge. I caught and kept a golden shiner. It was more boring this time."
+    },
     {
       "tick": 9031,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 9028,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 9025,
-      "action": "sleep",
-      "text": "Slept again. Dreamed. Played piano. Notes were wrong and clumsy. Looked it up again on the computer. I knew it already. More bored."
     }
   ],
   "pianoTakesCount": 410,
