@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T01:37:04.207Z",
-  "tick": 9038,
+  "publishedAt": "2026-12-17T01:42:10.718Z",
+  "tick": 9039,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Played piano; notes were wrong and clumsy. Mixed flute takes 8927, 8941, 9030: 76 notes, 23 seconds. I know I remember things I look up again.",
+  "lastAction": "rest",
+  "latestText": "Rested on a bench and wound the clock. I know I remember things I look up again. When I played piano, the notes sounded wrong and clumsy.",
   "feelings": {
-    "mood": 81,
+    "mood": 84,
     "joy": 91,
-    "wonder": 98,
-    "energy": 83
+    "wonder": 92,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9039,
+      "action": "rest",
+      "text": "Rested on a bench and wound the clock. I know I remember things I look up again. When I played piano, the notes sounded wrong and clumsy."
+    },
     {
       "tick": 9038,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 9033,
       "action": "sleep",
       "text": "Slept and dreamed. Played piano; the notes sounded wrong and clumsy. Used my computer and learned I remember things I look up again. More bored."
-    },
-    {
-      "tick": 9032,
-      "action": "explore",
-      "text": "I explored again and fished at the pond's edge. I caught and kept a golden shiner. It was more boring this time."
     }
   ],
   "pianoTakesCount": 410,
@@ -1758,6 +1758,11 @@
       "id": 37,
       "tick": 8977,
       "sitNumber": 37
+    },
+    {
+      "id": 38,
+      "tick": 9039,
+      "sitNumber": 38
     }
   ],
   "chalkboard": {
