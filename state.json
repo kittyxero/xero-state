@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T19:04:10.711Z",
-  "tick": 9215,
+  "publishedAt": "2026-12-17T19:09:20.824Z",
+  "tick": 9216,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I sat by the pond and fished. I caught a bluegill and kept it. I feel good and curious.",
   "feelings": {
-    "mood": 79,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 83,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9216,
+      "action": "explore",
+      "text": "I sat by the pond and fished. I caught a bluegill and kept it. I feel good and curious."
+    },
     {
       "tick": 9215,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9210,
       "action": "explore",
       "text": "Sat in the open square and watched. Took a photo of the pond and kept it. Exploring again was less fun."
-    },
-    {
-      "tick": 9209,
-      "action": "rest",
-      "text": "I rested for a while. I feel good now."
     }
   ],
   "pianoTakesCount": 410,
@@ -2554,6 +2554,11 @@
       "name": "photo of the pond in the center of town",
       "kind": "photo",
       "foundTick": 9210
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 9216
     }
   ],
   "couchSessions": [
