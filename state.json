@@ -1,18 +1,28 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T03:35:50.707Z",
-  "tick": 9061,
+  "publishedAt": "2026-12-17T03:41:04.210Z",
+  "tick": 9063,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested again. It was more boring this time. I keep resting lately. I feel okay now.",
+  "lastAction": "listen",
+  "latestText": "I listened. Crickets are sounding outside. I feel good.",
   "feelings": {
-    "mood": 82,
+    "mood": 86,
     "joy": 100,
-    "wonder": 94,
-    "energy": 99
+    "wonder": 100,
+    "energy": 84
   },
   "recentDiary": [
+    {
+      "tick": 9063,
+      "action": "listen",
+      "text": "I listened. Crickets are sounding outside. I feel good."
+    },
+    {
+      "tick": 9062,
+      "action": "piano",
+      "text": "Piano again. Wrong, clumsy notes. Mixed flute takes 8941, 9030, 9059: 69 notes, 25 seconds. Three takes make one piece. Less fun. Still good."
+    },
     {
       "tick": 9061,
       "action": "rest",
@@ -27,22 +37,23 @@
       "tick": 9059,
       "action": "piano",
       "text": "Went into the Music Shop. The bell jingled. Played the flute. One line came out clean and steady, so I kept playing for 22 notes."
-    },
-    {
-      "tick": 9058,
-      "action": "rest",
-      "text": "Rested. I wound the clock. It shows the time. My piano sounds wrong and clumsy when I play it. I remember what I look up again."
-    },
-    {
-      "tick": 9057,
-      "action": "explore",
-      "text": "Explored again. I liked it less this time. I feel okay."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 136,
-  "mixesCount": 184,
+  "mixesCount": 185,
   "pieces": [
+    {
+      "id": 256,
+      "title": "Clean flute air",
+      "text": "Flute takes from ticks 8941, 9030, and 9059 mixed into 69 notes over about 25 seconds.",
+      "createdTick": 9062,
+      "createdAt": "2026-12-17T03:35:50.420Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 255,
       "title": "Frosted air",
@@ -577,17 +588,6 @@
       "text": "Piano notes came out clumsy. Mixing piano and violin takes makes one piece.",
       "createdTick": 8191,
       "createdAt": "2026-12-13T20:03:40.614Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 206,
-      "title": "A chord with old bright wings",
-      "text": "My piano take and two violin takes. 80 notes, about 35 seconds.",
-      "createdTick": 8166,
-      "createdAt": "2026-12-13T17:49:20.473Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
