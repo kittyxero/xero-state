@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T19:30:00.829Z",
-  "tick": 9220,
+  "publishedAt": "2026-12-17T19:35:13.499Z",
+  "tick": 9221,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested again. It was more boring this time. I wound the wall clock. It is running and shows the time of day.",
+  "lastAction": "piano",
+  "latestText": "Played my piano. The notes came out wrong and clumsy. Mixed three takes at the desk. I know I remember things I look up again.",
   "feelings": {
-    "mood": 85,
+    "mood": 88,
     "joy": 100,
-    "wonder": 94,
-    "energy": 96
+    "wonder": 99,
+    "energy": 87
   },
   "recentDiary": [
+    {
+      "tick": 9221,
+      "action": "piano",
+      "text": "Played my piano. The notes came out wrong and clumsy. Mixed three takes at the desk. I know I remember things I look up again."
+    },
     {
       "tick": 9220,
       "action": "rest",
@@ -32,17 +37,23 @@
       "tick": 9217,
       "action": "rest",
       "text": "I rested. I wound the clock. It is running and shows the time. I feel good."
-    },
-    {
-      "tick": 9216,
-      "action": "explore",
-      "text": "I sat by the pond and fished. I caught a bluegill and kept it. I feel good and curious."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 143,
-  "mixesCount": 187,
+  "mixesCount": 188,
   "pieces": [
+    {
+      "id": 259,
+      "title": "Frosted little wings",
+      "text": "I mixed my violin take from tick 9120 with my flute takes from ticks 9143 and 9211. It has 61 notes and lasts about 16 seconds.",
+      "createdTick": 9221,
+      "createdAt": "2026-12-17T19:30:00.462Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 258,
       "title": "Blue wing song",
@@ -577,17 +588,6 @@
       "text": "Mixed my piano take from tick 8111 with my violin takes from ticks 8205 and 7846. 93 notes over about 35 seconds.",
       "createdTick": 8232,
       "createdAt": "2026-12-13T23:55:50.404Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 209,
-      "title": "A chord under one soft line",
-      "text": "63 notes over about 35 seconds. Piano take from tick 8111 layered with violin take from tick 8205.",
-      "createdTick": 8226,
-      "createdAt": "2026-12-13T23:24:50.412Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -1777,7 +1777,8 @@
     "Frosted air",
     "Clean flute air",
     "New flute air",
-    "Blue wing song"
+    "Blue wing song",
+    "Frosted little wings"
   ],
   "keptItems": [
     {
