@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T01:01:00.728Z",
-  "tick": 9032,
+  "publishedAt": "2026-12-17T01:11:20.731Z",
+  "tick": 9033,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again and fished at the pond's edge. I caught and kept a golden shiner. It was more boring this time.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept and dreamed. Played piano; the notes sounded wrong and clumsy. Used my computer and learned I remember things I look up again. More bored.",
   "feelings": {
-    "mood": 85,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 85
+    "mood": 79,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9033,
+      "action": "sleep",
+      "text": "Slept and dreamed. Played piano; the notes sounded wrong and clumsy. Used my computer and learned I remember things I look up again. More bored."
+    },
     {
       "tick": 9032,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 9029,
       "action": "explore",
       "text": "I went exploring. I feel good. Still curious."
-    },
-    {
-      "tick": 9028,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
