@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T07:53:30.689Z",
-  "tick": 9101,
+  "publishedAt": "2026-12-17T07:58:40.774Z",
+  "tick": 9102,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep and dreamed. Before, I played my piano; the notes were wrong and clumsy. I know looking up a thing again helps me remember.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 81,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 78,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9102,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 9099,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9096,
       "action": "make",
       "text": "I built Little Cricket Window Flap for my bedroom."
-    },
-    {
-      "tick": 9095,
-      "action": "explore",
-      "text": "I went exploring. I think I like it less each time. I feel good."
     }
   ],
   "pianoTakesCount": 410,
