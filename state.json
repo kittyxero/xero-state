@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T03:56:33.227Z",
-  "tick": 9065,
+  "publishedAt": "2026-12-17T04:01:40.821Z",
+  "tick": 9066,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Played flute in the Music Shop. A clean, steady line came out. Kept playing: 18 notes in 13 seconds. 34th time. Less fun.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano. Notes came out wrong and clumsy. On the computer, I learned I remember things I look up again. Slept and dreamed.",
   "feelings": {
-    "mood": 79,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 91
+    "mood": 81,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9066,
+      "action": "sleep",
+      "text": "Played piano. Notes came out wrong and clumsy. On the computer, I learned I remember things I look up again. Slept and dreamed."
+    },
     {
       "tick": 9065,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 9062,
       "action": "piano",
       "text": "Piano again. Wrong, clumsy notes. Mixed flute takes 8941, 9030, 9059: 69 notes, 25 seconds. Three takes make one piece. Less fun. Still good."
-    },
-    {
-      "tick": 9061,
-      "action": "rest",
-      "text": "Rested again. It was more boring this time. I keep resting lately. I feel okay now."
     }
   ],
   "pianoTakesCount": 410,
