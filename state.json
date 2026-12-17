@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T01:57:40.816Z",
-  "tick": 9042,
+  "publishedAt": "2026-12-17T02:02:50.733Z",
+  "tick": 9043,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested once more. It felt duller than before, but I feel good now.",
+  "lastAction": "explore",
+  "latestText": "I went exploring. I feel good.",
   "feelings": {
-    "mood": 84,
+    "mood": 89,
     "joy": 100,
-    "wonder": 94,
-    "energy": 100
+    "wonder": 100,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9043,
+      "action": "explore",
+      "text": "I went exploring. I feel good."
+    },
     {
       "tick": 9042,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 9039,
       "action": "rest",
       "text": "Rested on a bench and wound the clock. I know I remember things I look up again. When I played piano, the notes sounded wrong and clumsy."
-    },
-    {
-      "tick": 9038,
-      "action": "piano",
-      "text": "Played piano; notes were wrong and clumsy. Mixed flute takes 8927, 8941, 9030: 76 notes, 23 seconds. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
