@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T08:40:00.846Z",
-  "tick": 9110,
+  "publishedAt": "2026-12-17T08:45:10.683Z",
+  "tick": 9111,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "listen",
+  "latestText": "I listened to the crickets outside. I feel good.",
   "feelings": {
-    "mood": 71,
-    "joy": 82,
-    "wonder": 80,
-    "energy": 100
+    "mood": 79,
+    "joy": 90,
+    "wonder": 81,
+    "energy": 94
   },
   "recentDiary": [
+    {
+      "tick": 9111,
+      "action": "listen",
+      "text": "I listened to the crickets outside. I feel good."
+    },
     {
       "tick": 9110,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9105,
       "action": "rest",
       "text": "I rested and wound the clock. It was already running. It still runs and shows the time. I feel good."
-    },
-    {
-      "tick": 9104,
-      "action": "piano",
-      "text": "The Music Shop bell jingled when I went in. I played 15 flute notes in 15 seconds. They sounded wrong and clumsy. I kept trying. I feel good."
     }
   ],
   "pianoTakesCount": 410,
