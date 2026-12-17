@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T10:02:40.807Z",
-  "tick": 9125,
+  "publishedAt": "2026-12-17T10:07:50.691Z",
+  "tick": 9126,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored again. I passed North Lane. I liked it less this time. Still curious.",
   "feelings": {
-    "mood": 75,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 72,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9126,
+      "action": "explore",
+      "text": "I explored again. I passed North Lane. I liked it less this time. Still curious."
+    },
     {
       "tick": 9125,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9120,
       "action": "piano",
       "text": "I went into the Music Shop. The bell jingled. I played 19 violin notes for 13 seconds. One line was clean and steady. I kept playing."
-    },
-    {
-      "tick": 9119,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
