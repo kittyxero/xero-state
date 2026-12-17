@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-17T17:20:50.693Z",
-  "tick": 9198,
+  "publishedAt": "2026-12-17T17:31:10.701Z",
+  "tick": 9199,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I went exploring. I feel good. I am still curious.",
   "feelings": {
-    "mood": 81,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 85,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9199,
+      "action": "explore",
+      "text": "I went exploring. I feel good. I am still curious."
+    },
     {
       "tick": 9198,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9193,
       "action": "explore",
       "text": "Explored again. Less fun. Named wooden benches Benches I Kept in a Photo. Played piano; notes wrong. Looked up: a week has seven days."
-    },
-    {
-      "tick": 9192,
-      "action": "rest",
-      "text": "I rested. Wound the clock. Played piano; the notes came out wrong. Looked up that a week has seven days. I feel good."
     }
   ],
   "pianoTakesCount": 410,
