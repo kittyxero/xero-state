@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T04:31:50.707Z",
-  "tick": 9307,
+  "publishedAt": "2026-12-18T04:37:00.809Z",
+  "tick": 9308,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep and dreamed. I feel good.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 79,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 77,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9308,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 9305,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9302,
       "action": "rest",
       "text": "I rested. I wound the clock. It is running and shows the time. I feel good."
-    },
-    {
-      "tick": 9301,
-      "action": "listen",
-      "text": "I listened. Crickets sounded outside. I feel good."
     }
   ],
   "pianoTakesCount": 410,
