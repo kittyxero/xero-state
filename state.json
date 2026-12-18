@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T02:12:20.792Z",
-  "tick": 9282,
+  "publishedAt": "2026-12-18T02:17:30.719Z",
+  "tick": 9283,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I played my piano. The notes sounded clumsy. I learned I remember what I look up again. Then I slept and dreamed.",
+  "latestText": "I woke up. I don't know how I feel yet.",
   "feelings": {
-    "mood": 79,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 77,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9283,
+      "action": "sleep",
+      "text": "I woke up. I don't know how I feel yet."
+    },
     {
       "tick": 9280,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9277,
       "action": "rest",
       "text": "I rested. Played my piano. The notes sounded clumsy. On the computer, I learned I remember what I look up again. Wound the clock."
-    },
-    {
-      "tick": 9276,
-      "action": "piano",
-      "text": "I played my piano. The notes sounded clumsy. I mixed my violin take and two flute takes at the desk. I know mixed takes make one piece."
     }
   ],
   "pianoTakesCount": 410,
