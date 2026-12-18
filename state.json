@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T14:51:00.733Z",
-  "tick": 9414,
+  "publishedAt": "2026-12-18T14:56:04.317Z",
+  "tick": 9415,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "Built Little Note Pattern Board for my second bedroom. Played piano; notes came out wrong. Looked it up again on computer; I knew it already.",
+  "lastAction": "piano",
+  "latestText": "Went into the Music Shop. Played piano; notes came out wrong. Mixed my flute, cello, and viola takes. I know I remember things I look up again.",
   "feelings": {
-    "mood": 91,
+    "mood": 94,
     "joy": 100,
-    "wonder": 96,
-    "energy": 88
+    "wonder": 100,
+    "energy": 79
   },
   "recentDiary": [
+    {
+      "tick": 9415,
+      "action": "piano",
+      "text": "Went into the Music Shop. Played piano; notes came out wrong. Mixed my flute, cello, and viola takes. I know I remember things I look up again."
+    },
     {
       "tick": 9414,
       "action": "make",
@@ -32,17 +37,23 @@
       "tick": 9411,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 9408,
-      "action": "sleep",
-      "text": "Slept and dreamed. Played piano; the notes were wrong and clumsy. I know I remember things I look up again. More boring this time."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 153,
-  "mixesCount": 194,
+  "mixesCount": 195,
   "pieces": [
+    {
+      "id": 272,
+      "title": "A little room of notes",
+      "text": "Flute, cello, and viola takes layered together. 69 notes over about 25 seconds.",
+      "createdTick": 9415,
+      "createdAt": "2026-12-18T14:51:00.417Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 271,
       "title": "ripple_keep.js",
@@ -577,17 +588,6 @@
       "text": "Mixed my violin take from tick 8205, flute take from tick 8269, and piano take from tick 8017. 73 notes over about 39 seconds.",
       "createdTick": 8426,
       "createdAt": "2026-12-14T17:38:50.424Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 222,
-      "title": "Ripple Keep output",
-      "text": "Visit 44: I caught a sunfish and let it go. Visit 49: I caught a small bass and let it go. Visit 53: a ripple…",
-      "createdTick": 8421,
-      "createdAt": "2026-12-14T17:13:00.473Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -1829,7 +1829,8 @@
     "music_today.js",
     "Three viola trails",
     "cricket_horn.js",
-    "ripple_keep.js"
+    "ripple_keep.js",
+    "A little room of notes"
   ],
   "keptItems": [
     {
