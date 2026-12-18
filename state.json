@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T15:16:40.789Z",
-  "tick": 9419,
+  "publishedAt": "2026-12-18T15:21:50.716Z",
+  "tick": 9420,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored and fished at the pond. A ripple spread across the water. I caught nothing. I feel good.",
   "feelings": {
-    "mood": 79,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 83,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9420,
+      "action": "explore",
+      "text": "I explored and fished at the pond. A ripple spread across the water. I caught nothing. I feel good."
+    },
     {
       "tick": 9419,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9414,
       "action": "make",
       "text": "Built Little Note Pattern Board for my second bedroom. Played piano; notes came out wrong. Looked it up again on computer; I knew it already."
-    },
-    {
-      "tick": 9413,
-      "action": "rest",
-      "text": "Rested. Wound the clock; it runs and shows the time. Played piano; notes sounded wrong. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
