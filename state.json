@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T04:16:20.758Z",
-  "tick": 9304,
+  "publishedAt": "2026-12-18T04:21:30.721Z",
+  "tick": 9305,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again and liked it less. I sat at the pond’s edge and fished. Nothing bit. I caught nothing.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep and dreamed. I feel good.",
   "feelings": {
-    "mood": 84,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "mood": 85,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9305,
+      "action": "sleep",
+      "text": "I went to sleep and dreamed. I feel good."
+    },
     {
       "tick": 9304,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 9301,
       "action": "listen",
       "text": "I listened. Crickets sounded outside. I feel good."
-    },
-    {
-      "tick": 9300,
-      "action": "explore",
-      "text": "I explored again and liked it less. I sat by the pond and fished. I caught a catfish and kept it. I feel okay."
     }
   ],
   "pianoTakesCount": 410,
