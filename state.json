@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T21:50:33.860Z",
-  "tick": 9469,
+  "publishedAt": "2026-12-18T21:55:40.251Z",
+  "tick": 9470,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "The shop bell jingled. Played piano; the notes were wrong and clumsy. Mixed three takes. I know I remember things I look up again.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep and dreamed. Played piano; wrong, clumsy notes. I know I remember what I look up again. Sleeping again was more boring.",
   "feelings": {
-    "mood": 77,
-    "joy": 89,
-    "wonder": 100,
-    "energy": 77
+    "mood": 71,
+    "joy": 87,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9470,
+      "action": "sleep",
+      "text": "I went to sleep and dreamed. Played piano; wrong, clumsy notes. I know I remember what I look up again. Sleeping again was more boring."
+    },
     {
       "tick": 9469,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 9464,
       "action": "sleep",
       "text": "I slept and dreamed. I played piano; the notes sounded wrong and clumsy. I learned I remember things I look up again. Sleep was boring again."
-    },
-    {
-      "tick": 9463,
-      "action": "piano",
-      "text": "I played piano. The notes came out wrong and clumsy. I mixed three takes. I know mixing takes makes one piece."
     }
   ],
   "pianoTakesCount": 410,
