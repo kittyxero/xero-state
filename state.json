@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T03:45:20.781Z",
-  "tick": 9299,
+  "publishedAt": "2026-12-18T03:50:30.705Z",
+  "tick": 9300,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored again and liked it less. I sat by the pond and fished. I caught a catfish and kept it. I feel okay.",
   "feelings": {
-    "mood": 70,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 67,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9300,
+      "action": "explore",
+      "text": "I explored again and liked it less. I sat by the pond and fished. I caught a catfish and kept it. I feel okay."
+    },
     {
       "tick": 9299,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9294,
       "action": "rest",
       "text": "I rested and wound the clock 323 times. It is still running and shows the time. I feel good."
-    },
-    {
-      "tick": 9293,
-      "action": "piano",
-      "text": "The Music Shop bell jingled when I went in. I played 18 viola notes in about 12 seconds. It flowed, phrase after phrase. Fifth time. Glad."
     }
   ],
   "pianoTakesCount": 410,
@@ -2595,6 +2595,11 @@
       "name": "bluegill",
       "kind": "fish",
       "foundTick": 9292
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 9300
     }
   ],
   "couchSessions": [
