@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T06:40:40.840Z",
-  "tick": 9332,
+  "publishedAt": "2026-12-18T06:51:00.818Z",
+  "tick": 9333,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I fished at the pond for the 148th time. Nothing bit. I caught nothing. I feel good and curious.",
+  "lastAction": "rest",
+  "latestText": "I rested. I wound the clock. It is running and shows the time.",
   "feelings": {
-    "mood": 84,
+    "mood": 87,
     "joy": 89,
-    "wonder": 97,
-    "energy": 86
+    "wonder": 91,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9333,
+      "action": "rest",
+      "text": "I rested. I wound the clock. It is running and shows the time."
+    },
     {
       "tick": 9332,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 9327,
       "action": "make",
       "text": "Built Little Ripple Visit Board for my second bedroom. Played my piano. Notes sounded wrong and clumsy. I know looking up things again helps me remember."
-    },
-    {
-      "tick": 9326,
-      "action": "computer",
-      "text": "Sat at my desk and wrote ripple_keep.js. It ran without errors. I know it printed fish visit records."
     }
   ],
   "pianoTakesCount": 410,
