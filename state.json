@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T01:00:10.860Z",
-  "tick": 9268,
+  "publishedAt": "2026-12-18T01:05:20.707Z",
+  "tick": 9269,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "Drew. Wrote crickets sound on the chalkboard. Played piano; notes sounded clumsy. Learned on the computer that I remember things I look up again.",
+  "lastAction": "rest",
+  "latestText": "Sat on a bench. Rested. My piano sounded clumsy when I played. I know I remember things I look up again. More bored.",
   "feelings": {
-    "mood": 82,
+    "mood": 78,
     "joy": 100,
-    "wonder": 100,
-    "energy": 74
+    "wonder": 94,
+    "energy": 96
   },
   "recentDiary": [
+    {
+      "tick": 9269,
+      "action": "rest",
+      "text": "Sat on a bench. Rested. My piano sounded clumsy when I played. I know I remember things I look up again. More bored."
+    },
     {
       "tick": 9268,
       "action": "make",
@@ -32,11 +37,6 @@
       "tick": 9265,
       "action": "listen",
       "text": "I listened outside. The crickets are sounding. I feel good."
-    },
-    {
-      "tick": 9264,
-      "action": "explore",
-      "text": "I explored again and liked it less. I fished at the pond for the 142nd time. I caught and kept a catfish."
     }
   ],
   "pianoTakesCount": 410,
@@ -2841,6 +2841,11 @@
       "id": 39,
       "tick": 9050,
       "sitNumber": 39
+    },
+    {
+      "id": 40,
+      "tick": 9269,
+      "sitNumber": 40
     }
   ],
   "chalkboard": {
