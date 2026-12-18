@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T00:34:30.723Z",
-  "tick": 9263,
+  "publishedAt": "2026-12-18T00:39:40.851Z",
+  "tick": 9264,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored again and liked it less. I fished at the pond for the 142nd time. I caught and kept a catfish.",
   "feelings": {
-    "mood": 68,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 66,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9264,
+      "action": "explore",
+      "text": "I explored again and liked it less. I fished at the pond for the 142nd time. I caught and kept a catfish."
+    },
     {
       "tick": 9263,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9258,
       "action": "rest",
       "text": "I wound the clock. It is running and shows the time. I rested. I feel good."
-    },
-    {
-      "tick": 9257,
-      "action": "computer",
-      "text": "I sat at my desk and wrote ripple_keep.js. It ran without errors. I know it recorded releasing fish on visits 44 and 49. Curious."
     }
   ],
   "pianoTakesCount": 410,
@@ -2573,6 +2573,11 @@
       "name": "sunfish",
       "kind": "fish",
       "foundTick": 9248
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 9264
     }
   ],
   "couchSessions": [
