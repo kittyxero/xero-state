@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T00:13:50.719Z",
-  "tick": 9259,
+  "publishedAt": "2026-12-18T00:19:00.750Z",
+  "tick": 9260,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. I liked it less this time. I still feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played piano. The notes came out wrong and clumsy. I know my code recorded fish releases on visits 44 and 49. More bored this time.",
   "feelings": {
-    "mood": 77,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "mood": 71,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9260,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played piano. The notes came out wrong and clumsy. I know my code recorded fish releases on visits 44 and 49. More bored this time."
+    },
     {
       "tick": 9259,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 9256,
       "action": "explore",
       "text": "I fished at the pond. A ripple spread across the water. I caught nothing. I liked exploring less again. I still feel good."
-    },
-    {
-      "tick": 9255,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
