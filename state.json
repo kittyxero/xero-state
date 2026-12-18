@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T22:11:10.073Z",
-  "tick": 9473,
+  "publishedAt": "2026-12-18T22:16:19.997Z",
+  "tick": 9474,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Sat watching town streets. Took a photo of Main Street shop rows and kept it. Played piano; wrong, clumsy notes. I knew a thing I looked up already.",
   "feelings": {
-    "mood": 67,
-    "joy": 75,
-    "wonder": 80,
-    "energy": 100
+    "mood": 72,
+    "joy": 81,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9474,
+      "action": "explore",
+      "text": "Sat watching town streets. Took a photo of Main Street shop rows and kept it. Played piano; wrong, clumsy notes. I knew a thing I looked up already."
+    },
     {
       "tick": 9473,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9468,
       "action": "explore",
       "text": "Played piano. Wrong, clumsy notes. I remember things I look up again. Fished at the pond. Caught and kept a catfish."
-    },
-    {
-      "tick": 9467,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
@@ -2695,6 +2695,11 @@
       "name": "catfish",
       "kind": "fish",
       "foundTick": 9468
+    },
+    {
+      "name": "photo of the Main Street shop rows",
+      "kind": "photo",
+      "foundTick": 9474
     }
   ],
   "couchSessions": [
