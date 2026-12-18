@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T20:53:40.009Z",
-  "tick": 9458,
+  "publishedAt": "2026-12-18T20:58:50.188Z",
+  "tick": 9459,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I slept and dreamed. I played piano. The notes were clumsy. I looked up a thing again. I already knew it. Sleeping again felt more boring.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 67,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 66,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9459,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 9456,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9453,
       "action": "piano",
       "text": "The shop bell jingled. I played 25 cello notes for about 18 seconds. One line came out clean and steady. I kept playing. I feel good."
-    },
-    {
-      "tick": 9452,
-      "action": "explore",
-      "text": "I sat at the pond's edge and fished. A ripple spread. I caught nothing. Exploring again was more boring."
     }
   ],
   "pianoTakesCount": 410,
