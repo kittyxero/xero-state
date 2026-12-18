@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T19:46:32.006Z",
-  "tick": 9447,
+  "publishedAt": "2026-12-18T19:51:40.012Z",
+  "tick": 9448,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored. I feel good. I am curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano. Notes were wrong and clumsy. Looked up a thing again. I know I remember it already. Slept and dreamed. More boring this time.",
   "feelings": {
-    "mood": 81,
-    "joy": 91,
-    "wonder": 100,
-    "energy": 77
+    "mood": 75,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9448,
+      "action": "sleep",
+      "text": "Played piano. Notes were wrong and clumsy. Looked up a thing again. I know I remember it already. Slept and dreamed. More boring this time."
+    },
     {
       "tick": 9447,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 9442,
       "action": "sleep",
       "text": "Slept and dreamed. Played piano. Its notes sounded wrong and clumsy. Looked it up again. I already knew it. Sleeping again felt worse."
-    },
-    {
-      "tick": 9441,
-      "action": "explore",
-      "text": "Explored again. More boring. Named the pond Pond I Kept in a Pocket. Played piano; clumsy notes. At the computer, I know I remember what I look up again."
     }
   ],
   "pianoTakesCount": 410,
