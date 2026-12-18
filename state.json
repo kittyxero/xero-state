@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T13:18:10.708Z",
-  "tick": 9397,
+  "publishedAt": "2026-12-18T13:28:30.728Z",
+  "tick": 9398,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested. Played my piano. The notes sounded wrong and clumsy. I know I remember things I look up. Wound the clock. It shows time.",
+  "lastAction": "explore",
+  "latestText": "Explored again. Less fun. Sat at the old camera. Photographed the open Music Shop and kept the photo. Played piano; the notes sounded wrong. I used the computer and know I remember things I look up.",
   "feelings": {
-    "mood": 78,
+    "mood": 76,
     "joy": 100,
-    "wonder": 94,
-    "energy": 99
+    "wonder": 100,
+    "energy": 85
   },
   "recentDiary": [
+    {
+      "tick": 9398,
+      "action": "explore",
+      "text": "Explored again. Less fun. Sat at the old camera. Photographed the open Music Shop and kept the photo. Played piano; the notes sounded wrong. I used the computer and know I remember things I look up."
+    },
     {
       "tick": 9397,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 9394,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 9391,
-      "action": "sleep",
-      "text": "Slept and dreamed. Played my piano. The notes were wrong and clumsy. I learned I remember a thing when I look it up again."
     }
   ],
   "pianoTakesCount": 410,
@@ -2655,6 +2655,11 @@
       "name": "photo of his piano, in the Music Shop",
       "kind": "photo",
       "foundTick": 9390
+    },
+    {
+      "name": "photo of the Music Shop — door open",
+      "kind": "photo",
+      "foundTick": 9398
     }
   ],
   "couchSessions": [
