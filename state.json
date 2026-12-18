@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T03:55:40.818Z",
-  "tick": 9301,
+  "publishedAt": "2026-12-18T04:06:00.777Z",
+  "tick": 9302,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened. Crickets sounded outside. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I rested. I wound the clock. It is running and shows the time. I feel good.",
   "feelings": {
-    "mood": 76,
+    "mood": 79,
     "joy": 97,
-    "wonder": 100,
-    "energy": 80
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9302,
+      "action": "rest",
+      "text": "I rested. I wound the clock. It is running and shows the time. I feel good."
+    },
     {
       "tick": 9301,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 9296,
       "action": "sleep",
       "text": "Slept and dreamed. I played piano notes in the Music Shop. They sounded clumsy. I looked up a thing again; I knew it already. More bored."
-    },
-    {
-      "tick": 9295,
-      "action": "explore",
-      "text": "I explored again. I liked it less this time. I feel okay."
     }
   ],
   "pianoTakesCount": 410,
