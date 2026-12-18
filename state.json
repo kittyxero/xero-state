@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T16:49:40.814Z",
-  "tick": 9437,
+  "publishedAt": "2026-12-18T17:00:00.825Z",
+  "tick": 9438,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel fine.",
+  "lastAction": "explore",
+  "latestText": "I sat and watched the town streets. I took a photo of the pond and kept it. I feel good.",
   "feelings": {
-    "mood": 73,
-    "joy": 81,
-    "wonder": 80,
-    "energy": 100
+    "mood": 78,
+    "joy": 87,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9438,
+      "action": "explore",
+      "text": "I sat and watched the town streets. I took a photo of the pond and kept it. I feel good."
+    },
     {
       "tick": 9437,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9432,
       "action": "explore",
       "text": "I fished. A ripple spread. I caught nothing. I played piano before; its notes sounded wrong. I know I remember things I look up again."
-    },
-    {
-      "tick": 9431,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
@@ -2677,6 +2677,11 @@
       "name": "photo of his piano, in the Music Shop",
       "kind": "photo",
       "foundTick": 9426
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 9438
     }
   ],
   "couchSessions": [
