@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-19T09:42:00.205Z",
-  "tick": 9599,
+  "publishedAt": "2026-12-19T09:47:10.046Z",
+  "tick": 9600,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. I liked it less this time. I still feel curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Went into the Music Shop. Played my piano. The notes were clumsy. Looked it up again on the computer. I knew it already. Slept and dreamed.",
   "feelings": {
-    "mood": 82,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 73
+    "mood": 84,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 9600,
+      "action": "sleep",
+      "text": "Went into the Music Shop. Played my piano. The notes were clumsy. Looked it up again on the computer. I knew it already. Slept and dreamed."
+    },
     {
       "tick": 9599,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 9596,
       "action": "computer",
       "text": "Looked up how to make 16 flute notes into a little song in the browser. In today&#x27;s video you will learn about 3/8 time and 16th (or semiquaver) notes!Have trouble practicing?"
-    },
-    {
-      "tick": 9596,
-      "action": "make",
-      "text": "Painted lines. Played piano; it sounded clumsy. I know sixteen flute notes can make a song. Wrote sixteen flute notes on the chalkboard."
     }
   ],
   "pianoTakesCount": 410,
