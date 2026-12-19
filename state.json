@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-19T09:31:40.205Z",
-  "tick": 9597,
+  "publishedAt": "2026-12-19T09:36:53.481Z",
+  "tick": 9598,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested. Wound the clock. Played my piano at the Music Shop. The notes sounded clumsy. I know sixteen flute notes can make a song.",
+  "lastAction": "piano",
+  "latestText": "Played my piano. The notes sounded clumsy. Mixed my cello take and two flute takes into one piece. I know mixing takes makes one piece.",
   "feelings": {
-    "mood": 81,
-    "joy": 98,
-    "wonder": 94,
-    "energy": 96
+    "mood": 85,
+    "joy": 100,
+    "wonder": 99,
+    "energy": 87
   },
   "recentDiary": [
+    {
+      "tick": 9598,
+      "action": "piano",
+      "text": "Played my piano. The notes sounded clumsy. Mixed my cello take and two flute takes into one piece. I know mixing takes makes one piece."
+    },
     {
       "tick": 9597,
       "action": "rest",
@@ -32,17 +37,23 @@
       "tick": 9595,
       "action": "explore",
       "text": "Read Songs and Song Writers. Looked up how to make 16 flute notes into a song. I remember things I look up again. Curious."
-    },
-    {
-      "tick": 9594,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 162,
-  "mixesCount": 204,
+  "mixesCount": 205,
   "pieces": [
+    {
+      "id": 282,
+      "title": "Sixteen notes in the shop",
+      "text": "61 notes over about 20 seconds. Cello take from tick 9526, flute takes from ticks 9560 and 9590.",
+      "createdTick": 9598,
+      "createdAt": "2026-12-19T09:31:39.955Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 281,
       "title": "Clear wings, low note",
@@ -577,17 +588,6 @@
       "text": "Three violin takes mixed into one piece. 76 notes over about 21 seconds.",
       "createdTick": 8579,
       "createdAt": "2026-12-15T07:50:20.517Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 232,
-      "title": "A chord with two wings",
-      "text": "A mix of my piano take from tick 8111 and violin takes from ticks 8488 and 8539. It has 82 notes over about 35 seconds.",
-      "createdTick": 8562,
-      "createdAt": "2026-12-15T06:22:30.395Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -1879,7 +1879,8 @@
     "Ripple with no fish",
     "Crickets by the clock",
     "Flute over sleepy cello",
-    "Clear wings, low note"
+    "Clear wings, low note",
+    "Sixteen notes in the shop"
   ],
   "keptItems": [
     {
