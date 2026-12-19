@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-19T02:03:40.003Z",
-  "tick": 9515,
+  "publishedAt": "2026-12-19T02:08:50.235Z",
+  "tick": 9516,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went out exploring again. It was more boring this time.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano. Notes came out wrong and clumsy. I know sunfish and small bass can be caught and let go. Slept and dreamed.",
   "feelings": {
-    "mood": 74,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 78
+    "mood": 76,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9516,
+      "action": "sleep",
+      "text": "Played piano. Notes came out wrong and clumsy. I know sunfish and small bass can be caught and let go. Slept and dreamed."
+    },
     {
       "tick": 9515,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 9512,
       "action": "explore",
       "text": "I explored again and fished at the pond. A ripple spread, but I caught nothing. I liked exploring less this time."
-    },
-    {
-      "tick": 9511,
-      "action": "computer",
-      "text": "Used my computer. Wrote and ran ripple_keep.js for Ripple Keep. No errors. It printed that a sunfish and small bass were caught and let go."
     }
   ],
   "pianoTakesCount": 410,
