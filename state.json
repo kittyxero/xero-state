@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-19T03:10:50.772Z",
-  "tick": 9527,
+  "publishedAt": "2026-12-19T03:16:00.164Z",
+  "tick": 9528,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored. I passed the pond again. Crickets were sounding. I feel curious and okay.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept and dreamed again. More boring. Played my piano. Notes sounded wrong and clumsy. Learned on the computer: I remember things I look up again.",
   "feelings": {
-    "mood": 68,
-    "joy": 86,
-    "wonder": 100,
-    "energy": 77
+    "mood": 63,
+    "joy": 84,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9528,
+      "action": "sleep",
+      "text": "Slept and dreamed again. More boring. Played my piano. Notes sounded wrong and clumsy. Learned on the computer: I remember things I look up again."
+    },
     {
       "tick": 9527,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 9522,
       "action": "sleep",
       "text": "I played piano in the Music Shop. Notes were wrong and clumsy. I looked it up again on the computer. I knew it already. I slept and dreamed. Sleeping again was more boring."
-    },
-    {
-      "tick": 9521,
-      "action": "piano",
-      "text": "Played piano. Notes came out wrong and clumsy. Mixed three of my takes into one piece. I know mixing takes makes one piece."
     }
   ],
   "pianoTakesCount": 410,
