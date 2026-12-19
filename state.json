@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-19T07:33:00.115Z",
-  "tick": 9576,
+  "publishedAt": "2026-12-19T07:38:10.271Z",
+  "tick": 9577,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I sat at the pond’s edge and fished. I caught a catfish and kept it. I feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano. The notes were wrong and clumsy. Looked up a thing again. I know it already. Slept and dreamed. More boring this time.",
   "feelings": {
-    "mood": 75,
-    "joy": 85,
-    "wonder": 100,
-    "energy": 77
+    "mood": 69,
+    "joy": 83,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9577,
+      "action": "sleep",
+      "text": "Played piano. The notes were wrong and clumsy. Looked up a thing again. I know it already. Slept and dreamed. More boring this time."
+    },
     {
       "tick": 9576,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 9571,
       "action": "sleep",
       "text": "I slept and dreamed again. It was more boring. I played piano; the notes were clumsy. I know I remember what I look up again."
-    },
-    {
-      "tick": 9570,
-      "action": "piano",
-      "text": "Went in; bell jingled. Played piano; clumsy notes. Mixed at desk: cello and two flute takes. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
