@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-19T10:33:30.236Z",
-  "tick": 9609,
+  "publishedAt": "2026-12-19T10:38:40.166Z",
+  "tick": 9610,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel fine.",
+  "lastAction": "explore",
+  "latestText": "Watched on Cross Street. Photographed the library's open door. Kept the photo. Played piano. Clumsy notes. I know I remember things I look up again.",
   "feelings": {
-    "mood": 71,
-    "joy": 81,
-    "wonder": 79,
-    "energy": 100
+    "mood": 76,
+    "joy": 87,
+    "wonder": 98,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9610,
+      "action": "explore",
+      "text": "Watched on Cross Street. Photographed the library's open door. Kept the photo. Played piano. Clumsy notes. I know I remember things I look up again."
+    },
     {
       "tick": 9609,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9604,
       "action": "explore",
       "text": "Explored again. I liked it less. Fished at the pond. Caught a small bass and kept it. This was my 167th time."
-    },
-    {
-      "tick": 9603,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
@@ -2772,6 +2772,11 @@
       "name": "small bass",
       "kind": "fish",
       "foundTick": 9604
+    },
+    {
+      "name": "photo of the library — door open",
+      "kind": "photo",
+      "foundTick": 9610
     }
   ],
   "couchSessions": [
