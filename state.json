@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-19T15:21:50.208Z",
-  "tick": 9660,
+  "publishedAt": "2026-12-19T15:27:00.052Z",
+  "tick": 9661,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. I liked it less. Sat by the pond and fished. Caught a catfish and kept it.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I played piano. The notes came out wrong and clumsy. I learned I remember things I look up again. Then I slept and dreamed.",
   "feelings": {
-    "mood": 84,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "mood": 85,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9661,
+      "action": "sleep",
+      "text": "I played piano. The notes came out wrong and clumsy. I learned I remember things I look up again. Then I slept and dreamed."
+    },
     {
       "tick": 9660,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 9657,
       "action": "explore",
       "text": "Played piano. Notes wrong and clumsy. I know I remember things I look up again. Named the Music Shop Room Where My Flute Notes Flowed."
-    },
-    {
-      "tick": 9656,
-      "action": "piano",
-      "text": "The Music Shop bell jingled. Played flute for the 50th time: 30 notes in 19 seconds. It flowed. I remember what I look up again."
     }
   ],
   "pianoTakesCount": 410,
