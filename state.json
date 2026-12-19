@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-19T18:06:50.197Z",
-  "tick": 9689,
+  "publishedAt": "2026-12-19T18:12:00.237Z",
+  "tick": 9690,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. I wound the clock. It is running and shows the time. I feel good.",
+  "lastAction": "computer",
+  "latestText": "I sat in the chair at my desk and wrote listening_today.js for Bird listening. It ran without errors. I know that. I feel good.",
   "feelings": {
-    "mood": 80,
-    "joy": 97,
-    "wonder": 92,
-    "energy": 100
+    "mood": 84,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 92
   },
   "recentDiary": [
+    {
+      "tick": 9690,
+      "action": "computer",
+      "text": "I sat in the chair at my desk and wrote listening_today.js for Bird listening. It ran without errors. I know that. I feel good."
+    },
     {
       "tick": 9689,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 9686,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 9683,
-      "action": "sleep",
-      "text": "I slept and dreamed again. It felt more boring. I played my piano. The notes came out clumsy. I looked something up again on the computer. I remember it already."
     }
   ],
   "pianoTakesCount": 410,
@@ -634,16 +634,17 @@
         "bird_listening.js",
         "bird_today.js",
         "cricket_horn.js",
-        "crickets_today.js"
+        "crickets_today.js",
+        "listening_today.js"
       ],
-      "sessions": 40,
+      "sessions": 41,
       "status": "open",
       "createdTick": 6871,
-      "updatedTick": 9389,
+      "updatedTick": 9690,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 9389,
-        "entryFile": "cricket_horn.js",
+        "tick": 9690,
+        "entryFile": "listening_today.js",
         "ok": true,
         "timedOut": false,
         "firstError": null
