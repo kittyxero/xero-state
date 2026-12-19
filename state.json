@@ -1,18 +1,28 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-19T03:47:00.171Z",
-  "tick": 9534,
+  "publishedAt": "2026-12-19T03:52:16.826Z",
+  "tick": 9536,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. I wound the clock. It is running and shows the time. I feel good.",
+  "lastAction": "listen",
+  "latestText": "I listened again. It was more boring this time. I feel okay.",
   "feelings": {
-    "mood": 72,
-    "joy": 86,
-    "wonder": 94,
-    "energy": 100
+    "mood": 77,
+    "joy": 96,
+    "wonder": 100,
+    "energy": 85
   },
   "recentDiary": [
+    {
+      "tick": 9536,
+      "action": "listen",
+      "text": "I listened again. It was more boring this time. I feel okay."
+    },
+    {
+      "tick": 9535,
+      "action": "piano",
+      "text": "I played piano. The notes sounded wrong. I mixed three takes at the desk. I know mixing takes makes one piece."
+    },
     {
       "tick": 9534,
       "action": "rest",
@@ -27,22 +37,23 @@
       "tick": 9532,
       "action": "explore",
       "text": "Explored again. I liked it less. Fished at the pond, 163rd time. Nothing bit. Played piano. Notes sounded wrong. Looked it up again. I knew it already."
-    },
-    {
-      "tick": 9531,
-      "action": "sleep",
-      "text": "I woke up. I feel fine."
-    },
-    {
-      "tick": 9528,
-      "action": "sleep",
-      "text": "Slept and dreamed again. More boring. Played my piano. Notes sounded wrong and clumsy. Learned on the computer: I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 158,
-  "mixesCount": 201,
+  "mixesCount": 202,
   "pieces": [
+    {
+      "id": 279,
+      "title": "Crickets by the clock",
+      "text": "A cello take from tick 9453 and flute takes from ticks 9421 and 9352. 75 notes. About 24 seconds.",
+      "createdTick": 9535,
+      "createdAt": "2026-12-19T03:46:59.734Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 278,
       "title": "Ripple with no fish",
@@ -577,17 +588,6 @@
       "text": "const piano = \"playing piano at the Music Shop: the notes came out clumsy.\";\nconst mix = \"mixing piano and violin takes on the computer: they make one piece.\";\nconsole.log(piano);\nconsole.log(mix);",
       "createdTick": 8505,
       "createdAt": "2026-12-15T01:18:00.471Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 229,
-      "title": "A chord with a slow wing",
-      "text": "Piano, violin, and flute takes mixed together. 90 notes over about 35 seconds.",
-      "createdTick": 8478,
-      "createdAt": "2026-12-14T22:53:40.469Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -1836,7 +1836,8 @@
     "Catfish in the pond",
     "Still curious by the pond",
     "A small late pond",
-    "Ripple with no fish"
+    "Ripple with no fish",
+    "Crickets by the clock"
   ],
   "keptItems": [
     {
