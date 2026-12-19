@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-19T08:14:19.990Z",
-  "tick": 9584,
+  "publishedAt": "2026-12-19T08:19:30.172Z",
+  "tick": 9585,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I sat at the pond’s edge and fished. A ripple spread, but I caught nothing. My 166th try. Still curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept and dreamed. More boring again. Played my piano. The notes came out wrong and clumsy. Looked up a thing again. I knew it already.",
   "feelings": {
-    "mood": 86,
-    "joy": 97,
-    "wonder": 100,
-    "energy": 86
+    "mood": 80,
+    "joy": 95,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9585,
+      "action": "sleep",
+      "text": "Slept and dreamed. More boring again. Played my piano. The notes came out wrong and clumsy. Looked up a thing again. I knew it already."
+    },
     {
       "tick": 9584,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 9581,
       "action": "piano",
       "text": "Went into the Music Shop. The bell jingled. Kept playing one clean, steady flute line: 23 notes in about 17 seconds. I feel okay."
-    },
-    {
-      "tick": 9580,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
