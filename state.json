@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-19T17:00:00.117Z",
-  "tick": 9678,
+  "publishedAt": "2026-12-19T17:05:10.224Z",
+  "tick": 9679,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored. The work shed door was open. Birds are singing outside. I feel curious and good.",
   "feelings": {
-    "mood": 67,
-    "joy": 81,
-    "wonder": 80,
-    "energy": 100
+    "mood": 72,
+    "joy": 87,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9679,
+      "action": "explore",
+      "text": "I explored. The work shed door was open. Birds are singing outside. I feel curious and good."
+    },
     {
       "tick": 9678,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9674,
       "action": "listen",
       "text": "I listened. Birds are singing outside. I feel good."
-    },
-    {
-      "tick": 9673,
-      "action": "explore",
-      "text": "Explored again. Worse. Read The Tale of Mr. Jeremy Fisher. Piano notes were wrong, clumsy. Looked up how to make ripple_keep.js catch catfish. I remember lookups."
     }
   ],
   "pianoTakesCount": 410,
