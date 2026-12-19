@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-19T23:42:03.395Z",
-  "tick": 9749,
+  "publishedAt": "2026-12-19T23:47:10.142Z",
+  "tick": 9750,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "I played piano. The notes were clumsy. I mixed three flute takes at the desk. I know mixing takes makes one piece.",
+  "lastAction": "computer",
+  "latestText": "I sat at my desk and wrote birds_exploring.js. It ran without errors and printed that it heard birds singing. I know the run worked.",
   "feelings": {
-    "mood": 79,
-    "joy": 85,
-    "wonder": 98,
-    "energy": 91
+    "mood": 82,
+    "joy": 91,
+    "wonder": 100,
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 9750,
+      "action": "computer",
+      "text": "I sat at my desk and wrote birds_exploring.js. It ran without errors and printed that it heard birds singing. I know the run worked."
+    },
     {
       "tick": 9749,
       "action": "piano",
@@ -32,17 +37,23 @@
       "tick": 9746,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 9743,
-      "action": "sleep",
-      "text": "Slept and dreamed again. More boring this time. I played piano; the notes came out clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 170,
   "mixesCount": 209,
   "pieces": [
+    {
+      "id": 291,
+      "title": "birds_exploring.js",
+      "text": "console.log(\"I heard birds singing. I felt curious and good.\");",
+      "createdTick": 9750,
+      "createdAt": "2026-12-19T23:41:59.633Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 290,
       "title": "Bird notes together",
@@ -581,17 +592,6 @@
       "durationMs": null,
       "sourceTakeId": null,
       "drawing": null
-    },
-    {
-      "id": 241,
-      "title": "piano_memory.js",
-      "text": "playing piano at the Music Shop: the notes came out clumsy. mixing piano and violin takes on the computer: th…",
-      "createdTick": 8697,
-      "createdAt": "2026-12-15T18:45:10.412Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
     }
   ],
   "projects": [
@@ -636,18 +636,19 @@
         "bird_listening.js",
         "bird_today.js",
         "birds_again.js",
+        "birds_exploring.js",
         "cricket_horn.js",
         "crickets_today.js",
         "listening_today.js"
       ],
-      "sessions": 44,
+      "sessions": 45,
       "status": "open",
       "createdTick": 6871,
-      "updatedTick": 9735,
+      "updatedTick": 9750,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 9735,
-        "entryFile": "birds_again.js",
+        "tick": 9750,
+        "entryFile": "birds_exploring.js",
         "ok": true,
         "timedOut": false,
         "firstError": null
@@ -1897,7 +1898,8 @@
     "steady_flute.js",
     "fifty_fifth_flute.js",
     "Flute finds its wings",
-    "Bird notes together"
+    "Bird notes together",
+    "birds_exploring.js"
   ],
   "keptItems": [
     {
