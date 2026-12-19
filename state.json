@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-19T12:52:20.181Z",
-  "tick": 9633,
+  "publishedAt": "2026-12-19T12:57:30.068Z",
+  "tick": 9634,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Sat watching. Exploring again: more boring. Played piano in Music Shop; sounded wrong, clumsy. Photographed piano; kept photo. Repeated computer lookups stay in memory.",
   "feelings": {
-    "mood": 72,
-    "joy": 77,
-    "wonder": 80,
-    "energy": 100
+    "mood": 70,
+    "joy": 83,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9634,
+      "action": "explore",
+      "text": "Sat watching. Exploring again: more boring. Played piano in Music Shop; sounded wrong, clumsy. Photographed piano; kept photo. Repeated computer lookups stay in memory."
+    },
     {
       "tick": 9633,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9628,
       "action": "piano",
       "text": "The bell jingled. I played my piano. The notes sounded wrong and clumsy. I mixed three flute takes. I know repeated lookups stay in my memory."
-    },
-    {
-      "tick": 9627,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
@@ -2778,6 +2778,11 @@
       "name": "photo of the library — door open",
       "kind": "photo",
       "foundTick": 9610
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 9634
     }
   ],
   "couchSessions": [
