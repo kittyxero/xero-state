@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-19T13:43:40.084Z",
-  "tick": 9643,
+  "publishedAt": "2026-12-19T13:48:50.392Z",
+  "tick": 9644,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to the birds singing outside. I feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. It was more boring again. I played piano. The notes sounded clumsy. I know looking things up again helps me remember.",
   "feelings": {
-    "mood": 75,
-    "joy": 95,
-    "wonder": 100,
-    "energy": 80
+    "mood": 70,
+    "joy": 93,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9644,
+      "action": "sleep",
+      "text": "I slept and dreamed. It was more boring again. I played piano. The notes sounded clumsy. I know looking things up again helps me remember."
+    },
     {
       "tick": 9643,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 9638,
       "action": "sleep",
       "text": "Played piano at Music Shop. Notes were wrong and clumsy. Looked up a thing again; I knew it already. Slept and dreamed again. More boring."
-    },
-    {
-      "tick": 9637,
-      "action": "explore",
-      "text": "Explored again, more boring. Named Elm Row Row Where I Want More Bird Songs. Played piano in Music Shop; notes sounded wrong and clumsy. Repeated a computer lookup; I knew it already."
     }
   ],
   "pianoTakesCount": 410,
