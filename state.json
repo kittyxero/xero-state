@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-19T17:25:40.214Z",
-  "tick": 9681,
+  "publishedAt": "2026-12-19T17:30:50.078Z",
+  "tick": 9682,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested. Wound the clock. It shows the time. I know I remember things I look up again. My piano notes come out clumsy.",
+  "lastAction": "explore",
+  "latestText": "Explored again. Sat by the pond and watched. Took a photo and kept it. I liked exploring less this time.",
   "feelings": {
-    "mood": 83,
+    "mood": 80,
     "joy": 100,
-    "wonder": 94,
-    "energy": 99
+    "wonder": 100,
+    "energy": 85
   },
   "recentDiary": [
+    {
+      "tick": 9682,
+      "action": "explore",
+      "text": "Explored again. Sat by the pond and watched. Took a photo and kept it. I liked exploring less this time."
+    },
     {
       "tick": 9681,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 9678,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 9675,
-      "action": "sleep",
-      "text": "Slept and dreamed again. More boring this time. Played my piano. The notes sounded wrong and clumsy. I know I remember repeated computer lookups."
     }
   ],
   "pianoTakesCount": 410,
@@ -2791,6 +2791,11 @@
       "name": "catfish",
       "kind": "fish",
       "foundTick": 9660
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 9682
     }
   ],
   "couchSessions": [
