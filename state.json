@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-19T00:15:13.111Z",
-  "tick": 9494,
+  "publishedAt": "2026-12-19T00:20:19.953Z",
+  "tick": 9495,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "I went in. The bell jingled. Played 18 cello notes in 17 seconds. Wrong and clumsy. Kept trying. I remember things I look up again.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano notes. Wrong and clumsy. Looked up a thing again. I knew it already. Slept and dreamed. More boring this time.",
   "feelings": {
-    "mood": 77,
-    "joy": 82,
-    "wonder": 100,
-    "energy": 77
+    "mood": 71,
+    "joy": 80,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9495,
+      "action": "sleep",
+      "text": "Played piano notes. Wrong and clumsy. Looked up a thing again. I knew it already. Slept and dreamed. More boring this time."
+    },
     {
       "tick": 9494,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 9489,
       "action": "sleep",
       "text": "I slept and dreamed. I played piano in the Music Shop; the notes were wrong and clumsy. I learned I remember things I look up again. More boring this time."
-    },
-    {
-      "tick": 9488,
-      "action": "listen",
-      "text": "I listened. Birds are singing outside. I feel good."
     }
   ],
   "pianoTakesCount": 410,
