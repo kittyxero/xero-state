@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-19T10:02:30.292Z",
-  "tick": 9603,
+  "publishedAt": "2026-12-19T10:07:40.177Z",
+  "tick": 9604,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Explored again. I liked it less. Fished at the pond. Caught a small bass and kept it. This was my 167th time.",
   "feelings": {
-    "mood": 76,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 74,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9604,
+      "action": "explore",
+      "text": "Explored again. I liked it less. Fished at the pond. Caught a small bass and kept it. This was my 167th time."
+    },
     {
       "tick": 9603,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9598,
       "action": "piano",
       "text": "Played my piano. The notes sounded clumsy. Mixed my cello take and two flute takes into one piece. I know mixing takes makes one piece."
-    },
-    {
-      "tick": 9597,
-      "action": "rest",
-      "text": "Rested. Wound the clock. Played my piano at the Music Shop. The notes sounded clumsy. I know sixteen flute notes can make a song."
     }
   ],
   "pianoTakesCount": 410,
@@ -2767,6 +2767,11 @@
       "name": "catfish",
       "kind": "fish",
       "foundTick": 9576
+    },
+    {
+      "name": "small bass",
+      "kind": "fish",
+      "foundTick": 9604
     }
   ],
   "couchSessions": [
