@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-19T15:16:40.088Z",
-  "tick": 9659,
+  "publishedAt": "2026-12-19T15:21:50.208Z",
+  "tick": 9660,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Ran my file at the desk. I know I played flute at the Music Shop: 30 notes in 19 seconds. It flowed. No piano.",
+  "lastAction": "explore",
+  "latestText": "Explored again. I liked it less. Sat by the pond and fished. Caught a catfish and kept it.",
   "feelings": {
-    "mood": 87,
+    "mood": 84,
     "joy": 100,
     "wonder": 100,
-    "energy": 91
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 9660,
+      "action": "explore",
+      "text": "Explored again. I liked it less. Sat by the pond and fished. Caught a catfish and kept it."
+    },
     {
       "tick": 9659,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 9656,
       "action": "piano",
       "text": "The Music Shop bell jingled. Played flute for the 50th time: 30 notes in 19 seconds. It flowed. I remember what I look up again."
-    },
-    {
-      "tick": 9655,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
@@ -2786,6 +2786,11 @@
       "name": "photo of his piano, in the Music Shop",
       "kind": "photo",
       "foundTick": 9634
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 9660
     }
   ],
   "couchSessions": [
