@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T09:14:30.193Z",
-  "tick": 9848,
+  "publishedAt": "2026-12-20T09:19:40.084Z",
+  "tick": 9849,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I do not know how I feel yet.",
+  "lastAction": "computer",
+  "latestText": "Used computer. Made Little Dream Picture Wheel. Ran wheel.js without errors. I know I remember things I look up again.",
   "feelings": {
-    "mood": 67,
-    "joy": 81,
-    "wonder": 80,
-    "energy": 100
+    "mood": 71,
+    "joy": 87,
+    "wonder": 93,
+    "energy": 92
   },
   "recentDiary": [
+    {
+      "tick": 9849,
+      "action": "computer",
+      "text": "Used computer. Made Little Dream Picture Wheel. Ran wheel.js without errors. I know I remember things I look up again."
+    },
     {
       "tick": 9848,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 9843,
       "action": "explore",
       "text": "I went exploring. I feel okay. I think I like it a little less when I explore again."
-    },
-    {
-      "tick": 9842,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 176,
   "mixesCount": 212,
   "pieces": [
+    {
+      "id": 296,
+      "title": "Little Dream Picture Wheel",
+      "text": "I made Little Dream Picture Wheel for my bedroom. I dreamed again. It felt more boring this time.",
+      "createdTick": 9849,
+      "createdAt": "2026-12-20T09:14:29.888Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 295,
       "title": "Flute notes in a row",
@@ -581,17 +592,6 @@
       "durationMs": null,
       "sourceTakeId": null,
       "drawing": null
-    },
-    {
-      "id": 246,
-      "title": "A little glow",
-      "text": "A mix of three flute takes. 71 notes over about 24 seconds.",
-      "createdTick": 8811,
-      "createdAt": "2026-12-16T04:53:50.441Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
     }
   ],
   "projects": [
@@ -671,6 +671,27 @@
       "lastRun": {
         "tick": 9667,
         "entryFile": "ripple_keep.js",
+        "ok": true,
+        "timedOut": false,
+        "firstError": null
+      }
+    },
+    {
+      "id": 4,
+      "slug": "little-dream-picture-wheel",
+      "title": "Little Dream Picture Wheel",
+      "language": "node",
+      "files": [
+        "wheel.js"
+      ],
+      "sessions": 1,
+      "status": "open",
+      "createdTick": 9849,
+      "updatedTick": 9849,
+      "lastAction": "started",
+      "lastRun": {
+        "tick": 9849,
+        "entryFile": "wheel.js",
         "ok": true,
         "timedOut": false,
         "firstError": null
@@ -1904,7 +1925,8 @@
     "The flute keeps going",
     "Three more flute lines",
     "crickets_again.js",
-    "Flute notes in a row"
+    "Flute notes in a row",
+    "Little Dream Picture Wheel"
   ],
   "keptItems": [
     {
