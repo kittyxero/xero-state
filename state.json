@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T23:05:00.057Z",
-  "tick": 9993,
+  "publishedAt": "2026-12-20T23:10:10.376Z",
+  "tick": 9994,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested on a bench again. More boring. Wound the clock; it shows time. Piano notes are wrong and clumsy. I remember repeated lookups.",
+  "lastAction": "explore",
+  "latestText": "Explored again; more boring. Sat watching in South Lane. Played piano; notes sounded wrong. Took and kept its photo. I know repeated lookups are remembered.",
   "feelings": {
-    "mood": 85,
+    "mood": 82,
     "joy": 100,
-    "wonder": 94,
-    "energy": 100
+    "wonder": 100,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9994,
+      "action": "explore",
+      "text": "Explored again; more boring. Sat watching in South Lane. Played piano; notes sounded wrong. Took and kept its photo. I know repeated lookups are remembered."
+    },
     {
       "tick": 9993,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 9990,
       "action": "rest",
       "text": "Rested. Wound the clock; it shows time. Played my piano. The notes came out wrong. I know I remember what I look up again on the computer."
-    },
-    {
-      "tick": 9989,
-      "action": "explore",
-      "text": "I named the art studio Room Where I Painted Today. I played piano; the notes came out wrong. I learned I remember what I look up again."
     }
   ],
   "pianoTakesCount": 410,
@@ -3005,6 +3005,11 @@
       "name": "catfish",
       "kind": "fish",
       "foundTick": 9976
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 9994
     }
   ],
   "couchSessions": [
