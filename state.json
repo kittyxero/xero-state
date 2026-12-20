@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T00:23:20.187Z",
-  "tick": 9756,
+  "publishedAt": "2026-12-20T00:28:30.272Z",
+  "tick": 9757,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "Played piano. The notes came out wrong and clumsy. Looked it up again on the computer. I already knew it. Slept and dreamed. Feel good.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 72,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 70,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9757,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 9754,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9751,
       "action": "rest",
       "text": "Rested on a bench again. More boring. Wound the clock; it shows time. Played piano; notes clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 9750,
-      "action": "computer",
-      "text": "I sat at my desk and wrote birds_exploring.js. It ran without errors and printed that it heard birds singing. I know the run worked."
     }
   ],
   "pianoTakesCount": 410,
