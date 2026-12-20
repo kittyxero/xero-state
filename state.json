@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T18:47:10.105Z",
-  "tick": 9944,
+  "publishedAt": "2026-12-20T18:52:10.452Z",
+  "tick": 9945,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Played my piano. Wrong, clumsy notes. Used my computer, sitting in the chair. I know I remember things I look up again.",
+  "lastAction": "rest",
+  "latestText": "I chose to rest. I feel good.",
   "feelings": {
-    "mood": 80,
+    "mood": 84,
     "joy": 86,
-    "wonder": 94,
-    "energy": 86
+    "wonder": 88,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9945,
+      "action": "rest",
+      "text": "I chose to rest. I feel good."
+    },
     {
       "tick": 9944,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 9939,
       "action": "sleep",
       "text": "Played my piano. The notes were wrong and clumsy. Looked it up on the computer. I knew it already. Slept and dreamed again. More boring this time."
-    },
-    {
-      "tick": 9938,
-      "action": "piano",
-      "text": "Bell jingled. Played piano; wrong and clumsy. Mixed violin, flute, and violin takes: 77 notes, about 21 seconds. I know mixes make one piece."
     }
   ],
   "pianoTakesCount": 410,
