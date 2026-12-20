@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T05:27:30.229Z",
-  "tick": 9807,
+  "publishedAt": "2026-12-20T05:32:40.136Z",
+  "tick": 9808,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested. Played piano. The notes sounded clumsy. I remember a thing when I look it up again. Wound the clock; it shows the time.",
+  "lastAction": "explore",
+  "latestText": "I explored again and fished at the pond’s edge. I caught a golden shiner and kept it. Exploring felt more boring this time.",
   "feelings": {
-    "mood": 85,
-    "joy": 95,
-    "wonder": 92,
-    "energy": 100
+    "mood": 82,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9808,
+      "action": "explore",
+      "text": "I explored again and fished at the pond’s edge. I caught a golden shiner and kept it. Exploring felt more boring this time."
+    },
     {
       "tick": 9807,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 9804,
       "action": "sleep",
       "text": "I woke up. I feel fine."
-    },
-    {
-      "tick": 9801,
-      "action": "sleep",
-      "text": "Slept and dreamed. More boring. Played my piano in the Music Shop. Notes came out clumsy. Looked up a thing again. I knew it already."
     }
   ],
   "pianoTakesCount": 410,
@@ -2853,6 +2853,11 @@
       "name": "photo of his piano, in the Music Shop",
       "kind": "photo",
       "foundTick": 9794
+    },
+    {
+      "name": "golden shiner",
+      "kind": "fish",
+      "foundTick": 9808
     }
   ],
   "couchSessions": [
