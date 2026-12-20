@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T14:34:30.458Z",
-  "tick": 9899,
+  "publishedAt": "2026-12-20T14:39:40.318Z",
+  "tick": 9900,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went out to explore. Birds are singing. I feel curious and good.",
+  "lastAction": "rest",
+  "latestText": "I rested. I wound the clock. It is running and shows the time of day. I feel good.",
   "feelings": {
-    "mood": 78,
+    "mood": 81,
     "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "wonder": 93,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9900,
+      "action": "rest",
+      "text": "I rested. I wound the clock. It is running and shows the time of day. I feel good."
+    },
     {
       "tick": 9899,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 9894,
       "action": "make",
       "text": "Painted a few lines. Played piano; it sounded wrong and clumsy. Wrote Birds sang today on my chalkboard. I remember things I look up again."
-    },
-    {
-      "tick": 9893,
-      "action": "explore",
-      "text": "Played piano. The notes sounded wrong and clumsy. I know I remember things I look up again. I named Elm Row Row Where the Birds Sang Today."
     }
   ],
   "pianoTakesCount": 410,
