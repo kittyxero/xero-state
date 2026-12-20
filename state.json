@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T23:41:10.405Z",
-  "tick": 10000,
+  "publishedAt": "2026-12-20T23:46:20.087Z",
+  "tick": 10001,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I chose to listen. I feel good. I am curious.",
+  "lastAction": "rest",
+  "latestText": "I rested. I feel good. I still have plenty of energy.",
   "feelings": {
-    "mood": 82,
+    "mood": 85,
     "joy": 97,
-    "wonder": 100,
-    "energy": 80
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10001,
+      "action": "rest",
+      "text": "I rested. I feel good. I still have plenty of energy."
+    },
     {
       "tick": 10000,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 9995,
       "action": "sleep",
       "text": "Slept and dreamed. I played piano; the notes came out wrong and clumsy. I learned that I remember things I look up again."
-    },
-    {
-      "tick": 9994,
-      "action": "explore",
-      "text": "Explored again; more boring. Sat watching in South Lane. Played piano; notes sounded wrong. Took and kept its photo. I know repeated lookups are remembered."
     }
   ],
   "pianoTakesCount": 410,
