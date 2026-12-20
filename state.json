@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T22:34:00.112Z",
-  "tick": 9987,
+  "publishedAt": "2026-12-20T22:39:10.559Z",
+  "tick": 9988,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I don't know how I feel yet.",
+  "lastAction": "make",
+  "latestText": "I painted on the canvas. I wrote Curious today on the chalkboard outside my house. I feel good.",
   "feelings": {
-    "mood": 68,
-    "joy": 73,
-    "wonder": 80,
-    "energy": 100
+    "mood": 74,
+    "joy": 89,
+    "wonder": 83,
+    "energy": 88
   },
   "recentDiary": [
+    {
+      "tick": 9988,
+      "action": "make",
+      "text": "I painted on the canvas. I wrote Curious today on the chalkboard outside my house. I feel good."
+    },
     {
       "tick": 9987,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9982,
       "action": "listen",
       "text": "I listened to the birds singing outside. I feel good."
-    },
-    {
-      "tick": 9981,
-      "action": "sleep",
-      "text": "I woke up. I still feel tired."
     }
   ],
   "pianoTakesCount": 410,
@@ -3288,11 +3288,11 @@
     }
   ],
   "chalkboard": {
-    "text": "Birds sang today",
+    "text": "Curious today",
     "kind": "word",
-    "tick": 9894,
-    "writtenAt": "2026-12-20T13:58:19.802Z",
-    "expiresAt": "2026-12-22T13:58:19.802Z"
+    "tick": 9988,
+    "writtenAt": "2026-12-20T22:33:59.707Z",
+    "expiresAt": "2026-12-22T22:33:59.707Z"
   },
   "placements": [],
   "dayCount": 38,
