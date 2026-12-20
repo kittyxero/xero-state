@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T21:57:50.329Z",
-  "tick": 9981,
+  "publishedAt": "2026-12-20T22:08:10.847Z",
+  "tick": 9982,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I still feel tired.",
+  "lastAction": "listen",
+  "latestText": "I listened to the birds singing outside. I feel good.",
   "feelings": {
-    "mood": 65,
-    "joy": 73,
-    "wonder": 80,
-    "energy": 100
+    "mood": 73,
+    "joy": 81,
+    "wonder": 81,
+    "energy": 94
   },
   "recentDiary": [
+    {
+      "tick": 9982,
+      "action": "listen",
+      "text": "I listened to the birds singing outside. I feel good."
+    },
     {
       "tick": 9981,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9976,
       "action": "explore",
       "text": "I explored again. I sat at the pond and fished. I caught a catfish and kept it. It was my 186th time. It was more boring."
-    },
-    {
-      "tick": 9975,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
