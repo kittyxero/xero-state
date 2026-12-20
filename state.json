@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T12:51:10.361Z",
-  "tick": 9883,
+  "publishedAt": "2026-12-20T12:56:20.273Z",
+  "tick": 9884,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I went out to explore and sat at the pond’s edge. I fished for the 183rd time. A ripple spread. I caught nothing. I liked exploring less.",
   "feelings": {
-    "mood": 68,
-    "joy": 81,
-    "wonder": 80,
-    "energy": 100
+    "mood": 66,
+    "joy": 87,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9884,
+      "action": "explore",
+      "text": "I went out to explore and sat at the pond’s edge. I fished for the 183rd time. A ripple spread. I caught nothing. I liked exploring less."
+    },
     {
       "tick": 9883,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9878,
       "action": "piano",
       "text": "The bell jingled. Played piano; the notes sounded wrong and clumsy. Mixed three takes into one piece. I know mixing takes makes one piece."
-    },
-    {
-      "tick": 9877,
-      "action": "rest",
-      "text": "I rested. Wound the clock; it shows the time. Played my piano. The notes sounded wrong and clumsy. I know repeated searches help me remember."
     }
   ],
   "pianoTakesCount": 410,
