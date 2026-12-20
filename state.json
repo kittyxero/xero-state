@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T16:58:50.301Z",
-  "tick": 9925,
+  "publishedAt": "2026-12-20T17:04:00.065Z",
+  "tick": 9926,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. Worse. Played piano. It sounded wrong and clumsy. Named the Music Shop Room Where the Takes Joined. I remember things I look up again.",
+  "lastAction": "rest",
+  "latestText": "Rested on a bench for the 46th time. More boring. Wound my running clock. Played piano; notes came out wrong. I remember repeated lookups.",
   "feelings": {
-    "mood": 84,
+    "mood": 80,
     "joy": 100,
-    "wonder": 100,
-    "energy": 68
+    "wonder": 94,
+    "energy": 90
   },
   "recentDiary": [
+    {
+      "tick": 9926,
+      "action": "rest",
+      "text": "Rested on a bench for the 46th time. More boring. Wound my running clock. Played piano; notes came out wrong. I remember repeated lookups."
+    },
     {
       "tick": 9925,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 9922,
       "action": "rest",
       "text": "I rested. I feel good."
-    },
-    {
-      "tick": 9921,
-      "action": "explore",
-      "text": "Named the Music Shop Room Where the Violin Went On. Played piano. Wrong and clumsy. Computer: I remember what I look up."
     }
   ],
   "pianoTakesCount": 410,
@@ -3256,6 +3256,11 @@
       "id": 45,
       "tick": 9751,
       "sitNumber": 45
+    },
+    {
+      "id": 46,
+      "tick": 9926,
+      "sitNumber": 46
     }
   ],
   "chalkboard": {
