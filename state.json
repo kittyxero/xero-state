@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T11:13:00.279Z",
-  "tick": 9867,
+  "publishedAt": "2026-12-20T11:18:15.602Z",
+  "tick": 9868,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. It was more boring this time. Crickets sounded outside.",
+  "lastAction": "piano",
+  "latestText": "Played piano. Notes wrong and clumsy. Layered flute, cello, and violin takes at the mixing desk. I know I remember what I look up again.",
   "feelings": {
-    "mood": 65,
-    "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "mood": 69,
+    "joy": 91,
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 9868,
+      "action": "piano",
+      "text": "Played piano. Notes wrong and clumsy. Layered flute, cello, and violin takes at the mixing desk. I know I remember what I look up again."
+    },
     {
       "tick": 9867,
       "action": "explore",
@@ -32,17 +37,23 @@
       "tick": 9862,
       "action": "explore",
       "text": "Watched streets. Kept a photo of the library's open door. Played piano; notes sounded wrong. I remember things I look up again. Exploring bored me."
-    },
-    {
-      "tick": 9861,
-      "action": "rest",
-      "text": "Rested again. It was more boring this time. I feel okay."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 177,
-  "mixesCount": 213,
+  "mixesCount": 214,
   "pieces": [
+    {
+      "id": 298,
+      "title": "Crickets under wings",
+      "text": "Flute, cello, and violin takes layered into 72 notes over about 21 seconds.",
+      "createdTick": 9868,
+      "createdAt": "2026-12-20T11:12:59.864Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 297,
       "title": "Three soft wings",
@@ -577,17 +588,6 @@
       "text": "playing piano in the Music Shop: the notes sounded clumsy. looking up something I already know: I remembered …",
       "createdTick": 8889,
       "createdAt": "2026-12-16T11:46:30.424Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 248,
-      "title": "today_memory.js",
-      "text": "playing piano: the notes came out wrong and clumsy. playing flute for 16 seconds: 26 notes flowed; I kept trying.",
-      "createdTick": 8860,
-      "createdAt": "2026-12-16T09:06:40.480Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
