@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T15:41:20.333Z",
-  "tick": 9911,
+  "publishedAt": "2026-12-20T15:46:30.323Z",
+  "tick": 9912,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I sat at the pond’s edge and fished. I caught a golden shiner and kept it. I feel curious.",
   "feelings": {
-    "mood": 71,
-    "joy": 77,
-    "wonder": 79,
-    "energy": 100
+    "mood": 76,
+    "joy": 83,
+    "wonder": 96,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9912,
+      "action": "explore",
+      "text": "I sat at the pond’s edge and fished. I caught a golden shiner and kept it. I feel curious."
+    },
     {
       "tick": 9911,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9906,
       "action": "explore",
       "text": "Sat watching town streets. Took a pond photo; kept it. Played piano; it sounded wrong and clumsy. I know I remember what I look up again."
-    },
-    {
-      "tick": 9905,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
@@ -2956,6 +2956,11 @@
       "name": "photo of the pond in the center of town",
       "kind": "photo",
       "foundTick": 9906
+    },
+    {
+      "name": "golden shiner",
+      "kind": "fish",
+      "foundTick": 9912
     }
   ],
   "couchSessions": [
