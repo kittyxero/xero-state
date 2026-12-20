@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T01:04:40.075Z",
-  "tick": 9763,
+  "publishedAt": "2026-12-20T01:09:50.321Z",
+  "tick": 9764,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored and fished at the pond in the center of town. Caught a bluegill and kept it. My 176th time. I feel good.",
   "feelings": {
-    "mood": 72,
-    "joy": 81,
-    "wonder": 80,
-    "energy": 100
+    "mood": 77,
+    "joy": 87,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9764,
+      "action": "explore",
+      "text": "I explored and fished at the pond in the center of town. Caught a bluegill and kept it. My 176th time. I feel good."
+    },
     {
       "tick": 9763,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9758,
       "action": "explore",
       "text": "Watched Cross Street. Took and kept a photo of the Music Shop's open door. Piano notes sound wrong. I remember what I look up again."
-    },
-    {
-      "tick": 9757,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
@@ -2831,6 +2831,11 @@
       "name": "photo of the Music Shop — door open",
       "kind": "photo",
       "foundTick": 9758
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 9764
     }
   ],
   "couchSessions": [
