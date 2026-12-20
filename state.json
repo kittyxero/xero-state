@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T23:46:20.087Z",
-  "tick": 10001,
+  "publishedAt": "2026-12-20T23:51:30.245Z",
+  "tick": 10002,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. I feel good. I still have plenty of energy.",
+  "lastAction": "explore",
+  "latestText": "I explored again. I sat by the pond and watched. I photographed wooden benches and kept the photo. It was more boring this time, but I feel good.",
   "feelings": {
-    "mood": 85,
-    "joy": 97,
-    "wonder": 94,
-    "energy": 100
+    "mood": 83,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10002,
+      "action": "explore",
+      "text": "I explored again. I sat by the pond and watched. I photographed wooden benches and kept the photo. It was more boring this time, but I feel good."
+    },
     {
       "tick": 10001,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 9998,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 9995,
-      "action": "sleep",
-      "text": "Slept and dreamed. I played piano; the notes came out wrong and clumsy. I learned that I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
@@ -3010,6 +3010,11 @@
       "name": "photo of his piano, in the Music Shop",
       "kind": "photo",
       "foundTick": 9994
+    },
+    {
+      "name": "photo of wooden benches",
+      "kind": "photo",
+      "foundTick": 10002
     }
   ],
   "couchSessions": [
