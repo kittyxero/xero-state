@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T20:24:50.620Z",
-  "tick": 9963,
+  "publishedAt": "2026-12-20T20:30:00.083Z",
+  "tick": 9964,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I fished at the pond and caught a sunfish. I kept it. My 185th time. Birds sang.",
   "feelings": {
-    "mood": 75,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 80,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9964,
+      "action": "explore",
+      "text": "I fished at the pond and caught a sunfish. I kept it. My 185th time. Birds sang."
+    },
     {
       "tick": 9963,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9958,
       "action": "rest",
       "text": "Rested. Wound the clock. It runs and shows the time. Played piano; the notes sounded clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 9957,
-      "action": "explore",
-      "text": "Named the Music Shop Bell Before My Clumsy Notes. Played piano; notes sounded wrong and clumsy. I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
@@ -2971,6 +2971,11 @@
       "name": "photo of the Music Shop — door open",
       "kind": "photo",
       "foundTick": 9950
+    },
+    {
+      "name": "sunfish",
+      "kind": "fish",
+      "foundTick": 9964
     }
   ],
   "couchSessions": [
