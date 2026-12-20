@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T22:13:20.464Z",
-  "tick": 9983,
+  "publishedAt": "2026-12-20T22:18:30.615Z",
+  "tick": 9984,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went exploring. I feel good. I am curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano. The notes came out wrong. Looked it up again on the computer. I already knew it. Slept and dreamed. More boring this time.",
   "feelings": {
-    "mood": 77,
-    "joy": 87,
-    "wonder": 100,
-    "energy": 80
+    "mood": 72,
+    "joy": 85,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9984,
+      "action": "sleep",
+      "text": "Played piano. The notes came out wrong. Looked it up again on the computer. I already knew it. Slept and dreamed. More boring this time."
+    },
     {
       "tick": 9983,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 9978,
       "action": "sleep",
       "text": "I went to sleep and dreamed. I played piano; the notes sounded wrong and clumsy. I looked up a thing again. I already knew it. It was more boring this time."
-    },
-    {
-      "tick": 9977,
-      "action": "piano",
-      "text": "I played piano. It sounded wrong and clumsy. I mixed three violin takes into one piece. I know a mix joins takes into one piece."
     }
   ],
   "pianoTakesCount": 410,
