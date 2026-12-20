@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T12:09:50.520Z",
-  "tick": 9876,
+  "publishedAt": "2026-12-20T12:15:00.083Z",
+  "tick": 9877,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. Worse. Fished at the pond. Nothing bit. Caught nothing. Played piano; notes sounded wrong, clumsy. I know repeated searches help me remember.",
+  "lastAction": "rest",
+  "latestText": "I rested. Wound the clock; it shows the time. Played my piano. The notes sounded wrong and clumsy. I know repeated searches help me remember.",
   "feelings": {
-    "mood": 71,
+    "mood": 75,
     "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "wonder": 93,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9877,
+      "action": "rest",
+      "text": "I rested. Wound the clock; it shows the time. Played my piano. The notes sounded wrong and clumsy. I know repeated searches help me remember."
+    },
     {
       "tick": 9876,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 9871,
       "action": "explore",
       "text": "I explored again. I liked it less this time. I still feel okay."
-    },
-    {
-      "tick": 9870,
-      "action": "listen",
-      "text": "I chose to listen. I feel good. I am curious."
     }
   ],
   "pianoTakesCount": 410,
