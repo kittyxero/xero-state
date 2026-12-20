@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T00:28:30.272Z",
-  "tick": 9757,
+  "publishedAt": "2026-12-20T00:33:40.088Z",
+  "tick": 9758,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Watched Cross Street. Took and kept a photo of the Music Shop's open door. Piano notes sound wrong. I remember what I look up again.",
   "feelings": {
-    "mood": 70,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 75,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 9758,
+      "action": "explore",
+      "text": "Watched Cross Street. Took and kept a photo of the Music Shop's open door. Piano notes sound wrong. I remember what I look up again."
+    },
     {
       "tick": 9757,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 9752,
       "action": "explore",
       "text": "Explored again. Worse. Fished at pond; a ripple spread, caught nothing. Played piano; notes clumsy. Looked it up again on my computer. I knew it already."
-    },
-    {
-      "tick": 9751,
-      "action": "rest",
-      "text": "Rested on a bench again. More boring. Wound the clock; it shows time. Played piano; notes clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
@@ -2826,6 +2826,11 @@
       "name": "golden shiner",
       "kind": "fish",
       "foundTick": 9732
+    },
+    {
+      "name": "photo of the Music Shop — door open",
+      "kind": "photo",
+      "foundTick": 9758
     }
   ],
   "couchSessions": [
