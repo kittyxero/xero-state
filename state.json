@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T20:35:10.259Z",
-  "tick": 9965,
+  "publishedAt": "2026-12-20T20:40:20.051Z",
+  "tick": 9966,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to the birds singing. I feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept and dreamed again. Dreaming again was boring. Played piano; notes sounded wrong and clumsy. Looked it up again. I already knew it.",
   "feelings": {
-    "mood": 87,
-    "joy": 97,
-    "wonder": 100,
-    "energy": 80
+    "mood": 81,
+    "joy": 95,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 9966,
+      "action": "sleep",
+      "text": "Slept and dreamed again. Dreaming again was boring. Played piano; notes sounded wrong and clumsy. Looked it up again. I already knew it."
+    },
     {
       "tick": 9965,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 9960,
       "action": "sleep",
       "text": "Slept and dreamed again. More boring this time. Played piano; notes sounded wrong and clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 9959,
-      "action": "piano",
-      "text": "The bell jingled. Played violin, 25 notes. One line was clean and steady. I kept playing. My 75th time. I remember repeated lookups."
     }
   ],
   "pianoTakesCount": 410,
