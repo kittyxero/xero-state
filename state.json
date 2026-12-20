@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-20T12:56:20.273Z",
-  "tick": 9884,
+  "publishedAt": "2026-12-20T13:01:33.925Z",
+  "tick": 9885,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went out to explore and sat at the pond’s edge. I fished for the 183rd time. A ripple spread. I caught nothing. I liked exploring less.",
+  "lastAction": "piano",
+  "latestText": "Bell jingled. Piano notes were wrong and clumsy. I mixed three takes on the computer. I know I remember things I look up again.",
   "feelings": {
-    "mood": 66,
-    "joy": 87,
-    "wonder": 97,
-    "energy": 86
+    "mood": 70,
+    "joy": 89,
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 9885,
+      "action": "piano",
+      "text": "Bell jingled. Piano notes were wrong and clumsy. I mixed three takes on the computer. I know I remember things I look up again."
+    },
     {
       "tick": 9884,
       "action": "explore",
@@ -32,17 +37,23 @@
       "tick": 9879,
       "action": "explore",
       "text": "Explored again. It was more boring this time. I am still curious."
-    },
-    {
-      "tick": 9878,
-      "action": "piano",
-      "text": "The bell jingled. Played piano; the notes sounded wrong and clumsy. Mixed three takes into one piece. I know mixing takes makes one piece."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 177,
-  "mixesCount": 215,
+  "mixesCount": 216,
   "pieces": [
+    {
+      "id": 300,
+      "title": "Ripple under wings",
+      "text": "Mixed flute take from tick 9825, violin take from tick 9860, and flute take from tick 9793. 74 notes over about 23 seconds.",
+      "createdTick": 9885,
+      "createdAt": "2026-12-20T12:56:19.883Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 299,
       "title": "A soft wing answers",
@@ -577,17 +588,6 @@
       "text": "waking up: rested. playing piano: the notes sounded clumsy. looking up a thing again: I remembered it already…",
       "createdTick": 8907,
       "createdAt": "2026-12-16T13:19:30.428Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 250,
-      "title": "Pond air",
-      "text": "Three flute takes mixed together. 70 notes over about 39 seconds.",
-      "createdTick": 8896,
-      "createdAt": "2026-12-16T12:22:40.503Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -1977,7 +1977,8 @@
     "crickets_again.js",
     "Flute notes in a row",
     "Little Dream Picture Wheel",
-    "A soft wing answers"
+    "A soft wing answers",
+    "Ripple under wings"
   ],
   "keptItems": [
     {
