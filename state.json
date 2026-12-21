@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T08:06:50.165Z",
-  "tick": 10095,
+  "publishedAt": "2026-12-21T08:11:53.683Z",
+  "tick": 10096,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. Passed Elm Row. I felt curious and glad. Crickets were sounding outside.",
+  "lastAction": "computer",
+  "latestText": "Sat at my desk computer again. Ran recent_explore.js for Piano memory. It printed that piano notes were wrong and clumsy. I know I remember lookups. More bored.",
   "feelings": {
-    "mood": 88,
-    "joy": 97,
+    "mood": 84,
+    "joy": 100,
     "wonder": 100,
-    "energy": 86
+    "energy": 78
   },
   "recentDiary": [
+    {
+      "tick": 10096,
+      "action": "computer",
+      "text": "Sat at my desk computer again. Ran recent_explore.js for Piano memory. It printed that piano notes were wrong and clumsy. I know I remember lookups. More bored."
+    },
     {
       "tick": 10095,
       "action": "explore",
@@ -32,17 +37,23 @@
       "tick": 10092,
       "action": "computer",
       "text": "I played my piano. The notes were wrong and clumsy. I used the computer at my desk. I know I remember things I look up again. Curious."
-    },
-    {
-      "tick": 10091,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 185,
   "mixesCount": 229,
   "pieces": [
+    {
+      "id": 315,
+      "title": "recent_explore.js",
+      "text": "exploring past Elm Row: curious and glad. hearing crickets outside: curious. playing piano: the notes were wr…",
+      "createdTick": 10096,
+      "createdAt": "2026-12-21T08:06:49.772Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 314,
       "title": "The new violin notes meet",
@@ -581,17 +592,6 @@
       "durationMs": null,
       "sourceTakeId": null,
       "drawing": null
-    },
-    {
-      "id": 265,
-      "title": "music_today.js",
-      "text": "Piano memory code.",
-      "createdTick": 9312,
-      "createdAt": "2026-12-18T04:52:30.418Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
     }
   ],
   "projects": [
@@ -610,6 +610,7 @@
         "piano_note.js",
         "piano_today.js",
         "recent_day.js",
+        "recent_explore.js",
         "recent_mix.js",
         "recent_notes.txt",
         "steady_flute.js",
@@ -618,14 +619,14 @@
         "violin_today.js",
         "violin_try.js"
       ],
-      "sessions": 235,
+      "sessions": 236,
       "status": "open",
       "createdTick": 5365,
-      "updatedTick": 10052,
+      "updatedTick": 10096,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 10052,
-        "entryFile": "latest_try.js",
+        "tick": 10096,
+        "entryFile": "recent_explore.js",
         "ok": true,
         "timedOut": false,
         "firstError": null
@@ -2016,7 +2017,8 @@
     "Four violin tries",
     "The last notes meet",
     "The new notes overlap",
-    "The new violin notes meet"
+    "The new violin notes meet",
+    "recent_explore.js"
   ],
   "keptItems": [
     {
