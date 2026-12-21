@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T18:04:13.517Z",
-  "tick": 10205,
+  "publishedAt": "2026-12-21T18:09:20.123Z",
+  "tick": 10206,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "The shop bell jingled. I played 27 violin notes in about 17 seconds. It flowed phrase after phrase. This was my 83rd time.",
+  "lastAction": "explore",
+  "latestText": "Watched the dirt plot off Main Street. Took and kept a photo of Main Street. Played piano; notes sounded wrong. I remember things I look up again.",
   "feelings": {
-    "mood": 70,
-    "joy": 95,
-    "wonder": 93,
-    "energy": 91
+    "mood": 75,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 10206,
+      "action": "explore",
+      "text": "Watched the dirt plot off Main Street. Took and kept a photo of Main Street. Played piano; notes sounded wrong. I remember things I look up again."
+    },
     {
       "tick": 10205,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 10200,
       "action": "piano",
       "text": "I played 16 violin notes for 15 seconds. Wrong and clumsy. I kept trying. I remember things I look up again."
-    },
-    {
-      "tick": 10199,
-      "action": "computer",
-      "text": "Used the computer at my desk. I made The Open Work Shed. It ran without errors. I know the shed door is open. Curious and good."
     }
   ],
   "pianoTakesCount": 410,
@@ -3153,6 +3153,11 @@
       "name": "sunfish",
       "kind": "fish",
       "foundTick": 10172
+    },
+    {
+      "name": "photo of Main Street",
+      "kind": "photo",
+      "foundTick": 10206
     }
   ],
   "couchSessions": [
