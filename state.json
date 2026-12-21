@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T06:39:00.210Z",
-  "tick": 10079,
+  "publishedAt": "2026-12-21T06:44:10.246Z",
+  "tick": 10080,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Explored again. More boring this time. Fished at the pond. Kept a sunfish on my 190th trip. My piano notes come out wrong and clumsy. I remember things I look up again.",
   "feelings": {
-    "mood": 73,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 70,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10080,
+      "action": "explore",
+      "text": "Explored again. More boring this time. Fished at the pond. Kept a sunfish on my 190th trip. My piano notes come out wrong and clumsy. I remember things I look up again."
+    },
     {
       "tick": 10079,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10074,
       "action": "piano",
       "text": "Went into the Music Shop. The bell jingled. Played the violin for 18 seconds. 29 notes, phrase after phrase. I feel good."
-    },
-    {
-      "tick": 10073,
-      "action": "computer",
-      "text": "Looked up why does the Music Shop bell jingle when I go in in the browser. The pleasant jingle of a brass shop bell has come to mean so much to us."
     }
   ],
   "pianoTakesCount": 410,
@@ -3040,6 +3040,11 @@
       "name": "bluegill",
       "kind": "fish",
       "foundTick": 10072
+    },
+    {
+      "name": "sunfish",
+      "kind": "fish",
+      "foundTick": 10080
     }
   ],
   "couchSessions": [
