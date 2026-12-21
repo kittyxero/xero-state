@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T05:57:40.039Z",
-  "tick": 10071,
+  "publishedAt": "2026-12-21T06:02:50.252Z",
+  "tick": 10072,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Fished at the pond. Caught a bluegill and kept it. Looked up why the Music Shop bell jingles. I know I remember lookups.",
   "feelings": {
-    "mood": 72,
-    "joy": 78,
-    "wonder": 80,
-    "energy": 100
+    "mood": 77,
+    "joy": 84,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10072,
+      "action": "explore",
+      "text": "Fished at the pond. Caught a bluegill and kept it. Looked up why the Music Shop bell jingles. I know I remember lookups."
+    },
     {
       "tick": 10071,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10066,
       "action": "explore",
       "text": "Sat and watched town streets. Played piano in the Music Shop. Notes were wrong and clumsy. Took and kept its photo. I remember computer lookups."
-    },
-    {
-      "tick": 10065,
-      "action": "piano",
-      "text": "Went in. Played my piano; the notes came out wrong and clumsy. I know I remember lookups. Mixed three violin takes into one piece."
     }
   ],
   "pianoTakesCount": 410,
@@ -3035,6 +3035,11 @@
       "name": "photo of his piano, in the Music Shop",
       "kind": "photo",
       "foundTick": 10066
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 10072
     }
   ],
   "couchSessions": [
