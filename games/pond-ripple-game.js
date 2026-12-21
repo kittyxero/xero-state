@@ -1,56 +1,106 @@
 const screen = document.getElementById("screen");
 const ctx = screen.getContext("2d");
 const ripples = [];
-let mothX = screen.width / 2;
-let mothY = screen.height / 2;
+const moth = { x: screen.width / 2, y: screen.height * 0.72 };
+let frame = 0;
+
+function drawMoth() {
+  ctx.save();
+  ctx.translate(moth.x, moth.y);
+
+  ctx.fillStyle = "#8197a5";
+  ctx.beginPath();
+  ctx.ellipse(-11, 0, 9, 13, -0.45, 0, Math.PI * 2);
+  ctx.ellipse(11, 0, 9, 13, 0.45, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.fillStyle = "#aab9c5";
+  ctx.beginPath();
+  ctx.ellipse(0, 2, 11, 10, 0, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.beginPath();
+  ctx.moveTo(-7, -5);
+  ctx.lineTo(-8, -16);
+  ctx.lineTo(0, -8);
+  ctx.moveTo(7, -5);
+  ctx.lineTo(8, -16);
+  ctx.lineTo(0, -8);
+  ctx.fill();
+
+  ctx.strokeStyle = "#d7e4ed";
+  ctx.lineWidth = 1.5;
+  ctx.beginPath();
+  ctx.moveTo(-3, -8);
+  ctx.quadraticCurveTo(-8, -19, -11, -21);
+  ctx.moveTo(3, -8);
+  ctx.quadraticCurveTo(8, -19, 11, -21);
+  ctx.stroke();
+  ctx.fillStyle = "#e8f3ef";
+  ctx.globalAlpha = 0.8 + Math.sin(frame / 12) * 0.2;
+  ctx.beginPath();
+  ctx.arc(-11, -21, 2.5, 0, Math.PI * 2);
+  ctx.arc(11, -21, 2.5, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.restore();
+}
 
 function draw() {
   const w = screen.width;
   const h = screen.height;
+  frame++;
+
   ctx.fillStyle = "#172b35";
   ctx.fillRect(0, 0, w, h);
-
-  ctx.fillStyle = "#315968";
-  ctx.fillRect(0, h * 0.56, w, h * 0.44);
   ctx.fillStyle = "#d5e6df";
   ctx.font = "16px sans-serif";
   ctx.fillText("Pond at night", 16, 28);
   ctx.fillText("Arrow keys move. Space makes a ripple.", 16, 52);
+  ctx.fillText("I caught nothing. The water moved.", 16, 74);
+
+  ctx.fillStyle = "#315968";
+  ctx.fillRect(0, h * 0.56, w, h * 0.44);
+  ctx.strokeStyle = "rgba(180, 215, 207, 0.16)";
+  for (let y = h * 0.62; y < h; y += 24) {
+    ctx.beginPath();
+    for (let x = 0; x <= w; x += 8) {
+      const waveY = y + Math.sin(x / 28 + frame / 24 + y) * 2;
+      if (x === 0) ctx.moveTo(x, waveY);
+      else ctx.lineTo(x, waveY);
+    }
+    ctx.stroke();
+  }
 
   for (let i = ripples.length - 1; i >= 0; i--) {
     const ripple = ripples[i];
+    const alpha = Math.max(0, 1 - ripple.size / 110);
     ctx.beginPath();
     ctx.ellipse(ripple.x, ripple.y, ripple.size, ripple.size * 0.35, 0, 0, Math.PI * 2);
-    ctx.strokeStyle = `rgba(210, 235, 226, ${1 - ripple.size / 110})`;
+    ctx.strokeStyle = `rgba(210, 235, 226, ${alpha})`;
+    ctx.lineWidth = 1.5;
     ctx.stroke();
     ripple.size += 1;
     if (ripple.size > 110) ripples.splice(i, 1);
   }
 
-  ctx.fillStyle = "#aab9c5";
-  ctx.beginPath();
-  ctx.ellipse(mothX, mothY, 13, 10, 0, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = "#d7e4ed";
-  ctx.beginPath();
-  ctx.arc(mothX - 5, mothY - 12, 3, 0, Math.PI * 2);
-  ctx.arc(mothX + 5, mothY - 12, 3, 0, Math.PI * 2);
-  ctx.fill();
-
+  drawMoth();
   requestAnimationFrame(draw);
 }
 
 document.addEventListener("keydown", event => {
-  const step = 12;
-  if (event.key === "ArrowLeft") mothX -= step;
-  if (event.key === "ArrowRight") mothX += step;
-  if (event.key === "ArrowUp") mothY -= step;
-  if (event.key === "ArrowDown") mothY += step;
-  mothX = Math.max(14, Math.min(screen.width - 14, mothX));
-  mothY = Math.max(70, Math.min(screen.height - 14, mothY));
+  const step = 10;
+  if (["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Space"].includes(event.code)) {
+    event.preventDefault();
+  }
+  if (event.key === "ArrowLeft") moth.x -= step;
+  if (event.key === "ArrowRight") moth.x += step;
+  if (event.key === "ArrowUp") moth.y -= step;
+  if (event.key === "ArrowDown") moth.y += step;
+
+  moth.x = Math.max(16, Math.min(screen.width - 16, moth.x));
+  moth.y = Math.max(100, Math.min(screen.height - 16, moth.y));
 
   if (event.code === "Space") {
-    ripples.push({ x: mothX, y: mothY, size: 4 });
+    ripples.push({ x: moth.x, y: moth.y, size: 4 });
     console.log("A ripple spread. I caught nothing.");
   }
 });
