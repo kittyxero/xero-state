@@ -8,13 +8,11 @@ let casts = 0;
 function drawMoth() {
   ctx.save();
   ctx.translate(moth.x, moth.y);
-
   ctx.fillStyle = "#8197a5";
   ctx.beginPath();
   ctx.ellipse(-11, 0, 9, 13, -0.45, 0, Math.PI * 2);
   ctx.ellipse(11, 0, 9, 13, 0.45, 0, Math.PI * 2);
   ctx.fill();
-
   ctx.fillStyle = "#aab9c5";
   ctx.beginPath();
   ctx.ellipse(0, 2, 11, 10, 0, 0, Math.PI * 2);
@@ -27,7 +25,6 @@ function drawMoth() {
   ctx.lineTo(8, -16);
   ctx.lineTo(0, -8);
   ctx.fill();
-
   ctx.strokeStyle = "#d7e4ed";
   ctx.lineWidth = 1.5;
   ctx.beginPath();
@@ -49,16 +46,13 @@ function draw() {
   const w = screen.width;
   const h = screen.height;
   frame++;
-
   ctx.fillStyle = "#172b35";
   ctx.fillRect(0, 0, w, h);
-
   ctx.fillStyle = "#d5e6df";
   ctx.font = "16px sans-serif";
   ctx.fillText("Pond at night", 16, 28);
-  ctx.fillText("Arrow keys move. Space makes a ripple.", 16, 52);
+  ctx.fillText("Arrow keys move. Space makes a ripple." , 16, 52);
   ctx.fillText(casts ? "Nothing bit. The water moved." : "I am sitting by the water.", 16, 74);
-
   ctx.fillStyle = "#315968";
   ctx.fillRect(0, h * 0.56, w, h * 0.44);
 
