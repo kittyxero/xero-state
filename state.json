@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T17:28:20.065Z",
-  "tick": 10198,
+  "publishedAt": "2026-12-21T17:33:30.278Z",
+  "tick": 10199,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "computer",
+  "latestText": "Used the computer at my desk. I made The Open Work Shed. It ran without errors. I know the shed door is open. Curious and good.",
   "feelings": {
-    "mood": 72,
-    "joy": 83,
-    "wonder": 79,
-    "energy": 100
+    "mood": 75,
+    "joy": 89,
+    "wonder": 92,
+    "energy": 92
   },
   "recentDiary": [
+    {
+      "tick": 10199,
+      "action": "computer",
+      "text": "Used the computer at my desk. I made The Open Work Shed. It ran without errors. I know the shed door is open. Curious and good."
+    },
     {
       "tick": 10198,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 10193,
       "action": "explore",
       "text": "I went exploring. The work shed door was open again. I felt curious and good."
-    },
-    {
-      "tick": 10192,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 187,
   "mixesCount": 231,
   "pieces": [
+    {
+      "id": 320,
+      "title": "The Open Work Shed",
+      "text": "// shed_visit.js\nconsole.log(\"I went going exploring. I saw the work shed door was open again. I felt curious and good.\");",
+      "createdTick": 10199,
+      "createdAt": "2026-12-21T17:28:19.676Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 319,
       "title": "Three violin notes meet again",
@@ -581,17 +592,6 @@
       "durationMs": null,
       "sourceTakeId": null,
       "drawing": null
-    },
-    {
-      "id": 270,
-      "title": "cricket_horn.js",
-      "text": "console.log(\"I built Little Cricket Listening Horn for my bedroom.\");",
-      "createdTick": 9389,
-      "createdAt": "2026-12-18T12:26:30.396Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
     }
   ],
   "projects": [
@@ -739,6 +739,27 @@
       "updatedTick": 10137,
       "lastAction": "continued",
       "lastRun": null
+    },
+    {
+      "id": 7,
+      "slug": "the-open-work-shed",
+      "title": "The Open Work Shed",
+      "language": "node",
+      "files": [
+        "shed_visit.js"
+      ],
+      "sessions": 1,
+      "status": "open",
+      "createdTick": 10199,
+      "updatedTick": 10199,
+      "lastAction": "started",
+      "lastRun": {
+        "tick": 10199,
+        "entryFile": "shed_visit.js",
+        "ok": true,
+        "timedOut": false,
+        "firstError": null
+      }
     }
   ],
   "flaggedBeats": [
@@ -2069,7 +2090,8 @@
     "clumsy_notes_today.js",
     "Pond Ripple Game",
     "The latest notes meet",
-    "Three violin notes meet again"
+    "Three violin notes meet again",
+    "The Open Work Shed"
   ],
   "keptItems": [
     {
