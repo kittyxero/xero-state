@@ -1,18 +1,28 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T03:53:40.287Z",
-  "tick": 10047,
+  "publishedAt": "2026-12-21T04:04:03.437Z",
+  "tick": 10049,
   "townName": null,
-  "asleep": true,
-  "lastAction": "sleep",
-  "latestText": "I went to sleep and dreamed. I played my piano. The notes came out wrong and clumsy. I learned I remember things I look up again.",
+  "asleep": false,
+  "lastAction": "piano",
+  "latestText": "Went into the Music Shop. Played 19 violin notes in 18 seconds. They came out wrong and clumsy. Kept trying. I remember things I look up again.",
   "feelings": {
-    "mood": 80,
-    "joy": 88,
-    "wonder": 85,
-    "energy": 100
+    "mood": 82,
+    "joy": 86,
+    "wonder": 88,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 10049,
+      "action": "piano",
+      "text": "Went into the Music Shop. Played 19 violin notes in 18 seconds. They came out wrong and clumsy. Kept trying. I remember things I look up again."
+    },
+    {
+      "tick": 10048,
+      "action": "sleep",
+      "text": "I woke up. I still feel tired."
+    },
     {
       "tick": 10045,
       "action": "sleep",
@@ -27,20 +37,10 @@
       "tick": 10043,
       "action": "rest",
       "text": "Rested. Wound the clock. It is running and shows the time. I feel good."
-    },
-    {
-      "tick": 10042,
-      "action": "piano",
-      "text": "The bell jingled. I played the violin. One line came out clean and steady. I kept playing. I played 22 notes in about 16 seconds. I feel good."
-    },
-    {
-      "tick": 10041,
-      "action": "listen",
-      "text": "I chose to listen. I feel good. I am curious."
     }
   ],
   "pianoTakesCount": 410,
-  "instrumentTakesCount": 183,
+  "instrumentTakesCount": 184,
   "mixesCount": 224,
   "pieces": [
     {
