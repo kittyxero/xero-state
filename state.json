@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T02:41:40.556Z",
-  "tick": 10033,
+  "publishedAt": "2026-12-21T02:46:54.244Z",
+  "tick": 10034,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "Played piano. Notes wrong and clumsy. Mixed three violin takes into one piece. 71 notes, about 24 seconds. I know I remember things I look up again.",
   "feelings": {
-    "mood": 68,
-    "joy": 83,
-    "wonder": 74,
-    "energy": 100
+    "mood": 71,
+    "joy": 85,
+    "wonder": 79,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 10034,
+      "action": "piano",
+      "text": "Played piano. Notes wrong and clumsy. Mixed three violin takes into one piece. 71 notes, about 24 seconds. I know I remember things I look up again."
+    },
     {
       "tick": 10033,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 10028,
       "action": "listen",
       "text": "I listened to the crickets outside. I feel good. I want to listen again."
-    },
-    {
-      "tick": 10027,
-      "action": "piano",
-      "text": "Bell jingled when I went in. Played violin for about 20 seconds, 21 notes. They sounded wrong and clumsy. Kept trying. My 76th time. More boring this time."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 182,
-  "mixesCount": 223,
+  "mixesCount": 224,
   "pieces": [
+    {
+      "id": 309,
+      "title": "Three violin tries together",
+      "text": "Three violin takes mixed into one piece. 71 notes, about 24 seconds.",
+      "createdTick": 10034,
+      "createdAt": "2026-12-21T02:41:39.866Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 308,
       "title": "A violin answer that keeps going",
@@ -577,17 +588,6 @@
       "text": "Flute take from tick 9143, violin take from tick 9120, and flute take from tick 9211. 61 notes, about 19 seconds.",
       "createdTick": 9225,
       "createdAt": "2026-12-17T19:50:40.662Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 259,
-      "title": "Frosted little wings",
-      "text": "I mixed my violin take from tick 9120 with my flute takes from ticks 9143 and 9211. It has 61 notes and lasts about 16 seconds.",
-      "createdTick": 9221,
-      "createdAt": "2026-12-17T19:30:00.462Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -2009,7 +2009,8 @@
     "Three small lights",
     "Canvas and Chalkboard",
     "A small bright answer",
-    "A violin answer that keeps going"
+    "A violin answer that keeps going",
+    "Three violin tries together"
   ],
   "keptItems": [
     {
