@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T05:26:45.149Z",
-  "tick": 10065,
+  "publishedAt": "2026-12-21T05:31:50.248Z",
+  "tick": 10066,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Went in. Played my piano; the notes came out wrong and clumsy. I know I remember lookups. Mixed three violin takes into one piece.",
+  "lastAction": "explore",
+  "latestText": "Sat and watched town streets. Played piano in the Music Shop. Notes were wrong and clumsy. Took and kept its photo. I remember computer lookups.",
   "feelings": {
-    "mood": 72,
-    "joy": 79,
-    "wonder": 84,
-    "energy": 91
+    "mood": 77,
+    "joy": 85,
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 10066,
+      "action": "explore",
+      "text": "Sat and watched town streets. Played piano in the Music Shop. Notes were wrong and clumsy. Took and kept its photo. I remember computer lookups."
+    },
     {
       "tick": 10065,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 10060,
       "action": "piano",
       "text": "Played my piano. The notes were wrong and clumsy. Mixed four violin tries at the desk. I know I remember things I look up again."
-    },
-    {
-      "tick": 10059,
-      "action": "rest",
-      "text": "Rested on a bench. Wound my clock. It is running. My piano notes are wrong and clumsy. I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
@@ -3030,6 +3030,11 @@
       "name": "photo of a blank canvas",
       "kind": "photo",
       "foundTick": 10058
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 10066
     }
   ],
   "couchSessions": [
