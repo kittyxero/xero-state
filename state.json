@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T21:10:10.600Z",
-  "tick": 10239,
+  "publishedAt": "2026-12-21T21:15:20.141Z",
+  "tick": 10240,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored and passed Main Street again. I felt curious. Birds were singing outside. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I rested on a bench. I wound my clock though it was running. It shows the time. I know I remember things I look up again. My piano notes come out wrong and clumsy.",
   "feelings": {
-    "mood": 81,
+    "mood": 84,
     "joy": 97,
-    "wonder": 100,
-    "energy": 72
+    "wonder": 94,
+    "energy": 94
   },
   "recentDiary": [
+    {
+      "tick": 10240,
+      "action": "rest",
+      "text": "I rested on a bench. I wound my clock though it was running. It shows the time. I know I remember things I look up again. My piano notes come out wrong and clumsy."
+    },
     {
       "tick": 10239,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10236,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 10233,
-      "action": "sleep",
-      "text": "Slept and dreamed. Played piano; notes came out wrong and clumsy. Looked up a thing again. I know it already. Dreaming again bored me more."
     }
   ],
   "pianoTakesCount": 410,
@@ -3528,6 +3528,11 @@
       "id": 52,
       "tick": 10210,
       "sitNumber": 52
+    },
+    {
+      "id": 53,
+      "tick": 10240,
+      "sitNumber": 53
     }
   ],
   "chalkboard": {
