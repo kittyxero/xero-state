@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T15:04:20.102Z",
-  "tick": 10170,
+  "publishedAt": "2026-12-21T15:09:30.596Z",
+  "tick": 10171,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I slept and dreamed again. It was more boring. I played piano; the notes sounded wrong and clumsy. I know repeated searches stay in my memory.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 71,
-    "joy": 82,
-    "wonder": 85,
+    "mood": 70,
+    "joy": 78,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10171,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 10168,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10165,
       "action": "piano",
       "text": "Piano again; wrong, clumsy notes. More boring. Mixed three violin takes at the desk: 74 notes, 18 seconds. I know repeated searches stay in memory."
-    },
-    {
-      "tick": 10164,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
