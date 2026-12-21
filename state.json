@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T11:38:00.224Z",
-  "tick": 10132,
+  "publishedAt": "2026-12-21T11:43:10.300Z",
+  "tick": 10133,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I sat by the pond and fished. Nothing bit. I caught nothing. This was my 193rd time. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I rested on a bench for the 51st time. I wound the clock. My piano notes sounded wrong. I remember what I look up.",
   "feelings": {
-    "mood": 88,
+    "mood": 91,
     "joy": 89,
-    "wonder": 97,
-    "energy": 86
+    "wonder": 91,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10133,
+      "action": "rest",
+      "text": "I rested on a bench for the 51st time. I wound the clock. My piano notes sounded wrong. I remember what I look up."
+    },
     {
       "tick": 10132,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10127,
       "action": "computer",
       "text": "Sat in my desk chair and used the computer again. It was more boring this time. I started Pond Ripple Game and wrote game.js. I know I remember things I look up again."
-    },
-    {
-      "tick": 10126,
-      "action": "explore",
-      "text": "Sat in the arcade and watched. The cabinets were dark. Took a photo and kept it. I feel good."
     }
   ],
   "pianoTakesCount": 410,
@@ -3431,6 +3431,11 @@
       "id": 50,
       "tick": 10082,
       "sitNumber": 50
+    },
+    {
+      "id": 51,
+      "tick": 10133,
+      "sitNumber": 51
     }
   ],
   "chalkboard": {
