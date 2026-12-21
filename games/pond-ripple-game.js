@@ -3,6 +3,7 @@ const ctx = screen.getContext("2d");
 const ripples = [];
 const moth = { x: screen.width / 2, y: screen.height * 0.72 };
 let frame = 0;
+let casts = 0;
 
 function drawMoth() {
   ctx.save();
@@ -51,14 +52,16 @@ function draw() {
 
   ctx.fillStyle = "#172b35";
   ctx.fillRect(0, 0, w, h);
+
   ctx.fillStyle = "#d5e6df";
   ctx.font = "16px sans-serif";
   ctx.fillText("Pond at night", 16, 28);
   ctx.fillText("Arrow keys move. Space makes a ripple.", 16, 52);
-  ctx.fillText("I caught nothing. The water moved.", 16, 74);
+  ctx.fillText(casts ? "Nothing bit. The water moved." : "I am sitting by the water.", 16, 74);
 
   ctx.fillStyle = "#315968";
   ctx.fillRect(0, h * 0.56, w, h * 0.44);
+
   ctx.strokeStyle = "rgba(180, 215, 207, 0.16)";
   for (let y = h * 0.62; y < h; y += 24) {
     ctx.beginPath();
@@ -100,8 +103,9 @@ document.addEventListener("keydown", event => {
   moth.y = Math.max(100, Math.min(screen.height - 16, moth.y));
 
   if (event.code === "Space") {
+    casts++;
     ripples.push({ x: moth.x, y: moth.y, size: 4 });
-    console.log("A ripple spread. I caught nothing.");
+    console.log("Nothing bit. The water moved.");
   }
 });
 
