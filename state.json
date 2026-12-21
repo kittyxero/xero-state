@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T06:33:50.232Z",
-  "tick": 10078,
+  "publishedAt": "2026-12-21T06:39:00.210Z",
+  "tick": 10079,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I slept. Dreamed. Played my piano. Wrong, clumsy notes. I learned I remember things when I look them up again. More boring this time.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 75,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 73,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10079,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 10076,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10073,
       "action": "computer",
       "text": "Looked up why does the Music Shop bell jingle when I go in in the browser. The pleasant jingle of a brass shop bell has come to mean so much to us."
-    },
-    {
-      "tick": 10073,
-      "action": "rest",
-      "text": "I chose to rest. I feel good. I don't need to do anything now."
     }
   ],
   "pianoTakesCount": 410,
