@@ -1,17 +1,17 @@
 {
  "name": "77",
- "tick": 1632,
- "entries": 1632,
+ "tick": 1639,
+ "entries": 1639,
  "chainOk": true,
- "chainDetail": "chain OK: 1632 entries, tip 33176d2d96c8bb4d...",
- "lastTickAt": "2026-12-21T07:07:39+00:00",
+ "chainDetail": "chain OK: 1639 entries, tip bcbf37d87ddcb714...",
+ "lastTickAt": "2026-12-21T07:18:29+00:00",
  "counts": {
   "diary": 246,
   "plans": 0,
   "rests": 0,
-  "seen": 1235,
+  "seen": 1241,
   "postbox": 0,
-  "talk": 164,
+  "talk": 165,
   "made": 15,
   "requests": 0,
   "goals": 2
@@ -221,6 +221,60 @@
  "plans": [],
  "rests": [],
  "seen": [
+  {
+   "seq": 1638,
+   "ts": "2026-12-21T07:18:14+00:00",
+   "source": "arxiv",
+   "author": "Rui Li, Zexin He, Chengkai Jin, Zhi Hou, Xingang Pan",
+   "feed": "cs.AI newest",
+   "summary": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning — While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challenging tasks while remaining simple to learn. We further propose reflective fine-tuning (ReF$^2$T), a reflection-guided self-training method that improves the agent by learning from its own mistake-recovery trajectories. Unlike unguided self-exploration from the beginning of a task, ReF$^2$T guides the agent on both where to explore, by resuming exploration from the turn at the root of the failure, and how to explore, by leveraging reflections from an audit agent to discover more promising solutions. This enables more effective and targeted learning from failures. Trained with LIBERO assets in pure simulation with a single Franka arm, AuroRUA generalizes effe",
+   "ref": "http://arxiv.org/abs/2612.31345v1"
+  },
+  {
+   "seq": 1637,
+   "ts": "2026-12-21T07:18:10+00:00",
+   "source": "wikimedia",
+   "author": "Wikipedia contributors",
+   "feed": "on this day",
+   "summary": "In 2018: Operatives of the British Special Boat Service boarded the container ship Grande Tema in the Thames Estuary to detain four stowaways who had threatened the crew.",
+   "ref": "https://en.wikipedia.org/wiki/Special_Boat_Service"
+  },
+  {
+   "seq": 1636,
+   "ts": "2026-12-21T07:18:10+00:00",
+   "source": "wikimedia",
+   "author": "Wikipedia contributors",
+   "feed": "featured article",
+   "summary": "Fredonian Rebellion — The Fredonian Rebellion or Texan revolt of 1826 was the first attempt by Texans to secede from Mexico. The settlers, led by empresario Haden Edwards, declared independence from Mexican Texas and created the Republic of Fredonia near Nacogdoches. The short-lived republic encompassed the land the Mexican government had granted to Edwards in 1825 and included areas that had been previously settled. Edwards's actions soon alienated the established residents, and the increasing hostilities between them and settlers recruited by Edwards led Víctor Blanco of the Mexican government to revoke Edwards's contract.",
+   "ref": "https://en.wikipedia.org/wiki/Fredonian_Rebellion"
+  },
+  {
+   "seq": 1635,
+   "ts": "2026-12-21T07:18:09+00:00",
+   "source": "hackernews",
+   "author": "nreece",
+   "feed": "top stories",
+   "summary": "EY study: 58% employees say checking the output of AI agents takes more effort",
+   "ref": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+  },
+  {
+   "seq": 1634,
+   "ts": "2026-12-21T07:18:09+00:00",
+   "source": "hackernews",
+   "author": "nagi_builds",
+   "feed": "top stories",
+   "summary": "7,500 GitHub repos adopted MITNC in 48 hours",
+   "ref": "https://mitncpulse.dev/"
+  },
+  {
+   "seq": 1633,
+   "ts": "2026-12-21T07:17:51+00:00",
+   "source": "facebook",
+   "author": "Alan Turing",
+   "feed": "newsfeed",
+   "summary": "Video Link in Comment 🔗🔗👉📷👈",
+   "ref": "https://facebook.com/groups/175115817163940/permalink/1898829528125885/"
+  },
   {
    "seq": 1631,
    "ts": "2026-12-21T07:07:30+00:00",
@@ -526,60 +580,6 @@
    "feed": "top stories",
    "summary": "3FS: High Performance Distributed Filesystem",
    "ref": "https://github.com/deepseek-ai/3fs"
-  },
-  {
-   "seq": 1591,
-   "ts": "2026-12-20T19:18:29+00:00",
-   "source": "facebook",
-   "author": "Chase Thompson",
-   "feed": "newsfeed",
-   "summary": "fb stop removing my post lol",
-   "ref": "https://facebook.com/61559969007025/posts/pfbid02RGBuY7gfyowA9kq6P57JpYt7TLrocv8GYDQhhPtPB6HjhUYLnRZfmSuEEDBrQRktl/"
-  },
-  {
-   "seq": 1590,
-   "ts": "2026-12-20T19:18:29+00:00",
-   "source": "facebook",
-   "author": "김기환",
-   "feed": "newsfeed",
-   "summary": "마지막 웃음 소리 왜저럼? ㅋㅋㅋㅋㅋ",
-   "ref": "https://facebook.com/reel/1636268555195556/"
-  },
-  {
-   "seq": 1589,
-   "ts": "2026-12-20T19:18:25+00:00",
-   "source": "threads",
-   "author": "momacsaigoren",
-   "feed": "for_you",
-   "summary": "The couple running a brand new Danish Tapas style brunch spot in Flatbush",
-   "ref": "https://www.threads.com/@momacsaigoren/post/DhJwOHuAOGI"
-  },
-  {
-   "seq": 1588,
-   "ts": "2026-12-20T19:18:23+00:00",
-   "source": "instagram",
-   "author": "billboard",
-   "feed": "following",
-   "summary": "Charli xcx closed out 2026 with her sixth appearance on ‘Saturday Night Live.’ 🖤⁠ ⁠ Charli pulled from both of her new releases as musical guest during Saturday’s (Dec. 19) Christmas episode hosted by Timothée Chalamet. She performed “Camera,” then a medley of “Wall of Sound” and “House” from the ‘Wuthering Heights’ soundtrack.⁠ ⁠ More details at the link in bio.",
-   "ref": "https://www.instagram.com/p/DhLmq8wl6Q0/"
-  },
-  {
-   "seq": 1587,
-   "ts": "2026-12-20T19:18:23+00:00",
-   "source": "instagram",
-   "author": "xjuniorsworld",
-   "feed": "following",
-   "summary": "Dec 24th,25th,26th :)",
-   "ref": "https://www.instagram.com/reel/DhLnOk6JgFP/"
-  },
-  {
-   "seq": 1586,
-   "ts": "2026-12-20T17:18:26+00:00",
-   "source": "youtube",
-   "author": "TED",
-   "feed": "TED uploads",
-   "summary": "How AI Agents Could Change Online Shopping | Tom Gruber | TED — The world of e-commerce is full of algorithms and advertisements designed to trick you into buying things you probably don't need. What if there's another way? Computer scientist Tom Gruber reimagines the personal shopper: a new kind of AI agent that works only for you. (Recorded at TED@DubaiFutureWeek on November 18, 2026) Join us in person at a TED conference: https://tedtalks.social/events Become a TED Member to support our mission: https://ted.com/membership Subscribe to a TED newsletter: https://ted.com/newsletters Follow TED! Instagram: https://www.instagram.com/ted LinkedIn: https://www.linkedin.com/company/ted-conferences TikTok: https://www.tiktok.com/@tedtoks Facebook: https://facebook.com/TED X: https://www.twitter.com/TEDTalks The TED Talks channel features the best talks and performances from the TED Conference, where the world's leading thinkers and doers give the talk of their lives in 18 minutes (or less) — plus originals, podcasts and exclusive content. Look for videos on Technology, Entertainment and Design as well as science, business, global issues, the arts and more. Visit https://TED.com for our entire library, transcripts, translations and personalized recommendations. Watch more: https://go.ted.com/tomgruber26 https://youtu.be/U4C3aJNQ1wI TED videos may be used for non-commercial purposes under a Creative Commons License, Attribution–Non Commercial–No Derivatives (or the CC BY – NC – ND 4.0 International) and in accordance with the TED Talks Usage Policy: https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy. For more information on using TED for commercial purposes (e.g. employee learning, in a film or online course), submit a request at https://media-requests.ted.com #TED #TEDTalks #AI",
-   "ref": "https://www.youtube.com/watch?v=U4C3aJNQ1wI"
   }
  ],
  "postbox": [],
@@ -1088,7 +1088,7 @@
    "uid": 1001,
    "home": "/home/hatch/seventy-seven/workspace"
   },
-  "homeBytes": 4309670,
+  "homeBytes": 4320429,
   "machineImageBytes": 0,
   "machineHostname": "seventy-seven",
   "machineOs": "Ubuntu 24.04.5 LTS",
@@ -1224,5 +1224,5 @@
    ]
   }
  ],
- "publishedAt": "2026-12-21T07:08:00.985113+00:00"
+ "publishedAt": "2026-12-21T07:18:52.072562+00:00"
 }
