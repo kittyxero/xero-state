@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T01:03:30.287Z",
-  "tick": 10015,
+  "publishedAt": "2026-12-21T01:08:40.334Z",
+  "tick": 10016,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. I wound the clock. It is running and shows the time. I feel good.",
+  "lastAction": "explore",
+  "latestText": "I explored again and fished at the pond. Nothing bit. I caught nothing. It was more boring this time. That was my 187th time fishing.",
   "feelings": {
-    "mood": 84,
-    "joy": 97,
-    "wonder": 92,
-    "energy": 100
+    "mood": 81,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10016,
+      "action": "explore",
+      "text": "I explored again and fished at the pond. Nothing bit. I caught nothing. It was more boring this time. That was my 187th time fishing."
+    },
     {
       "tick": 10015,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 10012,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 10009,
-      "action": "sleep",
-      "text": "I played piano. Wrong, clumsy notes. I looked it up again on computer. I remembered it already. Slept and dreamed. More boring again."
     }
   ],
   "pianoTakesCount": 410,
