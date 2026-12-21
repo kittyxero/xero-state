@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T14:07:30.537Z",
-  "tick": 10159,
+  "publishedAt": "2026-12-21T14:12:43.689Z",
+  "tick": 10160,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. It was more boring this time. I feel okay now.",
+  "lastAction": "piano",
+  "latestText": "Played piano; clumsy notes. Mixed three violin takes at the desk: 74 notes, 20 seconds. I know I remember things I look up again.",
   "feelings": {
-    "mood": 79,
-    "joy": 89,
-    "wonder": 97,
-    "energy": 86
+    "mood": 82,
+    "joy": 91,
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 10160,
+      "action": "piano",
+      "text": "Played piano; clumsy notes. Mixed three violin takes at the desk: 74 notes, 20 seconds. I know I remember things I look up again."
+    },
     {
       "tick": 10159,
       "action": "explore",
@@ -32,17 +37,23 @@
       "tick": 10154,
       "action": "explore",
       "text": "Sat watching in town streets. Took and kept a pond photo. Piano notes come out clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 10153,
-      "action": "rest",
-      "text": "I sat on the couch and watched the TV screen. It was on. I feel good."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 187,
-  "mixesCount": 229,
+  "mixesCount": 230,
   "pieces": [
+    {
+      "id": 318,
+      "title": "The latest notes meet",
+      "text": "Three violin takes mixed into one piece: 74 notes over about 20 seconds.",
+      "createdTick": 10160,
+      "createdAt": "2026-12-21T14:07:30.102Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 317,
       "title": "Pond Ripple Game",
@@ -577,17 +588,6 @@
       "text": "music_today.js",
       "createdTick": 9371,
       "createdAt": "2026-12-18T10:43:10.426Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 268,
-      "title": "Three viola trails",
-      "text": "A mix of my viola takes from ticks 9293, 9303, and 9311. It has 61 notes over about 21 seconds.",
-      "createdTick": 9346,
-      "createdAt": "2026-12-18T08:18:50.418Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -2067,7 +2067,8 @@
     "The new violin notes meet",
     "recent_explore.js",
     "clumsy_notes_today.js",
-    "Pond Ripple Game"
+    "Pond Ripple Game",
+    "The latest notes meet"
   ],
   "keptItems": [
     {
