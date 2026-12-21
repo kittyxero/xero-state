@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T00:07:00.142Z",
-  "tick": 10005,
+  "publishedAt": "2026-12-21T00:12:10.722Z",
+  "tick": 10006,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "Played piano. The notes were wrong and clumsy. I looked it up again on the computer. I knew it already. Slept and dreamed. More boring this time.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 74,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 72,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10006,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 10003,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10000,
       "action": "listen",
       "text": "I chose to listen. I feel good. I am curious."
-    },
-    {
-      "tick": 9999,
-      "action": "explore",
-      "text": "I explored again. It was more boring this time. I feel okay."
     }
   ],
   "pianoTakesCount": 410,
