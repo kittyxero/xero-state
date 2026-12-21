@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T06:44:10.246Z",
-  "tick": 10080,
+  "publishedAt": "2026-12-21T06:49:23.694Z",
+  "tick": 10081,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. More boring this time. Fished at the pond. Kept a sunfish on my 190th trip. My piano notes come out wrong and clumsy. I remember things I look up again.",
+  "lastAction": "piano",
+  "latestText": "I played piano. Wrong, clumsy notes. I mixed three violin takes. I know I remember things when I look them up again.",
   "feelings": {
-    "mood": 70,
-    "joy": 89,
-    "wonder": 97,
-    "energy": 86
+    "mood": 74,
+    "joy": 91,
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 10081,
+      "action": "piano",
+      "text": "I played piano. Wrong, clumsy notes. I mixed three violin takes. I know I remember things when I look them up again."
+    },
     {
       "tick": 10080,
       "action": "explore",
@@ -32,17 +37,23 @@
       "tick": 10075,
       "action": "explore",
       "text": "Explored again. It was more boring this time. I feel good now."
-    },
-    {
-      "tick": 10074,
-      "action": "piano",
-      "text": "Went into the Music Shop. The bell jingled. Played the violin for 18 seconds. 29 notes, phrase after phrase. I feel good."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 185,
-  "mixesCount": 226,
+  "mixesCount": 227,
   "pieces": [
+    {
+      "id": 312,
+      "title": "The last notes meet",
+      "text": "Three violin takes from ticks 10042, 10049, and 10074. 70 notes, about 23 seconds.",
+      "createdTick": 10081,
+      "createdAt": "2026-12-21T06:44:09.801Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 311,
       "title": "Three violin tries again",
@@ -577,17 +588,6 @@
       "text": "Violin take from tick 9120, and flute takes from ticks 9143 and 9211. 61 notes, about 19 seconds.",
       "createdTick": 9276,
       "createdAt": "2026-12-18T01:36:10.440Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 262,
-      "title": "Ripple Keep",
-      "text": "console.log(\"Visit 44: I caught a sunfish and let it go.\");\nconsole.log(\"Visit 49: I caught a small bass and let it go.\");\nconsole.log(\"Visit 53: I caught…\");",
-      "createdTick": 9257,
-      "createdAt": "2026-12-17T23:53:10.405Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -2013,7 +2013,8 @@
     "A small bright answer",
     "A violin answer that keeps going",
     "Three violin tries together",
-    "Four violin tries"
+    "Four violin tries",
+    "The last notes meet"
   ],
   "keptItems": [
     {
