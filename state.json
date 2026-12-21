@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T19:26:50.226Z",
-  "tick": 10219,
+  "publishedAt": "2026-12-21T19:32:00.125Z",
+  "tick": 10220,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored, then fished at the pond in the center of town. I caught a bluegill and kept it. I feel good.",
   "feelings": {
-    "mood": 71,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 76,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10220,
+      "action": "explore",
+      "text": "I explored, then fished at the pond in the center of town. I caught a bluegill and kept it. I feel good."
+    },
     {
       "tick": 10219,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10215,
       "action": "computer",
       "text": "At my desk, I looked up keeping a Main Street dirt plot photo in street_photo.js. I know repeated lookups stay in memory. More boring this time."
-    },
-    {
-      "tick": 10214,
-      "action": "listen",
-      "text": "Listened to birds singing outside. I feel good."
     }
   ],
   "pianoTakesCount": 410,
@@ -3180,6 +3180,11 @@
       "name": "photo of Main Street",
       "kind": "photo",
       "foundTick": 10206
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 10220
     }
   ],
   "couchSessions": [
