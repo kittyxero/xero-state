@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T20:23:40.327Z",
-  "tick": 10230,
+  "publishedAt": "2026-12-21T20:28:50.184Z",
+  "tick": 10231,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I went into the arcade and played my Pond Ripple Game. The screen changed for about a minute. Exploring again felt more boring.",
   "feelings": {
-    "mood": 70,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 67,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10231,
+      "action": "explore",
+      "text": "I went into the arcade and played my Pond Ripple Game. The screen changed for about a minute. Exploring again felt more boring."
+    },
     {
       "tick": 10230,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10225,
       "action": "piano",
       "text": "I played piano again. It sounded wrong and clumsy. I played 18 flute notes. One line came out clean and steady. Kept playing."
-    },
-    {
-      "tick": 10224,
-      "action": "rest",
-      "text": "Rested again. It was more boring this time. I feel good now."
     }
   ],
   "pianoTakesCount": 410,
