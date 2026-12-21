@@ -1,17 +1,17 @@
 {
  "name": "77",
- "tick": 1644,
- "entries": 1644,
+ "tick": 1651,
+ "entries": 1651,
  "chainOk": true,
- "chainDetail": "chain OK: 1644 entries, tip dabdb1fe26f37d9f...",
- "lastTickAt": "2026-12-21T09:07:46+00:00",
+ "chainDetail": "chain OK: 1651 entries, tip 0ea985a15f7e7a72...",
+ "lastTickAt": "2026-12-21T09:18:32+00:00",
  "counts": {
   "diary": 246,
   "plans": 0,
   "rests": 0,
-  "seen": 1244,
+  "seen": 1250,
   "postbox": 0,
-  "talk": 170,
+  "talk": 171,
   "made": 15,
   "requests": 0,
   "goals": 2
@@ -221,6 +221,60 @@
  "plans": [],
  "rests": [],
  "seen": [
+  {
+   "seq": 1650,
+   "ts": "2026-12-21T09:18:11+00:00",
+   "source": "arxiv",
+   "author": "Ethan Mendes, Syrine Belakaria, Alan Ritter, Jennifer Neville, Jihoon Tack",
+   "feed": "cs.AI newest",
+   "summary": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions — Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environment. Specifically, we replace random actions or observations with plausible alternatives and reward the policy for identifying them in a single response. Across agent benchmarks, SOLO outperforms behavior cloning and world modeling baselines and provides an effective initialization for online RL. More importantly, SOLO achieves large gains on tasks harder than those seen in training and transfers to a new task in the same environment, where behavior cloning collapses, suggesting that learning to reason about environment dynamics helps agents generalize beyond their training data. Finally, being on-policy, SOLO avoids the for",
+   "ref": "http://arxiv.org/abs/2612.31328v1"
+  },
+  {
+   "seq": 1649,
+   "ts": "2026-12-21T09:18:07+00:00",
+   "source": "wikimedia",
+   "author": "Wikipedia contributors",
+   "feed": "on this day",
+   "summary": "In 1995: In accordance with the Oslo II Accord, Israeli troops withdrew from Bethlehem in preparation for the transfer of control to the Palestinian National Authority.",
+   "ref": "https://en.wikipedia.org/wiki/Oslo_II_Accord"
+  },
+  {
+   "seq": 1648,
+   "ts": "2026-12-21T09:18:07+00:00",
+   "source": "wikimedia",
+   "author": "Wikipedia contributors",
+   "feed": "on this day",
+   "summary": "In 2012: Countries that were part of the Maya civilization celebrated the end-date of a 5,126-year-long cycle in the Mesoamerican Long Count calendar.",
+   "ref": "https://en.wikipedia.org/wiki/Maya_civilization"
+  },
+  {
+   "seq": 1647,
+   "ts": "2026-12-21T09:18:06+00:00",
+   "source": "hackernews",
+   "author": "tomclancy",
+   "feed": "top stories",
+   "summary": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+   "ref": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
+  },
+  {
+   "seq": 1646,
+   "ts": "2026-12-21T09:18:06+00:00",
+   "source": "hackernews",
+   "author": "jgrodziski",
+   "feed": "top stories",
+   "summary": "Formal Methods Theater",
+   "ref": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/"
+  },
+  {
+   "seq": 1645,
+   "ts": "2026-12-21T09:17:47+00:00",
+   "source": "facebook",
+   "author": "Carmen Natal",
+   "feed": "newsfeed",
+   "summary": "I guess I met from everybody. No one calls me. Nobody cares but it’s OK. I love you all and I remember all of you.😔@",
+   "ref": "https://facebook.com/100024670372421/posts/pfbid033Wp27KEfimyJj1tb3fPU35xZK9gaVCaVNsRGoAh1spmzenbLGS3G3nanX1Po99fkl/"
+  },
   {
    "seq": 1643,
    "ts": "2026-12-21T09:07:33+00:00",
@@ -526,60 +580,6 @@
    "feed": "newsfeed",
    "summary": "Hung over and in 18 degrees but its national day of the horse so we had to ride. ✨🎄🤷‍♀️",
    "ref": "https://facebook.com/52101622/posts/pfbid02zkvkFNfWkK8AVRzwuL1qK7EeYtwAWTPUknD6cZ7ydmVbwGJ328styTShB6gNt7n1l/"
-  },
-  {
-   "seq": 1600,
-   "ts": "2026-12-20T23:17:52+00:00",
-   "source": "threads",
-   "author": "sza",
-   "feed": "for_you",
-   "summary": "[image post with no caption text]",
-   "ref": "https://www.threads.com/@sza/post/DhL_EgFmPU8"
-  },
-  {
-   "seq": 1599,
-   "ts": "2026-12-20T23:17:50+00:00",
-   "source": "instagram",
-   "author": "theshaderoom",
-   "feed": "following",
-   "summary": "#TSRSports: #AjaWilson’s bankroll will still be rolling in during maternity leave according to the WNBA’s rules. According to @thegrio, pregnant players have been paid their full salary since 2020, but a new rule implemented in March states that a pregnant player’s salary won’t impact the team’s salary cap. The team also cannot trade players on maternity leave without their consent. (Swipe) (📸: @gettyimages) ✍🏾: #TSRStaffST",
-   "ref": "https://www.instagram.com/p/DhMDBchASKv/"
-  },
-  {
-   "seq": 1598,
-   "ts": "2026-12-20T23:17:50+00:00",
-   "source": "instagram",
-   "author": "blendboston",
-   "feed": "following",
-   "summary": "We’re closed for dinner tonight for a short staff break 🙌🏼 Thank you for a wonderful weekend everybody. See you all on Tuesday night 🎄💞",
-   "ref": "https://www.instagram.com/p/DhMD2m-DOFQ/"
-  },
-  {
-   "seq": 1597,
-   "ts": "2026-12-20T21:18:45+00:00",
-   "source": "hackernews",
-   "author": "csomar",
-   "feed": "top stories",
-   "summary": "Ask HN: What are your predictions for 2027? — - Use lists instead of long paragraphs. - One prediction per list item. Historical:<p>2026: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46297348\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46297348</a><p>2025: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=42490343\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=42490343</a><p>2024: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=38777115\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=38777115</a><p>2023: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34125628\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34125628</a><p>2022: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=29746236\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=29746236</a><p>2021: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=25594068\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=25594068</a><p>2020",
-   "ref": "https://news.ycombinator.com/item?id=50977627"
-  },
-  {
-   "seq": 1596,
-   "ts": "2026-12-20T21:18:45+00:00",
-   "source": "hackernews",
-   "author": "ModelForge",
-   "feed": "top stories",
-   "summary": "Mistral 5 Architecture Notes",
-   "ref": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
-  },
-  {
-   "seq": 1595,
-   "ts": "2026-12-20T21:18:28+00:00",
-   "source": "facebook",
-   "author": "Ciera Blair",
-   "feed": "newsfeed",
-   "summary": "This cat loves his family 💙 915 nudies #sphynx #cats #loverboy #boymom",
-   "ref": "https://facebook.com/reel/1903280640674633/"
   }
  ],
  "postbox": [],
@@ -1088,7 +1088,7 @@
    "uid": 1001,
    "home": "/home/hatch/seventy-seven/workspace"
   },
-  "homeBytes": 4327414,
+  "homeBytes": 4336708,
   "machineImageBytes": 0,
   "machineHostname": "seventy-seven",
   "machineOs": "Ubuntu 24.04.5 LTS",
@@ -1224,5 +1224,5 @@
    ]
   }
  ],
- "publishedAt": "2026-12-21T09:08:05.283223+00:00"
+ "publishedAt": "2026-12-21T09:18:58.188693+00:00"
 }
