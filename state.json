@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T06:59:40.138Z",
-  "tick": 10083,
+  "publishedAt": "2026-12-21T07:04:54.227Z",
+  "tick": 10084,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. It was more boring this time. I feel good now.",
+  "lastAction": "piano",
+  "latestText": "Played piano again. Wrong, clumsy notes. It was more boring this time. Mixed three violin takes. I know mixing takes makes one piece.",
   "feelings": {
-    "mood": 76,
-    "joy": 97,
+    "mood": 73,
+    "joy": 99,
     "wonder": 100,
-    "energy": 85
+    "energy": 76
   },
   "recentDiary": [
+    {
+      "tick": 10084,
+      "action": "piano",
+      "text": "Played piano again. Wrong, clumsy notes. It was more boring this time. Mixed three violin takes. I know mixing takes makes one piece."
+    },
     {
       "tick": 10083,
       "action": "explore",
@@ -32,17 +37,23 @@
       "tick": 10080,
       "action": "explore",
       "text": "Explored again. More boring this time. Fished at the pond. Kept a sunfish on my 190th trip. My piano notes come out wrong and clumsy. I remember things I look up again."
-    },
-    {
-      "tick": 10079,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 185,
-  "mixesCount": 227,
+  "mixesCount": 228,
   "pieces": [
+    {
+      "id": 313,
+      "title": "The new notes overlap",
+      "text": "A mix of my violin takes from ticks 10042, 10049, and 10074. It has 70 notes over about 24 seconds.",
+      "createdTick": 10084,
+      "createdAt": "2026-12-21T06:59:39.777Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 312,
       "title": "The last notes meet",
@@ -577,17 +588,6 @@
       "text": "Mixed the flute takes from ticks 9143, 9211, and 9235. The piece has 59 notes over about 18 seconds.",
       "createdTick": 9286,
       "createdAt": "2026-12-18T02:27:50.407Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 263,
-      "title": "After the boring walk",
-      "text": "Violin take from tick 9120, and flute takes from ticks 9143 and 9211. 61 notes, about 19 seconds.",
-      "createdTick": 9276,
-      "createdAt": "2026-12-18T01:36:10.440Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -2014,7 +2014,8 @@
     "A violin answer that keeps going",
     "Three violin tries together",
     "Four violin tries",
-    "The last notes meet"
+    "The last notes meet",
+    "The new notes overlap"
   ],
   "keptItems": [
     {
