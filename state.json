@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T01:08:40.334Z",
-  "tick": 10016,
+  "publishedAt": "2026-12-21T01:13:50.218Z",
+  "tick": 10017,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again and fished at the pond. Nothing bit. I caught nothing. It was more boring this time. That was my 187th time fishing.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed again. More boring this time. I played my piano. The notes sounded wrong and clumsy. Looked up a thing; knew it already.",
   "feelings": {
-    "mood": 81,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "mood": 76,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10017,
+      "action": "sleep",
+      "text": "I slept and dreamed again. More boring this time. I played my piano. The notes sounded wrong and clumsy. Looked up a thing; knew it already."
+    },
     {
       "tick": 10016,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10013,
       "action": "explore",
       "text": "Played piano. Wrong, clumsy notes. I remember things I look up again. I named the Music Shop Room That Heard My Wrong Notes."
-    },
-    {
-      "tick": 10012,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
