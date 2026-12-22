@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T00:51:54.950Z",
-  "tick": 10282,
+  "publishedAt": "2026-12-22T00:57:00.376Z",
+  "tick": 10283,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored. I passed the small hill again. I feel good and curious.",
   "feelings": {
-    "mood": 69,
-    "joy": 81,
-    "wonder": 80,
-    "energy": 100
+    "mood": 74,
+    "joy": 87,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10283,
+      "action": "explore",
+      "text": "I explored. I passed the small hill again. I feel good and curious."
+    },
     {
       "tick": 10282,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10277,
       "action": "explore",
       "text": "Played piano. Notes sounded wrong. I remember what I look up. Named the Music Shop Room Where My Piano Felt Clumsy. Exploring was more boring."
-    },
-    {
-      "tick": 10276,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
