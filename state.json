@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T08:05:20.117Z",
-  "tick": 10361,
+  "publishedAt": "2026-12-22T08:15:40.071Z",
+  "tick": 10362,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. More boring. Played piano. Notes wrong and clumsy. Named the Music Shop Room Where My Notes Sounded Clumsy. Repeated lookups stay in memory.",
+  "lastAction": "rest",
+  "latestText": "Rested again. It was more boring this time. I feel fine now.",
   "feelings": {
-    "mood": 84,
+    "mood": 80,
     "joy": 100,
-    "wonder": 100,
-    "energy": 74
+    "wonder": 94,
+    "energy": 96
   },
   "recentDiary": [
+    {
+      "tick": 10362,
+      "action": "rest",
+      "text": "Rested again. It was more boring this time. I feel fine now."
+    },
     {
       "tick": 10361,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10358,
       "action": "explore",
       "text": "I sat at my piano in the Music Shop and played. The notes sounded wrong and clumsy. I took a photo and kept it. I know repeated lookups stay in my memory."
-    },
-    {
-      "tick": 10357,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
