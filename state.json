@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T02:50:30.426Z",
-  "tick": 10304,
+  "publishedAt": "2026-12-22T02:55:40.280Z",
+  "tick": 10305,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went exploring once more. It was more boring. Sat by the pond and fished for the 200th time. Caught a catfish and kept it.",
+  "lastAction": "rest",
+  "latestText": "I rested. I feel good. I have rested many times lately. I still feel curious.",
   "feelings": {
-    "mood": 75,
+    "mood": 79,
     "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "wonder": 93,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10305,
+      "action": "rest",
+      "text": "I rested. I feel good. I have rested many times lately. I still feel curious."
+    },
     {
       "tick": 10304,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10299,
       "action": "explore",
       "text": "I explored again. I liked it less this time. I feel okay."
-    },
-    {
-      "tick": 10298,
-      "action": "computer",
-      "text": "Sat at my desk computer. Worked on Pond Ripple Game and wrote game.js. I have not run it. I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
