@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T09:12:10.263Z",
-  "tick": 10373,
+  "publishedAt": "2026-12-22T09:17:20.081Z",
+  "tick": 10374,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened. Crickets are sounding outside. I feel good.",
+  "lastAction": "explore",
+  "latestText": "I sat by the pond and watched. I took a photo and kept it. I feel good.",
   "feelings": {
-    "mood": 87,
-    "joy": 97,
-    "wonder": 94,
-    "energy": 86
+    "mood": 92,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 72
   },
   "recentDiary": [
+    {
+      "tick": 10374,
+      "action": "explore",
+      "text": "I sat by the pond and watched. I took a photo and kept it. I feel good."
+    },
     {
       "tick": 10373,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 10368,
       "action": "sleep",
       "text": "Played piano. Notes sounded wrong and clumsy. Learned on the computer that I remember things I look up again. Then slept and dreamed."
-    },
-    {
-      "tick": 10367,
-      "action": "listen",
-      "text": "Listened to crickets outside. I feel good."
     }
   ],
   "pianoTakesCount": 410,
@@ -3261,6 +3261,11 @@
       "name": "photo of his piano, in the Music Shop",
       "kind": "photo",
       "foundTick": 10358
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 10374
     }
   ],
   "couchSessions": [
