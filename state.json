@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T12:12:20.284Z",
-  "tick": 10407,
+  "publishedAt": "2026-12-22T12:22:40.482Z",
+  "tick": 10408,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "Played my piano. The notes sounded wrong and clumsy. I know looking up a thing again helps me remember. Continued The Clumsy Notes. I feel good.",
+  "lastAction": "explore",
+  "latestText": "Explored again. It was more boring this time. Sat by the pond and fished. Caught a catfish and kept it. My 206th time.",
   "feelings": {
-    "mood": 92,
+    "mood": 89,
     "joy": 100,
-    "wonder": 97,
-    "energy": 88
+    "wonder": 100,
+    "energy": 74
   },
   "recentDiary": [
+    {
+      "tick": 10408,
+      "action": "explore",
+      "text": "Explored again. It was more boring this time. Sat by the pond and fished. Caught a catfish and kept it. My 206th time."
+    },
     {
       "tick": 10407,
       "action": "make",
@@ -32,11 +37,6 @@
       "tick": 10404,
       "action": "explore",
       "text": "I explored and fished at the pond in the center of town. Nothing bit. I caught nothing. My 205th time fishing. I feel good."
-    },
-    {
-      "tick": 10403,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
@@ -3332,6 +3332,11 @@
       "name": "sunfish",
       "kind": "fish",
       "foundTick": 10388
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 10408
     }
   ],
   "couchSessions": [
