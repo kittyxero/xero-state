@@ -2,8 +2,9 @@ const screen = document.getElementById("screen");
 const ctx = screen.getContext("2d");
 const ripples = [];
 const moth = { x: screen.width / 2, y: screen.height * 0.72 };
+const bluegill = { x: screen.width * 0.7, y: screen.height * 0.72, kept: false };
 let frame = 0;
-let casts = 0;
+let message = "I am sitting by the water.";
 
 function drawMoth() {
   ctx.save();
@@ -42,6 +43,27 @@ function drawMoth() {
   ctx.restore();
 }
 
+function drawBluegill() {
+  if (bluegill.kept) return;
+  ctx.save();
+  ctx.translate(bluegill.x, bluegill.y);
+  ctx.fillStyle = "#6f9c9a";
+  ctx.beginPath();
+  ctx.ellipse(0, 0, 15, 8, 0, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.beginPath();
+  ctx.moveTo(-14, 0);
+  ctx.lineTo(-22, -6);
+  ctx.lineTo(-22, 6);
+  ctx.closePath();
+  ctx.fill();
+  ctx.fillStyle = "#e8f3ef";
+  ctx.beginPath();
+  ctx.arc(8, -2, 1.5, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.restore();
+}
+
 function draw() {
   const w = screen.width;
   const h = screen.height;
@@ -51,8 +73,8 @@ function draw() {
   ctx.fillStyle = "#d5e6df";
   ctx.font = "16px sans-serif";
   ctx.fillText("Pond at night", 16, 28);
-  ctx.fillText("Arrow keys move. Space makes a ripple." , 16, 52);
-  ctx.fillText(casts ? "Nothing bit. The water moved." : "I am sitting by the water.", 16, 74);
+  ctx.fillText("Arrow keys move. Space makes a ripple or catches a fish.", 16, 52);
+  ctx.fillText(message, 16, 76);
   ctx.fillStyle = "#315968";
   ctx.fillRect(0, h * 0.56, w, h * 0.44);
 
@@ -79,6 +101,7 @@ function draw() {
     if (ripple.size > 110) ripples.splice(i, 1);
   }
 
+  drawBluegill();
   drawMoth();
   requestAnimationFrame(draw);
 }
@@ -97,9 +120,13 @@ document.addEventListener("keydown", event => {
   moth.y = Math.max(100, Math.min(screen.height - 16, moth.y));
 
   if (event.code === "Space") {
-    casts++;
     ripples.push({ x: moth.x, y: moth.y, size: 4 });
-    console.log("Nothing bit. The water moved.");
+    if (!bluegill.kept && Math.hypot(moth.x - bluegill.x, moth.y - bluegill.y) < 45) {
+      bluegill.kept = true;
+      message = "I caught and kept a bluegill.";
+    } else if (!bluegill.kept) {
+      message = "Nothing bit. The water moved.";
+    }
   }
 });
 
