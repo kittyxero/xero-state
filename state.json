@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T14:16:20.106Z",
-  "tick": 10429,
+  "publishedAt": "2026-12-22T14:26:40.083Z",
+  "tick": 10430,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "Played piano. Notes wrong and clumsy. Computer: looked up a thing again; I knew it already. Started The Clock Was Still Going.",
+  "lastAction": "explore",
+  "latestText": "Sat and watched in the square. Took a photo of wooden benches and kept it. Explored again; more boring. Played piano; wrong, clumsy notes. I know I remember things I look up again.",
   "feelings": {
-    "mood": 87,
+    "mood": 84,
     "joy": 100,
-    "wonder": 94,
-    "energy": 88
+    "wonder": 100,
+    "energy": 74
   },
   "recentDiary": [
+    {
+      "tick": 10430,
+      "action": "explore",
+      "text": "Sat and watched in the square. Took a photo of wooden benches and kept it. Explored again; more boring. Played piano; wrong, clumsy notes. I know I remember things I look up again."
+    },
     {
       "tick": 10429,
       "action": "make",
@@ -32,11 +37,6 @@
       "tick": 10426,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 10423,
-      "action": "sleep",
-      "text": "Played piano. Wrong, clumsy notes. Looked up a thing again. I already knew it. Slept and dreamed. More boring this time."
     }
   ],
   "pianoTakesCount": 410,
@@ -3338,6 +3338,11 @@
       "name": "catfish",
       "kind": "fish",
       "foundTick": 10408
+    },
+    {
+      "name": "photo of wooden benches",
+      "kind": "photo",
+      "foundTick": 10430
     }
   ],
   "couchSessions": [
