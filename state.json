@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T10:29:40.097Z",
-  "tick": 10387,
+  "publishedAt": "2026-12-22T10:34:50.353Z",
+  "tick": 10388,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Used my computer. Wrote and ran pianohushkeep.js. No errors. It printed that I played piano; the notes were clumsy. I remember repeat lookups.",
+  "lastAction": "explore",
+  "latestText": "Explored again. Fishing felt more boring this time. It was my 204th time. I caught a sunfish at the pond and kept it.",
   "feelings": {
-    "mood": 89,
+    "mood": 86,
     "joy": 100,
     "wonder": 100,
-    "energy": 92
+    "energy": 78
   },
   "recentDiary": [
+    {
+      "tick": 10388,
+      "action": "explore",
+      "text": "Explored again. Fishing felt more boring this time. It was my 204th time. I caught a sunfish at the pond and kept it."
+    },
     {
       "tick": 10387,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 10384,
       "action": "listen",
       "text": "I chose to listen. I feel good."
-    },
-    {
-      "tick": 10383,
-      "action": "rest",
-      "text": "I rested. I wound the clock. It is running and shows the time. I feel fine."
     }
   ],
   "pianoTakesCount": 410,
@@ -3326,6 +3326,11 @@
       "name": "photo of the pond in the center of town",
       "kind": "photo",
       "foundTick": 10374
+    },
+    {
+      "name": "sunfish",
+      "kind": "fish",
+      "foundTick": 10388
     }
   ],
   "couchSessions": [
