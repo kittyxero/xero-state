@@ -2,7 +2,7 @@ const screen = document.getElementById("screen");
 const ctx = screen.getContext("2d");
 const ripples = [];
 const moth = { x: screen.width / 2, y: screen.height * 0.72 };
-const catfish = { x: screen.width * 0.7, y: screen.height * 0.72, kept: false };
+const sunfish = { x: screen.width * 0.7, y: screen.height * 0.72, kept: false };
 let frame = 0;
 let message = "I am sitting by the water.";
 
@@ -37,27 +37,26 @@ function drawMoth() {
   ctx.restore();
 }
 
-function drawCatfish() {
-  if (catfish.kept) return;
+function drawSunfish() {
+  if (sunfish.kept) return;
   ctx.save();
-  ctx.translate(catfish.x, catfish.y);
-  ctx.fillStyle = "#82928b";
+  ctx.translate(sunfish.x, sunfish.y);
+  ctx.fillStyle = "#d99a5b";
   ctx.beginPath();
-  ctx.ellipse(0, 0, 17, 9, 0, 0, Math.PI * 2);
+  ctx.moveTo(-14, 0); ctx.lineTo(-25, -9); ctx.lineTo(-24, 9); ctx.closePath();
   ctx.fill();
+  ctx.fillStyle = "#e8b56f";
   ctx.beginPath();
-  ctx.moveTo(-16, 0); ctx.lineTo(-25, -7); ctx.lineTo(-25, 7);
-  ctx.closePath();
+  ctx.ellipse(0, 0, 17, 12, 0, 0, Math.PI * 2);
   ctx.fill();
-  ctx.strokeStyle = "#aab9a9";
-  ctx.lineWidth = 1.5;
+  ctx.fillStyle = "#d99a5b";
   ctx.beginPath();
-  ctx.moveTo(10, 3); ctx.quadraticCurveTo(17, 10, 22, 8);
-  ctx.moveTo(10, 5); ctx.quadraticCurveTo(19, 14, 25, 12);
-  ctx.stroke();
-  ctx.fillStyle = "#e8f3ef";
+  ctx.moveTo(-5, -10); ctx.lineTo(1, -18); ctx.lineTo(6, -10);
+  ctx.moveTo(-5, 10); ctx.lineTo(1, 18); ctx.lineTo(6, 10);
+  ctx.fill();
+  ctx.fillStyle = "#f3d296";
   ctx.beginPath();
-  ctx.arc(9, -2, 1.5, 0, Math.PI * 2);
+  ctx.arc(9, -3, 1.7, 0, Math.PI * 2);
   ctx.fill();
   ctx.restore();
 }
@@ -97,7 +96,7 @@ function draw() {
     if (ripple.size > 110) ripples.splice(i, 1);
   }
 
-  drawCatfish();
+  drawSunfish();
   drawMoth();
   requestAnimationFrame(draw);
 }
@@ -117,10 +116,10 @@ document.addEventListener("keydown", event => {
 
   if (event.code === "Space") {
     ripples.push({ x: moth.x, y: moth.y, size: 4 });
-    if (!catfish.kept && Math.hypot(moth.x - catfish.x, moth.y - catfish.y) < 45) {
-      catfish.kept = true;
-      message = "I caught and kept a catfish.";
-    } else if (!catfish.kept) {
+    if (!sunfish.kept && Math.hypot(moth.x - sunfish.x, moth.y - sunfish.y) < 45) {
+      sunfish.kept = true;
+      message = "I caught and kept a sunfish.";
+    } else if (!sunfish.kept) {
       message = "Nothing bit. The water moved.";
     }
   }
