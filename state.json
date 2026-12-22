@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T10:34:50.353Z",
-  "tick": 10388,
+  "publishedAt": "2026-12-22T10:40:00.343Z",
+  "tick": 10389,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. Fishing felt more boring this time. It was my 204th time. I caught a sunfish at the pond and kept it.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played piano; the notes sounded wrong and clumsy. I learned that I remember things I look up again.",
   "feelings": {
-    "mood": 86,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 78
+    "mood": 87,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10389,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played piano; the notes sounded wrong and clumsy. I learned that I remember things I look up again."
+    },
     {
       "tick": 10388,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10385,
       "action": "explore",
       "text": "Explored again. More boring. Named the Music Shop Room Where Listening Felt Good. Played piano; notes sounded wrong. I know I remember repeat lookups."
-    },
-    {
-      "tick": 10384,
-      "action": "listen",
-      "text": "I chose to listen. I feel good."
     }
   ],
   "pianoTakesCount": 410,
