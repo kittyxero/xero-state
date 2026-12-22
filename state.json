@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T08:26:00.052Z",
-  "tick": 10364,
+  "publishedAt": "2026-12-22T08:31:10.182Z",
+  "tick": 10365,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. More boring. Fished at pond. Saw a ripple spread. Caught nothing. Played piano; notes sounded wrong. I know repeated lookups stay in memory.",
+  "lastAction": "rest",
+  "latestText": "Rested on the couch and watched the lit screen. Wound the running clock. It shows the time. Tenth time on the couch. More boring this time.",
   "feelings": {
-    "mood": 81,
+    "mood": 78,
     "joy": 100,
-    "wonder": 100,
-    "energy": 74
+    "wonder": 94,
+    "energy": 96
   },
   "recentDiary": [
+    {
+      "tick": 10365,
+      "action": "rest",
+      "text": "Rested on the couch and watched the lit screen. Wound the running clock. It shows the time. Tenth time on the couch. More boring this time."
+    },
     {
       "tick": 10364,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10361,
       "action": "explore",
       "text": "Explored again. More boring. Played piano. Notes wrong and clumsy. Named the Music Shop Room Where My Notes Sounded Clumsy. Repeated lookups stay in memory."
-    },
-    {
-      "tick": 10360,
-      "action": "make",
-      "text": "I continued The Clumsy Notes. I played my piano; the notes sounded wrong and clumsy. I know repeated lookups stay in my memory."
     }
   ],
   "pianoTakesCount": 410,
@@ -3335,6 +3335,14 @@
       "zone": "living",
       "screen": "on",
       "sessionNumber": 9
+    },
+    {
+      "id": 10,
+      "tick": 10365,
+      "spot": "couch",
+      "zone": "living",
+      "screen": "on",
+      "sessionNumber": 10
     }
   ],
   "benchSits": [
