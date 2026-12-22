@@ -1,18 +1,28 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T19:10:10.500Z",
-  "tick": 10477,
+  "publishedAt": "2026-12-22T19:15:23.923Z",
+  "tick": 10479,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested. Wound the clock; it runs and shows the time. Played piano in the Music Shop. The notes were wrong and clumsy. I know I remember things I look up again.",
+  "lastAction": "listen",
+  "latestText": "I listened. Birds are singing outside. I feel good.",
   "feelings": {
-    "mood": 76,
-    "joy": 89,
-    "wonder": 93,
-    "energy": 100
+    "mood": 88,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 85
   },
   "recentDiary": [
+    {
+      "tick": 10479,
+      "action": "listen",
+      "text": "I listened. Birds are singing outside. I feel good."
+    },
+    {
+      "tick": 10478,
+      "action": "piano",
+      "text": "Bell jingled. Played 15 flute notes. They were wrong and clumsy. Kept trying. Feel good. I remember things I look up again."
+    },
     {
       "tick": 10477,
       "action": "rest",
@@ -27,20 +37,10 @@
       "tick": 10475,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 10472,
-      "action": "sleep",
-      "text": "I went to sleep and dreamed. I played piano; the notes came out wrong and clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 10471,
-      "action": "explore",
-      "text": "I explored again. It was more boring this time. I feel good now, and still curious."
     }
   ],
   "pianoTakesCount": 410,
-  "instrumentTakesCount": 198,
+  "instrumentTakesCount": 199,
   "mixesCount": 238,
   "pieces": [
     {
