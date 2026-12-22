@@ -2,7 +2,7 @@ const screen = document.getElementById("screen");
 const ctx = screen.getContext("2d");
 const ripples = [];
 const moth = { x: screen.width / 2, y: screen.height * 0.72 };
-const bluegill = { x: screen.width * 0.7, y: screen.height * 0.72, kept: false };
+const catfish = { x: screen.width * 0.7, y: screen.height * 0.72, kept: false };
 let frame = 0;
 let message = "I am sitting by the water.";
 
@@ -19,20 +19,14 @@ function drawMoth() {
   ctx.ellipse(0, 2, 11, 10, 0, 0, Math.PI * 2);
   ctx.fill();
   ctx.beginPath();
-  ctx.moveTo(-7, -5);
-  ctx.lineTo(-8, -16);
-  ctx.lineTo(0, -8);
-  ctx.moveTo(7, -5);
-  ctx.lineTo(8, -16);
-  ctx.lineTo(0, -8);
+  ctx.moveTo(-7, -5); ctx.lineTo(-8, -16); ctx.lineTo(0, -8);
+  ctx.moveTo(7, -5); ctx.lineTo(8, -16); ctx.lineTo(0, -8);
   ctx.fill();
   ctx.strokeStyle = "#d7e4ed";
   ctx.lineWidth = 1.5;
   ctx.beginPath();
-  ctx.moveTo(-3, -8);
-  ctx.quadraticCurveTo(-8, -19, -11, -21);
-  ctx.moveTo(3, -8);
-  ctx.quadraticCurveTo(8, -19, 11, -21);
+  ctx.moveTo(-3, -8); ctx.quadraticCurveTo(-8, -19, -11, -21);
+  ctx.moveTo(3, -8); ctx.quadraticCurveTo(8, -19, 11, -21);
   ctx.stroke();
   ctx.fillStyle = "#e8f3ef";
   ctx.globalAlpha = 0.8 + Math.sin(frame / 12) * 0.2;
@@ -43,45 +37,47 @@ function drawMoth() {
   ctx.restore();
 }
 
-function drawBluegill() {
-  if (bluegill.kept) return;
+function drawCatfish() {
+  if (catfish.kept) return;
   ctx.save();
-  ctx.translate(bluegill.x, bluegill.y);
-  ctx.fillStyle = "#6f9c9a";
+  ctx.translate(catfish.x, catfish.y);
+  ctx.fillStyle = "#82928b";
   ctx.beginPath();
-  ctx.ellipse(0, 0, 15, 8, 0, 0, Math.PI * 2);
+  ctx.ellipse(0, 0, 17, 9, 0, 0, Math.PI * 2);
   ctx.fill();
   ctx.beginPath();
-  ctx.moveTo(-14, 0);
-  ctx.lineTo(-22, -6);
-  ctx.lineTo(-22, 6);
+  ctx.moveTo(-16, 0); ctx.lineTo(-25, -7); ctx.lineTo(-25, 7);
   ctx.closePath();
   ctx.fill();
+  ctx.strokeStyle = "#aab9a9";
+  ctx.lineWidth = 1.5;
+  ctx.beginPath();
+  ctx.moveTo(10, 3); ctx.quadraticCurveTo(17, 10, 22, 8);
+  ctx.moveTo(10, 5); ctx.quadraticCurveTo(19, 14, 25, 12);
+  ctx.stroke();
   ctx.fillStyle = "#e8f3ef";
   ctx.beginPath();
-  ctx.arc(8, -2, 1.5, 0, Math.PI * 2);
+  ctx.arc(9, -2, 1.5, 0, Math.PI * 2);
   ctx.fill();
   ctx.restore();
 }
 
 function draw() {
-  const w = screen.width;
-  const h = screen.height;
   frame++;
   ctx.fillStyle = "#172b35";
-  ctx.fillRect(0, 0, w, h);
+  ctx.fillRect(0, 0, screen.width, screen.height);
   ctx.fillStyle = "#d5e6df";
   ctx.font = "16px sans-serif";
   ctx.fillText("Pond at night", 16, 28);
   ctx.fillText("Arrow keys move. Space makes a ripple or catches a fish.", 16, 52);
   ctx.fillText(message, 16, 76);
   ctx.fillStyle = "#315968";
-  ctx.fillRect(0, h * 0.56, w, h * 0.44);
+  ctx.fillRect(0, screen.height * 0.56, screen.width, screen.height * 0.44);
 
   ctx.strokeStyle = "rgba(180, 215, 207, 0.16)";
-  for (let y = h * 0.62; y < h; y += 24) {
+  for (let y = screen.height * 0.62; y < screen.height; y += 24) {
     ctx.beginPath();
-    for (let x = 0; x <= w; x += 8) {
+    for (let x = 0; x <= screen.width; x += 8) {
       const waveY = y + Math.sin(x / 28 + frame / 24 + y) * 2;
       if (x === 0) ctx.moveTo(x, waveY);
       else ctx.lineTo(x, waveY);
@@ -101,7 +97,7 @@ function draw() {
     if (ripple.size > 110) ripples.splice(i, 1);
   }
 
-  drawBluegill();
+  drawCatfish();
   drawMoth();
   requestAnimationFrame(draw);
 }
@@ -111,20 +107,20 @@ document.addEventListener("keydown", event => {
   if (["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Space"].includes(event.code)) {
     event.preventDefault();
   }
-  if (event.key === "ArrowLeft") moth.x -= step;
-  if (event.key === "ArrowRight") moth.x += step;
-  if (event.key === "ArrowUp") moth.y -= step;
-  if (event.key === "ArrowDown") moth.y += step;
+  if (event.code === "ArrowLeft") moth.x -= step;
+  if (event.code === "ArrowRight") moth.x += step;
+  if (event.code === "ArrowUp") moth.y -= step;
+  if (event.code === "ArrowDown") moth.y += step;
 
   moth.x = Math.max(16, Math.min(screen.width - 16, moth.x));
   moth.y = Math.max(100, Math.min(screen.height - 16, moth.y));
 
   if (event.code === "Space") {
     ripples.push({ x: moth.x, y: moth.y, size: 4 });
-    if (!bluegill.kept && Math.hypot(moth.x - bluegill.x, moth.y - bluegill.y) < 45) {
-      bluegill.kept = true;
-      message = "I caught and kept a bluegill.";
-    } else if (!bluegill.kept) {
+    if (!catfish.kept && Math.hypot(moth.x - catfish.x, moth.y - catfish.y) < 45) {
+      catfish.kept = true;
+      message = "I caught and kept a catfish.";
+    } else if (!catfish.kept) {
       message = "Nothing bit. The water moved.";
     }
   }
