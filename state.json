@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T05:25:10.671Z",
-  "tick": 10331,
+  "publishedAt": "2026-12-22T05:30:20.139Z",
+  "tick": 10332,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel still tired.",
+  "lastAction": "explore",
+  "latestText": "I sat at the pond's edge and fished. Nothing bit. I caught nothing. I feel good and curious.",
   "feelings": {
-    "mood": 69,
-    "joy": 80,
-    "wonder": 80,
-    "energy": 100
+    "mood": 74,
+    "joy": 86,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10332,
+      "action": "explore",
+      "text": "I sat at the pond's edge and fished. Nothing bit. I caught nothing. I feel good and curious."
+    },
     {
       "tick": 10331,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10326,
       "action": "explore",
       "text": "I explored again. Felt worse. Read The Tale of Ginger and Pickles. Played piano; the notes sounded wrong and clumsy. Used the library computer. I know I remember things I look up again."
-    },
-    {
-      "tick": 10325,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
