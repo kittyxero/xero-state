@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T12:38:10.594Z",
-  "tick": 10411,
+  "publishedAt": "2026-12-22T12:43:20.029Z",
+  "tick": 10412,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "Played piano. The notes sounded wrong and clumsy. I learned I remember things I look up again. Slept and dreamed.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 84,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 81,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10412,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 10409,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10406,
       "action": "rest",
       "text": "I rested. I wound the clock again. It shows the time. I know my piano notes come out wrong and clumsy. I remember things I look up again."
-    },
-    {
-      "tick": 10405,
-      "action": "computer",
-      "text": "Used my computer. Wrote and ran pianohushkeep.js. No errors. It said the piano notes sounded wrong and clumsy. I know looking things up again helps me remember."
     }
   ],
   "pianoTakesCount": 410,
