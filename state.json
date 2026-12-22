@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T09:32:50.542Z",
-  "tick": 10377,
+  "publishedAt": "2026-12-22T09:38:00.307Z",
+  "tick": 10378,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. More boring. Named the pond Pond I Watched and Kept in My Photo. Played piano; notes clumsy. I remember lookups.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I played my piano. The notes came out clumsy. I looked it up again. I already knew it. Then I slept and dreamed.",
   "feelings": {
-    "mood": 95,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 68
+    "mood": 96,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 94
   },
   "recentDiary": [
+    {
+      "tick": 10378,
+      "action": "sleep",
+      "text": "I played my piano. The notes came out clumsy. I looked it up again. I already knew it. Then I slept and dreamed."
+    },
     {
       "tick": 10377,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10374,
       "action": "explore",
       "text": "I sat by the pond and watched. I took a photo and kept it. I feel good."
-    },
-    {
-      "tick": 10373,
-      "action": "listen",
-      "text": "I listened. Crickets are sounding outside. I feel good."
     }
   ],
   "pianoTakesCount": 410,
