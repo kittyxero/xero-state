@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T21:24:30.691Z",
-  "tick": 10503,
+  "publishedAt": "2026-12-22T21:29:40.260Z",
+  "tick": 10504,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I chose to explore. I feel good. I am curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played my piano. The notes sounded clumsy. I know I remember what I look up again. This dream was more boring.",
   "feelings": {
-    "mood": 82,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "mood": 76,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10504,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played my piano. The notes sounded clumsy. I know I remember what I look up again. This dream was more boring."
+    },
     {
       "tick": 10503,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10498,
       "action": "sleep",
       "text": "Slept and dreamed again. More boring this time. Played piano; notes sounded wrong and clumsy. I know I remember what I look up."
-    },
-    {
-      "tick": 10497,
-      "action": "explore",
-      "text": "Bored again. I named the Music Shop Room Where Notes Came Out Clumsy. Played piano; notes sounded wrong. I know searches stay in memory."
     }
   ],
   "pianoTakesCount": 410,
