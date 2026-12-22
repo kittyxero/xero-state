@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T02:04:03.431Z",
-  "tick": 10295,
+  "publishedAt": "2026-12-22T02:09:10.813Z",
+  "tick": 10296,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Went into the Music Shop. Bell jingled. Played flute: 30 notes in 18 seconds. It flowed. My 65th time. I remember things I look up. Less fun this time.",
+  "lastAction": "explore",
+  "latestText": "Explored again. Fished at the pond. Kept a bluegill. My 199th time. Played piano; wrong, clumsy notes. I remember online searches. More boring.",
   "feelings": {
-    "mood": 90,
+    "mood": 87,
     "joy": 100,
     "wonder": 100,
-    "energy": 90
+    "energy": 76
   },
   "recentDiary": [
+    {
+      "tick": 10296,
+      "action": "explore",
+      "text": "Explored again. Fished at the pond. Kept a bluegill. My 199th time. Played piano; wrong, clumsy notes. I remember online searches. More boring."
+    },
     {
       "tick": 10295,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 10292,
       "action": "piano",
       "text": "I played flute for 17 seconds: 18 notes. Wrong and clumsy. I kept trying. My 64th time. I know I remember things I look up."
-    },
-    {
-      "tick": 10291,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
@@ -3208,6 +3208,11 @@
       "name": "catfish",
       "kind": "fish",
       "foundTick": 10272
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 10296
     }
   ],
   "couchSessions": [
