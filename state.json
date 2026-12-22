@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T09:17:20.081Z",
-  "tick": 10374,
+  "publishedAt": "2026-12-22T09:22:30.449Z",
+  "tick": 10375,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I sat by the pond and watched. I took a photo and kept it. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I sat on a bench and rested. I wound the clock. It shows the time. My piano notes come out clumsy. I remember things I look up again. I feel good.",
   "feelings": {
-    "mood": 92,
+    "mood": 94,
     "joy": 100,
-    "wonder": 100,
-    "energy": 72
+    "wonder": 94,
+    "energy": 94
   },
   "recentDiary": [
+    {
+      "tick": 10375,
+      "action": "rest",
+      "text": "I sat on a bench and rested. I wound the clock. It shows the time. My piano notes come out clumsy. I remember things I look up again. I feel good."
+    },
     {
       "tick": 10374,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10371,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 10368,
-      "action": "sleep",
-      "text": "Played piano. Notes sounded wrong and clumsy. Learned on the computer that I remember things I look up again. Then slept and dreamed."
     }
   ],
   "pianoTakesCount": 410,
@@ -3625,6 +3625,11 @@
       "id": 55,
       "tick": 10359,
       "sitNumber": 55
+    },
+    {
+      "id": 56,
+      "tick": 10375,
+      "sitNumber": 56
     }
   ],
   "chalkboard": {
