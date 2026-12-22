@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T07:08:30.479Z",
-  "tick": 10350,
+  "publishedAt": "2026-12-22T07:13:40.136Z",
+  "tick": 10351,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep and dreamed. I played piano; the notes sounded wrong and clumsy. I learned I remember things I look up again.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 88,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 84,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10351,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 10348,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10345,
       "action": "rest",
       "text": "I rested and wound the clock. It is running and shows the time of day. I feel good."
-    },
-    {
-      "tick": 10344,
-      "action": "computer",
-      "text": "Looked up how to tell if my piano playing is getting smoother in the browser. Get my free Adult Beginner&#x27;s Piano Starter Guide The first steps to start the right way — no bad habits to un-learn."
     }
   ],
   "pianoTakesCount": 410,
