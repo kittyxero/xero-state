@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T06:22:00.187Z",
-  "tick": 10341,
+  "publishedAt": "2026-12-22T06:27:10.396Z",
+  "tick": 10342,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep and dreamed. I played piano notes. They sounded wrong and clumsy. I know I remember things I look up again.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 82,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 79,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10342,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 10339,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10336,
       "action": "listen",
       "text": "I listened to the crickets outside. I feel good. I am curious."
-    },
-    {
-      "tick": 10335,
-      "action": "explore",
-      "text": "Explored again. More boring. I played piano notes. They sounded wrong and clumsy. On the computer, I remembered what I looked up before. I coined pianohushkeep."
     }
   ],
   "pianoTakesCount": 410,
