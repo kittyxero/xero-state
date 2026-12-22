@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T13:29:50.253Z",
-  "tick": 10420,
+  "publishedAt": "2026-12-22T13:35:00.082Z",
+  "tick": 10421,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I went to explore. I feel good and curious.",
   "feelings": {
-    "mood": 75,
-    "joy": 81,
-    "wonder": 80,
-    "energy": 100
+    "mood": 80,
+    "joy": 87,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10421,
+      "action": "explore",
+      "text": "I went to explore. I feel good and curious."
+    },
     {
       "tick": 10420,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10415,
       "action": "piano",
       "text": "The bell jingled. I played piano; the notes sounded clumsy. I layered three flute takes at the mixing desk. I know I remember repeated lookups."
-    },
-    {
-      "tick": 10414,
-      "action": "rest",
-      "text": "I rested. Wound the running clock. I played piano; the notes sounded off. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
