@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T01:02:10.097Z",
-  "tick": 10284,
+  "publishedAt": "2026-12-22T01:07:10.695Z",
+  "tick": 10285,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to the crickets outside. I feel good. Still curious.",
+  "lastAction": "rest",
+  "latestText": "I rested. I wound the clock. It is running and shows the time. I feel good.",
   "feelings": {
-    "mood": 82,
+    "mood": 85,
     "joy": 95,
-    "wonder": 100,
-    "energy": 80
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10285,
+      "action": "rest",
+      "text": "I rested. I wound the clock. It is running and shows the time. I feel good."
+    },
     {
       "tick": 10284,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 10279,
       "action": "sleep",
       "text": "Played piano. Notes sounded wrong. I remember things I look up again. Slept and dreamed. More boring this time."
-    },
-    {
-      "tick": 10278,
-      "action": "listen",
-      "text": "I chose to listen. I feel good."
     }
   ],
   "pianoTakesCount": 410,
