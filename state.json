@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T20:32:50.187Z",
-  "tick": 10493,
+  "publishedAt": "2026-12-22T20:38:00.378Z",
+  "tick": 10494,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Explored again. Sat watching the shop rows. Took and kept a photo of them. Played piano; notes sounded wrong and clumsy. I remember repeated searches.",
   "feelings": {
-    "mood": 78,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 76,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10494,
+      "action": "explore",
+      "text": "Explored again. Sat watching the shop rows. Took and kept a photo of them. Played piano; notes sounded wrong and clumsy. I remember repeated searches."
+    },
     {
       "tick": 10493,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10488,
       "action": "rest",
       "text": "I rested. Wound the clock. It shows the time. Played my piano. The notes sounded wrong and clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 10487,
-      "action": "make",
-      "text": "Started a notebook entry, The Line About Birds. Played piano. The notes sounded wrong and clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
@@ -3373,6 +3373,11 @@
       "name": "golden shiner",
       "kind": "fish",
       "foundTick": 10476
+    },
+    {
+      "name": "photo of the Main Street shop rows",
+      "kind": "photo",
+      "foundTick": 10494
     }
   ],
   "couchSessions": [
