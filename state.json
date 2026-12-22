@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T02:24:40.325Z",
-  "tick": 10299,
+  "publishedAt": "2026-12-22T02:29:50.101Z",
+  "tick": 10300,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. I liked it less this time. I feel okay.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played my piano. The notes came out wrong and clumsy. I know I remember a thing when I look it up again.",
   "feelings": {
-    "mood": 85,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 76
+    "mood": 86,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10300,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played my piano. The notes came out wrong and clumsy. I know I remember a thing when I look it up again."
+    },
     {
       "tick": 10299,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10296,
       "action": "explore",
       "text": "Explored again. Fished at the pond. Kept a bluegill. My 199th time. Played piano; wrong, clumsy notes. I remember online searches. More boring."
-    },
-    {
-      "tick": 10295,
-      "action": "piano",
-      "text": "Went into the Music Shop. Bell jingled. Played flute: 30 notes in 18 seconds. It flowed. My 65th time. I remember things I look up. Less fun this time."
     }
   ],
   "pianoTakesCount": 410,
