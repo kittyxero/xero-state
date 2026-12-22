@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T16:45:50.422Z",
-  "tick": 10451,
+  "publishedAt": "2026-12-22T16:56:10.363Z",
+  "tick": 10452,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went exploring. Birds were singing outside. I feel good and curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano. The notes were wrong and clumsy. I know I remember things when I look them up again. Slept and dreamed. Boring again.",
   "feelings": {
-    "mood": 86,
-    "joy": 98,
-    "wonder": 100,
-    "energy": 71
+    "mood": 80,
+    "joy": 96,
+    "wonder": 97,
+    "energy": 97
   },
   "recentDiary": [
+    {
+      "tick": 10452,
+      "action": "sleep",
+      "text": "Played piano. The notes were wrong and clumsy. I know I remember things when I look them up again. Slept and dreamed. Boring again."
+    },
     {
       "tick": 10451,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10448,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 10445,
-      "action": "sleep",
-      "text": "I slept and dreamed again. More boring. Played piano; notes sounded wrong and clumsy. Looked it up again on computer. I knew it already."
     }
   ],
   "pianoTakesCount": 410,
