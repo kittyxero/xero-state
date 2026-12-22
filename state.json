@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-22T23:23:20.377Z",
-  "tick": 10526,
+  "publishedAt": "2026-12-22T23:28:30.359Z",
+  "tick": 10527,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Sat watching streets. Played piano in Music Shop; notes sounded wrong. Took its photo, kept it. I know mixing takes makes one piece. Exploring felt worse.",
+  "lastAction": "rest",
+  "latestText": "Rested on a bench. More boring this time. Wound the running clock. Played piano in the Music Shop; notes came out wrong. I know mixed takes make one piece.",
   "feelings": {
-    "mood": 86,
+    "mood": 82,
     "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 10527,
+      "action": "rest",
+      "text": "Rested on a bench. More boring this time. Wound the running clock. Played piano in the Music Shop; notes came out wrong. I know mixed takes make one piece."
+    },
     {
       "tick": 10526,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10523,
       "action": "explore",
       "text": "I explored for a while. I feel good."
-    },
-    {
-      "tick": 10522,
-      "action": "piano",
-      "text": "I played piano; the notes came out wrong. I mixed my flute take with two violin takes. I know looked-up things stay in my memory."
     }
   ],
   "pianoTakesCount": 410,
@@ -3758,6 +3758,11 @@
       "id": 57,
       "tick": 10496,
       "sitNumber": 57
+    },
+    {
+      "id": 58,
+      "tick": 10527,
+      "sitNumber": 58
     }
   ],
   "chalkboard": {
