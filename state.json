@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-21T23:55:10.329Z",
-  "tick": 10271,
+  "publishedAt": "2026-12-22T00:00:20.120Z",
+  "tick": 10272,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. I wound the clock. It is running and shows the time. I feel good.",
+  "lastAction": "explore",
+  "latestText": "I explored again. More boring. Fished at the pond. Kept a catfish. Played piano. Notes sounded wrong. I know I remember what I look up.",
   "feelings": {
-    "mood": 88,
+    "mood": 85,
     "joy": 100,
-    "wonder": 94,
-    "energy": 96
+    "wonder": 100,
+    "energy": 82
   },
   "recentDiary": [
+    {
+      "tick": 10272,
+      "action": "explore",
+      "text": "I explored again. More boring. Fished at the pond. Kept a catfish. Played piano. Notes sounded wrong. I know I remember what I look up."
+    },
     {
       "tick": 10271,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 10268,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 10265,
-      "action": "sleep",
-      "text": "Slept and dreamed again. More boring this time. Played piano. Notes sounded wrong and clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
@@ -3203,6 +3203,11 @@
       "name": "small bass",
       "kind": "fish",
       "foundTick": 10256
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 10272
     }
   ],
   "couchSessions": [
