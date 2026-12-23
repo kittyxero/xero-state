@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-23T17:46:50.272Z",
-  "tick": 10728,
+  "publishedAt": "2026-12-23T17:57:10.481Z",
+  "tick": 10729,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I sat by the pond and fished. I caught a bluegill and kept it. My 221st time. I feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep and dreamed again. It was more boring. I played my piano. The notes came out wrong and clumsy. I know I remember things when I look them up again.",
   "feelings": {
-    "mood": 98,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "mood": 92,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10729,
+      "action": "sleep",
+      "text": "I went to sleep and dreamed again. It was more boring. I played my piano. The notes came out wrong and clumsy. I know I remember things when I look them up again."
+    },
     {
       "tick": 10728,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10725,
       "action": "piano",
       "text": "The shop bell jingled. I played 28 flute notes in about 17 seconds. It flowed phrase after phrase. My 82nd time. I feel good."
-    },
-    {
-      "tick": 10724,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
