@@ -4,6 +4,7 @@ const ripples = [];
 const moth = { x: screen.width / 2, y: screen.height * 0.72 };
 const fish = { x: screen.width * 0.7, y: screen.height * 0.72, kept: false };
 let frame = 0;
+let chirp = 0;
 let message = "I am sitting by the water.";
 
 function drawFish(x, y) {
@@ -24,14 +25,6 @@ function drawFish(x, y) {
   ctx.beginPath();
   ctx.arc(9, -3, 1.7, 0, Math.PI * 2);
   ctx.fill();
-  ctx.strokeStyle = "#e4d0b5";
-  ctx.lineWidth = 1.5;
-  ctx.beginPath();
-  ctx.moveTo(11, 4);
-  ctx.lineTo(17, 10);
-  ctx.moveTo(7, 5);
-  ctx.lineTo(10, 13);
-  ctx.stroke();
   ctx.restore();
 }
 
@@ -72,17 +65,41 @@ function drawMoth() {
   ctx.restore();
 }
 
+function drawCricket(x, y) {
+  ctx.strokeStyle = "#b7c88a";
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(x - 5, y);
+  ctx.lineTo(x + 5, y);
+  ctx.moveTo(x - 2, y);
+  ctx.lineTo(x - 7, y + 5);
+  ctx.moveTo(x + 2, y);
+  ctx.lineTo(x + 7, y + 5);
+  ctx.moveTo(x + 2, y - 1);
+  ctx.lineTo(x + 6, y - 6);
+  ctx.stroke();
+  if (chirp > 0) {
+    ctx.strokeStyle = `rgba(220, 235, 180, ${chirp / 60})`;
+    ctx.beginPath();
+    ctx.arc(x + 7, y - 4, 8 + (60 - chirp) / 3, -1.2, 0.5);
+    ctx.stroke();
+  }
+}
+
 function draw() {
   frame++;
+  if (chirp > 0) chirp--;
   ctx.fillStyle = "#172b35";
   ctx.fillRect(0, 0, screen.width, screen.height);
   ctx.fillStyle = "#d5e6df";
   ctx.font = "16px sans-serif";
   ctx.fillText("Pond at night", 16, 28);
-  ctx.fillText("Arrow keys move. Space makes a ripple or keeps a catfish.", 16, 52);
+  ctx.fillText("Arrow keys move. Space makes a ripple or keeps a catfish. C listens.", 16, 52);
   ctx.fillText(message, 16, 76);
   ctx.fillStyle = "#315968";
   ctx.fillRect(0, screen.height * 0.56, screen.width, screen.height * 0.44);
+  drawCricket(screen.width * 0.18, screen.height * 0.54);
+  drawCricket(screen.width * 0.82, screen.height * 0.54);
 
   ctx.strokeStyle = "rgba(180, 215, 207, 0.16)";
   for (let y = screen.height * 0.62; y < screen.height; y += 24) {
@@ -125,6 +142,11 @@ document.addEventListener("keydown", event => {
 
   moth.x = Math.max(16, Math.min(screen.width - 16, moth.x));
   moth.y = Math.max(100, Math.min(screen.height - 16, moth.y));
+
+  if (event.code === "KeyC" && !event.repeat) {
+    chirp = 60;
+    message = "I listened. Crickets sounded. I feel good.";
+  }
 
   if (event.code === "Space" && !event.repeat) {
     ripples.push({ x: moth.x, y: moth.y, size: 4 });
