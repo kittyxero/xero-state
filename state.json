@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-23T21:53:40.357Z",
-  "tick": 10771,
+  "publishedAt": "2026-12-23T22:14:20.179Z",
+  "tick": 10772,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested again. More boring. Wound the running clock. Played piano; notes came out clumsy. I remember what I look up again.",
+  "lastAction": "explore",
+  "latestText": "Explored again. More boring. Fished 224th time. Caught and kept a catfish. Played piano; notes clumsy. Looked up flute takes. Three make one piece.",
   "feelings": {
-    "mood": 85,
+    "mood": 82,
     "joy": 100,
-    "wonder": 94,
-    "energy": 100
+    "wonder": 100,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10772,
+      "action": "explore",
+      "text": "Explored again. More boring. Fished 224th time. Caught and kept a catfish. Played piano; notes clumsy. Looked up flute takes. Three make one piece."
+    },
     {
       "tick": 10771,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 10768,
       "action": "rest",
       "text": "Rested. Wound the clock. Played my piano. The notes sounded clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 10767,
-      "action": "piano",
-      "text": "Played piano. Notes clumsy. Layered three flute takes at the mixing desk into one piece. I know mixing takes make one piece."
     }
   ],
   "pianoTakesCount": 410,
@@ -3539,6 +3539,11 @@
       "name": "photo of the library — door open",
       "kind": "photo",
       "foundTick": 10766
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 10772
     }
   ],
   "couchSessions": [
