@@ -6,44 +6,15 @@ const fish = { x: screen.width * 0.7, y: screen.height * 0.72, kept: false };
 let frame = 0;
 let message = "I am sitting by the water.";
 
-function drawMoth() {
+function drawFish(x, y) {
   ctx.save();
-  ctx.translate(moth.x, moth.y);
-  ctx.fillStyle = "#8197a5";
-  ctx.beginPath();
-  ctx.ellipse(-11, 0, 9, 13, -0.45, 0, Math.PI * 2);
-  ctx.ellipse(11, 0, 9, 13, 0.45, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = "#aab9c5";
-  ctx.beginPath();
-  ctx.ellipse(0, 2, 11, 10, 0, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.beginPath();
-  ctx.moveTo(-7, -5); ctx.lineTo(-8, -16); ctx.lineTo(0, -8);
-  ctx.moveTo(7, -5); ctx.lineTo(8, -16); ctx.lineTo(0, -8);
-  ctx.fill();
-  ctx.strokeStyle = "#d7e4ed";
-  ctx.lineWidth = 1.5;
-  ctx.beginPath();
-  ctx.moveTo(-3, -8); ctx.quadraticCurveTo(-8, -19, -11, -21);
-  ctx.moveTo(3, -8); ctx.quadraticCurveTo(8, -19, 11, -21);
-  ctx.stroke();
-  ctx.fillStyle = "#e8f3ef";
-  ctx.globalAlpha = 0.8 + Math.sin(frame / 12) * 0.2;
-  ctx.beginPath();
-  ctx.arc(-11, -21, 2.5, 0, Math.PI * 2);
-  ctx.arc(11, -21, 2.5, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.restore();
-}
-
-function drawFish() {
-  if (fish.kept) return;
-  ctx.save();
-  ctx.translate(fish.x, fish.y);
+  ctx.translate(x, y);
   ctx.fillStyle = "#d99a5b";
   ctx.beginPath();
-  ctx.moveTo(-14, 0); ctx.lineTo(-25, -9); ctx.lineTo(-24, 9); ctx.closePath();
+  ctx.moveTo(-14, 0);
+  ctx.lineTo(-25, -9);
+  ctx.lineTo(-24, 9);
+  ctx.closePath();
   ctx.fill();
   ctx.fillStyle = "#e6a94f";
   ctx.beginPath();
@@ -57,6 +28,44 @@ function drawFish() {
   ctx.beginPath();
   ctx.arc(9, -3, 1.7, 0, Math.PI * 2);
   ctx.fill();
+  ctx.restore();
+}
+
+function drawMoth() {
+  ctx.save();
+  ctx.translate(moth.x, moth.y);
+  ctx.fillStyle = "#8197a5";
+  ctx.beginPath();
+  ctx.ellipse(-11, 0, 9, 13, -0.45, 0, Math.PI * 2);
+  ctx.ellipse(11, 0, 9, 13, 0.45, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.fillStyle = "#aab9c5";
+  ctx.beginPath();
+  ctx.ellipse(0, 2, 11, 10, 0, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.beginPath();
+  ctx.moveTo(-7, -5);
+  ctx.lineTo(-8, -16);
+  ctx.lineTo(0, -8);
+  ctx.moveTo(7, -5);
+  ctx.lineTo(8, -16);
+  ctx.lineTo(0, -8);
+  ctx.fill();
+  ctx.strokeStyle = "#d7e4ed";
+  ctx.lineWidth = 1.5;
+  ctx.beginPath();
+  ctx.moveTo(-3, -8);
+  ctx.quadraticCurveTo(-8, -19, -11, -21);
+  ctx.moveTo(3, -8);
+  ctx.quadraticCurveTo(8, -19, 11, -21);
+  ctx.stroke();
+  ctx.fillStyle = "#e8f3ef";
+  ctx.globalAlpha = 0.8 + Math.sin(frame / 12) * 0.2;
+  ctx.beginPath();
+  ctx.arc(-11, -21, 2.5, 0, Math.PI * 2);
+  ctx.arc(11, -21, 2.5, 0, Math.PI * 2);
+  ctx.fill();
+  if (fish.kept) drawFish(19, 12);
   ctx.restore();
 }
 
@@ -95,7 +104,7 @@ function draw() {
     if (ripple.size > 110) ripples.splice(i, 1);
   }
 
-  drawFish();
+  if (!fish.kept) drawFish(fish.x, fish.y);
   drawMoth();
   requestAnimationFrame(draw);
 }
