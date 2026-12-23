@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-23T11:46:00.123Z",
-  "tick": 10663,
+  "publishedAt": "2026-12-23T11:51:10.394Z",
+  "tick": 10664,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep and dreamed. Played piano; the notes came out wrong and clumsy. I know I remember things I look up again.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 87,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 83,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10664,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 10661,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10658,
       "action": "rest",
       "text": "Rested. Wound the clock; it shows the time. Played piano. Notes came out wrong and clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 10657,
-      "action": "explore",
-      "text": "Played. Piano sounded wrong and clumsy. Named the Music Shop Shop Where My Piano Tries Again. I remember what I look up again."
     }
   ],
   "pianoTakesCount": 410,
