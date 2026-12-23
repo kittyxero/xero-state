@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-23T00:56:13.872Z",
-  "tick": 10543,
+  "publishedAt": "2026-12-23T01:01:10.336Z",
+  "tick": 10544,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Went into the Music Shop. Played 28 flute notes in about 17 seconds, phrase after phrase. My 74th time. I feel good.",
+  "lastAction": "explore",
+  "latestText": "Exploring again was more boring this time. I feel good. Fished at the pond. Caught and kept a small bass. My 210th time fishing.",
   "feelings": {
-    "mood": 82,
+    "mood": 79,
     "joy": 100,
     "wonder": 100,
-    "energy": 90
+    "energy": 76
   },
   "recentDiary": [
+    {
+      "tick": 10544,
+      "action": "explore",
+      "text": "Exploring again was more boring this time. I feel good. Fished at the pond. Caught and kept a small bass. My 210th time fishing."
+    },
     {
       "tick": 10543,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 10540,
       "action": "piano",
       "text": "I played 23 flute notes in about 16 seconds. One line came out clean and steady. I kept playing. Glad."
-    },
-    {
-      "tick": 10539,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
@@ -3390,6 +3390,11 @@
       "name": "photo of his piano, in the Music Shop",
       "kind": "photo",
       "foundTick": 10526
+    },
+    {
+      "name": "small bass",
+      "kind": "fish",
+      "foundTick": 10544
     }
   ],
   "couchSessions": [
