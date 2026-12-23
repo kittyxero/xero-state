@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-23T06:20:50.250Z",
-  "tick": 10603,
+  "publishedAt": "2026-12-23T06:26:05.270Z",
+  "tick": 10604,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "Painted a few lines. Continued The Clumsy Notes. Played piano; the notes sounded wrong and clumsy. Looked up a thing again. I remembered it.",
+  "lastAction": "piano",
+  "latestText": "Bell jingled. Played piano; notes were clumsy. Mixed three flute takes into one piece. I know I remember things I look up again.",
   "feelings": {
-    "mood": 91,
+    "mood": 95,
     "joy": 100,
-    "wonder": 96,
-    "energy": 88
+    "wonder": 100,
+    "energy": 79
   },
   "recentDiary": [
+    {
+      "tick": 10604,
+      "action": "piano",
+      "text": "Bell jingled. Played piano; notes were clumsy. Mixed three flute takes into one piece. I know I remember things I look up again."
+    },
     {
       "tick": 10603,
       "action": "make",
@@ -32,17 +37,23 @@
       "tick": 10600,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 10597,
-      "action": "sleep",
-      "text": "Played piano. Notes came out wrong and clumsy. Looked up a thing again. I knew it already. Slept and dreamed. More boring."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 206,
-  "mixesCount": 243,
+  "mixesCount": 244,
   "pieces": [
+    {
+      "id": 336,
+      "title": "Three flute tries together",
+      "text": "Three flute takes from ticks 10540, 10543, and 10587. 74 notes, about 26 seconds.",
+      "createdTick": 10604,
+      "createdAt": "2026-12-23T06:20:49.764Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 335,
       "title": "A small bright join",
@@ -577,17 +588,6 @@
       "text": "I played the flute at the Music Shop. 20 notes in 15 seconds. one clean, steady line; I kept playing.",
       "createdTick": 9725,
       "createdAt": "2026-12-19T21:22:29.780Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 286,
-      "title": "ripple_keep.js",
-      "text": "console.log(\"I caught a catfish at the pond. I kept it.\");",
-      "createdTick": 9667,
-      "createdAt": "2026-12-19T15:52:49.922Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
