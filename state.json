@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-23T04:37:30.342Z",
-  "tick": 10583,
+  "publishedAt": "2026-12-23T04:42:40.105Z",
+  "tick": 10584,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Fished at the pond. Kept a sunfish. Planted sweet pea seeds. Looked up how to make a frame for my pond photo on the flower shop computer. I know I have not finished reading. Played piano; the notes were clumsy.",
   "feelings": {
-    "mood": 73,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 77,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10584,
+      "action": "explore",
+      "text": "Fished at the pond. Kept a sunfish. Planted sweet pea seeds. Looked up how to make a frame for my pond photo on the flower shop computer. I know I have not finished reading. Played piano; the notes were clumsy."
+    },
     {
       "tick": 10583,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10578,
       "action": "explore",
       "text": "Watched the streets. Took and kept a pond photo. Played piano; the notes came out wrong. I know I remember things I look up again."
-    },
-    {
-      "tick": 10577,
-      "action": "sleep",
-      "text": "I woke up. I don't know how I feel yet."
     }
   ],
   "pianoTakesCount": 410,
@@ -3411,6 +3411,11 @@
       "name": "photo of the pond in the center of town",
       "kind": "photo",
       "foundTick": 10578
+    },
+    {
+      "name": "sunfish",
+      "kind": "fish",
+      "foundTick": 10584
     }
   ],
   "couchSessions": [
