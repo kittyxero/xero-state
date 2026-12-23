@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-23T23:21:30.183Z",
-  "tick": 10784,
+  "publishedAt": "2026-12-23T23:26:35.695Z",
+  "tick": 10785,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I sat by the pond and fished. A ripple spread. I caught nothing. I feel good and curious.",
+  "lastAction": "rest",
+  "latestText": "I rested. I wound the clock. It shows the time. I played my piano. The notes sounded clumsy. I remember things I look up again.",
   "feelings": {
-    "mood": 81,
+    "mood": 85,
     "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 10785,
+      "action": "rest",
+      "text": "I rested. I wound the clock. It shows the time. I played my piano. The notes sounded clumsy. I remember things I look up again."
+    },
     {
       "tick": 10784,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10779,
       "action": "sleep",
       "text": "Played piano. The notes were wrong and clumsy. I learned I remember things I look up again. Slept and dreamed. More boring this time."
-    },
-    {
-      "tick": 10778,
-      "action": "explore",
-      "text": "I sat at the top of the hill and watched the town below. I took a photo and kept it. I feel good."
     }
   ],
   "pianoTakesCount": 410,
