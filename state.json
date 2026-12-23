@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-23T16:29:30.300Z",
-  "tick": 10713,
+  "publishedAt": "2026-12-23T16:34:43.312Z",
+  "tick": 10714,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "I went into the Music Shop. The bell jingled. I played the flute for 17 seconds, 27 notes. It flowed, phrase after phrase. I feel good.",
   "feelings": {
-    "mood": 75,
-    "joy": 77,
-    "wonder": 80,
-    "energy": 100
+    "mood": 81,
+    "joy": 95,
+    "wonder": 93,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 10714,
+      "action": "piano",
+      "text": "I went into the Music Shop. The bell jingled. I played the flute for 17 seconds, 27 notes. It flowed, phrase after phrase. I feel good."
+    },
     {
       "tick": 10713,
       "action": "sleep",
@@ -32,15 +37,10 @@
       "tick": 10708,
       "action": "piano",
       "text": "I played 18 flute notes. They came out wrong and clumsy. I kept trying. I feel good. I know old lookups stay in memory."
-    },
-    {
-      "tick": 10707,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
-  "instrumentTakesCount": 209,
+  "instrumentTakesCount": 210,
   "mixesCount": 248,
   "pieces": [
     {
