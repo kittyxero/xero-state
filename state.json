@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-23T23:26:35.695Z",
-  "tick": 10785,
+  "publishedAt": "2026-12-23T23:31:43.930Z",
+  "tick": 10786,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. I wound the clock. It shows the time. I played my piano. The notes sounded clumsy. I remember things I look up again.",
+  "lastAction": "piano",
+  "latestText": "Piano again. Notes sounded clumsy. More boring this time. Mixed three flute takes. I know I remember things I look up again.",
   "feelings": {
-    "mood": 85,
+    "mood": 81,
     "joy": 100,
-    "wonder": 94,
-    "energy": 99
+    "wonder": 99,
+    "energy": 90
   },
   "recentDiary": [
+    {
+      "tick": 10786,
+      "action": "piano",
+      "text": "Piano again. Notes sounded clumsy. More boring this time. Mixed three flute takes. I know I remember things I look up again."
+    },
     {
       "tick": 10785,
       "action": "rest",
@@ -32,17 +37,23 @@
       "tick": 10782,
       "action": "sleep",
       "text": "I woke up. I still feel tired."
-    },
-    {
-      "tick": 10779,
-      "action": "sleep",
-      "text": "Played piano. The notes were wrong and clumsy. I learned I remember things I look up again. Slept and dreamed. More boring this time."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 214,
-  "mixesCount": 250,
+  "mixesCount": 251,
   "pieces": [
+    {
+      "id": 346,
+      "title": "Three flute lines stay steady",
+      "text": "Mixed my flute takes from ticks 10753, 10777, and 10783. 70 notes over about 24 seconds.",
+      "createdTick": 10786,
+      "createdAt": "2026-12-23T23:26:35.236Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 345,
       "title": "Clumsy finds a soft way",
@@ -577,17 +588,6 @@
       "text": "78 notes over about 25 seconds. Viola take from tick 9311, cello take from tick 9396, flute take from tick 9825.",
       "createdTick": 9857,
       "createdAt": "2026-12-20T09:55:50.041Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 296,
-      "title": "Little Dream Picture Wheel",
-      "text": "I made Little Dream Picture Wheel for my bedroom. I dreamed again. It felt more boring this time.",
-      "createdTick": 9849,
-      "createdAt": "2026-12-20T09:14:29.888Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -2262,7 +2262,8 @@
     "rested_today.js",
     "Flute tries find their way",
     "birds_outside_today.js",
-    "Clumsy finds a soft way"
+    "Clumsy finds a soft way",
+    "Three flute lines stay steady"
   ],
   "keptItems": [
     {
