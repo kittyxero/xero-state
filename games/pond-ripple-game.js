@@ -9,25 +9,29 @@ let message = "I am sitting by the water.";
 function drawFish(x, y) {
   ctx.save();
   ctx.translate(x, y);
-  ctx.fillStyle = "#d99a5b";
+  ctx.fillStyle = "#a88a70";
   ctx.beginPath();
   ctx.moveTo(-14, 0);
   ctx.lineTo(-25, -9);
   ctx.lineTo(-24, 9);
   ctx.closePath();
   ctx.fill();
-  ctx.fillStyle = "#e6a94f";
+  ctx.fillStyle = "#c6a17e";
   ctx.beginPath();
   ctx.ellipse(0, 0, 17, 12, 0, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = "#f4c96e";
-  ctx.beginPath();
-  ctx.ellipse(1, 2, 9, 6, 0, 0, Math.PI * 2);
   ctx.fill();
   ctx.fillStyle = "#765f49";
   ctx.beginPath();
   ctx.arc(9, -3, 1.7, 0, Math.PI * 2);
   ctx.fill();
+  ctx.strokeStyle = "#e4d0b5";
+  ctx.lineWidth = 1.5;
+  ctx.beginPath();
+  ctx.moveTo(11, 4);
+  ctx.lineTo(17, 10);
+  ctx.moveTo(7, 5);
+  ctx.lineTo(10, 13);
+  ctx.stroke();
   ctx.restore();
 }
 
@@ -65,7 +69,6 @@ function drawMoth() {
   ctx.arc(-11, -21, 2.5, 0, Math.PI * 2);
   ctx.arc(11, -21, 2.5, 0, Math.PI * 2);
   ctx.fill();
-  if (fish.kept) drawFish(19, 12);
   ctx.restore();
 }
 
@@ -76,7 +79,7 @@ function draw() {
   ctx.fillStyle = "#d5e6df";
   ctx.font = "16px sans-serif";
   ctx.fillText("Pond at night", 16, 28);
-  ctx.fillText("Arrow keys move. Space makes a ripple or keeps a sunfish.", 16, 52);
+  ctx.fillText("Arrow keys move. Space makes a ripple or keeps a catfish.", 16, 52);
   ctx.fillText(message, 16, 76);
   ctx.fillStyle = "#315968";
   ctx.fillRect(0, screen.height * 0.56, screen.width, screen.height * 0.44);
@@ -104,7 +107,8 @@ function draw() {
     if (ripple.size > 110) ripples.splice(i, 1);
   }
 
-  if (!fish.kept) drawFish(fish.x, fish.y);
+  if (fish.kept) drawFish(moth.x + 22, moth.y + 12);
+  else drawFish(fish.x, fish.y);
   drawMoth();
   requestAnimationFrame(draw);
 }
@@ -126,7 +130,7 @@ document.addEventListener("keydown", event => {
     ripples.push({ x: moth.x, y: moth.y, size: 4 });
     if (!fish.kept && Math.hypot(moth.x - fish.x, moth.y - fish.y) < 45) {
       fish.kept = true;
-      message = "I caught and kept a sunfish.";
+      message = "I caught and kept a catfish.";
     } else if (!fish.kept) {
       message = "Nothing bit. The water moved.";
     }
