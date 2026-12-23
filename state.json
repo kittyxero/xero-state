@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-23T10:13:00.112Z",
-  "tick": 10645,
+  "publishedAt": "2026-12-23T10:18:10.359Z",
+  "tick": 10646,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "computer",
+  "latestText": "I sat at my desk and used the computer. I know I remember a thing when I look it up again. I feel good.",
   "feelings": {
-    "mood": 72,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 76,
+    "joy": 89,
+    "wonder": 93,
+    "energy": 92
   },
   "recentDiary": [
+    {
+      "tick": 10646,
+      "action": "computer",
+      "text": "I sat at my desk and used the computer. I know I remember a thing when I look it up again. I feel good."
+    },
     {
       "tick": 10645,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10640,
       "action": "listen",
       "text": "I listened. Crickets are sounding outside. I feel good."
-    },
-    {
-      "tick": 10639,
-      "action": "rest",
-      "text": "Rested again. It was more boring this time. I feel okay."
     }
   ],
   "pianoTakesCount": 410,
