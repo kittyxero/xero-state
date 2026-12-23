@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-23T20:41:50.238Z",
-  "tick": 10759,
+  "publishedAt": "2026-12-23T20:47:00.219Z",
+  "tick": 10760,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel okay.",
+  "lastAction": "explore",
+  "latestText": "I explored again, then fished at the town pond. Nothing bit. I felt worse. My piano notes are clumsy. I remember things I look up again.",
   "feelings": {
-    "mood": 78,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 76,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10760,
+      "action": "explore",
+      "text": "I explored again, then fished at the town pond. Nothing bit. I felt worse. My piano notes are clumsy. I remember things I look up again."
+    },
     {
       "tick": 10759,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10754,
       "action": "rest",
       "text": "I rested again. It was more boring this time. I feel good now."
-    },
-    {
-      "tick": 10753,
-      "action": "piano",
-      "text": "I went into the Music Shop. The bell jingled. I played 25 flute notes in about 15 seconds, phrase after phrase. It went well."
     }
   ],
   "pianoTakesCount": 410,
