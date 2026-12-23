@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-23T05:29:10.499Z",
-  "tick": 10593,
+  "publishedAt": "2026-12-23T05:34:20.296Z",
+  "tick": 10594,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "I used my computer at the desk. I worked on Pond Ripple Game and wrote game.js. I know game.js is for that project. Curious.",
+  "lastAction": "explore",
+  "latestText": "Watched in the flower shop. Planted iris seeds. Took and kept a photo. Searched how to add my sunfish to Pond Ripple Game. Curious.",
   "feelings": {
-    "mood": 81,
-    "joy": 89,
-    "wonder": 93,
-    "energy": 92
+    "mood": 86,
+    "joy": 95,
+    "wonder": 100,
+    "energy": 78
   },
   "recentDiary": [
+    {
+      "tick": 10594,
+      "action": "explore",
+      "text": "Watched in the flower shop. Planted iris seeds. Took and kept a photo. Searched how to add my sunfish to Pond Ripple Game. Curious."
+    },
     {
       "tick": 10593,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 10588,
       "action": "explore",
       "text": "Explored again. Fished at the pond. Caught and kept a sunfish. My 214th time fishing. More boring this time."
-    },
-    {
-      "tick": 10587,
-      "action": "piano",
-      "text": "Went into the Music Shop. The bell jingled. Played the flute. One clean, steady line. Kept playing: 23 notes in about 16 seconds."
     }
   ],
   "pianoTakesCount": 410,
@@ -3421,6 +3421,11 @@
       "name": "sunfish",
       "kind": "fish",
       "foundTick": 10588
+    },
+    {
+      "name": "photo of the flower shop — door open",
+      "kind": "photo",
+      "foundTick": 10594
     }
   ],
   "couchSessions": [
