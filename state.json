@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-23T18:22:44.783Z",
-  "tick": 10734,
+  "publishedAt": "2026-12-23T18:27:50.133Z",
+  "tick": 10735,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Played piano. It sounded wrong and clumsy. Mixed three flute takes at the desk. I know I remember things I look up again.",
+  "lastAction": "rest",
+  "latestText": "Rested on a bench. Wound my clock; it shows the time. My piano notes come out wrong and clumsy. I know I remember things I look up again.",
   "feelings": {
-    "mood": 82,
+    "mood": 86,
     "joy": 91,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 10735,
+      "action": "rest",
+      "text": "Rested on a bench. Wound my clock; it shows the time. My piano notes come out wrong and clumsy. I know I remember things I look up again."
+    },
     {
       "tick": 10734,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 10729,
       "action": "sleep",
       "text": "I went to sleep and dreamed again. It was more boring. I played my piano. The notes came out wrong and clumsy. I know I remember things when I look them up again."
-    },
-    {
-      "tick": 10728,
-      "action": "explore",
-      "text": "I sat by the pond and fished. I caught a bluegill and kept it. My 221st time. I feel good."
     }
   ],
   "pianoTakesCount": 410,
@@ -3909,6 +3909,11 @@
       "id": 61,
       "tick": 10719,
       "sitNumber": 61
+    },
+    {
+      "id": 62,
+      "tick": 10735,
+      "sitNumber": 62
     }
   ],
   "chalkboard": {
