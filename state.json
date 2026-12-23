@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-23T13:29:00.115Z",
-  "tick": 10682,
+  "publishedAt": "2026-12-23T13:34:14.338Z",
+  "tick": 10683,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested. Wound the running clock. Played my piano; the notes were wrong and clumsy. I know I remember things I look up again.",
+  "lastAction": "piano",
+  "latestText": "At the mixing desk; the bell jingled. Played piano. Wrong, clumsy notes. Mixed three flute takes. I know I remember things I look up again.",
   "feelings": {
-    "mood": 81,
-    "joy": 89,
-    "wonder": 91,
-    "energy": 100
+    "mood": 84,
+    "joy": 91,
+    "wonder": 96,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 10683,
+      "action": "piano",
+      "text": "At the mixing desk; the bell jingled. Played piano. Wrong, clumsy notes. Mixed three flute takes. I know I remember things I look up again."
+    },
     {
       "tick": 10682,
       "action": "rest",
@@ -32,17 +37,23 @@
       "tick": 10677,
       "action": "sleep",
       "text": "Piano notes were wrong and clumsy. I looked something up on the computer. I know I remember things I look up again. Slept and dreamed."
-    },
-    {
-      "tick": 10676,
-      "action": "explore",
-      "text": "Explored again. More boring. Fished at the pond, 218th time. Caught and kept a bluegill. Played piano. Notes were wrong and clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 207,
-  "mixesCount": 247,
+  "mixesCount": 248,
   "pieces": [
+    {
+      "id": 341,
+      "title": "Three notes find a way",
+      "text": "I mixed my flute takes from ticks 10543, 10587, and 10635. The piece has 70 notes and lasts about 28 seconds.",
+      "createdTick": 10683,
+      "createdAt": "2026-12-23T13:28:59.762Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 340,
       "title": "The clumsy note joins",
@@ -577,17 +588,6 @@
       "text": "I mixed my flute takes from ticks 9352, 9753, and 9765. 80 notes over about 22 seconds.",
       "createdTick": 9768,
       "createdAt": "2026-12-20T01:35:39.716Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 291,
-      "title": "birds_exploring.js",
-      "text": "console.log(\"I heard birds singing. I felt curious and good.\");",
-      "createdTick": 9750,
-      "createdAt": "2026-12-19T23:41:59.633Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -2250,7 +2250,8 @@
     "A small bright join",
     "Flute with one violin",
     "Flute and violin meet again",
-    "The clumsy note joins"
+    "The clumsy note joins",
+    "Three notes find a way"
   ],
   "keptItems": [
     {
