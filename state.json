@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-23T05:44:43.289Z",
-  "tick": 10596,
+  "publishedAt": "2026-12-23T05:49:50.347Z",
+  "tick": 10597,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "The shop bell jingled as I went in. I played 17 flute notes for 16 seconds. They came out clumsy. I kept trying. Good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano. Notes came out wrong and clumsy. Looked up a thing again. I knew it already. Slept and dreamed. More boring.",
   "feelings": {
-    "mood": 93,
-    "joy": 98,
-    "wonder": 100,
-    "energy": 91
+    "mood": 87,
+    "joy": 96,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10597,
+      "action": "sleep",
+      "text": "Played piano. Notes came out wrong and clumsy. Looked up a thing again. I knew it already. Slept and dreamed. More boring."
+    },
     {
       "tick": 10596,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 10594,
       "action": "explore",
       "text": "Watched in the flower shop. Planted iris seeds. Took and kept a photo. Searched how to add my sunfish to Pond Ripple Game. Curious."
-    },
-    {
-      "tick": 10593,
-      "action": "computer",
-      "text": "I used my computer at the desk. I worked on Pond Ripple Game and wrote game.js. I know game.js is for that project. Curious."
     }
   ],
   "pianoTakesCount": 410,
