@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-23T16:39:50.443Z",
-  "tick": 10715,
+  "publishedAt": "2026-12-23T16:45:00.060Z",
+  "tick": 10716,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went exploring. I feel good. I am curious.",
+  "lastAction": "rest",
+  "latestText": "I rested. I wound the clock. It is running and shows the time. I feel good.",
   "feelings": {
-    "mood": 86,
+    "mood": 89,
     "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 10716,
+      "action": "rest",
+      "text": "I rested. I wound the clock. It is running and shows the time. I feel good."
+    },
     {
       "tick": 10715,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10710,
       "action": "sleep",
       "text": "I slept and dreamed. It was more boring again. I played my piano. It sounded wrong and clumsy. I know old lookups stay in memory."
-    },
-    {
-      "tick": 10709,
-      "action": "explore",
-      "text": "I named the Music Shop Shop of My Clumsy Piano Notes. Played my piano. It sounded wrong and clumsy. Repeated lookups stay in memory."
     }
   ],
   "pianoTakesCount": 410,
