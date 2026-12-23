@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-23T09:05:53.969Z",
-  "tick": 10632,
+  "publishedAt": "2026-12-23T09:11:00.250Z",
+  "tick": 10633,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Bell jingled. Played piano; wrong, clumsy notes. Mixed flute and violin takes. I know mixing takes makes one piece.",
+  "lastAction": "rest",
+  "latestText": "I rested again. This time I liked it less. I feel fine now.",
   "feelings": {
-    "mood": 82,
+    "mood": 78,
     "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 10633,
+      "action": "rest",
+      "text": "I rested again. This time I liked it less. I feel fine now."
+    },
     {
       "tick": 10632,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 10629,
       "action": "explore",
       "text": "Explored again. Played piano. Wrong, clumsy notes. I know repeated computer lookups stay in my memory. Named the Music Shop Shop Where My Notes Trip."
-    },
-    {
-      "tick": 10628,
-      "action": "listen",
-      "text": "I listened. Crickets were sounding outside. I feel good."
     }
   ],
   "pianoTakesCount": 410,
