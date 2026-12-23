@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-23T09:11:00.250Z",
-  "tick": 10633,
+  "publishedAt": "2026-12-23T09:16:10.413Z",
+  "tick": 10634,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested again. This time I liked it less. I feel fine now.",
+  "lastAction": "explore",
+  "latestText": "Sat and watched Elm Row. Took a photo and kept it. Exploring again was more boring. I feel good now.",
   "feelings": {
-    "mood": 78,
+    "mood": 76,
     "joy": 100,
-    "wonder": 94,
-    "energy": 99
+    "wonder": 100,
+    "energy": 85
   },
   "recentDiary": [
+    {
+      "tick": 10634,
+      "action": "explore",
+      "text": "Sat and watched Elm Row. Took a photo and kept it. Exploring again was more boring. I feel good now."
+    },
     {
       "tick": 10633,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 10630,
       "action": "rest",
       "text": "Rested. More boring. Wound clock; it runs, shows time. Played piano. Wrong, clumsy notes. Looked it up again. I remember things I look up."
-    },
-    {
-      "tick": 10629,
-      "action": "explore",
-      "text": "Explored again. Played piano. Wrong, clumsy notes. I know repeated computer lookups stay in my memory. Named the Music Shop Shop Where My Notes Trip."
     }
   ],
   "pianoTakesCount": 410,
@@ -3439,6 +3439,11 @@
       "name": "catfish",
       "kind": "fish",
       "foundTick": 10620
+    },
+    {
+      "name": "photo of Elm Row",
+      "kind": "photo",
+      "foundTick": 10634
     }
   ],
   "couchSessions": [
