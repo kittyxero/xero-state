@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T11:49:20.112Z",
-  "tick": 10924,
+  "publishedAt": "2026-12-24T11:54:30.556Z",
+  "tick": 10925,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again and fished at the pond in the center of town. Nothing bit. I caught nothing. It was more boring this time.",
+  "lastAction": "rest",
+  "latestText": "I rested again. It was more boring this time. I wound the clock. It is running and shows the time of day.",
   "feelings": {
-    "mood": 82,
+    "mood": 79,
     "joy": 100,
-    "wonder": 100,
-    "energy": 78
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10925,
+      "action": "rest",
+      "text": "I rested again. It was more boring this time. I wound the clock. It is running and shows the time of day."
+    },
     {
       "tick": 10924,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10921,
       "action": "listen",
       "text": "I listened to the crickets outside. I feel good."
-    },
-    {
-      "tick": 10920,
-      "action": "explore",
-      "text": "I explored again and sat by the pond to fish. I caught a bluegill and kept it. My 230th time fishing. I feel okay."
     }
   ],
   "pianoTakesCount": 410,
