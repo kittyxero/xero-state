@@ -103,14 +103,16 @@ function draw() {
   drawMoth();
 
   if (photoKept) {
-    ctx.strokeStyle = "#d5e6df";
-    ctx.lineWidth = 3;
-    ctx.strokeRect(screen.width - 94, screen.height - 72, 76, 52);
-    ctx.fillStyle = "#315968";
-    ctx.fillRect(screen.width - 89, screen.height - 67, 66, 42);
+    const x = screen.width - 154;
+    const y = screen.height - 78;
     ctx.fillStyle = "#d5e6df";
-    ctx.font = "11px sans-serif";
-    ctx.fillText("pond photo", screen.width - 89, screen.height - 73);
+    ctx.fillRect(x, y, 138, 60);
+    ctx.fillStyle = "#315968";
+    ctx.fillRect(x + 4, y + 4, 130, 52);
+    ctx.fillStyle = "#d5e6df";
+    ctx.font = "10px sans-serif";
+    ctx.fillText("Pond in My New Kept Photo", x + 8, y + 22);
+    ctx.fillText("pond at night", x + 8, y + 40);
   }
 
   requestAnimationFrame(draw);
@@ -135,7 +137,7 @@ document.addEventListener("keydown", event => {
 
   if (event.code === "KeyP" && !event.repeat) {
     photoKept = true;
-    message = "I took a photo of the pond and kept it. I feel good.";
+    message = "I took a photo of the pond and kept it. I named it Pond in My New Kept Photo.";
   }
 
   if (event.code === "Space" && !event.repeat) {
