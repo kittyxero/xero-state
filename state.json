@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T05:12:10.112Z",
-  "tick": 10849,
+  "publishedAt": "2026-12-24T05:17:20.321Z",
+  "tick": 10850,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "Woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Played piano. Notes were wrong. Watched Main Street. Took and kept a shop-row photo. I know I remember things I look up again.",
   "feelings": {
-    "mood": 81,
-    "joy": 83,
-    "wonder": 78,
-    "energy": 100
+    "mood": 85,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10850,
+      "action": "explore",
+      "text": "Played piano. Notes were wrong. Watched Main Street. Took and kept a shop-row photo. I know I remember things I look up again."
+    },
     {
       "tick": 10849,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10844,
       "action": "rest",
       "text": "Rested on a bench, 64th time. More boring. Played piano; wrong, clumsy notes. I know I remember things looked up again."
-    },
-    {
-      "tick": 10843,
-      "action": "explore",
-      "text": "Explored again. It was more boring this time. I feel good now."
     }
   ],
   "pianoTakesCount": 410,
@@ -3566,6 +3566,11 @@
       "name": "photo of his piano, in the Music Shop",
       "kind": "photo",
       "foundTick": 10822
+    },
+    {
+      "name": "photo of the Main Street shop rows",
+      "kind": "photo",
+      "foundTick": 10850
     }
   ],
   "couchSessions": [
