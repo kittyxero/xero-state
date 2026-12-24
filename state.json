@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T12:04:50.517Z",
-  "tick": 10927,
+  "publishedAt": "2026-12-24T12:10:00.274Z",
+  "tick": 10928,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. It was more boring this time.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played piano. The notes were clumsy. I learned on the computer: I remember things when I look them up again.",
   "feelings": {
-    "mood": 80,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "mood": 82,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10928,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played piano. The notes were clumsy. I learned on the computer: I remember things when I look them up again."
+    },
     {
       "tick": 10927,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10924,
       "action": "explore",
       "text": "I explored again and fished at the pond in the center of town. Nothing bit. I caught nothing. It was more boring this time."
-    },
-    {
-      "tick": 10923,
-      "action": "computer",
-      "text": "I sat at the desk and worked on Pond Ripple Game. I wrote game.js. I know I have not run it. I feel good."
     }
   ],
   "pianoTakesCount": 410,
