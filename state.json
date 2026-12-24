@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T04:25:40.159Z",
-  "tick": 10841,
+  "publishedAt": "2026-12-24T04:30:54.804Z",
+  "tick": 10842,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested again. More boring this time. Wound the clock. It runs and shows time. Played piano. Wrong, clumsy notes. Looked something up again. I remembered it.",
+  "lastAction": "piano",
+  "latestText": "Went into the Music Shop. Bell jingled. Played the flute for 14 seconds, 14 notes. Wrong and clumsy. Kept trying. 89th time. I feel good.",
   "feelings": {
-    "mood": 86,
+    "mood": 90,
     "joy": 100,
-    "wonder": 94,
-    "energy": 100
+    "wonder": 100,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 10842,
+      "action": "piano",
+      "text": "Went into the Music Shop. Bell jingled. Played the flute for 14 seconds, 14 notes. Wrong and clumsy. Kept trying. 89th time. I feel good."
+    },
     {
       "tick": 10841,
       "action": "computer",
@@ -32,15 +37,10 @@
       "tick": 10839,
       "action": "listen",
       "text": "I chose to listen. Crickets sounded outside. I feel good."
-    },
-    {
-      "tick": 10838,
-      "action": "rest",
-      "text": "Rested. Wound the clock. It shows time. Played piano; wrong, clumsy notes. On the computer, I learned I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
-  "instrumentTakesCount": 217,
+  "instrumentTakesCount": 218,
   "mixesCount": 253,
   "pieces": [
     {
@@ -3985,7 +3985,8 @@
       "board/piano-3.json"
     ],
     "instrumentTakes": [
-      "board/instruments-1.json"
+      "board/instruments-1.json",
+      "board/instruments-2.json"
     ],
     "mixes": [
       "board/mixes-1.json",
