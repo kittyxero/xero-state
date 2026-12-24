@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T16:07:04.105Z",
-  "tick": 10970,
+  "publishedAt": "2026-12-24T16:12:10.830Z",
+  "tick": 10971,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Played piano. The notes sounded wrong and clumsy. Layered three flute takes at the mixing desk. I know I remember things I look up again.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept. Dreamed again. More boring. Played piano; notes sounded wrong and clumsy. Mixed three flute takes. I know I remember things I look up again.",
   "feelings": {
-    "mood": 87,
-    "joy": 91,
-    "wonder": 98,
-    "energy": 91
+    "mood": 82,
+    "joy": 89,
+    "wonder": 95,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10971,
+      "action": "sleep",
+      "text": "Slept. Dreamed again. More boring. Played piano; notes sounded wrong and clumsy. Mixed three flute takes. I know I remember things I look up again."
+    },
     {
       "tick": 10970,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 10967,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 10964,
-      "action": "sleep",
-      "text": "Went to sleep and dreamed. Played piano; the notes were clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
