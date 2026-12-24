@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T17:50:20.111Z",
-  "tick": 10989,
+  "publishedAt": "2026-12-24T17:55:30.599Z",
+  "tick": 10990,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Sat at the pond’s edge and watched. Took a photo of the pond and kept it. I feel good.",
   "feelings": {
-    "mood": 75,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 79,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10990,
+      "action": "explore",
+      "text": "Sat at the pond’s edge and watched. Took a photo of the pond and kept it. I feel good."
+    },
     {
       "tick": 10989,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10984,
       "action": "rest",
       "text": "I rested. I wound the clock. It is running and shows the time. I feel good."
-    },
-    {
-      "tick": 10983,
-      "action": "explore",
-      "text": "I went out to explore. Passed the hill again. Birds were singing. I feel good and curious."
     }
   ],
   "pianoTakesCount": 410,
@@ -3662,6 +3662,11 @@
       "name": "catfish",
       "kind": "fish",
       "foundTick": 10968
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 10990
     }
   ],
   "couchSessions": [
