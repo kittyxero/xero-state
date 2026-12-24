@@ -124,11 +124,11 @@ document.addEventListener("keydown", event => {
     ripples.push({ x: moth.x, y: moth.y, size: 4 });
     if (!fish.kept && Math.hypot(moth.x - fish.x, moth.y - fish.y) < 48) {
       fish.kept = true;
-      message = "I caught a bluegill and kept it. I feel okay.";
+      message = "I caught a catfish and kept it. I feel okay.";
     } else if (!fish.kept) {
       message = "A ripple spread across the water. I caught nothing.";
     } else {
-      message = "The water is quiet. I kept my bluegill.";
+      message = "The water is quiet. I kept my catfish.";
     }
   }
 });
