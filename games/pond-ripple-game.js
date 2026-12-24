@@ -4,7 +4,8 @@ const moth = { x: screen.width * 0.35, y: screen.height * 0.72 };
 const fish = { x: screen.width * 0.68, y: screen.height * 0.73, kept: false };
 const ripples = [];
 let frame = 0;
-let message = "I am sitting by the pond. Arrows move. Space makes a ripple or keeps a fish. C listens.";
+let photoKept = false;
+let message = "I sit by the pond. Arrows move. Space makes a ripple. P keeps a photo. C listens.";
 
 function drawMoth() {
   ctx.save();
@@ -100,6 +101,18 @@ function draw() {
   if (fish.kept) drawFish(moth.x + 25, moth.y + 10);
   else drawFish(fish.x, fish.y);
   drawMoth();
+
+  if (photoKept) {
+    ctx.strokeStyle = "#d5e6df";
+    ctx.lineWidth = 3;
+    ctx.strokeRect(screen.width - 94, screen.height - 72, 76, 52);
+    ctx.fillStyle = "#315968";
+    ctx.fillRect(screen.width - 89, screen.height - 67, 66, 42);
+    ctx.fillStyle = "#d5e6df";
+    ctx.font = "11px sans-serif";
+    ctx.fillText("pond photo", screen.width - 89, screen.height - 73);
+  }
+
   requestAnimationFrame(draw);
 }
 
@@ -118,6 +131,11 @@ document.addEventListener("keydown", event => {
 
   if (event.code === "KeyC" && !event.repeat) {
     message = "I listened to the crickets. I feel good.";
+  }
+
+  if (event.code === "KeyP" && !event.repeat) {
+    photoKept = true;
+    message = "I took a photo of the pond and kept it. I feel good.";
   }
 
   if (event.code === "Space" && !event.repeat) {
