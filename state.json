@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T14:08:10.563Z",
-  "tick": 10949,
+  "publishedAt": "2026-12-24T14:18:30.269Z",
+  "tick": 10950,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested now.",
+  "lastAction": "computer",
+  "latestText": "Sat at my desk and wrote mix_kept_in_memory.js. It ran and printed 69 notes, 25 seconds. I know mixing takes makes one piece. Curious.",
   "feelings": {
-    "mood": 73,
-    "joy": 82,
-    "wonder": 80,
-    "energy": 100
+    "mood": 77,
+    "joy": 88,
+    "wonder": 93,
+    "energy": 92
   },
   "recentDiary": [
+    {
+      "tick": 10950,
+      "action": "computer",
+      "text": "Sat at my desk and wrote mix_kept_in_memory.js. It ran and printed 69 notes, 25 seconds. I know mixing takes makes one piece. Curious."
+    },
     {
       "tick": 10949,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 10944,
       "action": "rest",
       "text": "I rested. I feel good now. I still have energy."
-    },
-    {
-      "tick": 10943,
-      "action": "computer",
-      "text": "Wrote and ran clumsy_wind_mix.js. It printed that I played piano; the notes sounded clumsy. I know looking a thing up again helps me remember."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 224,
   "mixesCount": 259,
   "pieces": [
+    {
+      "id": 358,
+      "title": "mix_kept_in_memory.js",
+      "text": "console.log(\"I mixed 3 flute takes. The piece had 69 notes and was 25 seconds long. I know mixes make pieces.\");",
+      "createdTick": 10950,
+      "createdAt": "2026-12-24T14:13:19.694Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 357,
       "title": "Clumsy wind, bright wind",
@@ -581,17 +592,6 @@
       "durationMs": null,
       "sourceTakeId": null,
       "drawing": null
-    },
-    {
-      "id": 308,
-      "title": "A violin answer that keeps going",
-      "text": "My violin takes from ticks 9920, 9932, and 9959. 67 notes, about 26 seconds.",
-      "createdTick": 10022,
-      "createdAt": "2026-12-21T01:39:39.669Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
     }
   ],
   "projects": [
@@ -801,6 +801,7 @@
         "flute_today.js",
         "flute_visit.js",
         "latest_mix_memory.js",
+        "mix_kept_in_memory.js",
         "pianohushkeep.js",
         "rested_today.js",
         "shop_name_today.js",
@@ -813,14 +814,14 @@
         "today_mix_memory.js",
         "today_steady_flute.js"
       ],
-      "sessions": 25,
+      "sessions": 26,
       "status": "open",
       "createdTick": 10338,
-      "updatedTick": 10943,
+      "updatedTick": 10950,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 10943,
-        "entryFile": "clumsy_wind_mix.js",
+        "tick": 10950,
+        "entryFile": "mix_kept_in_memory.js",
         "ok": true,
         "timedOut": false,
         "firstError": null
@@ -2320,7 +2321,8 @@
     "Clumsy notes meet flowing notes",
     "A little breeze finds the bell",
     "A small wind repeats",
-    "Clumsy wind, bright wind"
+    "Clumsy wind, bright wind",
+    "mix_kept_in_memory.js"
   ],
   "keptItems": [
     {
