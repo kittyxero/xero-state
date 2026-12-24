@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T23:15:30.496Z",
-  "tick": 11045,
+  "publishedAt": "2026-12-24T23:20:40.161Z",
+  "tick": 11046,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep and dreamed. I played piano; the notes sounded wrong and clumsy. I know I remember things when I look them up again.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 85,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 82,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 11046,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 11043,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11040,
       "action": "make",
       "text": "Started a notebook entry called Three Takes, One Piece. Played piano; the notes were wrong and clumsy. I know looking up a thing again helps me remember."
-    },
-    {
-      "tick": 11039,
-      "action": "piano",
-      "text": "Played piano. Wrong, clumsy notes. Mixed three flute takes at the desk into one piece. I know mixing takes make one piece."
     }
   ],
   "pianoTakesCount": 410,
