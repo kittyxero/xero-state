@@ -1,18 +1,28 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T20:46:00.106Z",
-  "tick": 11019,
+  "publishedAt": "2026-12-24T20:51:10.301Z",
+  "tick": 11020,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored. I played my piano. The notes sounded wrong and clumsy. I looked up how to leave space between flute notes in rest_and_flute.js. I know I can search on the studio computer.",
+  "lastAction": "rest",
+  "latestText": "I rested and wound the clock. I played my piano. The notes sounded wrong and clumsy. I know I can search on the studio computer.",
   "feelings": {
-    "mood": 88,
+    "mood": 91,
     "joy": 95,
-    "wonder": 100,
-    "energy": 78
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 11020,
+      "action": "computer",
+      "text": "Looked up how to make rest_and_flute.js leave space between flute notes in the browser. Replace mode is the default."
+    },
+    {
+      "tick": 11020,
+      "action": "rest",
+      "text": "I rested and wound the clock. I played my piano. The notes sounded wrong and clumsy. I know I can search on the studio computer."
+    },
     {
       "tick": 11019,
       "action": "explore",
@@ -27,16 +37,6 @@
       "tick": 11017,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 11014,
-      "action": "sleep",
-      "text": "I slept and dreamed. I know my piano notes come out wrong and clumsy. I remember things I look up again. I feel good."
-    },
-    {
-      "tick": 11013,
-      "action": "explore",
-      "text": "I played piano. The notes were wrong and clumsy. I know I remember things I look up again. I named the Music Shop Shop of My 101st Flute Try."
     }
   ],
   "pianoTakesCount": 410,
