@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T16:58:40.189Z",
-  "tick": 10979,
+  "publishedAt": "2026-12-24T17:03:50.254Z",
+  "tick": 10980,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I slept and dreamed again. It was more boring. I played piano; the notes sounded wrong and clumsy. I know how to line up flute takes.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 73,
-    "joy": 75,
-    "wonder": 85,
+    "mood": 71,
+    "joy": 71,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10980,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 10977,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10975,
       "action": "explore",
       "text": "Played piano; wrong, clumsy notes. Used flower shop computer: searched how to line up three flute takes. I know the search words. Planted hyacinth seeds."
-    },
-    {
-      "tick": 10974,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
