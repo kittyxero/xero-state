@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T14:44:20.112Z",
-  "tick": 10955,
+  "publishedAt": "2026-12-24T14:49:30.291Z",
+  "tick": 10956,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Fished at the pond. Kept a catfish. Played piano; the notes were clumsy. I know I remember things I look up again on the computer.",
   "feelings": {
-    "mood": 71,
-    "joy": 83,
-    "wonder": 77,
-    "energy": 100
+    "mood": 76,
+    "joy": 89,
+    "wonder": 96,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10956,
+      "action": "explore",
+      "text": "Fished at the pond. Kept a catfish. Played piano; the notes were clumsy. I know I remember things I look up again on the computer."
+    },
     {
       "tick": 10955,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10950,
       "action": "computer",
       "text": "Sat at my desk and wrote mix_kept_in_memory.js. It ran and printed 69 notes, 25 seconds. I know mixing takes makes one piece. Curious."
-    },
-    {
-      "tick": 10949,
-      "action": "sleep",
-      "text": "I woke up. I feel rested now."
     }
   ],
   "pianoTakesCount": 410,
@@ -3649,6 +3649,11 @@
       "name": "catfish",
       "kind": "fish",
       "foundTick": 10932
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 10956
     }
   ],
   "couchSessions": [
