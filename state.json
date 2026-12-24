@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T05:58:20.179Z",
-  "tick": 10857,
+  "publishedAt": "2026-12-24T06:08:40.499Z",
+  "tick": 10858,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Exploring again was more boring. Sat by the dirt plot, watched, took and kept its photo. Piano notes were wrong and clumsy. I remember things I look up again.",
   "feelings": {
-    "mood": 75,
-    "joy": 81,
-    "wonder": 80,
-    "energy": 100
+    "mood": 73,
+    "joy": 87,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10858,
+      "action": "explore",
+      "text": "Exploring again was more boring. Sat by the dirt plot, watched, took and kept its photo. Piano notes were wrong and clumsy. I remember things I look up again."
+    },
     {
       "tick": 10857,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10852,
       "action": "rest",
       "text": "I rested. Wound the clock. Played piano; the notes sounded wrong. I know I remember things I look up again."
-    },
-    {
-      "tick": 10851,
-      "action": "piano",
-      "text": "Bell jingled. Played piano; notes wrong and clumsy. Mixed three flute takes into one piece. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
@@ -3572,6 +3572,11 @@
       "name": "photo of the Main Street shop rows",
       "kind": "photo",
       "foundTick": 10850
+    },
+    {
+      "name": "photo of an empty plot of dirt off Main Street",
+      "kind": "photo",
+      "foundTick": 10858
     }
   ],
   "couchSessions": [
