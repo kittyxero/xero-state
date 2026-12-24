@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T12:51:20.820Z",
-  "tick": 10935,
+  "publishedAt": "2026-12-24T12:56:20.769Z",
+  "tick": 10936,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I chose to listen. I liked it. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I sat on the couch and watched the screen. It was on. I rested again. It was more boring this time.",
   "feelings": {
-    "mood": 88,
+    "mood": 84,
     "joy": 99,
-    "wonder": 97,
-    "energy": 85
+    "wonder": 91,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10936,
+      "action": "rest",
+      "text": "I sat on the couch and watched the screen. It was on. I rested again. It was more boring this time."
+    },
     {
       "tick": 10935,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 10932,
       "action": "explore",
       "text": "Fished at the pond, 232nd time. Caught and kept a catfish. Played piano; notes were clumsy. I learned on the computer I remember repeat searches. Exploring was more boring."
-    },
-    {
-      "tick": 10931,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
@@ -3743,6 +3743,14 @@
       "zone": "living",
       "screen": "on",
       "sessionNumber": 12
+    },
+    {
+      "id": 13,
+      "tick": 10936,
+      "spot": "couch",
+      "zone": "living",
+      "screen": "on",
+      "sessionNumber": 13
     }
   ],
   "benchSits": [
