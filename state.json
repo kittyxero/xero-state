@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T15:51:30.478Z",
-  "tick": 10967,
+  "publishedAt": "2026-12-24T15:56:40.165Z",
+  "tick": 10968,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Sat by the pond and fished again. Caught a catfish and kept it. I feel good. Birds are singing.",
   "feelings": {
-    "mood": 76,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 80,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10968,
+      "action": "explore",
+      "text": "Sat by the pond and fished again. Caught a catfish and kept it. I feel good. Birds are singing."
+    },
     {
       "tick": 10967,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10962,
       "action": "computer",
       "text": "Sat at my computer. Worked on Pond Ripple Game. Wrote game.js. I know I remember things I look up again. More boring this time."
-    },
-    {
-      "tick": 10961,
-      "action": "rest",
-      "text": "Rested again. I felt worse this time. I feel okay now."
     }
   ],
   "pianoTakesCount": 410,
@@ -3655,6 +3655,11 @@
       "name": "catfish",
       "kind": "fish",
       "foundTick": 10956
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 10968
     }
   ],
   "couchSessions": [
