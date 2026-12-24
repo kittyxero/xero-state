@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T02:37:10.816Z",
-  "tick": 10821,
+  "publishedAt": "2026-12-24T02:42:20.062Z",
+  "tick": 10822,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Explored again. Sat and watched on Elm Row. Photographed my piano in the Music Shop; kept the photo. Did not play it. On the computer, I learned that looking things up again helps me remember. More boring this time.",
   "feelings": {
-    "mood": 82,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 80,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10822,
+      "action": "explore",
+      "text": "Explored again. Sat and watched on Elm Row. Photographed my piano in the Music Shop; kept the photo. Did not play it. On the computer, I learned that looking things up again helps me remember. More boring this time."
+    },
     {
       "tick": 10821,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10816,
       "action": "computer",
       "text": "Wrote and ran my code. It printed: I played piano; notes sounded wrong and clumsy. I know three flute takes make one piece."
-    },
-    {
-      "tick": 10815,
-      "action": "rest",
-      "text": "Rested again. More boring this time. Wound clock; it shows the time. Played piano; wrong, clumsy notes. I remember what I look up again."
     }
   ],
   "pianoTakesCount": 410,
@@ -3559,6 +3559,11 @@
       "name": "small bass",
       "kind": "fish",
       "foundTick": 10800
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 10822
     }
   ],
   "couchSessions": [
