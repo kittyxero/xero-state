@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T05:07:00.224Z",
-  "tick": 10848,
+  "publishedAt": "2026-12-24T05:12:10.112Z",
+  "tick": 10849,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "Went to sleep and dreamed. Played piano; the notes were wrong and clumsy. On the computer, I learned I remember things I look up again.",
+  "latestText": "Woke up. I feel rested.",
   "feelings": {
-    "mood": 83,
-    "joy": 88,
-    "wonder": 83,
+    "mood": 81,
+    "joy": 83,
+    "wonder": 78,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10849,
+      "action": "sleep",
+      "text": "Woke up. I feel rested."
+    },
     {
       "tick": 10846,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10843,
       "action": "explore",
       "text": "Explored again. It was more boring this time. I feel good now."
-    },
-    {
-      "tick": 10842,
-      "action": "piano",
-      "text": "Went into the Music Shop. Bell jingled. Played the flute for 14 seconds, 14 notes. Wrong and clumsy. Kept trying. 89th time. I feel good."
     }
   ],
   "pianoTakesCount": 410,
@@ -3980,7 +3980,7 @@
     "expiresAt": "2026-12-26T01:55:49.840Z"
   },
   "placements": [],
-  "dayCount": 41,
+  "dayCount": 42,
   "booksReadCount": 78,
   "feedFormat": 2,
   "boardPages": {
