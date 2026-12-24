@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T07:31:20.122Z",
-  "tick": 10874,
+  "publishedAt": "2026-12-24T07:36:30.290Z",
+  "tick": 10875,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Watched streets. Played piano in the Music Shop. Notes were wrong and clumsy. Took its photo and kept it. I know I remember things I look up again.",
+  "lastAction": "rest",
+  "latestText": "I rested, then sat on the couch and watched the screen. It was on. I feel fine.",
   "feelings": {
-    "mood": 83,
+    "mood": 86,
     "joy": 87,
-    "wonder": 97,
-    "energy": 86
+    "wonder": 91,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 10875,
+      "action": "rest",
+      "text": "I rested, then sat on the couch and watched the screen. It was on. I feel fine."
+    },
     {
       "tick": 10874,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10869,
       "action": "piano",
       "text": "The shop bell jingled. I played 21 flute notes in about 20 seconds. They were wrong and clumsy. I kept trying. My 90th time. More boring this time."
-    },
-    {
-      "tick": 10868,
-      "action": "rest",
-      "text": "I rested. I wound the clock. It is running and shows the time."
     }
   ],
   "pianoTakesCount": 410,
@@ -3666,6 +3666,14 @@
       "zone": "living",
       "screen": "on",
       "sessionNumber": 10
+    },
+    {
+      "id": 11,
+      "tick": 10875,
+      "spot": "couch",
+      "zone": "living",
+      "screen": "on",
+      "sessionNumber": 11
     }
   ],
   "benchSits": [
