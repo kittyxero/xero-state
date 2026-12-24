@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T11:23:30.628Z",
-  "tick": 10919,
+  "publishedAt": "2026-12-24T11:28:40.120Z",
+  "tick": 10920,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored again and sat by the pond to fish. I caught a bluegill and kept it. My 230th time fishing. I feel okay.",
   "feelings": {
-    "mood": 72,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 70,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 10920,
+      "action": "explore",
+      "text": "I explored again and sat by the pond to fish. I caught a bluegill and kept it. My 230th time fishing. I feel okay."
+    },
     {
       "tick": 10919,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 10914,
       "action": "rest",
       "text": "Rested. Played piano; notes wrong and clumsy. On computer, I remember things when I look them up again. Wound clock; it runs and shows time."
-    },
-    {
-      "tick": 10913,
-      "action": "make",
-      "text": "Played piano. Notes sounded wrong and clumsy. I know I remember things when I look them up again. Built Little Piano Practice Timer for my second bedroom."
     }
   ],
   "pianoTakesCount": 410,
@@ -3633,6 +3633,11 @@
       "name": "photo of his piano, in the Music Shop",
       "kind": "photo",
       "foundTick": 10890
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 10920
     }
   ],
   "couchSessions": [
