@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T19:38:50.369Z",
-  "tick": 11007,
+  "publishedAt": "2026-12-24T19:44:00.129Z",
+  "tick": 11008,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. It did not help my mood much. I am still okay.",
+  "lastAction": "rest",
+  "latestText": "I rested once more. It was duller this time. I feel okay now.",
   "feelings": {
-    "mood": 84,
+    "mood": 80,
     "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 11008,
+      "action": "rest",
+      "text": "I rested once more. It was duller this time. I feel okay now."
+    },
     {
       "tick": 11007,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 11005,
       "action": "rest",
       "text": "Rested again. More boring. Wound the clock; it runs and shows the time. Played piano; notes sounded wrong. On computer, learned I remember repeated lookups."
-    },
-    {
-      "tick": 11004,
-      "action": "explore",
-      "text": "Explored again. More boring this time. Fished by the pond. Nothing bit. Looked up flute tempo. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
