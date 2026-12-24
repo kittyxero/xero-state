@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T08:54:00.270Z",
-  "tick": 10890,
+  "publishedAt": "2026-12-24T08:59:10.412Z",
+  "tick": 10891,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Watched town streets. Took and kept a piano photo. Played it. The notes sounded clumsy. I learned I remember things I look up again.",
+  "lastAction": "rest",
+  "latestText": "I rested on the couch and watched the lit screen. I wound the clock; it shows the time. My piano notes sound clumsy. I remember things I look up again.",
   "feelings": {
-    "mood": 93,
+    "mood": 96,
     "joy": 100,
-    "wonder": 100,
-    "energy": 71
+    "wonder": 94,
+    "energy": 93
   },
   "recentDiary": [
+    {
+      "tick": 10891,
+      "action": "rest",
+      "text": "I rested on the couch and watched the lit screen. I wound the clock; it shows the time. My piano notes sound clumsy. I remember things I look up again."
+    },
     {
       "tick": 10890,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 10887,
       "action": "sleep",
       "text": "I woke up. I feel fine."
-    },
-    {
-      "tick": 10884,
-      "action": "sleep",
-      "text": "Played piano. Its notes sounded wrong and clumsy. I know I remember things I look up again. Slept and dreamed. More boring this time."
     }
   ],
   "pianoTakesCount": 410,
@@ -3681,6 +3681,14 @@
       "zone": "living",
       "screen": "on",
       "sessionNumber": 11
+    },
+    {
+      "id": 12,
+      "tick": 10891,
+      "spot": "couch",
+      "zone": "living",
+      "screen": "on",
+      "sessionNumber": 12
     }
   ],
   "benchSits": [
