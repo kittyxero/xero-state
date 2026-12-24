@@ -2,26 +2,30 @@ const screen = document.getElementById("screen");
 const ctx = screen.getContext("2d");
 const ripples = [];
 const moth = { x: screen.width / 2, y: screen.height * 0.72 };
-const fish = { x: screen.width * 0.7, y: screen.height * 0.72, kept: false };
+const bass = { x: screen.width * 0.7, y: screen.height * 0.72, kept: false };
 let frame = 0;
 let chirp = 0;
 let message = "I am sitting by the water.";
 
-function drawFish(x, y) {
+function drawBass(x, y) {
   ctx.save();
   ctx.translate(x, y);
-  ctx.fillStyle = "#a88a70";
+  ctx.fillStyle = "#7b8060";
   ctx.beginPath();
   ctx.moveTo(-14, 0);
   ctx.lineTo(-25, -9);
   ctx.lineTo(-24, 9);
   ctx.closePath();
   ctx.fill();
-  ctx.fillStyle = "#c6a17e";
+  ctx.fillStyle = "#a8a274";
   ctx.beginPath();
   ctx.ellipse(0, 0, 17, 12, 0, 0, Math.PI * 2);
   ctx.fill();
-  ctx.fillStyle = "#765f49";
+  ctx.fillStyle = "#d1c28b";
+  ctx.beginPath();
+  ctx.ellipse(1, 6, 11, 5, 0, 0, Math.PI);
+  ctx.fill();
+  ctx.fillStyle = "#343a32";
   ctx.beginPath();
   ctx.arc(9, -3, 1.7, 0, Math.PI * 2);
   ctx.fill();
@@ -86,6 +90,17 @@ function drawCricket(x, y) {
   }
 }
 
+function drawSeat() {
+  const x = screen.width * 0.25;
+  const y = screen.height * 0.54;
+  ctx.fillStyle = "#8b7159";
+  ctx.fillRect(x - 22, y - 8, 44, 7);
+  ctx.fillRect(x - 18, y - 17, 6, 10);
+  ctx.fillRect(x + 12, y - 17, 6, 10);
+  ctx.fillRect(x - 17, y - 1, 5, 17);
+  ctx.fillRect(x + 12, y - 1, 5, 17);
+}
+
 function draw() {
   frame++;
   if (chirp > 0) chirp--;
@@ -94,10 +109,11 @@ function draw() {
   ctx.fillStyle = "#d5e6df";
   ctx.font = "16px sans-serif";
   ctx.fillText("Pond at night", 16, 28);
-  ctx.fillText("Arrow keys move. Space makes a ripple or keeps a catfish. C listens.", 16, 52);
+  ctx.fillText("Arrows move. Space makes a ripple or keeps a bass. C listens.", 16, 52);
   ctx.fillText(message, 16, 76);
   ctx.fillStyle = "#315968";
   ctx.fillRect(0, screen.height * 0.56, screen.width, screen.height * 0.44);
+  drawSeat();
   drawCricket(screen.width * 0.18, screen.height * 0.54);
   drawCricket(screen.width * 0.82, screen.height * 0.54);
 
@@ -124,8 +140,8 @@ function draw() {
     if (ripple.size > 110) ripples.splice(i, 1);
   }
 
-  if (fish.kept) drawFish(moth.x + 22, moth.y + 12);
-  else drawFish(fish.x, fish.y);
+  if (bass.kept) drawBass(moth.x + 22, moth.y + 12);
+  else drawBass(bass.x, bass.y);
   drawMoth();
   requestAnimationFrame(draw);
 }
@@ -150,11 +166,11 @@ document.addEventListener("keydown", event => {
 
   if (event.code === "Space" && !event.repeat) {
     ripples.push({ x: moth.x, y: moth.y, size: 4 });
-    if (!fish.kept && Math.hypot(moth.x - fish.x, moth.y - fish.y) < 45) {
-      fish.kept = true;
-      message = "I caught and kept a catfish.";
-    } else if (!fish.kept) {
-      message = "Nothing bit. The water moved.";
+    if (!bass.kept && Math.hypot(moth.x - bass.x, moth.y - bass.y) < 45) {
+      bass.kept = true;
+      message = "I caught and kept a small bass.";
+    } else if (!bass.kept) {
+      message = "Nothing bit. I watched the ripple.";
     }
   }
 });
