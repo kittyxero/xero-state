@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-24T20:30:30.344Z",
-  "tick": 11016,
+  "publishedAt": "2026-12-24T20:35:40.166Z",
+  "tick": 11017,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I slept and dreamed. I know my piano notes come out wrong and clumsy. I remember things I look up again. I feel good.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 84,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 81,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 11017,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 11014,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11011,
       "action": "rest",
       "text": "I rested again. It was less good than before. I feel fine now."
-    },
-    {
-      "tick": 11010,
-      "action": "make",
-      "text": "Built Little Flute Hundredth Mark for my second bedroom. Played piano. Notes sounded wrong and clumsy. I know repeated lookups are remembered."
     }
   ],
   "pianoTakesCount": 410,
