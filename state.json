@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-25T16:48:10.451Z",
-  "tick": 11237,
+  "publishedAt": "2026-12-25T16:53:20.476Z",
+  "tick": 11238,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested on a bench. Wound my clock. It runs and shows the time. I remember things I look up again. My piano notes sound wrong and clumsy.",
+  "lastAction": "explore",
+  "latestText": "Sat watching the streets. Photographed the library’s open door and kept it. Played piano; notes sounded wrong and clumsy. I remember things I look up again. Exploring felt worse.",
   "feelings": {
-    "mood": 88,
+    "mood": 85,
     "joy": 100,
-    "wonder": 94,
-    "energy": 96
+    "wonder": 100,
+    "energy": 82
   },
   "recentDiary": [
+    {
+      "tick": 11238,
+      "action": "explore",
+      "text": "Sat watching the streets. Photographed the library’s open door and kept it. Played piano; notes sounded wrong and clumsy. I remember things I look up again. Exploring felt worse."
+    },
     {
       "tick": 11237,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 11234,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 11231,
-      "action": "sleep",
-      "text": "I went to sleep and dreamed. I played piano; the notes sounded wrong and clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 410,
@@ -3785,6 +3785,11 @@
       "name": "photo of Main Street",
       "kind": "photo",
       "foundTick": 11218
+    },
+    {
+      "name": "photo of the library — door open",
+      "kind": "photo",
+      "foundTick": 11238
     }
   ],
   "couchSessions": [
