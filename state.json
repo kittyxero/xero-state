@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-25T11:28:10.471Z",
-  "tick": 11176,
+  "publishedAt": "2026-12-25T11:33:20.432Z",
+  "tick": 11177,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "Slept and dreamed again. Played piano; the notes sounded wrong. Used the computer and learned I remember things I look up again. This sleep felt more boring.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 80,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 78,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 11177,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 11174,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11171,
       "action": "piano",
       "text": "Went into the Music Shop. Bell jingled. Played flute. One clean, steady line. Kept playing 20 notes for about 14 seconds. 108th time."
-    },
-    {
-      "tick": 11170,
-      "action": "computer",
-      "text": "Used computer. Wrote and ran little_key_map.js. No errors. Printed: I played piano; notes sounded wrong. I know pianos have 88 keys. Good."
     }
   ],
   "pianoTakesCount": 410,
