@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-25T00:48:30.450Z",
-  "tick": 11062,
+  "publishedAt": "2026-12-25T00:53:43.659Z",
+  "tick": 11063,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored. More boring. Sat watching Cross Street. Took and kept a photo. Played piano; wrong, clumsy notes. I know I remember old searches.",
+  "lastAction": "piano",
+  "latestText": "Bell jingled. Piano sounded wrong, clumsy. Mixed three flute takes: Three little winds, 69 notes, 19 seconds. I know repeated searches stay in memory.",
   "feelings": {
-    "mood": 72,
-    "joy": 84,
-    "wonder": 99,
-    "energy": 86
+    "mood": 76,
+    "joy": 86,
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 11063,
+      "action": "piano",
+      "text": "Bell jingled. Piano sounded wrong, clumsy. Mixed three flute takes: Three little winds, 69 notes, 19 seconds. I know repeated searches stay in memory."
+    },
     {
       "tick": 11062,
       "action": "explore",
@@ -32,17 +37,23 @@
       "tick": 11057,
       "action": "explore",
       "text": "Explored. More boring. Played piano; wrong, clumsy notes. I know I remember things I look up again. Named it Hill Where I Watched Town Below."
-    },
-    {
-      "tick": 11056,
-      "action": "piano",
-      "text": "Piano again. Wrong, clumsy. More boring. I know I remember what I look up again. Mixed three flute takes: 69 notes, about 19 seconds."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 231,
-  "mixesCount": 266,
+  "mixesCount": 267,
   "pieces": [
+    {
+      "id": 368,
+      "title": "Three little winds",
+      "text": "Three flute takes mixed into one piece. 69 notes over about 19 seconds.",
+      "createdTick": 11063,
+      "createdAt": "2026-12-25T00:48:29.936Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 367,
       "title": "A little wind together",
@@ -577,17 +588,6 @@
       "text": "Three violin takes layered into one piece. 74 notes, about 18 seconds.",
       "createdTick": 10165,
       "createdAt": "2026-12-21T14:33:19.627Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 318,
-      "title": "The latest notes meet",
-      "text": "Three violin takes mixed into one piece: 74 notes over about 20 seconds.",
-      "createdTick": 10160,
-      "createdAt": "2026-12-21T14:07:30.102Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -2334,7 +2334,8 @@
     "Three winds settle",
     "A wind keeps going",
     "Three winds, one more time",
-    "A little wind together"
+    "A little wind together",
+    "Three little winds"
   ],
   "keptItems": [
     {
