@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-25T12:25:00.092Z",
-  "tick": 11187,
+  "publishedAt": "2026-12-25T12:30:13.596Z",
+  "tick": 11188,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened. Birds are singing outside. I feel good.",
+  "lastAction": "piano",
+  "latestText": "Played piano again. Notes were wrong and clumsy. It was more boring. Mixed my flute takes. I know I remember what I look up again.",
   "feelings": {
-    "mood": 86,
-    "joy": 93,
-    "wonder": 95,
-    "energy": 93
+    "mood": 82,
+    "joy": 95,
+    "wonder": 100,
+    "energy": 84
   },
   "recentDiary": [
+    {
+      "tick": 11188,
+      "action": "piano",
+      "text": "Played piano again. Notes were wrong and clumsy. It was more boring. Mixed my flute takes. I know I remember what I look up again."
+    },
     {
       "tick": 11187,
       "action": "listen",
@@ -32,17 +37,23 @@
       "tick": 11184,
       "action": "explore",
       "text": "I explored again and fished at the pond. Caught a bluegill and kept it. My 243rd time fishing. It was more boring this time."
-    },
-    {
-      "tick": 11183,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 238,
-  "mixesCount": 272,
+  "mixesCount": 273,
   "pieces": [
+    {
+      "id": 380,
+      "title": "Little winds in the morning",
+      "text": "I mixed my flute takes from ticks 11147, 11154, and 11171. The piece has 61 notes and lasts about 16 seconds.",
+      "createdTick": 11188,
+      "createdAt": "2026-12-25T12:24:59.758Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 379,
       "title": "Three soft notes",
@@ -577,17 +588,6 @@
       "text": "console.log(\"The Music Shop bell jingled when I went in. I played 31 flute notes in about 20 seconds. the phrases flowed. …\");",
       "createdTick": 10509,
       "createdAt": "2026-12-22T21:50:19.717Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 330,
-      "title": "Flute tries after waking",
-      "text": "A mix of my flute takes from ticks 10449, 10456, and 10478. 60 notes, about 24 seconds.",
-      "createdTick": 10495,
-      "createdAt": "2026-12-22T20:37:59.831Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -2371,7 +2371,8 @@
     "flute_steady_line.js",
     "rested_flute.js",
     "Three clean little winds",
-    "little_key_map.js"
+    "little_key_map.js",
+    "Little winds in the morning"
   ],
   "keptItems": [
     {
