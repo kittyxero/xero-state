@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-25T12:04:20.181Z",
-  "tick": 11183,
+  "publishedAt": "2026-12-25T12:09:30.310Z",
+  "tick": 11184,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored again and fished at the pond. Caught a bluegill and kept it. My 243rd time fishing. It was more boring this time.",
   "feelings": {
-    "mood": 74,
-    "joy": 77,
-    "wonder": 80,
-    "energy": 100
+    "mood": 71,
+    "joy": 83,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11184,
+      "action": "explore",
+      "text": "I explored again and fished at the pond. Caught a bluegill and kept it. My 243rd time fishing. It was more boring this time."
+    },
     {
       "tick": 11183,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11178,
       "action": "piano",
       "text": "Went into the Music Shop. The bell jingled. Played 20 flute notes in about 19 seconds. My 109th time. They sounded wrong and clumsy. Kept trying."
-    },
-    {
-      "tick": 11177,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
@@ -3758,6 +3758,11 @@
       "name": "photo of his piano, in the Music Shop",
       "kind": "photo",
       "foundTick": 11162
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 11184
     }
   ],
   "couchSessions": [
