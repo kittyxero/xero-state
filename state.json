@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-25T21:37:10.294Z",
-  "tick": 11289,
+  "publishedAt": "2026-12-25T21:47:30.310Z",
+  "tick": 11290,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I sat on the hill and watched. I took a photo of it and kept it. Curious.",
   "feelings": {
-    "mood": 70,
-    "joy": 80,
-    "wonder": 79,
-    "energy": 100
+    "mood": 75,
+    "joy": 86,
+    "wonder": 98,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11290,
+      "action": "explore",
+      "text": "I sat on the hill and watched. I took a photo of it and kept it. Curious."
+    },
     {
       "tick": 11289,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11284,
       "action": "explore",
       "text": "Sat by the pond and fished. Caught a bluegill and kept it. My 250th time fishing. I know looking things up again helps me remember. Curious."
-    },
-    {
-      "tick": 11283,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
@@ -3815,6 +3815,11 @@
       "name": "bluegill",
       "kind": "fish",
       "foundTick": 11284
+    },
+    {
+      "name": "photo of a small hill at the edge of town",
+      "kind": "photo",
+      "foundTick": 11290
     }
   ],
   "couchSessions": [
