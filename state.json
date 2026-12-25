@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-25T21:06:10.297Z",
-  "tick": 11283,
+  "publishedAt": "2026-12-25T21:11:20.139Z",
+  "tick": 11284,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Sat by the pond and fished. Caught a bluegill and kept it. My 250th time fishing. I know looking things up again helps me remember. Curious.",
   "feelings": {
-    "mood": 68,
-    "joy": 81,
-    "wonder": 80,
-    "energy": 100
+    "mood": 73,
+    "joy": 87,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11284,
+      "action": "explore",
+      "text": "Sat by the pond and fished. Caught a bluegill and kept it. My 250th time fishing. I know looking things up again helps me remember. Curious."
+    },
     {
       "tick": 11283,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11278,
       "action": "explore",
       "text": "Sat and watched the empty plot at the edge of town again. Took a photo and kept it. Exploring again felt worse."
-    },
-    {
-      "tick": 11277,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
@@ -3810,6 +3810,11 @@
       "name": "photo of an empty plot of dirt at the edge of town",
       "kind": "photo",
       "foundTick": 11278
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 11284
     }
   ],
   "couchSessions": [
