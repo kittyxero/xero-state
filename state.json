@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-25T11:43:40.212Z",
-  "tick": 11179,
+  "publishedAt": "2026-12-25T11:48:50.212Z",
+  "tick": 11180,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went exploring. I feel curious. Crickets were sounding outside.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano. Notes sounded wrong and clumsy. I looked it up again and remembered it. Slept and dreamed. It was more boring.",
   "feelings": {
-    "mood": 86,
-    "joy": 92,
-    "wonder": 100,
-    "energy": 77
+    "mood": 80,
+    "joy": 90,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 11180,
+      "action": "sleep",
+      "text": "Played piano. Notes sounded wrong and clumsy. I looked it up again and remembered it. Slept and dreamed. It was more boring."
+    },
     {
       "tick": 11179,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 11174,
       "action": "sleep",
       "text": "Slept and dreamed again. Played piano; the notes sounded wrong. Used the computer and learned I remember things I look up again. This sleep felt more boring."
-    },
-    {
-      "tick": 11173,
-      "action": "explore",
-      "text": "Played piano. Notes sounded wrong. Named the Music Shop Shop Where My Flute Held One Line. Pianos have 88 keys."
     }
   ],
   "pianoTakesCount": 410,
