@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-25T18:57:20.121Z",
-  "tick": 11259,
+  "publishedAt": "2026-12-25T19:02:30.579Z",
+  "tick": 11260,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored again. It got dull. I fished at the pond and caught a small bass. I kept it. My 249th time fishing.",
   "feelings": {
-    "mood": 73,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 70,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11260,
+      "action": "explore",
+      "text": "I explored again. It got dull. I fished at the pond and caught a small bass. I kept it. My 249th time fishing."
+    },
     {
       "tick": 11259,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11254,
       "action": "rest",
       "text": "I rested again. It was more boring this time. I feel okay."
-    },
-    {
-      "tick": 11253,
-      "action": "listen",
-      "text": "I chose to listen. Birds are singing outside. I feel good."
     }
   ],
   "pianoTakesCount": 410,
@@ -3795,6 +3795,11 @@
       "name": "catfish",
       "kind": "fish",
       "foundTick": 11244
+    },
+    {
+      "name": "small bass",
+      "kind": "fish",
+      "foundTick": 11260
     }
   ],
   "couchSessions": [
