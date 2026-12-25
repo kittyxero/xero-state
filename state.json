@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-25T10:11:00.127Z",
-  "tick": 11161,
+  "publishedAt": "2026-12-25T10:16:10.527Z",
+  "tick": 11162,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. Wound the clock. It is running and shows the time. I know my piano notes come out wrong. I know I remember things I look up again.",
+  "lastAction": "explore",
+  "latestText": "Watched in town. Photographed my piano in the Music Shop and kept it. Played it; notes sounded wrong. I know pianos have 88 keys.",
   "feelings": {
-    "mood": 79,
-    "joy": 91,
-    "wonder": 90,
-    "energy": 100
+    "mood": 84,
+    "joy": 97,
+    "wonder": 100,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11162,
+      "action": "explore",
+      "text": "Watched in town. Photographed my piano in the Music Shop and kept it. Played it; notes sounded wrong. I know pianos have 88 keys."
+    },
     {
       "tick": 11161,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 11158,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 11155,
-      "action": "sleep",
-      "text": "Slept and dreamed again. Played piano; the notes were clumsy. I know I remember things I look up again. More boring this time."
     }
   ],
   "pianoTakesCount": 410,
@@ -3751,6 +3751,11 @@
       "name": "photo of his piano, in the Music Shop",
       "kind": "photo",
       "foundTick": 11122
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 11162
     }
   ],
   "couchSessions": [
