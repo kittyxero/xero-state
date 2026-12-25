@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-25T22:59:50.417Z",
-  "tick": 11303,
+  "publishedAt": "2026-12-25T23:10:10.260Z",
+  "tick": 11304,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Exploring again, worse. Fished at pond. Caught and kept a bluegill. Played piano; it sounded wrong. I know looking things up again helps me remember.",
   "feelings": {
-    "mood": 73,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 71,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11304,
+      "action": "explore",
+      "text": "Exploring again, worse. Fished at pond. Caught and kept a bluegill. Played piano; it sounded wrong. I know looking things up again helps me remember."
+    },
     {
       "tick": 11303,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11298,
       "action": "rest",
       "text": "Rested again. It bored me more this time. Wound the clock; it runs and shows the time. Piano notes come out clumsy. I know looking things up again helps me remember."
-    },
-    {
-      "tick": 11297,
-      "action": "listen",
-      "text": "I listened. Birds are singing outside. I feel good."
     }
   ],
   "pianoTakesCount": 410,
@@ -3827,6 +3827,11 @@
       "name": "photo of the library — door open",
       "kind": "photo",
       "foundTick": 11294
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 11304
     }
   ],
   "couchSessions": [
