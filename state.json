@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-25T01:50:30.184Z",
-  "tick": 11073,
+  "publishedAt": "2026-12-25T01:55:40.085Z",
+  "tick": 11074,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested again. It was more boring this time. I feel okay now.",
+  "lastAction": "listen",
+  "latestText": "I listened again. It was more boring this time. I feel okay.",
   "feelings": {
-    "mood": 74,
+    "mood": 75,
     "joy": 100,
-    "wonder": 94,
-    "energy": 96
+    "wonder": 95,
+    "energy": 90
   },
   "recentDiary": [
+    {
+      "tick": 11074,
+      "action": "listen",
+      "text": "I listened again. It was more boring this time. I feel okay."
+    },
     {
       "tick": 11073,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 11070,
       "action": "rest",
       "text": "Rest was more boring. I wound the clock; it runs and shows time. I played piano; notes sounded wrong and clumsy. I remember repeated searches."
-    },
-    {
-      "tick": 11069,
-      "action": "listen",
-      "text": "I listened. Crickets are sounding outside. I feel good."
     }
   ],
   "pianoTakesCount": 410,
