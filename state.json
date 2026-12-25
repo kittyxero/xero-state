@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-25T02:21:10.416Z",
-  "tick": 11079,
+  "publishedAt": "2026-12-25T02:26:20.162Z",
+  "tick": 11080,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested again. It was duller this time. I wound the clock. It is running and shows the time of day.",
+  "lastAction": "explore",
+  "latestText": "I explored again. It was more boring. I fished at the pond and caught a bluegill. I kept it. My 239th time fishing.",
   "feelings": {
-    "mood": 76,
+    "mood": 74,
     "joy": 100,
-    "wonder": 94,
-    "energy": 100
+    "wonder": 100,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11080,
+      "action": "explore",
+      "text": "I explored again. It was more boring. I fished at the pond and caught a bluegill. I kept it. My 239th time fishing."
+    },
     {
       "tick": 11079,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 11076,
       "action": "rest",
       "text": "I rested. Doing it again was duller. I feel okay now."
-    },
-    {
-      "tick": 11075,
-      "action": "explore",
-      "text": "I explored again. It felt worse this time. I feel okay now."
     }
   ],
   "pianoTakesCount": 410,
@@ -3697,6 +3697,11 @@
       "name": "photo of Cross Street",
       "kind": "photo",
       "foundTick": 11062
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 11080
     }
   ],
   "couchSessions": [
