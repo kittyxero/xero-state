@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-25T06:08:30.382Z",
-  "tick": 11121,
+  "publishedAt": "2026-12-25T06:18:50.416Z",
+  "tick": 11122,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested and wound the clock. It is running and shows the time of day. I feel good.",
+  "lastAction": "explore",
+  "latestText": "Explored again. Boring this time. Photographed my piano and kept it. I did not play; it made no sound. Computer searches stay in my memory.",
   "feelings": {
-    "mood": 86,
+    "mood": 83,
     "joy": 100,
-    "wonder": 94,
-    "energy": 99
+    "wonder": 100,
+    "energy": 85
   },
   "recentDiary": [
+    {
+      "tick": 11122,
+      "action": "explore",
+      "text": "Explored again. Boring this time. Photographed my piano and kept it. I did not play; it made no sound. Computer searches stay in my memory."
+    },
     {
       "tick": 11121,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 11118,
       "action": "sleep",
       "text": "I woke up. I feel fine."
-    },
-    {
-      "tick": 11115,
-      "action": "sleep",
-      "text": "Played piano. Notes came out wrong and clumsy. I know I remember things when I look them up again. Slept and dreamed. More boring this time."
     }
   ],
   "pianoTakesCount": 410,
@@ -3718,6 +3718,11 @@
       "name": "sunfish",
       "kind": "fish",
       "foundTick": 11104
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 11122
     }
   ],
   "couchSessions": [
