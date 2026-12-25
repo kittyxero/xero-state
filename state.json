@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-25T22:54:40.179Z",
-  "tick": 11302,
+  "publishedAt": "2026-12-25T22:59:50.417Z",
+  "tick": 11303,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep and dreamed. I played my piano; the notes sounded wrong and clumsy. I know looking things up again helps me remember.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 75,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 73,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 11303,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 11300,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11297,
       "action": "listen",
       "text": "I listened. Birds are singing outside. I feel good."
-    },
-    {
-      "tick": 11296,
-      "action": "piano",
-      "text": "Played piano; keys clumsy. More boring. I know I remember things I look up again. Mixed four takes: 84 notes, 27 seconds. Flute and low string again."
     }
   ],
   "pianoTakesCount": 410,
