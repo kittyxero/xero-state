@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-25T04:04:30.341Z",
-  "tick": 11099,
+  "publishedAt": "2026-12-25T04:09:40.392Z",
+  "tick": 11100,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "Woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored. Sat by the pond and fished. Caught a golden shiner and kept it. My 240th time fishing. Curious.",
   "feelings": {
-    "mood": 72,
-    "joy": 83,
-    "wonder": 77,
-    "energy": 100
+    "mood": 77,
+    "joy": 89,
+    "wonder": 96,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11100,
+      "action": "explore",
+      "text": "I explored. Sat by the pond and fished. Caught a golden shiner and kept it. My 240th time fishing. Curious."
+    },
     {
       "tick": 11099,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11094,
       "action": "rest",
       "text": "Rested. Wound the clock. It is running and shows the time. Played piano; notes were wrong and clumsy. I know I remember what I look up."
-    },
-    {
-      "tick": 11093,
-      "action": "explore",
-      "text": "More bored. Named the pond Pond I Passed on My Walk Again. Played piano; notes wrong and clumsy. I know I remember what I look up."
     }
   ],
   "pianoTakesCount": 410,
@@ -3704,6 +3704,11 @@
       "name": "bluegill",
       "kind": "fish",
       "foundTick": 11080
+    },
+    {
+      "name": "golden shiner",
+      "kind": "fish",
+      "foundTick": 11100
     }
   ],
   "couchSessions": [
