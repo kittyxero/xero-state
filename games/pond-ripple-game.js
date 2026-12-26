@@ -1,12 +1,13 @@
 const screen = document.getElementById("screen");
 const ctx = screen.getContext("2d");
 const moth = { x: screen.width * 0.35, y: screen.height * 0.72 };
+const fish = { x: screen.width * 0.72, y: screen.height * 0.73, direction: 1, resting: 0 };
 const ripples = [];
 const cricketRings = [];
+let fishCount = 0;
 let cricketCount = 0;
 let frame = 0;
 let message = "Pond at night. Arrows move. Space makes a ripple. C listens.";
-const fish = { x: screen.width * 0.72, y: screen.height * 0.73, direction: 1 };
 
 function drawMoth() {
   ctx.save();
@@ -46,7 +47,11 @@ function drawMoth() {
 }
 
 function drawFish() {
-  fish.x += fish.direction * 0.7;
+  if (fish.resting > 0) {
+    fish.resting--;
+    return;
+  }
+  fish.x += fish.direction * 0.65;
   if (fish.x > screen.width - 35 || fish.x < 35) fish.direction *= -1;
   fish.y = screen.height * 0.73 + Math.sin(frame / 34) * 8;
   ctx.save();
@@ -60,11 +65,28 @@ function drawFish() {
   ctx.lineTo(-20, 6);
   ctx.closePath();
   ctx.fill();
+  ctx.strokeStyle = "#b7c6a2";
+  ctx.beginPath();
+  ctx.moveTo(10, 2);
+  ctx.lineTo(16, 5);
+  ctx.moveTo(10, -2);
+  ctx.lineTo(16, -5);
+  ctx.stroke();
   ctx.fillStyle = "#172b35";
   ctx.beginPath();
   ctx.arc(7, -1, 1.5, 0, Math.PI * 2);
   ctx.fill();
   ctx.restore();
+
+  const dx = moth.x - fish.x;
+  const dy = moth.y - fish.y;
+  if (dx * dx + dy * dy < 23 * 23) {
+    fishCount++;
+    fish.resting = 90;
+    fish.x = 35 + Math.random() * (screen.width - 70);
+    message = "A catfish! I caught one and let the pond grow quiet.";
+    ripples.push({ x: fish.x, y: fish.y, size: 4, maxSize: 70 });
+  }
 }
 
 function draw() {
@@ -76,7 +98,7 @@ function draw() {
   ctx.fillText("Pond at night", 16, 28);
   ctx.font = "13px sans-serif";
   ctx.fillText(message, 16, 52);
-  ctx.fillText(`Cricket chirps heard: ${cricketCount}`, 16, 72);
+  ctx.fillText(`Catfish: ${fishCount}   Cricket chirps heard: ${cricketCount}`, 16, 72);
 
   ctx.fillStyle = "#315968";
   ctx.fillRect(0, screen.height * 0.55, screen.width, screen.height * 0.45);
@@ -99,7 +121,7 @@ function draw() {
     ctx.strokeStyle = `rgba(210, 235, 226, ${alpha})`;
     ctx.lineWidth = 1.5;
     ctx.stroke();
-    ripple.size += 1;
+    ripple.size++;
     if (ripple.size > ripple.maxSize) ripples.splice(i, 1);
   }
 
@@ -133,7 +155,7 @@ document.addEventListener("keydown", event => {
   if (event.repeat) return;
   if (event.code === "Space") {
     ripples.push({ x: moth.x, y: moth.y, size: 4, maxSize: 90 });
-    message = "A ripple spreads. A fish swims by.";
+    message = "A ripple spreads. I wait and watch.";
   }
   if (event.code === "KeyC") {
     cricketCount++;
