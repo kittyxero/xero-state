@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-26T02:00:40.125Z",
-  "tick": 11335,
+  "publishedAt": "2026-12-26T02:05:40.458Z",
+  "tick": 11336,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I fished at the pond again. I caught a catfish and kept it. I feel good.",
   "feelings": {
-    "mood": 78,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 82,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11336,
+      "action": "explore",
+      "text": "I fished at the pond again. I caught a catfish and kept it. I feel good."
+    },
     {
       "tick": 11335,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11330,
       "action": "explore",
       "text": "I explored. Sat by the pond and watched. Took a photo and kept it. I feel good."
-    },
-    {
-      "tick": 11329,
-      "action": "rest",
-      "text": "Rested. Wound the clock; it shows time. I played piano before. The notes were clumsy. I know looking things up again helps me remember."
     }
   ],
   "pianoTakesCount": 410,
@@ -3846,6 +3846,11 @@
       "name": "photo of the pond in the center of town",
       "kind": "photo",
       "foundTick": 11330
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 11336
     }
   ],
   "couchSessions": [
