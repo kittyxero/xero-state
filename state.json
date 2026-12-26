@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-26T02:26:10.557Z",
-  "tick": 11339,
+  "publishedAt": "2026-12-26T02:31:20.661Z",
+  "tick": 11340,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. I felt more bored this time. I feel okay now.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. It was more boring this time. I played my piano; the notes sounded clumsy. I looked something up again. I know I remember it.",
   "feelings": {
-    "mood": 88,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 82
+    "mood": 82,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 11340,
+      "action": "sleep",
+      "text": "I slept and dreamed. It was more boring this time. I played my piano; the notes sounded clumsy. I looked something up again. I know I remember it."
+    },
     {
       "tick": 11339,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 11336,
       "action": "explore",
       "text": "I fished at the pond again. I caught a catfish and kept it. I feel good."
-    },
-    {
-      "tick": 11335,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
