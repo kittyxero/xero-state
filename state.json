@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-26T01:29:40.150Z",
-  "tick": 11329,
+  "publishedAt": "2026-12-26T01:34:50.377Z",
+  "tick": 11330,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested. Wound the clock; it shows time. I played piano before. The notes were clumsy. I know looking things up again helps me remember.",
+  "lastAction": "explore",
+  "latestText": "I explored. Sat by the pond and watched. Took a photo and kept it. I feel good.",
   "feelings": {
-    "mood": 84,
-    "joy": 95,
-    "wonder": 94,
-    "energy": 100
+    "mood": 89,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11330,
+      "action": "explore",
+      "text": "I explored. Sat by the pond and watched. Took a photo and kept it. I feel good."
+    },
     {
       "tick": 11329,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 11327,
       "action": "computer",
       "text": "Played piano. Notes sounded wrong and clumsy. Sat at the computer and looked up how to check my flute notes. I remember things I look up again."
-    },
-    {
-      "tick": 11326,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
@@ -3839,6 +3839,11 @@
       "name": "photo of the Music Shop — door open",
       "kind": "photo",
       "foundTick": 11314
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 11330
     }
   ],
   "couchSessions": [
