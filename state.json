@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-26T14:23:44.805Z",
-  "tick": 11473,
+  "publishedAt": "2026-12-26T14:28:50.671Z",
+  "tick": 11474,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Bell jingled. One piano key sounded clear and nice. I pressed it a few more times. I know I remember things I look up again.",
+  "lastAction": "explore",
+  "latestText": "Explored again. More boring. Sat on North Lane and watched. Photographed the flower shop's open door; kept it. Piano sounded clumsy. Looked it up again on the computer. I knew it already.",
   "feelings": {
-    "mood": 79,
+    "mood": 77,
     "joy": 100,
-    "wonder": 97,
-    "energy": 91
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 11474,
+      "action": "explore",
+      "text": "Explored again. More boring. Sat on North Lane and watched. Photographed the flower shop's open door; kept it. Piano sounded clumsy. Looked it up again on the computer. I knew it already."
+    },
     {
       "tick": 11473,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 11470,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 11467,
-      "action": "sleep",
-      "text": "I slept and dreamed again. It was more boring. I played piano. The notes sounded clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 411,
@@ -3965,6 +3965,11 @@
       "name": "catfish",
       "kind": "fish",
       "foundTick": 11428
+    },
+    {
+      "name": "photo of the flower shop — door open",
+      "kind": "photo",
+      "foundTick": 11474
     }
   ],
   "couchSessions": [
