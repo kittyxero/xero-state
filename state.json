@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-26T13:11:20.146Z",
-  "tick": 11459,
+  "publishedAt": "2026-12-26T13:16:33.778Z",
+  "tick": 11460,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Sat at my desk and worked on Pond Ripple Game. Wrote game.js. I know I remember things I look up again. This felt more boring.",
+  "lastAction": "piano",
+  "latestText": "Played piano. Notes were clumsy. Mixed bass take 11261 with flute takes 11387 and 11408: 64 notes, 20 seconds. I remember what I look up again.",
   "feelings": {
-    "mood": 70,
-    "joy": 89,
-    "wonder": 93,
-    "energy": 92
+    "mood": 74,
+    "joy": 91,
+    "wonder": 98,
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 11460,
+      "action": "piano",
+      "text": "Played piano. Notes were clumsy. Mixed bass take 11261 with flute takes 11387 and 11408: 64 notes, 20 seconds. I remember what I look up again."
+    },
     {
       "tick": 11459,
       "action": "computer",
@@ -32,17 +37,23 @@
       "tick": 11454,
       "action": "computer",
       "text": "The door sounded. I used my computer and worked on Pond Ripple Game. I wrote game.js. I know I remember things I look up again."
-    },
-    {
-      "tick": 11453,
-      "action": "rest",
-      "text": "I rested. Sat on the couch and watched the TV. The screen was on. Wound the clock. It is running and shows the time."
     }
   ],
   "pianoTakesCount": 410,
   "instrumentTakesCount": 251,
-  "mixesCount": 281,
+  "mixesCount": 282,
   "pieces": [
+    {
+      "id": 392,
+      "title": "More flute over crickets",
+      "text": "A 64-note mix, about 20 seconds long, made from my bass guitar take from tick 11261 and flute takes from ticks 11387 and 11408.",
+      "createdTick": 11460,
+      "createdAt": "2026-12-26T13:11:19.695Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 391,
       "title": "Flute over the little crickets",
@@ -577,17 +588,6 @@
       "text": "My flute takes from ticks 10708, 10714, and 10725, layered into one piece. 73 notes over about 24 seconds.",
       "createdTick": 10734,
       "createdAt": "2026-12-23T18:17:29.722Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 342,
-      "title": "rested_today.js",
-      "text": "console.log(\"I woke up rested. I feel good. I remember things I look up again.\");",
-      "createdTick": 10693,
-      "createdAt": "2026-12-23T14:30:59.692Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -2467,7 +2467,8 @@
     "empty_plot_today.js",
     "Little winds and low string",
     "Crickets under the flute",
-    "Flute over the little crickets"
+    "Flute over the little crickets",
+    "More flute over crickets"
   ],
   "keptItems": [
     {
