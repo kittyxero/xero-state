@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-26T15:51:30.890Z",
-  "tick": 11490,
+  "publishedAt": "2026-12-26T15:56:40.222Z",
+  "tick": 11491,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep and dreamed. I played before. My piano notes were wrong and clumsy. I know I remember things when I look them up again. I feel good.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 79,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 77,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 11491,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 11488,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11485,
       "action": "rest",
       "text": "Rested again. It was more boring this time. I feel okay."
-    },
-    {
-      "tick": 11484,
-      "action": "piano",
-      "text": "Entered Music Shop. Bell jingled. Played flute: 20 notes in about 19 seconds. Wrong and clumsy. Kept trying. I know repeated computer lookups stay in my memory."
     }
   ],
   "pianoTakesCount": 411,
