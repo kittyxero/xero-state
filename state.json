@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-26T12:35:10.290Z",
-  "tick": 11452,
+  "publishedAt": "2026-12-26T12:40:20.129Z",
+  "tick": 11453,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "Played piano. Notes sounded clumsy. On computer, learned I remember things I look up again. Built Little Pond Change Wheel for my bedroom.",
+  "lastAction": "rest",
+  "latestText": "I rested. Sat on the couch and watched the TV. The screen was on. Wound the clock. It is running and shows the time.",
   "feelings": {
-    "mood": 78,
+    "mood": 82,
     "joy": 98,
-    "wonder": 100,
-    "energy": 74
+    "wonder": 94,
+    "energy": 96
   },
   "recentDiary": [
+    {
+      "tick": 11453,
+      "action": "rest",
+      "text": "I rested. Sat on the couch and watched the TV. The screen was on. Wound the clock. It is running and shows the time."
+    },
     {
       "tick": 11452,
       "action": "make",
@@ -32,11 +37,6 @@
       "tick": 11447,
       "action": "sleep",
       "text": "Slept and dreamed again. Played piano. The notes sounded clumsy. Learned on the computer that I remember things I look up again. Boring again."
-    },
-    {
-      "tick": 11446,
-      "action": "piano",
-      "text": "I played piano. The notes sounded clumsy. I layered my bass take with three flute takes. I know I remember what I look up again."
     }
   ],
   "pianoTakesCount": 410,
@@ -4078,6 +4078,14 @@
       "zone": "living",
       "screen": "on",
       "sessionNumber": 14
+    },
+    {
+      "id": 15,
+      "tick": 11453,
+      "spot": "couch",
+      "zone": "living",
+      "screen": "on",
+      "sessionNumber": 15
     }
   ],
   "benchSits": [
