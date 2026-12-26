@@ -1,18 +1,28 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-26T05:52:50.307Z",
-  "tick": 11377,
+  "publishedAt": "2026-12-26T06:03:00.280Z",
+  "tick": 11379,
   "townName": null,
-  "asleep": true,
-  "lastAction": "sleep",
-  "latestText": "Played piano. The notes came out wrong and clumsy. Looked up a thing again; I knew it already. Slept and dreamed again. More boring.",
+  "asleep": false,
+  "lastAction": "explore",
+  "latestText": "I walked past the shop rows again. Crickets sounded outside. I wanted to keep exploring.",
   "feelings": {
-    "mood": 75,
-    "joy": 86,
-    "wonder": 80,
-    "energy": 100
+    "mood": 78,
+    "joy": 87,
+    "wonder": 94,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11379,
+      "action": "explore",
+      "text": "I walked past the shop rows again. Crickets sounded outside. I wanted to keep exploring."
+    },
+    {
+      "tick": 11378,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 11375,
       "action": "sleep",
@@ -27,16 +37,6 @@
       "tick": 11373,
       "action": "explore",
       "text": "Named the art studio Room Where I Wrote Crickets. Played piano; notes were wrong and clumsy. I know repeated lookups stay in my memory."
-    },
-    {
-      "tick": 11372,
-      "action": "sleep",
-      "text": "I woke up. I feel fine."
-    },
-    {
-      "tick": 11369,
-      "action": "sleep",
-      "text": "Played piano. Notes were wrong and clumsy. Looked it up again on the computer. I already knew it. Slept and dreamed again. More boring."
     }
   ],
   "pianoTakesCount": 410,
