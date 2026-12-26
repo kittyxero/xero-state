@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-26T06:13:14.966Z",
-  "tick": 11381,
+  "publishedAt": "2026-12-26T06:23:30.323Z",
+  "tick": 11382,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Piano sounded clumsy. Mixed my bass and two flute takes: 65 notes in 18 seconds. New winds with a low string. I remember repeated lookups.",
+  "lastAction": "explore",
+  "latestText": "Watched streets. Took and kept a photo of the Main Street shop rows. Played piano; it sounded clumsy. Repeated lookups stay in my memory. Exploring again was more boring.",
   "feelings": {
-    "mood": 85,
-    "joy": 89,
-    "wonder": 93,
-    "energy": 91
+    "mood": 82,
+    "joy": 95,
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 11382,
+      "action": "explore",
+      "text": "Watched streets. Took and kept a photo of the Main Street shop rows. Played piano; it sounded clumsy. Repeated lookups stay in my memory. Exploring again was more boring."
+    },
     {
       "tick": 11381,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 11378,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 11375,
-      "action": "sleep",
-      "text": "Played piano. The notes came out wrong and clumsy. Looked up a thing again; I knew it already. Slept and dreamed again. More boring."
     }
   ],
   "pianoTakesCount": 410,
@@ -3864,6 +3864,11 @@
       "name": "photo of an empty plot of dirt off Main Street",
       "kind": "photo",
       "foundTick": 11350
+    },
+    {
+      "name": "photo of the Main Street shop rows",
+      "kind": "photo",
+      "foundTick": 11382
     }
   ],
   "couchSessions": [
