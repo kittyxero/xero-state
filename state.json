@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-26T09:03:40.473Z",
-  "tick": 11413,
+  "publishedAt": "2026-12-26T09:08:50.328Z",
+  "tick": 11414,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel still tired.",
+  "lastAction": "listen",
+  "latestText": "I stopped to listen. Crickets are sounding outside. I feel good.",
   "feelings": {
-    "mood": 68,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 75,
+    "joy": 91,
+    "wonder": 81,
+    "energy": 94
   },
   "recentDiary": [
+    {
+      "tick": 11414,
+      "action": "listen",
+      "text": "I stopped to listen. Crickets are sounding outside. I feel good."
+    },
     {
       "tick": 11413,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11408,
       "action": "piano",
       "text": "Went into the Music Shop. The bell jingled. Played the flute for 19 seconds, 30 notes. It flowed phrase by phrase. My mood dipped a little."
-    },
-    {
-      "tick": 11407,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
