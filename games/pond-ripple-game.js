@@ -54,6 +54,7 @@ function drawFish() {
   fish.x += fish.direction * 0.65;
   if (fish.x > screen.width - 35 || fish.x < 35) fish.direction *= -1;
   fish.y = screen.height * 0.73 + Math.sin(frame / 34) * 8;
+
   ctx.save();
   ctx.translate(fish.x, fish.y);
   ctx.scale(fish.direction, 1);
@@ -65,13 +66,6 @@ function drawFish() {
   ctx.lineTo(-20, 6);
   ctx.closePath();
   ctx.fill();
-  ctx.strokeStyle = "#b7c6a2";
-  ctx.beginPath();
-  ctx.moveTo(10, 2);
-  ctx.lineTo(16, 5);
-  ctx.moveTo(10, -2);
-  ctx.lineTo(16, -5);
-  ctx.stroke();
   ctx.fillStyle = "#172b35";
   ctx.beginPath();
   ctx.arc(7, -1, 1.5, 0, Math.PI * 2);
@@ -142,10 +136,10 @@ function draw() {
 }
 
 document.addEventListener("keydown", event => {
-  const step = 10;
   if (["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Space"].includes(event.code)) {
     event.preventDefault();
   }
+  const step = 10;
   if (event.code === "ArrowLeft") moth.x -= step;
   if (event.code === "ArrowRight") moth.x += step;
   if (event.code === "ArrowUp") moth.y -= step;
@@ -153,14 +147,15 @@ document.addEventListener("keydown", event => {
   moth.x = Math.max(18, Math.min(screen.width - 18, moth.x));
   moth.y = Math.max(100, Math.min(screen.height - 18, moth.y));
   if (event.repeat) return;
+
   if (event.code === "Space") {
     ripples.push({ x: moth.x, y: moth.y, size: 4, maxSize: 90 });
     message = "A ripple spreads. I wait and watch.";
   }
   if (event.code === "KeyC") {
     cricketCount++;
-    cricketRings.push({ x: screen.width * 0.78, y: screen.height * 0.53, size: 2 });
-    message = "Crickets sound outside. I stop and listen.";
+    cricketRings.push({ x: moth.x, y: moth.y, size: 2 });
+    message = "A cricket chirps. I listen to the rings fade.";
   }
 });
 
