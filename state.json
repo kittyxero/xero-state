@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-26T05:37:20.175Z",
-  "tick": 11374,
+  "publishedAt": "2026-12-26T05:42:30.276Z",
+  "tick": 11375,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to crickets outside. I feel good. I want to do that again.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano. The notes came out wrong and clumsy. Looked up a thing again; I knew it already. Slept and dreamed again. More boring.",
   "feelings": {
-    "mood": 86,
-    "joy": 97,
-    "wonder": 94,
-    "energy": 80
+    "mood": 80,
+    "joy": 95,
+    "wonder": 91,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 11375,
+      "action": "sleep",
+      "text": "Played piano. The notes came out wrong and clumsy. Looked up a thing again; I knew it already. Slept and dreamed again. More boring."
+    },
     {
       "tick": 11374,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 11369,
       "action": "sleep",
       "text": "Played piano. Notes were wrong and clumsy. Looked it up again on the computer. I already knew it. Slept and dreamed again. More boring."
-    },
-    {
-      "tick": 11368,
-      "action": "make",
-      "text": "Painted at the studio. Wrote Crickets outside on the chalkboard. Played piano; the notes came out wrong and clumsy. I know repeated lookups stay in my memory. Happy."
     }
   ],
   "pianoTakesCount": 410,
