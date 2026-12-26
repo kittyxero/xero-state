@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-26T09:45:00.477Z",
-  "tick": 11421,
+  "publishedAt": "2026-12-26T09:50:10.492Z",
+  "tick": 11422,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "I sat at the desk and used the computer. I worked on Pond Ripple Game and wrote game.js. I know game.js is for the game. I have not run it. Curious.",
+  "lastAction": "explore",
+  "latestText": "Explored the Music Shop. Watched my piano, played it; the notes sounded wrong and clumsy. Took a photo and kept it. I know I remember repeated searches.",
   "feelings": {
-    "mood": 75,
-    "joy": 89,
-    "wonder": 92,
-    "energy": 92
+    "mood": 80,
+    "joy": 95,
+    "wonder": 100,
+    "energy": 78
   },
   "recentDiary": [
+    {
+      "tick": 11422,
+      "action": "explore",
+      "text": "Explored the Music Shop. Watched my piano, played it; the notes sounded wrong and clumsy. Took a photo and kept it. I know I remember repeated searches."
+    },
     {
       "tick": 11421,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 11416,
       "action": "piano",
       "text": "Played piano. Notes came out wrong and clumsy. Mixed three takes into Crickets under the flute. I know I remember things I look up again."
-    },
-    {
-      "tick": 11415,
-      "action": "computer",
-      "text": "At my desk, I worked on Pond Ripple Game and wrote game.js. I know I remember things when I look them up again."
     }
   ],
   "pianoTakesCount": 410,
@@ -3953,6 +3953,11 @@
       "name": "photo of the Main Street shop rows",
       "kind": "photo",
       "foundTick": 11382
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 11422
     }
   ],
   "couchSessions": [
