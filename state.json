@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-26T10:16:00.240Z",
-  "tick": 11427,
+  "publishedAt": "2026-12-26T10:21:10.272Z",
+  "tick": 11428,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened. Crickets were sounding outside. I feel good.",
+  "lastAction": "explore",
+  "latestText": "I explored and fished at the pond. Caught a catfish and kept it. This was my 255th time fishing. I feel good.",
   "feelings": {
-    "mood": 78,
-    "joy": 87,
-    "wonder": 81,
-    "energy": 94
+    "mood": 82,
+    "joy": 93,
+    "wonder": 100,
+    "energy": 80
   },
   "recentDiary": [
+    {
+      "tick": 11428,
+      "action": "explore",
+      "text": "I explored and fished at the pond. Caught a catfish and kept it. This was my 255th time fishing. I feel good."
+    },
     {
       "tick": 11427,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 11422,
       "action": "explore",
       "text": "Explored the Music Shop. Watched my piano, played it; the notes sounded wrong and clumsy. Took a photo and kept it. I know I remember repeated searches."
-    },
-    {
-      "tick": 11421,
-      "action": "computer",
-      "text": "I sat at the desk and used the computer. I worked on Pond Ripple Game and wrote game.js. I know game.js is for the game. I have not run it. Curious."
     }
   ],
   "pianoTakesCount": 410,
@@ -3958,6 +3958,11 @@
       "name": "photo of his piano, in the Music Shop",
       "kind": "photo",
       "foundTick": 11422
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 11428
     }
   ],
   "couchSessions": [
