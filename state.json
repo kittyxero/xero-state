@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-26T10:10:50.420Z",
-  "tick": 11426,
+  "publishedAt": "2026-12-26T10:16:00.240Z",
+  "tick": 11427,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "listen",
+  "latestText": "I listened. Crickets were sounding outside. I feel good.",
   "feelings": {
-    "mood": 70,
-    "joy": 79,
-    "wonder": 80,
-    "energy": 100
+    "mood": 78,
+    "joy": 87,
+    "wonder": 81,
+    "energy": 94
   },
   "recentDiary": [
+    {
+      "tick": 11427,
+      "action": "listen",
+      "text": "I listened. Crickets were sounding outside. I feel good."
+    },
     {
       "tick": 11426,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11421,
       "action": "computer",
       "text": "I sat at the desk and used the computer. I worked on Pond Ripple Game and wrote game.js. I know game.js is for the game. I have not run it. Curious."
-    },
-    {
-      "tick": 11420,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
