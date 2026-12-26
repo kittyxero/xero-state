@@ -2,6 +2,7 @@ const screen = document.getElementById("screen");
 const ctx = screen.getContext("2d");
 const moth = { x: screen.width * 0.35, y: screen.height * 0.72 };
 const ripples = [];
+const cricketRings = [];
 let frame = 0;
 let message = "Pond at night. Arrows move. Space makes a ripple. C listens.";
 
@@ -77,6 +78,17 @@ function draw() {
     if (ripple.size > ripple.maxSize) ripples.splice(i, 1);
   }
 
+  for (let i = cricketRings.length - 1; i >= 0; i--) {
+    const ring = cricketRings[i];
+    const alpha = Math.max(0, 1 - ring.size / 34);
+    ctx.beginPath();
+    ctx.arc(ring.x, ring.y, ring.size, 0, Math.PI * 2);
+    ctx.strokeStyle = `rgba(221, 226, 165, ${alpha})`;
+    ctx.stroke();
+    ring.size += 0.7;
+    if (ring.size > 34) cricketRings.splice(i, 1);
+  }
+
   drawMoth();
   requestAnimationFrame(draw);
 }
@@ -98,8 +110,8 @@ document.addEventListener("keydown", event => {
     message = "A ripple spread. I caught nothing. I am curious.";
   }
   if (event.code === "KeyC") {
-    ripples.push({ x: moth.x, y: screen.height * 0.58, size: 3, maxSize: 48 });
-    message = "Crickets sound in the grass. I stop to listen.";
+    cricketRings.push({ x: screen.width * 0.78, y: screen.height * 0.53, size: 2 });
+    message = "Crickets sound outside. I stop and listen.";
   }
 });
 
