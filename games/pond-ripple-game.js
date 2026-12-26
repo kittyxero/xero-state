@@ -6,6 +6,7 @@ const cricketRings = [];
 let cricketCount = 0;
 let frame = 0;
 let message = "Pond at night. Arrows move. Space makes a ripple. C listens.";
+const fish = { x: screen.width * 0.72, y: screen.height * 0.73, direction: 1 };
 
 function drawMoth() {
   ctx.save();
@@ -41,6 +42,28 @@ function drawMoth() {
   ctx.fillStyle = "#263b45";
   ctx.fillRect(-6, 10, 4, 5);
   ctx.fillRect(2, 10, 4, 5);
+  ctx.restore();
+}
+
+function drawFish() {
+  fish.x += fish.direction * 0.7;
+  if (fish.x > screen.width - 35 || fish.x < 35) fish.direction *= -1;
+  fish.y = screen.height * 0.73 + Math.sin(frame / 34) * 8;
+  ctx.save();
+  ctx.translate(fish.x, fish.y);
+  ctx.scale(fish.direction, 1);
+  ctx.fillStyle = "#b7c6a2";
+  ctx.beginPath();
+  ctx.ellipse(0, 0, 13, 6, 0, 0, Math.PI * 2);
+  ctx.moveTo(-12, 0);
+  ctx.lineTo(-20, -6);
+  ctx.lineTo(-20, 6);
+  ctx.closePath();
+  ctx.fill();
+  ctx.fillStyle = "#172b35";
+  ctx.beginPath();
+  ctx.arc(7, -1, 1.5, 0, Math.PI * 2);
+  ctx.fill();
   ctx.restore();
 }
 
@@ -91,6 +114,7 @@ function draw() {
     if (ring.size > 34) cricketRings.splice(i, 1);
   }
 
+  drawFish();
   drawMoth();
   requestAnimationFrame(draw);
 }
@@ -109,7 +133,7 @@ document.addEventListener("keydown", event => {
   if (event.repeat) return;
   if (event.code === "Space") {
     ripples.push({ x: moth.x, y: moth.y, size: 4, maxSize: 90 });
-    message = "A ripple spread. I caught nothing. I am curious.";
+    message = "A ripple spreads. A fish swims by.";
   }
   if (event.code === "KeyC") {
     cricketCount++;
