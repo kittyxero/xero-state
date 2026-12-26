@@ -17,7 +17,7 @@ function drawMoth() {
   ctx.beginPath();
   ctx.ellipse(0, 2, 10, 10, 0, 0, Math.PI * 2);
   ctx.fill();
-  ctx.fillStyle = "#d7e4ed";
+  ctx.strokeStyle = "#d7e4ed";
   ctx.beginPath();
   ctx.moveTo(-5, -5);
   ctx.lineTo(-8, -15);
@@ -25,8 +25,6 @@ function drawMoth() {
   ctx.moveTo(5, -5);
   ctx.lineTo(8, -15);
   ctx.lineTo(0, -8);
-  ctx.stroke();
-  ctx.beginPath();
   ctx.moveTo(-3, -8);
   ctx.quadraticCurveTo(-8, -18, -11, -20);
   ctx.moveTo(3, -8);
@@ -69,15 +67,16 @@ function draw() {
 
   for (let i = ripples.length - 1; i >= 0; i--) {
     const ripple = ripples[i];
-    const alpha = Math.max(0, 1 - ripple.size / 90);
+    const alpha = Math.max(0, 1 - ripple.size / ripple.maxSize);
     ctx.beginPath();
     ctx.ellipse(ripple.x, ripple.y, ripple.size, ripple.size * 0.35, 0, 0, Math.PI * 2);
     ctx.strokeStyle = `rgba(210, 235, 226, ${alpha})`;
     ctx.lineWidth = 1.5;
     ctx.stroke();
     ripple.size += 1;
-    if (ripple.size > 90) ripples.splice(i, 1);
+    if (ripple.size > ripple.maxSize) ripples.splice(i, 1);
   }
+
   drawMoth();
   requestAnimationFrame(draw);
 }
@@ -95,10 +94,13 @@ document.addEventListener("keydown", event => {
   moth.y = Math.max(100, Math.min(screen.height - 18, moth.y));
   if (event.repeat) return;
   if (event.code === "Space") {
-    ripples.push({ x: moth.x, y: moth.y, size: 4 });
+    ripples.push({ x: moth.x, y: moth.y, size: 4, maxSize: 90 });
     message = "A ripple spread. I caught nothing. I am curious.";
   }
-  if (event.code === "KeyC") message = "Crickets sound in the grass.";
+  if (event.code === "KeyC") {
+    ripples.push({ x: moth.x, y: screen.height * 0.58, size: 3, maxSize: 48 });
+    message = "Crickets sound in the grass. I stop to listen.";
+  }
 });
 
 requestAnimationFrame(draw);
