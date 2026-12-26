@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-26T21:42:10.277Z",
-  "tick": 11553,
+  "publishedAt": "2026-12-26T21:47:20.156Z",
+  "tick": 11554,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I slept and dreamed again. More boring this time. I played piano; the notes were clumsy. I know I remember repeat lookups.",
+  "latestText": "I woke up. I feel fine.",
   "feelings": {
-    "mood": 68,
-    "joy": 83,
-    "wonder": 85,
+    "mood": 67,
+    "joy": 79,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 11554,
+      "action": "sleep",
+      "text": "I woke up. I feel fine."
+    },
     {
       "tick": 11551,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11548,
       "action": "piano",
       "text": "I went into the Music Shop. Played flute for the 128th time: 20 wrong, clumsy notes in about 19 seconds. Kept trying."
-    },
-    {
-      "tick": 11547,
-      "action": "explore",
-      "text": "I explored again. It was more boring this time. I feel okay."
     }
   ],
   "pianoTakesCount": 411,
