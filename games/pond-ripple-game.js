@@ -3,6 +3,7 @@ const ctx = screen.getContext("2d");
 const moth = { x: screen.width * 0.35, y: screen.height * 0.72 };
 const ripples = [];
 const cricketRings = [];
+let cricketCount = 0;
 let frame = 0;
 let message = "Pond at night. Arrows move. Space makes a ripple. C listens.";
 
@@ -52,6 +53,7 @@ function draw() {
   ctx.fillText("Pond at night", 16, 28);
   ctx.font = "13px sans-serif";
   ctx.fillText(message, 16, 52);
+  ctx.fillText(`Cricket chirps heard: ${cricketCount}`, 16, 72);
 
   ctx.fillStyle = "#315968";
   ctx.fillRect(0, screen.height * 0.55, screen.width, screen.height * 0.45);
@@ -110,6 +112,7 @@ document.addEventListener("keydown", event => {
     message = "A ripple spread. I caught nothing. I am curious.";
   }
   if (event.code === "KeyC") {
+    cricketCount++;
     cricketRings.push({ x: screen.width * 0.78, y: screen.height * 0.53, size: 2 });
     message = "Crickets sound outside. I stop and listen.";
   }
