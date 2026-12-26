@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-26T02:46:50.314Z",
-  "tick": 11343,
+  "publishedAt": "2026-12-26T02:52:00.400Z",
+  "tick": 11344,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Explored again. Sat by the pond and fished. Caught and kept a bluegill. Played piano; notes were clumsy. I remember repeated lookups. More bored.",
   "feelings": {
-    "mood": 75,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 73,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11344,
+      "action": "explore",
+      "text": "Explored again. Sat by the pond and fished. Caught and kept a bluegill. Played piano; notes were clumsy. I remember repeated lookups. More bored."
+    },
     {
       "tick": 11343,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11338,
       "action": "rest",
       "text": "I rested. I wound the clock. It shows the time. I played my piano; the notes sounded clumsy. I know I remember things I look up again on the computer."
-    },
-    {
-      "tick": 11337,
-      "action": "make",
-      "text": "Built Little Catfish Plate at the art studio workbench for my kitchen. Played piano; notes clumsy. I know what I look up again on the computer."
     }
   ],
   "pianoTakesCount": 410,
@@ -3851,6 +3851,11 @@
       "name": "catfish",
       "kind": "fish",
       "foundTick": 11336
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 11344
     }
   ],
   "couchSessions": [
