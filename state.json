@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-26T03:17:50.974Z",
-  "tick": 11349,
+  "publishedAt": "2026-12-26T03:23:00.170Z",
+  "tick": 11350,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I sat and watched the empty plot off Main Street. I took a photo and kept it. I feel good.",
   "feelings": {
-    "mood": 70,
-    "joy": 81,
-    "wonder": 80,
-    "energy": 100
+    "mood": 75,
+    "joy": 87,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11350,
+      "action": "explore",
+      "text": "I sat and watched the empty plot off Main Street. I took a photo and kept it. I feel good."
+    },
     {
       "tick": 11349,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11344,
       "action": "explore",
       "text": "Explored again. Sat by the pond and fished. Caught and kept a bluegill. Played piano; notes were clumsy. I remember repeated lookups. More bored."
-    },
-    {
-      "tick": 11343,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 410,
@@ -3856,6 +3856,11 @@
       "name": "bluegill",
       "kind": "fish",
       "foundTick": 11344
+    },
+    {
+      "name": "photo of an empty plot of dirt off Main Street",
+      "kind": "photo",
+      "foundTick": 11350
     }
   ],
   "couchSessions": [
