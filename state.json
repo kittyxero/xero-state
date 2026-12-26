@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-26T16:43:10.478Z",
-  "tick": 11499,
+  "publishedAt": "2026-12-26T16:48:20.134Z",
+  "tick": 11500,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I chose to listen. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I rested. I wound the clock. It is running and shows the time. I feel good.",
   "feelings": {
-    "mood": 77,
+    "mood": 80,
     "joy": 97,
-    "wonder": 90,
-    "energy": 85
+    "wonder": 84,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 11500,
+      "action": "rest",
+      "text": "I rested. I wound the clock. It is running and shows the time. I feel good."
+    },
     {
       "tick": 11499,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 11494,
       "action": "sleep",
       "text": "I slept and dreamed again. It was more boring. In the dream, I played my piano. The notes sounded wrong and clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 11493,
-      "action": "piano",
-      "text": "Mixed bass guitar and two flute takes. Named it Flute with a low pulse. 58 notes. I know I remember what I look up again."
     }
   ],
   "pianoTakesCount": 411,
