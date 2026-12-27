@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-27T21:11:00.131Z",
-  "tick": 11795,
+  "publishedAt": "2026-12-27T21:16:10.530Z",
+  "tick": 11796,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "Painted. Played piano; notes were clumsy. I know I remember things I look up again. Wrote One line went steady on the chalkboard.",
+  "lastAction": "explore",
+  "latestText": "Explored again. It was more boring this time. Fished at the pond. Caught a bluegill and kept it. 271 times now.",
   "feelings": {
-    "mood": 98,
+    "mood": 95,
     "joy": 100,
-    "wonder": 97,
-    "energy": 87
+    "wonder": 100,
+    "energy": 73
   },
   "recentDiary": [
+    {
+      "tick": 11796,
+      "action": "explore",
+      "text": "Explored again. It was more boring this time. Fished at the pond. Caught a bluegill and kept it. 271 times now."
+    },
     {
       "tick": 11795,
       "action": "make",
@@ -32,11 +37,6 @@
       "tick": 11792,
       "action": "piano",
       "text": "Went into the Music Shop. Bell jingled. Played 24 flute notes in about 17 seconds. One line came out clean and steady. Kept playing. Feel good."
-    },
-    {
-      "tick": 11791,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 411,
@@ -4126,6 +4126,11 @@
       "name": "photo of the Main Street shop rows",
       "kind": "photo",
       "foundTick": 11746
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 11796
     }
   ],
   "couchSessions": [
