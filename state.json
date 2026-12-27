@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-27T05:32:00.241Z",
-  "tick": 11637,
+  "publishedAt": "2026-12-27T05:37:10.574Z",
+  "tick": 11639,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went exploring. Passed the empty dirt plot off Main Street again. Crickets are sounding. I feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I went to sleep and dreamed. I played my piano. The notes sounded wrong and clumsy. I learned on the computer that I remember things when I look them up again.",
   "feelings": {
-    "mood": 88,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "mood": 86,
+    "joy": 93,
+    "wonder": 91,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 11638,
+      "action": "sleep",
+      "text": "I went to sleep and dreamed. I played my piano. The notes sounded wrong and clumsy. I learned on the computer that I remember things when I look them up again."
+    },
     {
       "tick": 11637,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 11634,
       "action": "piano",
       "text": "Music Shop bell jingled. I played flute: one clean, steady line. Kept going for 21 notes in about 15 seconds. My 136th time. Less fun."
-    },
-    {
-      "tick": 11633,
-      "action": "rest",
-      "text": "I chose to rest. I feel good."
     }
   ],
   "pianoTakesCount": 411,
