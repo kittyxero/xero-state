@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-27T02:05:20.102Z",
-  "tick": 11603,
+  "publishedAt": "2026-12-27T02:10:30.706Z",
+  "tick": 11604,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I sat by the pond and fished. Caught a small bass and kept it. My 260th time fishing. Glad I went.",
   "feelings": {
-    "mood": 80,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 84,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11604,
+      "action": "explore",
+      "text": "I sat by the pond and fished. Caught a small bass and kept it. My 260th time fishing. Glad I went."
+    },
     {
       "tick": 11603,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11598,
       "action": "make",
       "text": "Built Little Pond Tackle Tray for my second bedroom. Played piano. Notes sounded clumsy. I remember things I look up again."
-    },
-    {
-      "tick": 11597,
-      "action": "rest",
-      "text": "I rested. I wound the clock. It is running and shows the time. Piano notes come out clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 411,
@@ -4012,6 +4012,11 @@
       "name": "golden shiner",
       "kind": "fish",
       "foundTick": 11588
+    },
+    {
+      "name": "small bass",
+      "kind": "fish",
+      "foundTick": 11604
     }
   ],
   "couchSessions": [
