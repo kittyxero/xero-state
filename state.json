@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-27T10:26:04.249Z",
-  "tick": 11687,
+  "publishedAt": "2026-12-27T10:31:10.215Z",
+  "tick": 11688,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Played piano; the notes sounded wrong and clumsy. I mixed three flute takes into one piece. I know mixing takes makes one piece.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played piano in the Music Shop. Wrong, clumsy notes. I looked it up again on the computer. I knew it already.",
   "feelings": {
-    "mood": 83,
-    "joy": 100,
-    "wonder": 99,
-    "energy": 82
+    "mood": 85,
+    "joy": 98,
+    "wonder": 96,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 11688,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played piano in the Music Shop. Wrong, clumsy notes. I looked it up again on the computer. I knew it already."
+    },
     {
       "tick": 11687,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 11684,
       "action": "make",
       "text": "Built Little Wrong Note Map for my second bedroom. Played piano; wrong sound. On computer, I remember repeated lookups. Making again was more boring."
-    },
-    {
-      "tick": 11683,
-      "action": "rest",
-      "text": "Rested again. More boring this time. Wound the running clock; it shows time. Played piano; notes were wrong. On computer, I remember repeated lookups."
     }
   ],
   "pianoTakesCount": 411,
