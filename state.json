@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-27T20:45:10.496Z",
-  "tick": 11793,
+  "publishedAt": "2026-12-27T21:05:50.348Z",
+  "tick": 11794,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I named the Music Shop Shop Where One Line Went Steady. Played piano; the notes were clumsy. I know marigolds are annuals.",
+  "lastAction": "rest",
+  "latestText": "Sat on a bench and rested. Wound the clock at home. It is running and shows the time. Feel good.",
   "feelings": {
-    "mood": 90,
+    "mood": 93,
     "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 11794,
+      "action": "rest",
+      "text": "Sat on a bench and rested. Wound the clock at home. It is running and shows the time. Feel good."
+    },
     {
       "tick": 11793,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 11788,
       "action": "sleep",
       "text": "Went to sleep and dreamed. Played piano; the notes were clumsy. I know marigolds are annuals."
-    },
-    {
-      "tick": 11787,
-      "action": "computer",
-      "text": "Used my computer. Wrote and ran marigold_day.js. I know marigolds are annuals. I played piano; the notes were clumsy and wrong."
     }
   ],
   "pianoTakesCount": 411,
@@ -4616,6 +4616,11 @@
       "id": 70,
       "tick": 11237,
       "sitNumber": 70
+    },
+    {
+      "id": 71,
+      "tick": 11794,
+      "sitNumber": 71
     }
   ],
   "chalkboard": {
