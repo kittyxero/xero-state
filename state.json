@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-27T16:47:50.482Z",
-  "tick": 11752,
+  "publishedAt": "2026-12-27T16:53:00.106Z",
+  "tick": 11753,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I went to sleep and dreamed. I played piano; the notes came out clumsy. I know I remember what I looked up before.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 78,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 76,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 11753,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 11750,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11747,
       "action": "rest",
       "text": "Rested again. Played piano. The notes were clumsy. I know I remember repeated searches. Wound the clock. It shows the time. Resting felt more boring."
-    },
-    {
-      "tick": 11746,
-      "action": "explore",
-      "text": "Watched the Main Street shop rows. Took and kept a photo. I know I remember repeated searches. I played my piano before; its notes were clumsy."
     }
   ],
   "pianoTakesCount": 411,
