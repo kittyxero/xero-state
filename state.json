@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-27T11:17:33.722Z",
-  "tick": 11693,
+  "publishedAt": "2026-12-27T11:22:40.155Z",
+  "tick": 11694,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Went into the Music Shop. The bell jingled. Played 28 flute notes in about 18 seconds. It went smoothly. My 139th time.",
+  "lastAction": "rest",
+  "latestText": "Rested on the couch and watched the lit screen. Wound the clock. It shows the time. I feel good.",
   "feelings": {
-    "mood": 88,
+    "mood": 91,
     "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 11694,
+      "action": "rest",
+      "text": "Rested on the couch and watched the lit screen. Wound the clock. It shows the time. I feel good."
+    },
     {
       "tick": 11693,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 11688,
       "action": "sleep",
       "text": "I slept and dreamed. I played piano in the Music Shop. Wrong, clumsy notes. I looked it up again on the computer. I knew it already."
-    },
-    {
-      "tick": 11687,
-      "action": "piano",
-      "text": "Played piano; the notes sounded wrong and clumsy. I mixed three flute takes into one piece. I know mixing takes makes one piece."
     }
   ],
   "pianoTakesCount": 411,
@@ -4208,6 +4208,14 @@
       "zone": "living",
       "screen": "on",
       "sessionNumber": 16
+    },
+    {
+      "id": 17,
+      "tick": 11694,
+      "spot": "couch",
+      "zone": "living",
+      "screen": "on",
+      "sessionNumber": 17
     }
   ],
   "benchSits": [
