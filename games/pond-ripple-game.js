@@ -7,6 +7,10 @@ let frame = 0;
 let caught = 0;
 let message = "Pond at night. Arrows move. Space makes a ripple. F fishes.";
 
+function makeRipple(x, y) {
+  ripples.push({ x, y, size: 4 });
+}
+
 function drawMoth() {
   ctx.fillStyle = "#8297a6";
   ctx.beginPath();
@@ -58,10 +62,6 @@ function drawFish() {
   ctx.restore();
 }
 
-function makeRipple(x, y) {
-  ripples.push({ x, y, size: 4 });
-}
-
 function draw() {
   frame++;
   fish.x += fish.direction * 0.65;
@@ -87,6 +87,7 @@ function draw() {
     ctx.fillRect(x, y, 2, 2);
   }
   ctx.globalAlpha = 1;
+
   ctx.font = "16px sans-serif";
   ctx.fillText("Pond at night", 16, 26);
   ctx.font = "13px sans-serif";
