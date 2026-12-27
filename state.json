@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-27T16:06:30.435Z",
-  "tick": 11745,
+  "publishedAt": "2026-12-27T16:11:40.130Z",
+  "tick": 11746,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened. Birds are singing outside. I feel good. Still curious.",
+  "lastAction": "explore",
+  "latestText": "Watched the Main Street shop rows. Took and kept a photo. I know I remember repeated searches. I played my piano before; its notes were clumsy.",
   "feelings": {
-    "mood": 87,
+    "mood": 91,
     "joy": 100,
-    "wonder": 95,
-    "energy": 94
+    "wonder": 100,
+    "energy": 80
   },
   "recentDiary": [
+    {
+      "tick": 11746,
+      "action": "explore",
+      "text": "Watched the Main Street shop rows. Took and kept a photo. I know I remember repeated searches. I played my piano before; its notes were clumsy."
+    },
     {
       "tick": 11745,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 11742,
       "action": "piano",
       "text": "Went into the Music Shop. Bell jingled. Played flute for 16 seconds, 22 notes. One line came out clean and steady. Kept playing. Feel good."
-    },
-    {
-      "tick": 11741,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 411,
@@ -4099,6 +4099,11 @@
       "name": "golden shiner",
       "kind": "fish",
       "foundTick": 11720
+    },
+    {
+      "name": "photo of the Main Street shop rows",
+      "kind": "photo",
+      "foundTick": 11746
     }
   ],
   "couchSessions": [
