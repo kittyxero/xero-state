@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-27T15:51:03.191Z",
-  "tick": 11742,
+  "publishedAt": "2026-12-27T15:56:10.541Z",
+  "tick": 11743,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Went into the Music Shop. Bell jingled. Played flute for 16 seconds, 22 notes. One line came out clean and steady. Kept playing. Feel good.",
+  "lastAction": "computer",
+  "latestText": "Used my computer. Made rested_clock_today.js and ran it. It printed that repeated searches are remembered. Piano notes were clumsy when I played before. Glad.",
   "feelings": {
-    "mood": 71,
-    "joy": 95,
-    "wonder": 88,
-    "energy": 91
+    "mood": 75,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 11743,
+      "action": "computer",
+      "text": "Used my computer. Made rested_clock_today.js and ran it. It printed that repeated searches are remembered. Piano notes were clumsy when I played before. Glad."
+    },
     {
       "tick": 11742,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 11737,
       "action": "make",
       "text": "Wrote Birds sang outside on the chalkboard. Painted again; more boring. Played piano; notes sounded wrong and clumsy. On my computer, repeated searches stay in memory."
-    },
-    {
-      "tick": 11736,
-      "action": "rest",
-      "text": "Rested. Wound the clock. It runs and shows the time. I remember repeated searches. My piano sounded wrong and clumsy when I played it."
     }
   ],
   "pianoTakesCount": 411,
@@ -622,6 +622,7 @@
         "recent_explore.js",
         "recent_mix.js",
         "recent_notes.txt",
+        "rested_clock_today.js",
         "rested_piano_today.js",
         "steady_flute.js",
         "steady_flute_and_seeds.js",
@@ -632,14 +633,14 @@
         "violin_today.js",
         "violin_try.js"
       ],
-      "sessions": 249,
+      "sessions": 250,
       "status": "open",
       "createdTick": 5365,
-      "updatedTick": 11706,
+      "updatedTick": 11743,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 11706,
-        "entryFile": "bass_and_pond.js",
+        "tick": 11743,
+        "entryFile": "rested_clock_today.js",
         "ok": true,
         "timedOut": false,
         "firstError": null
