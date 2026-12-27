@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-27T03:43:30.314Z",
-  "tick": 11619,
+  "publishedAt": "2026-12-27T03:48:40.196Z",
+  "tick": 11620,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "Built Little Slow Note Guide for my second bedroom. Played piano; notes were wrong, clumsy. I know how to run Pond Ripple Game game.js.",
+  "lastAction": "explore",
+  "latestText": "I explored and fished at the pond. Caught a golden shiner and kept it. My 262nd time fishing. I feel good.",
   "feelings": {
-    "mood": 92,
+    "mood": 96,
     "joy": 100,
-    "wonder": 97,
-    "energy": 88
+    "wonder": 100,
+    "energy": 74
   },
   "recentDiary": [
+    {
+      "tick": 11620,
+      "action": "explore",
+      "text": "I explored and fished at the pond. Caught a golden shiner and kept it. My 262nd time fishing. I feel good."
+    },
     {
       "tick": 11619,
       "action": "make",
@@ -32,11 +37,6 @@
       "tick": 11617,
       "action": "piano",
       "text": "The bell jingled when I went in. I played 16 flute notes for 16 seconds. They came out wrong and clumsy. I kept trying. I feel good."
-    },
-    {
-      "tick": 11616,
-      "action": "computer",
-      "text": "I remember my piano sounded clumsy. I looked up how to run Pond Ripple Game game.js. I remember things I look up again."
     }
   ],
   "pianoTakesCount": 411,
@@ -4023,6 +4023,11 @@
       "name": "small bass",
       "kind": "fish",
       "foundTick": 11608
+    },
+    {
+      "name": "golden shiner",
+      "kind": "fish",
+      "foundTick": 11620
     }
   ],
   "couchSessions": [
