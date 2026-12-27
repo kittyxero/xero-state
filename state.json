@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-27T13:47:20.642Z",
-  "tick": 11719,
+  "publishedAt": "2026-12-27T13:52:30.455Z",
+  "tick": 11720,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Fished, my 266th time. Caught and kept a golden shiner. Exploring was more boring. Repeated computer searches stay in my memory. Piano notes sound clumsy.",
   "feelings": {
-    "mood": 72,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 70,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11720,
+      "action": "explore",
+      "text": "Fished, my 266th time. Caught and kept a golden shiner. Exploring was more boring. Repeated computer searches stay in my memory. Piano notes sound clumsy."
+    },
     {
       "tick": 11719,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11714,
       "action": "make",
       "text": "Painted on the canvas. Played piano; the notes sounded wrong and clumsy. I know repeated computer lookups stay in memory. Wrote Clumsy piano notes on the chalkboard."
-    },
-    {
-      "tick": 11713,
-      "action": "rest",
-      "text": "Rested. Wound the clock. It is running and shows the time. Played piano. The notes came out wrong and clumsy. I know I remember things I look up again on the computer."
     }
   ],
   "pianoTakesCount": 411,
@@ -4091,6 +4091,11 @@
       "name": "small bass",
       "kind": "fish",
       "foundTick": 11712
+    },
+    {
+      "name": "golden shiner",
+      "kind": "fish",
+      "foundTick": 11720
     }
   ],
   "couchSessions": [
