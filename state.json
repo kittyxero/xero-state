@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-27T03:02:10.707Z",
-  "tick": 11611,
+  "publishedAt": "2026-12-27T03:07:20.086Z",
+  "tick": 11612,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. It was more boring this time. I was still curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I played my piano. The notes were wrong and clumsy. I know looking up a thing again on the computer helps me remember. I slept and dreamed.",
   "feelings": {
-    "mood": 81,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "mood": 82,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 11612,
+      "action": "sleep",
+      "text": "I played my piano. The notes were wrong and clumsy. I know looking up a thing again on the computer helps me remember. I slept and dreamed."
+    },
     {
       "tick": 11611,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 11608,
       "action": "explore",
       "text": "Explored again. Read The Wagnerian Romances. Used the library computer; Wagner wrote operas. Played piano at the Music Shop. Notes sounded wrong and clumsy. More boring."
-    },
-    {
-      "tick": 11607,
-      "action": "piano",
-      "text": "The door bell jingled. I played my piano. The notes came out wrong and clumsy. I mixed three flute takes into one piece."
     }
   ],
   "pianoTakesCount": 411,
