@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-27T06:02:50.118Z",
-  "tick": 11643,
+  "publishedAt": "2026-12-27T06:08:00.429Z",
+  "tick": 11644,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Played Pond Ripple Game at arcade for a minute. Played piano. Notes sounded wrong and clumsy. I know looking things up again helps me remember.",
+  "lastAction": "rest",
+  "latestText": "I rested on the couch and watched the lit screen. I wound the clock. It shows the time. I feel good.",
   "feelings": {
-    "mood": 87,
+    "mood": 90,
     "joy": 95,
-    "wonder": 100,
-    "energy": 78
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 11644,
+      "action": "rest",
+      "text": "I rested on the couch and watched the lit screen. I wound the clock. It shows the time. I feel good."
+    },
     {
       "tick": 11643,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 11638,
       "action": "sleep",
       "text": "I went to sleep and dreamed. I played my piano. The notes sounded wrong and clumsy. I learned on the computer that I remember things when I look them up again."
-    },
-    {
-      "tick": 11637,
-      "action": "explore",
-      "text": "I went exploring. Passed the empty dirt plot off Main Street again. Crickets are sounding. I feel good."
     }
   ],
   "pianoTakesCount": 411,
@@ -4151,6 +4151,14 @@
       "zone": "living",
       "screen": "on",
       "sessionNumber": 15
+    },
+    {
+      "id": 16,
+      "tick": 11644,
+      "spot": "couch",
+      "zone": "living",
+      "screen": "on",
+      "sessionNumber": 16
     }
   ],
   "benchSits": [
