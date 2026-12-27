@@ -5,8 +5,7 @@ const fish = { x: screen.width * 0.72, y: screen.height * 0.73, direction: 1 };
 const ripples = [];
 let frame = 0;
 let caught = 0;
-let photo = false;
-let message = "Pond at night. Arrows move. Space makes a ripple. F fishes. P keeps a photo.";
+let message = "Pond at night. Arrows move. Space makes a ripple. F fishes.";
 
 function drawMoth() {
   ctx.fillStyle = "#8297a6";
@@ -71,7 +70,6 @@ function draw() {
 
   ctx.fillStyle = "#172b35";
   ctx.fillRect(0, 0, screen.width, screen.height);
-
   ctx.fillStyle = "#e5e8d5";
   ctx.beginPath();
   ctx.arc(screen.width - 48, 62, 23, 0, Math.PI * 2);
@@ -93,7 +91,7 @@ function draw() {
   ctx.fillText("Pond at night", 16, 26);
   ctx.font = "13px sans-serif";
   ctx.fillText(message, 16, 48);
-  ctx.fillText(`Fish kept: ${caught}`, 16, 68);
+  ctx.fillText(`Golden shiners kept: ${caught}`, 16, 68);
 
   const waterTop = screen.height * 0.55;
   ctx.fillStyle = "#315968";
@@ -112,15 +110,6 @@ function draw() {
 
   drawFish();
   drawMoth();
-  if (photo) {
-    ctx.fillStyle = "#e2e5d6";
-    ctx.fillRect(screen.width - 130, 15, 112, 72);
-    ctx.fillStyle = "#315968";
-    ctx.fillRect(screen.width - 125, 20, 102, 55);
-    ctx.fillStyle = "#d5e6df";
-    ctx.font = "11px sans-serif";
-    ctx.fillText("pond photo", screen.width - 123, 82);
-  }
   requestAnimationFrame(draw);
 }
 
@@ -143,7 +132,7 @@ document.addEventListener("keydown", event => {
   if (event.code === "KeyF" && !event.repeat) {
     if (Math.hypot(moth.x - fish.x, moth.y - fish.y) < 42) {
       caught++;
-      message = "I caught a fish and kept it. Glad I went.";
+      message = "I caught a golden shiner and kept it.";
       fish.x = fish.direction > 0 ? 32 : screen.width - 32;
     } else {
       message = "I fished by the pond. The ripple spread; I caught nothing.";
@@ -151,10 +140,6 @@ document.addEventListener("keydown", event => {
     makeRipple(moth.x, moth.y);
   }
   if (event.code === "KeyC" && !event.repeat) message = "Crickets sound. I listen.";
-  if (event.code === "KeyP" && !event.repeat) {
-    photo = true;
-    message = "I took and kept a pond photo.";
-  }
 });
 
 draw();
