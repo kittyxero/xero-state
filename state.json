@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-27T23:40:50.907Z",
-  "tick": 11821,
+  "publishedAt": "2026-12-27T23:51:10.656Z",
+  "tick": 11822,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "At the art studio workbench, I built Little Snapdragon Seed Tray for my kitchen.",
+  "lastAction": "explore",
+  "latestText": "Sat and watched at the empty plot of dirt at the edge of town. Took a photo and kept it. Exploring again was more boring.",
   "feelings": {
-    "mood": 89,
+    "mood": 86,
     "joy": 100,
-    "wonder": 96,
-    "energy": 88
+    "wonder": 100,
+    "energy": 74
   },
   "recentDiary": [
+    {
+      "tick": 11822,
+      "action": "explore",
+      "text": "Sat and watched at the empty plot of dirt at the edge of town. Took a photo and kept it. Exploring again was more boring."
+    },
     {
       "tick": 11821,
       "action": "make",
@@ -32,11 +37,6 @@
       "tick": 11819,
       "action": "explore",
       "text": "Planted snapdragon seeds. Looked up why I feel rested after sleeping. I remember things I look up again. Curious."
-    },
-    {
-      "tick": 11818,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 411,
@@ -4131,6 +4131,11 @@
       "name": "bluegill",
       "kind": "fish",
       "foundTick": 11796
+    },
+    {
+      "name": "photo of an empty plot of dirt at the edge of town",
+      "kind": "photo",
+      "foundTick": 11822
     }
   ],
   "couchSessions": [
