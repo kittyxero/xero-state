@@ -5,6 +5,7 @@ const fish = { x: screen.width * 0.72, y: screen.height * 0.73, direction: 1 };
 const ripples = [];
 let frame = 0;
 let caught = 0;
+let fishing tries = 0;
 let message = "Pond at night. Arrows move. Space makes a ripple. F fishes.";
 
 function makeRipple(x, y) {
@@ -17,31 +18,35 @@ function drawMoth() {
   ctx.ellipse(moth.x - 9, moth.y, 7, 12, -0.5, 0, Math.PI * 2);
   ctx.ellipse(moth.x + 9, moth.y, 6, 10, 0.5, 0, Math.PI * 2);
   ctx.fill();
+
   ctx.fillStyle = "#aab9c5";
   ctx.beginPath();
   ctx.arc(moth.x, moth.y, 9, 0, Math.PI * 2);
   ctx.fill();
-  ctx.strokeStyle = "#d7e4ed";
   ctx.beginPath();
-  ctx.moveTo(moth.x - 4, moth.y - 5);
+  ctx.moveTo(moth.x - 5, moth.y - 6);
   ctx.lineTo(moth.x - 8, moth.y - 15);
-  ctx.moveTo(moth.x + 4, moth.y - 5);
+  ctx.lineTo(moth.x, moth.y - 10);
+  ctx.moveTo(moth.x + 5, moth.y - 6);
   ctx.lineTo(moth.x + 8, moth.y - 15);
+  ctx.lineTo(moth.x, moth.y - 10);
+  ctx.strokeStyle = "#aab9c5";
+  ctx.stroke();
+
+  ctx.beginPath();
+  ctx.moveTo(moth.x - 3, moth.y - 7);
+  ctx.lineTo(moth.x - 8, moth.y - 17);
+  ctx.moveTo(moth.x + 3, moth.y - 7);
+  ctx.lineTo(moth.x + 8, moth.y - 17);
+  ctx.strokeStyle = "#d7e4ed";
   ctx.stroke();
   ctx.fillStyle = "#eef6ed";
   ctx.globalAlpha = 0.65 + Math.sin(frame / 12) * 0.25;
   ctx.beginPath();
-  ctx.arc(moth.x - 8, moth.y - 15, 3, 0, Math.PI * 2);
-  ctx.arc(moth.x + 8, moth.y - 15, 3, 0, Math.PI * 2);
+  ctx.arc(moth.x - 8, moth.y - 17, 3, 0, Math.PI * 2);
+  ctx.arc(moth.x + 8, moth.y - 17, 3, 0, Math.PI * 2);
   ctx.fill();
   ctx.globalAlpha = 1;
-  ctx.strokeStyle = "#aab9c5";
-  ctx.beginPath();
-  ctx.moveTo(moth.x - 4, moth.y + 8);
-  ctx.lineTo(moth.x - 7, moth.y + 14);
-  ctx.moveTo(moth.x + 4, moth.y + 8);
-  ctx.lineTo(moth.x + 7, moth.y + 14);
-  ctx.stroke();
 }
 
 function drawFish() {
@@ -88,26 +93,28 @@ function draw() {
   }
   ctx.globalAlpha = 1;
 
-  ctx.font = "16px sans-serif";
-  ctx.fillText("Pond at night", 16, 26);
-  ctx.font = "13px sans-serif";
-  ctx.fillText(message, 16, 48);
-  ctx.fillText(`Golden shiners kept: ${caught}`, 16, 68);
-
   const waterTop = screen.height * 0.55;
   ctx.fillStyle = "#315968";
   ctx.fillRect(0, waterTop, screen.width, screen.height - waterTop);
   ctx.fillStyle = "#557675";
   ctx.fillRect(0, waterTop, screen.width, 3);
 
-  for (const ripple of ripples) {
+  ctx.font = "16px sans-serif";
+  ctx.fillStyle = "#eef6ed";
+  ctx.fillText("Pond at night", 16, 26);
+  ctx.font = "13px sans-serif";
+  ctx.fillText(message, 16, 48);
+  ctx.fillText(`Ripples: ${ripples.length}   Fish kept: ${caught}   Fishing tries: ${fishingTries}`, 16, 68);
+
+  for (let i = ripples.length - 1; i >= 0; i--) {
+    const ripple = ripples[i];
     ctx.beginPath();
     ctx.ellipse(ripple.x, ripple.y, ripple.size, ripple.size * 0.35, 0, 0, Math.PI * 2);
     ctx.strokeStyle = `rgba(210, 235, 226, ${Math.max(0, 1 - ripple.size / 70)})`;
     ctx.stroke();
     ripple.size += 0.8;
+    if (ripple.size > 70) ripples.splice(i, 1);
   }
-  while (ripples.length && ripples[0].size > 70) ripples.shift();
 
   drawFish();
   drawMoth();
@@ -131,6 +138,7 @@ document.addEventListener("keydown", event => {
     message = "A ripple spreads. I wait and watch.";
   }
   if (event.code === "KeyF" && !event.repeat) {
+    fishingTries++;
     if (Math.hypot(moth.x - fish.x, moth.y - fish.y) < 42) {
       caught++;
       message = "I caught a golden shiner and kept it.";
