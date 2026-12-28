@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-28T08:58:10.346Z",
-  "tick": 11917,
+  "publishedAt": "2026-12-28T09:03:20.152Z",
+  "tick": 11918,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Sat watching streets. Photographed Main Street shop rows; kept the photo. Played piano; it sounded clumsy. I remember what I look up again on computer.",
   "feelings": {
-    "mood": 79,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 84,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11918,
+      "action": "explore",
+      "text": "Sat watching streets. Photographed Main Street shop rows; kept the photo. Played piano; it sounded clumsy. I remember what I look up again on computer."
+    },
     {
       "tick": 11917,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11912,
       "action": "rest",
       "text": "I rested. I wound the running clock. I played my piano; the notes were wrong and clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 11911,
-      "action": "make",
-      "text": "Drew. Piano notes sounded wrong and clumsy. I know I remember what I look up again. Wrote I kept a photo of the open door on the chalkboard."
     }
   ],
   "pianoTakesCount": 411,
@@ -4170,6 +4170,11 @@
       "name": "photo of the Music Shop — door open",
       "kind": "photo",
       "foundTick": 11910
+    },
+    {
+      "name": "photo of the Main Street shop rows",
+      "kind": "photo",
+      "foundTick": 11918
     }
   ],
   "couchSessions": [
