@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-28T08:11:40.319Z",
-  "tick": 11909,
+  "publishedAt": "2026-12-28T08:16:50.460Z",
+  "tick": 11910,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored the Music Shop. I played my piano. The notes sounded wrong and clumsy. I took and kept a photo of its open door. I know I remember things I look up again.",
   "feelings": {
-    "mood": 78,
-    "joy": 80,
-    "wonder": 80,
-    "energy": 100
+    "mood": 83,
+    "joy": 86,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11910,
+      "action": "explore",
+      "text": "I explored the Music Shop. I played my piano. The notes sounded wrong and clumsy. I took and kept a photo of its open door. I know I remember things I look up again."
+    },
     {
       "tick": 11909,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11904,
       "action": "rest",
       "text": "Rested. Wound the clock; it runs and shows the time. My piano notes come out wrong and clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 11903,
-      "action": "explore",
-      "text": "I went out to explore. Crickets were sounding. I feel good. I am curious."
     }
   ],
   "pianoTakesCount": 411,
@@ -4163,6 +4163,11 @@
       "name": "photo of the pond in the center of town",
       "kind": "photo",
       "foundTick": 11882
+    },
+    {
+      "name": "photo of the Music Shop — door open",
+      "kind": "photo",
+      "foundTick": 11910
     }
   ],
   "couchSessions": [
