@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-28T18:10:40.181Z",
-  "tick": 12020,
+  "publishedAt": "2026-12-28T18:15:40.420Z",
+  "tick": 12021,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. It was more boring. I sat at the pond and fished for the 280th time. A ripple spread. I caught nothing. Birds sang.",
+  "lastAction": "rest",
+  "latestText": "I rested. I wound the clock again. It is running and shows the time. I feel fine.",
   "feelings": {
-    "mood": 71,
+    "mood": 75,
     "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "wonder": 93,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12021,
+      "action": "rest",
+      "text": "I rested. I wound the clock again. It is running and shows the time. I feel fine."
+    },
     {
       "tick": 12020,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 12015,
       "action": "explore",
       "text": "I went out to explore. Birds were singing. I feel good. I am curious."
-    },
-    {
-      "tick": 12014,
-      "action": "piano",
-      "text": "Went into the Music Shop. The bell jingled. Played 26 flute notes in about 16 seconds, phrase after phrase. It went well. Glad."
     }
   ],
   "pianoTakesCount": 411,
