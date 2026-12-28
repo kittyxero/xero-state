@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-28T17:44:50.304Z",
-  "tick": 12015,
+  "publishedAt": "2026-12-28T17:50:00.147Z",
+  "tick": 12016,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went out to explore. Birds were singing. I feel good. I am curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed again. It was more boring. I played piano notes. They came out wrong and clumsy. I know I remember things I look up again.",
   "feelings": {
-    "mood": 85,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "mood": 80,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12016,
+      "action": "sleep",
+      "text": "I slept and dreamed again. It was more boring. I played piano notes. They came out wrong and clumsy. I know I remember things I look up again."
+    },
     {
       "tick": 12015,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 12010,
       "action": "sleep",
       "text": "I went to sleep and dreamed. I played piano. It sounded clumsy and wrong. I know the piano has 88 keys. Sleeping again was more boring."
-    },
-    {
-      "tick": 12009,
-      "action": "explore",
-      "text": "Explored again. More boring. Played piano; clumsy and wrong. Used the Music Shop computer. I remember things I look up again. Named the Main Street dirt plot Dirt Plot I Saved in a Photo."
     }
   ],
   "pianoTakesCount": 411,
