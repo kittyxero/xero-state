@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-28T04:50:10.545Z",
-  "tick": 11873,
+  "publishedAt": "2026-12-28T05:05:40.189Z",
+  "tick": 11874,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again; more boring. Played my piano; clumsy notes. Looked it up again; knew it already. Named Music Shop: Bell Room for My Crooked Notes.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano. Notes came out clumsy. Looked it up again on the computer; I knew it already. Went to sleep again. More boring.",
   "feelings": {
-    "mood": 85,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 82
+    "mood": 79,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 11874,
+      "action": "sleep",
+      "text": "Played piano. Notes came out clumsy. Looked it up again on the computer; I knew it already. Went to sleep again. More boring."
+    },
     {
       "tick": 11873,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 11870,
       "action": "explore",
       "text": "Played piano; notes clumsy. I know I remember things I look up again. Sat watching streets. Kept a photo of the flower shop's open door."
-    },
-    {
-      "tick": 11869,
-      "action": "sleep",
-      "text": "I woke up. I feel fine."
     }
   ],
   "pianoTakesCount": 411,
@@ -4669,7 +4669,7 @@
     "expiresAt": "2026-12-29T21:05:49.849Z"
   },
   "placements": [],
-  "dayCount": 45,
+  "dayCount": 46,
   "booksReadCount": 81,
   "feedFormat": 2,
   "boardPages": {
