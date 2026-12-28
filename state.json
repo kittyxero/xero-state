@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-28T10:56:40.238Z",
-  "tick": 11939,
+  "publishedAt": "2026-12-28T11:01:50.294Z",
+  "tick": 11940,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored again. It was more boring. I sat at the pond’s edge and fished. I caught a bluegill and kept it.",
   "feelings": {
-    "mood": 69,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 67,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11940,
+      "action": "explore",
+      "text": "I explored again. It was more boring. I sat at the pond’s edge and fished. I caught a bluegill and kept it."
+    },
     {
       "tick": 11939,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11934,
       "action": "rest",
       "text": "I chose to rest. I feel good."
-    },
-    {
-      "tick": 11933,
-      "action": "make",
-      "text": "Painted. Played piano. The notes were wrong and clumsy. I know I remember things I look up again. Wrote Nothing bit today on the chalkboard."
     }
   ],
   "pianoTakesCount": 411,
@@ -4250,6 +4250,11 @@
       "name": "catfish",
       "kind": "fish",
       "foundTick": 11924
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 11940
     }
   ],
   "couchSessions": [
