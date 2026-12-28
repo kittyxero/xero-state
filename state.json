@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-28T22:23:10.664Z",
-  "tick": 12067,
+  "publishedAt": "2026-12-28T22:28:20.118Z",
+  "tick": 12068,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "Entered Music Shop. Played piano; notes wrong and clumsy. On the computer, learned I remember what I look up again. Slept and dreamed. More boring again.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 76,
-    "joy": 85,
-    "wonder": 85,
+    "mood": 74,
+    "joy": 81,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12068,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 12065,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12062,
       "action": "piano",
       "text": "The shop bell jingled. I played 18 flute notes. They came out wrong and clumsy. I kept trying. This was my 156th time."
-    },
-    {
-      "tick": 12061,
-      "action": "computer",
-      "text": "Worked on birds_want_more.js. It ran without errors and printed that I listened to birds and wanted more. I know I remember what I look up."
     }
   ],
   "pianoTakesCount": 412,
