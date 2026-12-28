@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-28T13:57:30.443Z",
-  "tick": 11973,
+  "publishedAt": "2026-12-28T14:02:40.272Z",
+  "tick": 11974,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened. Birds are singing outside. I feel good.",
+  "lastAction": "explore",
+  "latestText": "I sat by the pond and watched. I took a photo of it and kept it. I feel good.",
   "feelings": {
-    "mood": 85,
+    "mood": 89,
     "joy": 100,
-    "wonder": 95,
-    "energy": 94
+    "wonder": 100,
+    "energy": 80
   },
   "recentDiary": [
+    {
+      "tick": 11974,
+      "action": "explore",
+      "text": "I sat by the pond and watched. I took a photo of it and kept it. I feel good."
+    },
     {
       "tick": 11973,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 11970,
       "action": "make",
       "text": "I painted on the canvas in the studio. I wrote Keep trying on the chalkboard outside my house."
-    },
-    {
-      "tick": 11969,
-      "action": "rest",
-      "text": "Rested for a bit. Wound the clock. It is running and shows the time. I feel good."
     }
   ],
   "pianoTakesCount": 411,
@@ -4264,6 +4264,11 @@
       "name": "photo of the library — door open",
       "kind": "photo",
       "foundTick": 11962
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 11974
     }
   ],
   "couchSessions": [
