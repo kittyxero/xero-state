@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-28T21:57:23.441Z",
-  "tick": 12062,
+  "publishedAt": "2026-12-28T22:02:30.431Z",
+  "tick": 12063,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "The shop bell jingled. I played 18 flute notes. They came out wrong and clumsy. I kept trying. This was my 156th time.",
+  "lastAction": "rest",
+  "latestText": "Sat on the couch. Watched the screen. 18th time. Wound the running clock 555. It shows time of day. I remember what I look up.",
   "feelings": {
-    "mood": 78,
+    "mood": 81,
     "joy": 90,
-    "wonder": 100,
-    "energy": 83
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12063,
+      "action": "rest",
+      "text": "Sat on the couch. Watched the screen. 18th time. Wound the running clock 555. It shows time of day. I remember what I look up."
+    },
     {
       "tick": 12062,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 12057,
       "action": "sleep",
       "text": "I played my piano. The notes sounded clumsy. I looked something up again and already knew it. Then I slept and dreamed. It was more boring."
-    },
-    {
-      "tick": 12056,
-      "action": "listen",
-      "text": "I listened to the birds outside. I feel good. I want to listen more."
     }
   ],
   "pianoTakesCount": 412,
@@ -4429,6 +4429,14 @@
       "zone": "living",
       "screen": "on",
       "sessionNumber": 17
+    },
+    {
+      "id": 18,
+      "tick": 12063,
+      "spot": "couch",
+      "zone": "living",
+      "screen": "on",
+      "sessionNumber": 18
     }
   ],
   "benchSits": [
