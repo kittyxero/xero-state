@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-28T16:53:10.329Z",
-  "tick": 12005,
+  "publishedAt": "2026-12-28T16:58:20.242Z",
+  "tick": 12006,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel fine.",
+  "lastAction": "explore",
+  "latestText": "I sat by the empty dirt plot off Main Street and watched. I took a photo of it and kept the photo. Curious.",
   "feelings": {
-    "mood": 76,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 80,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12006,
+      "action": "explore",
+      "text": "I sat by the empty dirt plot off Main Street and watched. I took a photo of it and kept the photo. Curious."
+    },
     {
       "tick": 12005,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12000,
       "action": "make",
       "text": "I built Little Story Page Marker for my bedroom. I played my piano. The notes came out wrong and clumsy. I know moths taste with their feet."
-    },
-    {
-      "tick": 11999,
-      "action": "rest",
-      "text": "I rested. I wound the clock. It is running and shows the time of day. I feel good."
     }
   ],
   "pianoTakesCount": 411,
@@ -4271,6 +4271,11 @@
       "name": "photo of the pond in the center of town",
       "kind": "photo",
       "foundTick": 11974
+    },
+    {
+      "name": "photo of an empty plot of dirt off Main Street",
+      "kind": "photo",
+      "foundTick": 12006
     }
   ],
   "couchSessions": [
