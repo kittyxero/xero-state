@@ -4,8 +4,8 @@ const moth = { x: screen.width * 0.35, y: screen.height * 0.72 };
 const fish = { x: screen.width * 0.72, y: screen.height * 0.73, direction: 1 };
 const ripples = [];
 let frame = 0;
-let caught = 0;
-let fishingTries = 0;
+let kept = 0;
+let tries = 0;
 let message = "Pond at night. Arrows move. Space makes a ripple. F fishes.";
 
 function draw() {
@@ -36,7 +36,7 @@ function draw() {
   ctx.fillText("Pond at night", 16, 26);
   ctx.font = "13px sans-serif";
   ctx.fillText(message, 16, 48);
-  ctx.fillText(`Ripples: ${ripples.length}   Catfish kept: ${caught}   Fishing tries: ${fishingTries}`, 16, 68);
+  ctx.fillText(`Ripples: ${ripples.length}   Bluegill kept: ${kept}   Fishing tries: ${tries}`, 16, 68);
 
   for (let i = ripples.length - 1; i >= 0; i--) {
     const ripple = ripples[i];
@@ -48,9 +48,9 @@ function draw() {
     if (ripple.size > 70) ripples.splice(i, 1);
   }
 
-  ctx.fillStyle = "#b7c6a2";
+  ctx.fillStyle = "#8db9b0";
   ctx.beginPath();
-  ctx.ellipse(fish.x, fish.y, 13, 6, 0, 0, Math.PI * 2);
+  ctx.ellipse(fish.x, fish.y, 13, 7, 0, 0, Math.PI * 2);
   ctx.moveTo(fish.x - 12, fish.y);
   ctx.lineTo(fish.x - 20, fish.y - 6);
   ctx.lineTo(fish.x - 20, fish.y + 6);
@@ -101,12 +101,12 @@ document.addEventListener("keydown", event => {
     message = "A ripple spreads. I wait and watch.";
   }
   if (event.code === "KeyF" && !event.repeat) {
-    fishingTries++;
+    tries++;
     if (Math.hypot(moth.x - fish.x, moth.y - fish.y) < 42) {
-      caught++;
-      message = "I caught a catfish and kept it.";
+      kept++;
+      message = "I caught a bluegill and kept it.";
       fish.x = fish.direction > 0 ? 32 : screen.width - 32;
-      console.log("I caught a catfish and kept it.");
+      console.log("I caught a bluegill and kept it.");
     } else {
       message = "I fished by the pond. The ripple spread; I caught nothing.";
     }
