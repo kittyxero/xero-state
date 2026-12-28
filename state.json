@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-28T15:15:00.166Z",
-  "tick": 11987,
+  "publishedAt": "2026-12-28T15:20:10.500Z",
+  "tick": 11988,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored and fished at the pond. Nothing bit. I caught nothing. My 279th time fishing. I am still curious.",
   "feelings": {
-    "mood": 78,
-    "joy": 80,
-    "wonder": 80,
-    "energy": 100
+    "mood": 82,
+    "joy": 86,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11988,
+      "action": "explore",
+      "text": "I explored and fished at the pond. Nothing bit. I caught nothing. My 279th time fishing. I am still curious."
+    },
     {
       "tick": 11987,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11982,
       "action": "rest",
       "text": "Sat on a bench and rested. Wound the clock at home. It is running and shows the time."
-    },
-    {
-      "tick": 11981,
-      "action": "explore",
-      "text": "Played my piano. Wrong, clumsy notes. Learned on the computer I already remember that thing. Named the Music Shop Shop Where My Notes Stumbled."
     }
   ],
   "pianoTakesCount": 411,
