@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-28T20:39:50.907Z",
-  "tick": 12049,
+  "publishedAt": "2026-12-28T20:50:10.883Z",
+  "tick": 12050,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. I wound the clock. It is running and shows the time.",
+  "lastAction": "explore",
+  "latestText": "I watched the town streets. I took a photo of the small hill and kept it. Exploring again was more boring.",
   "feelings": {
-    "mood": 87,
-    "joy": 97,
-    "wonder": 91,
-    "energy": 100
+    "mood": 84,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12050,
+      "action": "explore",
+      "text": "I watched the town streets. I took a photo of the small hill and kept it. Exploring again was more boring."
+    },
     {
       "tick": 12049,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 12046,
       "action": "sleep",
       "text": "I woke up. I feel still tired."
-    },
-    {
-      "tick": 12043,
-      "action": "sleep",
-      "text": "I slept and dreamed again. It was more boring. I played one piano key. It sounded wrong. I know I remember things I look up."
     }
   ],
   "pianoTakesCount": 412,
@@ -4284,6 +4284,11 @@
       "name": "photo of wooden benches",
       "kind": "photo",
       "foundTick": 12026
+    },
+    {
+      "name": "photo of a small hill at the edge of town",
+      "kind": "photo",
+      "foundTick": 12050
     }
   ],
   "couchSessions": [
