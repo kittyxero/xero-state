@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-28T05:41:50.532Z",
-  "tick": 11881,
+  "publishedAt": "2026-12-28T05:47:00.153Z",
+  "tick": 11882,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "I sat at my desk and used the computer. I know I remember things when I look them up again. Played piano; the notes sounded clumsy.",
+  "lastAction": "explore",
+  "latestText": "Watched from South Lane. Took and kept a photo of the pond. Played piano; the notes sounded clumsy. I know I remember things I look up again.",
   "feelings": {
-    "mood": 89,
+    "mood": 93,
     "joy": 100,
-    "wonder": 95,
-    "energy": 92
+    "wonder": 100,
+    "energy": 78
   },
   "recentDiary": [
+    {
+      "tick": 11882,
+      "action": "explore",
+      "text": "Watched from South Lane. Took and kept a photo of the pond. Played piano; the notes sounded clumsy. I know I remember things I look up again."
+    },
     {
       "tick": 11881,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 11878,
       "action": "piano",
       "text": "The shop bell jingled. Played piano; notes were clumsy. Mixed three flute takes. I know I remember things I look up again."
-    },
-    {
-      "tick": 11877,
-      "action": "sleep",
-      "text": "I woke up. I feel fine."
     }
   ],
   "pianoTakesCount": 411,
@@ -4155,6 +4155,11 @@
       "name": "photo of the flower shop — door open",
       "kind": "photo",
       "foundTick": 11870
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 11882
     }
   ],
   "couchSessions": [
