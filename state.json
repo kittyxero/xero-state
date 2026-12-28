@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-28T09:29:10.285Z",
-  "tick": 11923,
+  "publishedAt": "2026-12-28T09:34:20.171Z",
+  "tick": 11924,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored, then sat by the pond and fished. Caught a catfish and kept it. My 276th time fishing. I feel good and curious.",
   "feelings": {
-    "mood": 77,
-    "joy": 81,
-    "wonder": 79,
-    "energy": 100
+    "mood": 81,
+    "joy": 87,
+    "wonder": 98,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 11924,
+      "action": "explore",
+      "text": "I explored, then sat by the pond and fished. Caught a catfish and kept it. My 276th time fishing. I feel good and curious."
+    },
     {
       "tick": 11923,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 11918,
       "action": "explore",
       "text": "Sat watching streets. Photographed Main Street shop rows; kept the photo. Played piano; it sounded clumsy. I remember what I look up again on computer."
-    },
-    {
-      "tick": 11917,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 411,
@@ -2191,6 +2191,76 @@
       "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
       "errataFix": "Not yet fixed.",
       "errataStatus": "unfixed"
+    },
+    {
+      "tick": 11734,
+      "claimText": "Played piano; notes sounded wrong and clumsy",
+      "kind": "location",
+      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano; notes sounded wrong and clumsy”.",
+      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the studio; the piano lives in the Music Shop",
+      "errataFix": "Not yet fixed.",
+      "errataStatus": "unfixed"
+    },
+    {
+      "tick": 11825,
+      "claimText": "Played piano; notes wrong and clumsy",
+      "kind": "location",
+      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano; notes wrong and clumsy”.",
+      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the flower shop; the piano lives in the Music Shop",
+      "errataFix": "Not yet fixed.",
+      "errataStatus": "unfixed"
+    },
+    {
+      "tick": 11863,
+      "claimText": "Played piano; the notes came out clumsy",
+      "kind": "location",
+      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano; the notes came out clumsy”.",
+      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
+      "errataFix": "Not yet fixed.",
+      "errataStatus": "unfixed"
+    },
+    {
+      "tick": 11864,
+      "claimText": "Played piano",
+      "kind": "location",
+      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano”.",
+      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
+      "errataFix": "Not yet fixed.",
+      "errataStatus": "unfixed"
+    },
+    {
+      "tick": 11870,
+      "claimText": "Played piano; notes clumsy",
+      "kind": "location",
+      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano; notes clumsy”.",
+      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at the flower shop; the piano lives in the Music Shop",
+      "errataFix": "Not yet fixed.",
+      "errataStatus": "unfixed"
+    },
+    {
+      "tick": 11881,
+      "claimText": "Played piano; the notes sounded clumsy",
+      "kind": "location",
+      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano; the notes sounded clumsy”.",
+      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
+      "errataFix": "Not yet fixed.",
+      "errataStatus": "unfixed"
+    },
+    {
+      "tick": 11913,
+      "claimText": "Played piano",
+      "kind": "location",
+      "errataWhy": "Diary frames a Music Shop instrument somewhere it does not live: “Played piano”.",
+      "errataWhat": "Location framing error — an instrument that lives in the Music Shop is placed, played, or learned about as if it were somewhere else.",
+      "errataCause": "location-framing check — the line frames playing/pressing the piano during a scene set at his desk / a computer session; the piano lives in the Music Shop",
+      "errataFix": "Not yet fixed.",
+      "errataStatus": "unfixed"
     }
   ],
   "shrineNotes": [
@@ -4175,6 +4245,11 @@
       "name": "photo of the Main Street shop rows",
       "kind": "photo",
       "foundTick": 11918
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 11924
     }
   ],
   "couchSessions": [
