@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-29T01:08:10.642Z",
-  "tick": 12094,
+  "publishedAt": "2026-12-29T01:13:20.385Z",
+  "tick": 12095,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. Sat in the empty plot of dirt at the edge of town and watched. Took a photo and kept it. Exploring was more boring this time.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed again. I played piano; the notes came out wrong. I looked up the thing again and knew it already. Dreaming was more boring this time.",
   "feelings": {
-    "mood": 79,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "mood": 73,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12095,
+      "action": "sleep",
+      "text": "I slept and dreamed again. I played piano; the notes came out wrong. I looked up the thing again and knew it already. Dreaming was more boring this time."
+    },
     {
       "tick": 12094,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 12091,
       "action": "explore",
       "text": "Explored again. It was more boring this time. Still curious."
-    },
-    {
-      "tick": 12090,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 412,
