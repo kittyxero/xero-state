@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-29T01:03:03.528Z",
-  "tick": 12093,
+  "publishedAt": "2026-12-29T01:08:10.642Z",
+  "tick": 12094,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Went into the Music Shop. Bell jingled. Played flute. One clear line came out clean and steady. Kept playing: 21 notes in about 15 seconds. Good.",
+  "lastAction": "explore",
+  "latestText": "Explored again. Sat in the empty plot of dirt at the edge of town and watched. Took a photo and kept it. Exploring was more boring this time.",
   "feelings": {
-    "mood": 81,
+    "mood": 79,
     "joy": 100,
     "wonder": 100,
-    "energy": 91
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 12094,
+      "action": "explore",
+      "text": "Explored again. Sat in the empty plot of dirt at the edge of town and watched. Took a photo and kept it. Exploring was more boring this time."
+    },
     {
       "tick": 12093,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 12090,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 12087,
-      "action": "sleep",
-      "text": "Slept and dreamed again. More boring. Played piano; the notes sounded wrong. Looked it up again on the computer. I already knew it."
     }
   ],
   "pianoTakesCount": 412,
@@ -4301,6 +4301,11 @@
       "name": "photo of his piano, in the Music Shop",
       "kind": "photo",
       "foundTick": 12086
+    },
+    {
+      "name": "photo of an empty plot of dirt at the edge of town",
+      "kind": "photo",
+      "foundTick": 12094
     }
   ],
   "couchSessions": [
