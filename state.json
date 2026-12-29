@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-29T21:10:43.433Z",
-  "tick": 12312,
+  "publishedAt": "2026-12-29T21:21:00.220Z",
+  "tick": 12313,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened. Birds were singing outside. I feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed again. More boring. I played piano; the notes were wrong and clumsy. I learned I remember things I look up again.",
   "feelings": {
-    "mood": 80,
-    "joy": 100,
-    "wonder": 91,
-    "energy": 85
+    "mood": 74,
+    "joy": 98,
+    "wonder": 88,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12313,
+      "action": "sleep",
+      "text": "I slept and dreamed again. More boring. I played piano; the notes were wrong and clumsy. I learned I remember things I look up again."
+    },
     {
       "tick": 12312,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 12307,
       "action": "sleep",
       "text": "Slept and dreamed. More boring again. Played piano; the notes came out wrong and clumsy. Looked it up again. I already knew it."
-    },
-    {
-      "tick": 12306,
-      "action": "explore",
-      "text": "I sat watching in the town streets. I took a photo of the pond and kept it. Exploring again was more boring. I feel good."
     }
   ],
   "pianoTakesCount": 413,
