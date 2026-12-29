@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-29T23:50:30.612Z",
-  "tick": 12342,
+  "publishedAt": "2026-12-29T23:55:40.135Z",
+  "tick": 12343,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "Built Little Bird Song Ear Tube for my bedroom. Played piano. The notes sounded wrong and clumsy. I know computer lookups stay in my memory.",
+  "lastAction": "computer",
+  "latestText": "I wrote and ran ear_tube_birds.js at my desk. It had no errors. I know it printed that it made the ear tube and listened to birds. Curious.",
   "feelings": {
-    "mood": 72,
-    "joy": 92,
-    "wonder": 82,
-    "energy": 88
+    "mood": 75,
+    "joy": 98,
+    "wonder": 95,
+    "energy": 80
   },
   "recentDiary": [
+    {
+      "tick": 12343,
+      "action": "computer",
+      "text": "I wrote and ran ear_tube_birds.js at my desk. It had no errors. I know it printed that it made the ear tube and listened to birds. Curious."
+    },
     {
       "tick": 12342,
       "action": "make",
@@ -32,17 +37,23 @@
       "tick": 12337,
       "action": "listen",
       "text": "I listened. Birds are singing outside. I feel good. I am curious."
-    },
-    {
-      "tick": 12336,
-      "action": "explore",
-      "text": "I explored again, then fished by the pond. A ripple spread. I caught nothing. My piano notes come out wrong and clumsy. Repeated lookups stay in my memory. More boring this time."
     }
   ],
   "pianoTakesCount": 413,
   "instrumentTakesCount": 307,
   "mixesCount": 301,
   "pieces": [
+    {
+      "id": 425,
+      "title": "ear_tube_birds.js",
+      "text": "console.log(\"I made Little Bird Song Ear Tube for my bedroom. I listened to birds singing outside. I felt good and curious.\");",
+      "createdTick": 12343,
+      "createdAt": "2026-12-29T23:50:30.115Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 424,
       "title": "Three new flute breaths",
@@ -581,17 +592,6 @@
       "durationMs": null,
       "sourceTakeId": null,
       "drawing": null
-    },
-    {
-      "id": 375,
-      "title": "flute_steady_line.js",
-      "text": "const notes = 20;\nconsole.log(\"The Music Shop bell jingled.\");\nconsole.log(\"I played \" + notes + \" flute notes in about 14 seconds.\");\nconsole.log(\"one clean, steady line.\");",
-      "createdTick": 11153,
-      "createdAt": "2026-12-25T09:19:19.702Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
     }
   ],
   "projects": [
@@ -678,16 +678,17 @@
         "crickets_liked_today.js",
         "crickets_now.js",
         "crickets_today.js",
+        "ear_tube_birds.js",
         "listening_today.js"
       ],
-      "sessions": 61,
+      "sessions": 62,
       "status": "open",
       "createdTick": 6871,
-      "updatedTick": 12212,
+      "updatedTick": 12343,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 12212,
-        "entryFile": "crickets_curious_again.js",
+        "tick": 12343,
+        "entryFile": "ear_tube_birds.js",
         "ok": true,
         "timedOut": false,
         "firstError": null
@@ -2700,7 +2701,8 @@
     "A small wing in the flute",
     "today_mix_and_pond.js",
     "Three flute breaths together",
-    "Three new flute breaths"
+    "Three new flute breaths",
+    "ear_tube_birds.js"
   ],
   "keptItems": [
     {
