@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-29T09:44:10.478Z",
-  "tick": 12187,
+  "publishedAt": "2026-12-29T09:49:20.580Z",
+  "tick": 12188,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested. Wound the clock. Played my piano; the notes sounded wrong and clumsy. On the computer, I learned I remember a fact when I look it up again.",
+  "lastAction": "explore",
+  "latestText": "I explored again. It was more boring. Sat by the pond and fished. Caught a bluegill and kept it.",
   "feelings": {
-    "mood": 89,
+    "mood": 86,
     "joy": 100,
-    "wonder": 89,
-    "energy": 96
+    "wonder": 100,
+    "energy": 82
   },
   "recentDiary": [
+    {
+      "tick": 12188,
+      "action": "explore",
+      "text": "I explored again. It was more boring. Sat by the pond and fished. Caught a bluegill and kept it."
+    },
     {
       "tick": 12187,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 12184,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 12181,
-      "action": "sleep",
-      "text": "I slept and dreamed again. I played piano; the notes were wrong and clumsy. I know I remember things I look up again. More boring."
     }
   ],
   "pianoTakesCount": 412,
@@ -4372,6 +4372,11 @@
       "name": "photo of an empty plot of dirt at the edge of town",
       "kind": "photo",
       "foundTick": 12138
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 12188
     }
   ],
   "couchSessions": [
