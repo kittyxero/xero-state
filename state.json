@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-29T00:01:03.492Z",
-  "tick": 12084,
+  "publishedAt": "2026-12-29T00:11:20.143Z",
+  "tick": 12085,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to the crickets outside. I feel good. I want to listen more.",
+  "lastAction": "rest",
+  "latestText": "I rested. Wound the clock. It is running and shows the time. I feel good.",
   "feelings": {
-    "mood": 81,
+    "mood": 85,
     "joy": 100,
-    "wonder": 91,
-    "energy": 85
+    "wonder": 85,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12085,
+      "action": "rest",
+      "text": "I rested. Wound the clock. It is running and shows the time. I feel good."
+    },
     {
       "tick": 12084,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 12079,
       "action": "computer",
       "text": "Looked up how to keep my flute notes steady after a clean line in the browser. The most effective solutions to flute problems begin with diagnosis."
-    },
-    {
-      "tick": 12079,
-      "action": "sleep",
-      "text": "Played piano. The notes were clumsy. Slept and dreamed again. More boring. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 412,
