@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-29T12:29:34.489Z",
-  "tick": 12215,
+  "publishedAt": "2026-12-29T12:34:40.205Z",
+  "tick": 12216,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Bell jingled. Played piano. Wrong, clumsy notes. Mixed my violin take and two flute takes into one piece. I know mixed takes make one piece.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano. The notes were wrong and clumsy. I remember computer lookups. Slept and dreamed.",
   "feelings": {
-    "mood": 87,
-    "joy": 100,
-    "wonder": 99,
-    "energy": 91
+    "mood": 89,
+    "joy": 98,
+    "wonder": 96,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12216,
+      "action": "sleep",
+      "text": "Played piano. The notes were wrong and clumsy. I remember computer lookups. Slept and dreamed."
+    },
     {
       "tick": 12215,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 12212,
       "action": "computer",
       "text": "Used my computer. Wrote and ran crickets_curious_again.js. No errors. It printed that I listened to crickets outside and felt good and curious. I know what it printed."
-    },
-    {
-      "tick": 12211,
-      "action": "rest",
-      "text": "Rested. Wound the clock. It runs and shows the time. Piano notes come out wrong and clumsy. I remember things I look up again."
     }
   ],
   "pianoTakesCount": 412,
