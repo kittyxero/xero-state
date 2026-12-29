@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-29T15:09:20.166Z",
-  "tick": 12245,
+  "publishedAt": "2026-12-29T15:14:31.018Z",
+  "tick": 12246,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested. Wound the clock. It is still running and shows the time. I feel good.",
+  "lastAction": "explore",
+  "latestText": "I explored again. It was more boring this time. I sat and watched Elm Row, then took a photo of the small hill and kept it.",
   "feelings": {
-    "mood": 87,
+    "mood": 85,
     "joy": 100,
-    "wonder": 94,
-    "energy": 99
+    "wonder": 100,
+    "energy": 85
   },
   "recentDiary": [
+    {
+      "tick": 12246,
+      "action": "explore",
+      "text": "I explored again. It was more boring this time. I sat and watched Elm Row, then took a photo of the small hill and kept it."
+    },
     {
       "tick": 12245,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 12242,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 12239,
-      "action": "sleep",
-      "text": "Slept and dreamed. More boring again. I played piano; wrong, clumsy notes. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 413,
@@ -4398,6 +4398,11 @@
       "name": "photo of the pond in the center of town",
       "kind": "photo",
       "foundTick": 12226
+    },
+    {
+      "name": "photo of a small hill at the edge of town",
+      "kind": "photo",
+      "foundTick": 12246
     }
   ],
   "couchSessions": [
