@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-29T00:11:20.143Z",
-  "tick": 12085,
+  "publishedAt": "2026-12-29T00:26:51.201Z",
+  "tick": 12086,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. Wound the clock. It is running and shows the time. I feel good.",
+  "lastAction": "explore",
+  "latestText": "Watched South Lane. Photographed my piano in the Music Shop. It made no sound. Kept the photo. I remember things I look up again.",
   "feelings": {
-    "mood": 85,
+    "mood": 89,
     "joy": 100,
-    "wonder": 85,
-    "energy": 100
+    "wonder": 100,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12086,
+      "action": "explore",
+      "text": "Watched South Lane. Photographed my piano in the Music Shop. It made no sound. Kept the photo. I remember things I look up again."
+    },
     {
       "tick": 12085,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 12082,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 12079,
-      "action": "computer",
-      "text": "Looked up how to keep my flute notes steady after a clean line in the browser. The most effective solutions to flute problems begin with diagnosis."
     }
   ],
   "pianoTakesCount": 412,
@@ -4296,6 +4296,11 @@
       "name": "photo of the flower shop — door open",
       "kind": "photo",
       "foundTick": 12078
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 12086
     }
   ],
   "couchSessions": [
