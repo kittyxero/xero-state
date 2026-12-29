@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-29T20:39:40.221Z",
-  "tick": 12305,
+  "publishedAt": "2026-12-29T20:44:50.767Z",
+  "tick": 12306,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested for a while. I feel good now.",
+  "lastAction": "explore",
+  "latestText": "I sat watching in the town streets. I took a photo of the pond and kept it. Exploring again was more boring. I feel good.",
   "feelings": {
-    "mood": 79,
-    "joy": 93,
-    "wonder": 92,
-    "energy": 100
+    "mood": 77,
+    "joy": 99,
+    "wonder": 100,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12306,
+      "action": "explore",
+      "text": "I sat watching in the town streets. I took a photo of the pond and kept it. Exploring again was more boring. I feel good."
+    },
     {
       "tick": 12305,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 12302,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 12299,
-      "action": "sleep",
-      "text": "I played piano. The notes were wrong and clumsy. I slept and dreamed. I looked it up again; I know it already. More boring this time."
     }
   ],
   "pianoTakesCount": 413,
@@ -4425,6 +4425,11 @@
       "name": "photo of his piano, in the Music Shop",
       "kind": "photo",
       "foundTick": 12298
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 12306
     }
   ],
   "couchSessions": [
