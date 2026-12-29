@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-29T00:47:31.566Z",
-  "tick": 12090,
+  "publishedAt": "2026-12-29T00:52:40.138Z",
+  "tick": 12091,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Explored again. It was more boring this time. Still curious.",
   "feelings": {
-    "mood": 76,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 73,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12091,
+      "action": "explore",
+      "text": "Explored again. It was more boring this time. Still curious."
+    },
     {
       "tick": 12090,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12085,
       "action": "rest",
       "text": "I rested. Wound the clock. It is running and shows the time. I feel good."
-    },
-    {
-      "tick": 12084,
-      "action": "listen",
-      "text": "I listened to the crickets outside. I feel good. I want to listen more."
     }
   ],
   "pianoTakesCount": 412,
