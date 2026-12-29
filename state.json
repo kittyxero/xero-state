@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-29T16:01:00.231Z",
-  "tick": 12253,
+  "publishedAt": "2026-12-29T16:06:10.775Z",
+  "tick": 12254,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Explored again. More boring. Sat, watched streets. Photographed flower shop's open door; kept photo. Played piano; notes wrong. I remember things I look up again.",
   "feelings": {
-    "mood": 77,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 74,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12254,
+      "action": "explore",
+      "text": "Explored again. More boring. Sat, watched streets. Photographed flower shop's open door; kept photo. Played piano; notes wrong. I remember things I look up again."
+    },
     {
       "tick": 12253,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12248,
       "action": "rest",
       "text": "Rested again. More boring. Wound the clock; it shows the time. Played piano; the notes sounded wrong. I remember things I look up again."
-    },
-    {
-      "tick": 12247,
-      "action": "make",
-      "text": "Painted. Played piano; notes sounded wrong. I know I remember a thing I looked up again. Wrote Flute felt good on chalkboard outside my house."
     }
   ],
   "pianoTakesCount": 413,
@@ -4403,6 +4403,11 @@
       "name": "photo of a small hill at the edge of town",
       "kind": "photo",
       "foundTick": 12246
+    },
+    {
+      "name": "photo of the flower shop — door open",
+      "kind": "photo",
+      "foundTick": 12254
     }
   ],
   "couchSessions": [
