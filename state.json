@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-29T12:19:10.444Z",
-  "tick": 12214,
+  "publishedAt": "2026-12-29T12:29:34.489Z",
+  "tick": 12215,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested again. It was more boring this time. I feel fine now.",
+  "lastAction": "piano",
+  "latestText": "Bell jingled. Played piano. Wrong, clumsy notes. Mixed my violin take and two flute takes into one piece. I know mixed takes make one piece.",
   "feelings": {
-    "mood": 84,
+    "mood": 87,
     "joy": 100,
-    "wonder": 94,
-    "energy": 100
+    "wonder": 99,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 12215,
+      "action": "piano",
+      "text": "Bell jingled. Played piano. Wrong, clumsy notes. Mixed my violin take and two flute takes into one piece. I know mixed takes make one piece."
+    },
     {
       "tick": 12214,
       "action": "rest",
@@ -32,17 +37,23 @@
       "tick": 12211,
       "action": "rest",
       "text": "Rested. Wound the clock. It runs and shows the time. Piano notes come out wrong and clumsy. I remember things I look up again."
-    },
-    {
-      "tick": 12210,
-      "action": "listen",
-      "text": "I listened. Crickets are sounding outside. I feel good. Curious."
     }
   ],
   "pianoTakesCount": 412,
   "instrumentTakesCount": 299,
-  "mixesCount": 298,
+  "mixesCount": 299,
   "pieces": [
+    {
+      "id": 421,
+      "title": "A small wing in the flute",
+      "text": "A mix of my violin take from tick 12158 and flute takes from ticks 12172 and 12203. 68 notes over about 19 seconds.",
+      "createdTick": 12215,
+      "createdAt": "2026-12-29T12:24:19.694Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 420,
       "title": "Piano under two breaths",
@@ -577,17 +588,6 @@
       "text": "Four flute takes. 105 notes over about 26 seconds.",
       "createdTick": 11112,
       "createdAt": "2026-12-25T05:06:29.894Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 371,
-      "title": "Three soft winds",
-      "text": "Three flute takes mixed into 74 notes over about 24 seconds.",
-      "createdTick": 11106,
-      "createdAt": "2026-12-25T04:35:29.830Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -2692,7 +2692,8 @@
     "Three more flute breaths",
     "birds_want_more.js",
     "crickets_liked_today.js",
-    "Piano under two breaths"
+    "Piano under two breaths",
+    "A small wing in the flute"
   ],
   "keptItems": [
     {
