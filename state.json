@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-29T03:17:20.216Z",
-  "tick": 12117,
+  "publishedAt": "2026-12-29T03:27:30.310Z",
+  "tick": 12118,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I chose to rest. I feel good. I am not tired.",
+  "lastAction": "explore",
+  "latestText": "Explored again. More boring. Played piano; notes clumsy. Looked up a thing again on computer. I knew it. Sat by old camera on tripod, watched, photographed library's open door, kept photo.",
   "feelings": {
-    "mood": 91,
+    "mood": 88,
     "joy": 100,
-    "wonder": 94,
-    "energy": 96
+    "wonder": 100,
+    "energy": 82
   },
   "recentDiary": [
+    {
+      "tick": 12118,
+      "action": "explore",
+      "text": "Explored again. More boring. Played piano; notes clumsy. Looked up a thing again on computer. I knew it. Sat by old camera on tripod, watched, photographed library's open door, kept photo."
+    },
     {
       "tick": 12117,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 12114,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 12111,
-      "action": "sleep",
-      "text": "Slept and dreamed again. More boring this time. Played piano; notes sounded clumsy. Used the computer and learned I remember things I look up again."
     }
   ],
   "pianoTakesCount": 412,
@@ -4308,6 +4308,11 @@
       "name": "photo of an empty plot of dirt at the edge of town",
       "kind": "photo",
       "foundTick": 12094
+    },
+    {
+      "name": "photo of the library — door open",
+      "kind": "photo",
+      "foundTick": 12118
     }
   ],
   "couchSessions": [
