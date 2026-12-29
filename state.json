@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-29T20:24:10.808Z",
-  "tick": 12302,
+  "publishedAt": "2026-12-29T20:29:20.179Z",
+  "tick": 12303,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored again. It was more boring this time. I feel okay now.",
   "feelings": {
-    "mood": 70,
-    "joy": 79,
-    "wonder": 80,
-    "energy": 100
+    "mood": 68,
+    "joy": 85,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12303,
+      "action": "explore",
+      "text": "I explored again. It was more boring this time. I feel okay now."
+    },
     {
       "tick": 12302,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12297,
       "action": "piano",
       "text": "Shop bell jingled. I played 21 flute notes. One line came out clean and steady. I kept playing. I know repeated lookups stay in memory."
-    },
-    {
-      "tick": 12296,
-      "action": "sleep",
-      "text": "I woke up. I still feel tired."
     }
   ],
   "pianoTakesCount": 413,
