@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-30T04:39:34.774Z",
-  "tick": 12396,
+  "publishedAt": "2026-12-30T04:44:40.109Z",
+  "tick": 12397,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Played piano. Notes were wrong and clumsy. I know I remember things I look up again. I mixed three flute takes at the mixing desk.",
+  "lastAction": "rest",
+  "latestText": "I chose to rest on the couch and watched the lit screen. I wound the running clock. I feel good.",
   "feelings": {
-    "mood": 75,
+    "mood": 78,
     "joy": 82,
-    "wonder": 96,
-    "energy": 77
+    "wonder": 90,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 12397,
+      "action": "rest",
+      "text": "I chose to rest on the couch and watched the lit screen. I wound the running clock. I feel good."
+    },
     {
       "tick": 12396,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 12391,
       "action": "sleep",
       "text": "Slept and dreamed. Played piano. Notes were wrong and clumsy. I learned I remember things I look up again. More boring."
-    },
-    {
-      "tick": 12390,
-      "action": "listen",
-      "text": "I listened. Crickets were sounding outside. I feel good."
     }
   ],
   "pianoTakesCount": 413,
@@ -4588,6 +4588,14 @@
       "zone": "living",
       "screen": "on",
       "sessionNumber": 18
+    },
+    {
+      "id": 19,
+      "tick": 12397,
+      "spot": "couch",
+      "zone": "living",
+      "screen": "on",
+      "sessionNumber": 19
     }
   ],
   "benchSits": [
