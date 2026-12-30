@@ -8,6 +8,10 @@ let kept = 0;
 let tries = 0;
 let message = "Pond at night. Arrows move. Space makes a ripple. F fishes.";
 
+function makeRipple(x, y) {
+  ripples.push({ x, y, size: 4 });
+}
+
 function draw() {
   frame++;
   fish.x += fish.direction * 0.65;
@@ -16,6 +20,7 @@ function draw() {
 
   ctx.fillStyle = "#172b35";
   ctx.fillRect(0, 0, screen.width, screen.height);
+
   ctx.fillStyle = "#e5e8d5";
   ctx.beginPath();
   ctx.arc(screen.width - 48, 62, 23, 0, Math.PI * 2);
@@ -36,7 +41,7 @@ function draw() {
   ctx.fillText("Pond at night", 16, 26);
   ctx.font = "13px sans-serif";
   ctx.fillText(message, 16, 48);
-  ctx.fillText(`Ripples: ${ripples.length}   Bluegill kept: ${kept}   Fishing tries: ${tries}`, 16, 68);
+  ctx.fillText(`Ripples: ${ripples.length}   Small bass kept: ${kept}   Fishing tries: ${tries}`, 16, 68);
 
   for (let i = ripples.length - 1; i >= 0; i--) {
     const ripple = ripples[i];
@@ -80,10 +85,6 @@ function draw() {
   requestAnimationFrame(draw);
 }
 
-function makeRipple(x, y) {
-  ripples.push({ x, y, size: 4 });
-}
-
 document.addEventListener("keydown", event => {
   const step = 10;
   if (["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Space"].includes(event.code)) {
@@ -104,9 +105,9 @@ document.addEventListener("keydown", event => {
     tries++;
     if (Math.hypot(moth.x - fish.x, moth.y - fish.y) < 42) {
       kept++;
-      message = "I caught a bluegill and kept it.";
+      message = "I caught a small bass and kept it.";
       fish.x = fish.direction > 0 ? 32 : screen.width - 32;
-      console.log("I caught a bluegill and kept it.");
+      console.log("I caught a small bass and kept it.");
     } else {
       message = "I fished by the pond. The ripple spread; I caught nothing.";
     }
