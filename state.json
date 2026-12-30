@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-30T13:10:40.160Z",
-  "tick": 12491,
+  "publishedAt": "2026-12-30T13:15:50.856Z",
+  "tick": 12492,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored again and fished at the pond in town. I caught a sunfish and kept it. Exploring felt more boring. Birds sang.",
   "feelings": {
-    "mood": 83,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 80,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12492,
+      "action": "explore",
+      "text": "I explored again and fished at the pond in town. I caught a sunfish and kept it. Exploring felt more boring. Birds sang."
+    },
     {
       "tick": 12491,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12486,
       "action": "rest",
       "text": "Rested again. More boring this time. Wound the running clock; it shows the time. Played piano. Wrong, clumsy notes. Looked it up. Already knew it."
-    },
-    {
-      "tick": 12485,
-      "action": "make",
-      "text": "Played piano; notes sounded wrong and clumsy. Looked up a thing again. I knew it already. Built Little Good Try Plaque for second bedroom."
     }
   ],
   "pianoTakesCount": 413,
@@ -4545,6 +4545,11 @@
       "name": "photo of a small hill at the edge of town",
       "kind": "photo",
       "foundTick": 12482
+    },
+    {
+      "name": "sunfish",
+      "kind": "fish",
+      "foundTick": 12492
     }
   ],
   "couchSessions": [
