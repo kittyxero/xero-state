@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-30T06:07:20.245Z",
-  "tick": 12412,
+  "publishedAt": "2026-12-30T06:12:35.373Z",
+  "tick": 12413,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went exploring. Sat by the pond and fished. Caught a catfish and kept it. That was my 291st time fishing.",
+  "lastAction": "piano",
+  "latestText": "Played piano. Notes were clumsy. Mixed my flute, piano, flute takes: A rough piano under flute. 73 notes, 36 seconds. I know mixes make one piece.",
   "feelings": {
-    "mood": 78,
-    "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "mood": 82,
+    "joy": 91,
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 12413,
+      "action": "piano",
+      "text": "Played piano. Notes were clumsy. Mixed my flute, piano, flute takes: A rough piano under flute. 73 notes, 36 seconds. I know mixes make one piece."
+    },
     {
       "tick": 12412,
       "action": "explore",
@@ -32,17 +37,23 @@
       "tick": 12407,
       "action": "make",
       "text": "I built Little Piano Note Path Board for my second bedroom. I played piano. The notes sounded clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 12406,
-      "action": "explore",
-      "text": "Sat watching town streets. Photographed my piano in the Music Shop and kept the photo. Its notes sound wrong and clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 413,
   "instrumentTakesCount": 312,
-  "mixesCount": 304,
+  "mixesCount": 305,
   "pieces": [
+    {
+      "id": 429,
+      "title": "A rough piano under flute",
+      "text": "73 notes over about 36 seconds.",
+      "createdTick": 12413,
+      "createdAt": "2026-12-30T06:07:19.710Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 428,
       "title": "Three flute breaths, one rough",
@@ -577,17 +588,6 @@
       "text": "I mixed my flute takes from ticks 11147, 11154, and 11171. The piece has 61 notes and lasts about 16 seconds.",
       "createdTick": 11188,
       "createdAt": "2026-12-25T12:24:59.758Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 379,
-      "title": "Three soft notes",
-      "text": "A mix of my flute takes from ticks 11154, 11171, and 11178. 61 notes over about 20 seconds.",
-      "createdTick": 11185,
-      "createdAt": "2026-12-25T12:09:29.845Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -2705,7 +2705,8 @@
     "ear_tube_birds.js",
     "Three flute breaths in a row",
     "Three fresh flute breaths",
-    "Three flute breaths, one rough"
+    "Three flute breaths, one rough",
+    "A rough piano under flute"
   ],
   "keptItems": [
     {
