@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-30T18:56:30.862Z",
-  "tick": 12547,
+  "publishedAt": "2026-12-30T19:01:40.203Z",
+  "tick": 12548,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "I rested. I wound the clock. It is running and shows the time. I think my piano notes come out wrong and clumsy. I know I remember things I look up again.",
+  "lastAction": "explore",
+  "latestText": "Explored. Fished at the pond for the 298th time. Caught a catfish and kept it. Played piano; the notes sounded wrong and clumsy. I already know what I look up again.",
   "feelings": {
-    "mood": 78,
-    "joy": 87,
-    "wonder": 87,
-    "energy": 100
+    "mood": 82,
+    "joy": 93,
+    "wonder": 100,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12548,
+      "action": "explore",
+      "text": "Explored. Fished at the pond for the 298th time. Caught a catfish and kept it. Played piano; the notes sounded wrong and clumsy. I already know what I look up again."
+    },
     {
       "tick": 12547,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 12542,
       "action": "sleep",
       "text": "Played piano. Notes sounded wrong and clumsy. At the computer, I looked up a thing again and knew it already. Slept and dreamed. More boring."
-    },
-    {
-      "tick": 12541,
-      "action": "listen",
-      "text": "I listened. Birds were singing outside. I feel good."
     }
   ],
   "pianoTakesCount": 413,
@@ -4567,6 +4567,11 @@
       "name": "small bass",
       "kind": "fish",
       "foundTick": 12540
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 12548
     }
   ],
   "couchSessions": [
