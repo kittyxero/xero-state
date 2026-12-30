@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-30T01:44:10.938Z",
-  "tick": 12364,
+  "publishedAt": "2026-12-30T01:49:20.208Z",
+  "tick": 12365,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again and fished by the pond. A ripple spread across the water. I caught nothing. My 289th time. It was more boring this time.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept and dreamed. Played piano; wrong and clumsy. On the computer, I learned I remember things I look up again.",
   "feelings": {
-    "mood": 82,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 79
+    "mood": 83,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12365,
+      "action": "sleep",
+      "text": "Slept and dreamed. Played piano; wrong and clumsy. On the computer, I learned I remember things I look up again."
+    },
     {
       "tick": 12364,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 12361,
       "action": "listen",
       "text": "I listened. Crickets were sounding outside. I feel good. I want to listen again."
-    },
-    {
-      "tick": 12360,
-      "action": "explore",
-      "text": "I sat by the pond and fished again. Something moved in the water. A ripple spread. I caught nothing. That was my 288th time."
     }
   ],
   "pianoTakesCount": 413,
