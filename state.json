@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-30T06:33:10.649Z",
-  "tick": 12417,
+  "publishedAt": "2026-12-30T06:38:20.158Z",
+  "tick": 12418,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I sat at the wooden benches and watched. I took a photo of them and kept it. I feel curious.",
   "feelings": {
-    "mood": 71,
-    "joy": 77,
-    "wonder": 80,
-    "energy": 100
+    "mood": 76,
+    "joy": 83,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12418,
+      "action": "explore",
+      "text": "I sat at the wooden benches and watched. I took a photo of them and kept it. I feel curious."
+    },
     {
       "tick": 12417,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12412,
       "action": "explore",
       "text": "I went exploring. Sat by the pond and fished. Caught a catfish and kept it. That was my 291st time fishing."
-    },
-    {
-      "tick": 12411,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 413,
@@ -4453,6 +4453,11 @@
       "name": "catfish",
       "kind": "fish",
       "foundTick": 12412
+    },
+    {
+      "name": "photo of wooden benches",
+      "kind": "photo",
+      "foundTick": 12418
     }
   ],
   "couchSessions": [
