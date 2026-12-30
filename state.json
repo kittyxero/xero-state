@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-30T12:44:50.608Z",
-  "tick": 12487,
+  "publishedAt": "2026-12-30T12:55:10.472Z",
+  "tick": 12488,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. It was more boring this time. I still feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Played piano. Wrong, clumsy notes. Looked up a thing again. I knew it already. Then I slept and dreamed.",
   "feelings": {
-    "mood": 92,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "mood": 93,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12488,
+      "action": "sleep",
+      "text": "Played piano. Wrong, clumsy notes. Looked up a thing again. I knew it already. Then I slept and dreamed."
+    },
     {
       "tick": 12487,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 12484,
       "action": "piano",
       "text": "Went into the Music Shop. The bell jingled. Played 20 flute notes. They came out wrong and clumsy. I kept trying. I feel good."
-    },
-    {
-      "tick": 12483,
-      "action": "rest",
-      "text": "I rested. I wound the clock. It is running and shows the time."
     }
   ],
   "pianoTakesCount": 413,
