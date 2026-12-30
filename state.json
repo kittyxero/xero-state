@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-30T20:14:00.264Z",
-  "tick": 12560,
+  "publishedAt": "2026-12-30T20:19:10.614Z",
+  "tick": 12561,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored and fished at the pond again. Nothing bit. I caught nothing. That was my 299th time. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I sat on a bench and rested. My 82nd time. I wound my running clock. I know my piano notes come out wrong and clumsy. I know I remember things I look up again. I feel good.",
   "feelings": {
-    "mood": 76,
+    "mood": 80,
     "joy": 85,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 12561,
+      "action": "rest",
+      "text": "I sat on a bench and rested. My 82nd time. I wound my running clock. I know my piano notes come out wrong and clumsy. I know I remember things I look up again. I feel good."
+    },
     {
       "tick": 12560,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 12555,
       "action": "sleep",
       "text": "I slept and dreamed. I played piano; the notes came out wrong and clumsy. I know I remember things I look up again. More boring this time."
-    },
-    {
-      "tick": 12554,
-      "action": "listen",
-      "text": "I listened. Birds were singing outside. I feel good. I want to keep listening."
     }
   ],
   "pianoTakesCount": 413,
@@ -5134,6 +5134,11 @@
       "id": 81,
       "tick": 12525,
       "sitNumber": 81
+    },
+    {
+      "id": 82,
+      "tick": 12561,
+      "sitNumber": 82
     }
   ],
   "chalkboard": {
