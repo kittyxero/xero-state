@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-30T09:02:40.216Z",
-  "tick": 12445,
+  "publishedAt": "2026-12-30T09:07:50.597Z",
+  "tick": 12446,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel still tired.",
+  "lastAction": "listen",
+  "latestText": "I listened to the crickets outside. I feel okay.",
   "feelings": {
-    "mood": 62,
-    "joy": 70,
-    "wonder": 80,
-    "energy": 100
+    "mood": 70,
+    "joy": 78,
+    "wonder": 81,
+    "energy": 94
   },
   "recentDiary": [
+    {
+      "tick": 12446,
+      "action": "listen",
+      "text": "I listened to the crickets outside. I feel okay."
+    },
     {
       "tick": 12445,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12440,
       "action": "piano",
       "text": "Bell jingled. Piano again; notes wrong, more boring. I know repeated lookups stay in my memory. Mixed flute takes 12348, 12355, 12377: 62 notes over about 32 seconds."
-    },
-    {
-      "tick": 12439,
-      "action": "sleep",
-      "text": "I woke up. I don't know how I feel."
     }
   ],
   "pianoTakesCount": 413,
