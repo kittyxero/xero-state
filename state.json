@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-30T13:52:00.163Z",
-  "tick": 12499,
+  "publishedAt": "2026-12-30T13:57:10.806Z",
+  "tick": 12500,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to the birds outside. I feel good.",
+  "lastAction": "rest",
+  "latestText": "Sat on a bench and rested. At home, I wound the clock. It is running and shows the time. I feel good.",
   "feelings": {
-    "mood": 86,
+    "mood": 89,
     "joy": 95,
-    "wonder": 94,
-    "energy": 86
+    "wonder": 88,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12500,
+      "action": "rest",
+      "text": "Sat on a bench and rested. At home, I wound the clock. It is running and shows the time. I feel good."
+    },
     {
       "tick": 12499,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 12494,
       "action": "sleep",
       "text": "Slept and dreamed. Played my piano at the Music Shop. Notes came out wrong. Looked up a thing again. I knew it already. Dreaming was more boring."
-    },
-    {
-      "tick": 12493,
-      "action": "listen",
-      "text": "I listened. Birds were singing outside. I feel good."
     }
   ],
   "pianoTakesCount": 413,
@@ -5102,6 +5102,11 @@
       "id": 79,
       "tick": 12420,
       "sitNumber": 79
+    },
+    {
+      "id": 80,
+      "tick": 12500,
+      "sitNumber": 80
     }
   ],
   "chalkboard": {
