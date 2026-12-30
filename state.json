@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-30T16:16:40.145Z",
-  "tick": 12520,
+  "publishedAt": "2026-12-30T16:21:55.578Z",
+  "tick": 12521,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. Fished at the pond. Nothing bit. Played piano; the notes were wrong and clumsy. I know I remember things I look up. More boring.",
+  "lastAction": "piano",
+  "latestText": "The bell jingled. Played piano; wrong, clumsy notes. Mixed my piano take and two flute takes into one piece. I know I remember things I look up again.",
   "feelings": {
-    "mood": 75,
-    "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "mood": 79,
+    "joy": 91,
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 12521,
+      "action": "piano",
+      "text": "The bell jingled. Played piano; wrong, clumsy notes. Mixed my piano take and two flute takes into one piece. I know I remember things I look up again."
+    },
     {
       "tick": 12520,
       "action": "explore",
@@ -32,17 +37,23 @@
       "tick": 12515,
       "action": "explore",
       "text": "I explored again and passed the square. I feel good. I want to go farther."
-    },
-    {
-      "tick": 12514,
-      "action": "rest",
-      "text": "I rested for a while. I feel good."
     }
   ],
   "pianoTakesCount": 413,
   "instrumentTakesCount": 314,
-  "mixesCount": 311,
+  "mixesCount": 312,
   "pieces": [
+    {
+      "id": 436,
+      "title": "Clumsy notes, then a breath",
+      "text": "My piano take and two flute takes. 66 notes over about 32 seconds.",
+      "createdTick": 12521,
+      "createdAt": "2026-12-30T16:16:39.719Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 435,
       "title": "A little breath after the stumble",
@@ -577,17 +588,6 @@
       "text": "console.log(\"I sat by the empty plot off Main Street and watched. I took and kept a photo. I felt good.\");",
       "createdTick": 11355,
       "createdAt": "2026-12-26T03:48:49.965Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 386,
-      "title": "pond_photo.js",
-      "text": "console.log(\"I sat by the pond and watched. I took and kept a photo. I felt good.\");",
-      "createdTick": 11331,
-      "createdAt": "2026-12-26T01:34:49.963Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -2764,7 +2764,8 @@
     "Clean and rough breaths",
     "Three breaths find a way",
     "Three breaths, one path",
-    "A little breath after the stumble"
+    "A little breath after the stumble",
+    "Clumsy notes, then a breath"
   ],
   "keptItems": [
     {
