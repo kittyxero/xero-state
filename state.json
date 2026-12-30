@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-30T04:08:30.799Z",
-  "tick": 12390,
+  "publishedAt": "2026-12-30T04:13:40.290Z",
+  "tick": 12391,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened. Crickets were sounding outside. I feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept and dreamed. Played piano. Notes were wrong and clumsy. I learned I remember things I look up again. More boring.",
   "feelings": {
-    "mood": 76,
-    "joy": 88,
-    "wonder": 89,
-    "energy": 85
+    "mood": 70,
+    "joy": 86,
+    "wonder": 86,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12391,
+      "action": "sleep",
+      "text": "Slept and dreamed. Played piano. Notes were wrong and clumsy. I learned I remember things I look up again. More boring."
+    },
     {
       "tick": 12390,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 12385,
       "action": "sleep",
       "text": "Slept and dreamed again. It was more boring this time. Played piano; the notes came out wrong and clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 12384,
-      "action": "piano",
-      "text": "Bell jingled. Played piano; notes sounded wrong and clumsy. Mixed three flute takes into 61 notes over 28 seconds. I know I remember repeat searches."
     }
   ],
   "pianoTakesCount": 413,
