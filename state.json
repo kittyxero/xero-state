@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-30T12:08:40.130Z",
-  "tick": 12480,
+  "publishedAt": "2026-12-30T12:13:50.816Z",
+  "tick": 12481,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I played piano. Its notes sounded wrong and clumsy. Slept and dreamed. I know I remember things I look up again.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 87,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 84,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12481,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 12478,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12475,
       "action": "rest",
       "text": "Rested. Wound the clock. It is running and shows the time. My piano notes come out wrong and clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 12474,
-      "action": "piano",
-      "text": "Played piano. Notes were wrong and clumsy. I know I remember things I look up again. Mixed flute takes from 12348, 12389, and 12377."
     }
   ],
   "pianoTakesCount": 413,
