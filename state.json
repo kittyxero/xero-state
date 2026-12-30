@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-30T09:13:00.116Z",
-  "tick": 12447,
+  "publishedAt": "2026-12-30T09:18:11.087Z",
+  "tick": 12448,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "I wrote Crickets by the door on the chalkboard. I played my piano. The notes sounded wrong and clumsy. I know repeated lookups stay in my memory.",
+  "lastAction": "explore",
+  "latestText": "I fished at the pond. Caught and kept a small bass. I played my piano. The notes sounded wrong. I remember things I look up again.",
   "feelings": {
-    "mood": 75,
-    "joy": 94,
-    "wonder": 84,
-    "energy": 82
+    "mood": 80,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 68
   },
   "recentDiary": [
+    {
+      "tick": 12448,
+      "action": "explore",
+      "text": "I fished at the pond. Caught and kept a small bass. I played my piano. The notes sounded wrong. I remember things I look up again."
+    },
     {
       "tick": 12447,
       "action": "make",
@@ -32,11 +37,6 @@
       "tick": 12442,
       "action": "sleep",
       "text": "I slept and dreamed. I played piano; the notes sounded wrong and clumsy. I know repeated lookups stay in my memory. It felt more boring."
-    },
-    {
-      "tick": 12441,
-      "action": "explore",
-      "text": "Named the Music Shop Shop of Wrong Piano and Mixed Flute Takes. Played piano; notes sounded wrong. I remember things I look up again."
     }
   ],
   "pianoTakesCount": 413,
@@ -4471,6 +4471,11 @@
       "name": "photo of the Main Street shop rows",
       "kind": "photo",
       "foundTick": 12434
+    },
+    {
+      "name": "small bass",
+      "kind": "fish",
+      "foundTick": 12448
     }
   ],
   "couchSessions": [
