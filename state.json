@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-30T19:37:50.790Z",
-  "tick": 12554,
+  "publishedAt": "2026-12-30T19:43:00.247Z",
+  "tick": 12555,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened. Birds were singing outside. I feel good. I want to keep listening.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played piano; the notes came out wrong and clumsy. I know I remember things I look up again. More boring this time.",
   "feelings": {
-    "mood": 77,
-    "joy": 92,
-    "wonder": 98,
-    "energy": 80
+    "mood": 71,
+    "joy": 90,
+    "wonder": 95,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12555,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played piano; the notes came out wrong and clumsy. I know I remember things I look up again. More boring this time."
+    },
     {
       "tick": 12554,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 12549,
       "action": "sleep",
       "text": "Slept and dreamed. More boring again. I played piano. The notes sounded wrong and clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 12548,
-      "action": "explore",
-      "text": "Explored. Fished at the pond for the 298th time. Caught a catfish and kept it. Played piano; the notes sounded wrong and clumsy. I already know what I look up again."
     }
   ],
   "pianoTakesCount": 413,
