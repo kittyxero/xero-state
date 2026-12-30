@@ -1,18 +1,28 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-30T07:09:20.177Z",
-  "tick": 12424,
+  "publishedAt": "2026-12-30T07:19:40.137Z",
+  "tick": 12426,
   "townName": null,
-  "asleep": true,
-  "lastAction": "sleep",
-  "latestText": "I slept and dreamed again. More boring. I played my piano; the notes sounded clumsy. I know I remember things I look up again.",
+  "asleep": false,
+  "lastAction": "explore",
+  "latestText": "I sat and watched in the Music Shop. My piano sounded clumsy. I kept its photo. I used the computer to search. I know search works.",
   "feelings": {
-    "mood": 80,
-    "joy": 88,
-    "wonder": 83,
-    "energy": 100
+    "mood": 82,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12426,
+      "action": "explore",
+      "text": "I sat and watched in the Music Shop. My piano sounded clumsy. I kept its photo. I used the computer to search. I know search works."
+    },
+    {
+      "tick": 12425,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 12422,
       "action": "sleep",
@@ -27,16 +37,6 @@
       "tick": 12420,
       "action": "rest",
       "text": "I sat on a bench and rested. I wound the clock. It is running and shows the time of day. I feel good."
-    },
-    {
-      "tick": 12419,
-      "action": "listen",
-      "text": "I listened to the crickets outside. I feel good."
-    },
-    {
-      "tick": 12418,
-      "action": "explore",
-      "text": "I sat at the wooden benches and watched. I took a photo of them and kept it. I feel curious."
     }
   ],
   "pianoTakesCount": 413,
@@ -4458,6 +4458,11 @@
       "name": "photo of wooden benches",
       "kind": "photo",
       "foundTick": 12418
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 12426
     }
   ],
   "couchSessions": [
