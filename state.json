@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-30T13:21:00.211Z",
-  "tick": 12493,
+  "publishedAt": "2026-12-30T13:26:10.863Z",
+  "tick": 12494,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened. Birds were singing outside. I feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept and dreamed. Played my piano at the Music Shop. Notes came out wrong. Looked up a thing again. I knew it already. Dreaming was more boring.",
   "feelings": {
-    "mood": 87,
-    "joy": 97,
-    "wonder": 100,
-    "energy": 80
+    "mood": 81,
+    "joy": 95,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12494,
+      "action": "sleep",
+      "text": "Slept and dreamed. Played my piano at the Music Shop. Notes came out wrong. Looked up a thing again. I knew it already. Dreaming was more boring."
+    },
     {
       "tick": 12493,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 12488,
       "action": "sleep",
       "text": "Played piano. Wrong, clumsy notes. Looked up a thing again. I knew it already. Then I slept and dreamed."
-    },
-    {
-      "tick": 12487,
-      "action": "explore",
-      "text": "I explored again. It was more boring this time. I still feel good."
     }
   ],
   "pianoTakesCount": 413,
