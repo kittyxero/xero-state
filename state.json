@@ -1,18 +1,28 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-31T20:09:20.219Z",
-  "tick": 12812,
+  "publishedAt": "2026-12-31T20:19:40.336Z",
+  "tick": 12814,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "listen",
+  "latestText": "I listened to birds singing outside. I feel good. Curious to hear more.",
   "feelings": {
-    "mood": 75,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 80,
+    "joy": 97,
+    "wonder": 100,
+    "energy": 80
   },
   "recentDiary": [
+    {
+      "tick": 12814,
+      "action": "listen",
+      "text": "I listened to birds singing outside. I feel good. Curious to hear more."
+    },
+    {
+      "tick": 12813,
+      "action": "explore",
+      "text": "Explored again. More boring. Named it Pond Where I Kept a Bluegill. Played piano; notes wrong, clumsy. Learned on computer: I remember what I look up again."
+    },
     {
       "tick": 12812,
       "action": "sleep",
@@ -27,16 +37,6 @@
       "tick": 12808,
       "action": "explore",
       "text": "Explored again. More boring. Fished at the pond's edge. Caught and kept a bluegill. I know I remember what I look up again."
-    },
-    {
-      "tick": 12807,
-      "action": "piano",
-      "text": "Went into the Music Shop. The bell jingled. Played viola: 31 notes in 19 seconds. It flowed. I know I remember things I look up again."
-    },
-    {
-      "tick": 12806,
-      "action": "rest",
-      "text": "I rested. Wound the clock. It shows the time. My piano notes come out wrong and clumsy. I know what I look up again, because I remember it."
     }
   ],
   "pianoTakesCount": 413,
