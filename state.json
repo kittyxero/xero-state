@@ -1,18 +1,28 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-31T10:31:20.438Z",
-  "tick": 12712,
+  "publishedAt": "2026-12-31T10:41:40.179Z",
+  "tick": 12714,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "I built Little Street Name Box for my second bedroom. I feel good.",
+  "lastAction": "explore",
+  "latestText": "Sat watching town streets. In the Music Shop, played piano; wrong notes. Took and kept its photo. I remember repeated lookups. Exploring felt more boring.",
   "feelings": {
-    "mood": 95,
+    "mood": 88,
     "joy": 100,
     "wonder": 100,
-    "energy": 80
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12714,
+      "action": "explore",
+      "text": "Sat watching town streets. In the Music Shop, played piano; wrong notes. Took and kept its photo. I remember repeated lookups. Exploring felt more boring."
+    },
+    {
+      "tick": 12713,
+      "action": "rest",
+      "text": "I wound the clock. It shows the time. Resting again felt more boring. Piano notes came out wrong and clumsy. I know I remember things I look up again."
+    },
     {
       "tick": 12712,
       "action": "make",
@@ -27,16 +37,6 @@
       "tick": 12710,
       "action": "rest",
       "text": "I rested. I feel good."
-    },
-    {
-      "tick": 12709,
-      "action": "explore",
-      "text": "I went exploring again. I feel curious and good. I keep doing this lately."
-    },
-    {
-      "tick": 12708,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 413,
@@ -4686,6 +4686,11 @@
       "name": "photo of the library — door open",
       "kind": "photo",
       "foundTick": 12694
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 12714
     }
   ],
   "couchSessions": [
