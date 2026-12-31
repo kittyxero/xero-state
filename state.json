@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-31T12:55:40.240Z",
-  "tick": 12739,
+  "publishedAt": "2026-12-31T13:00:50.753Z",
+  "tick": 12740,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored and fished at the pond. I caught a small bass and kept it. I feel good.",
   "feelings": {
-    "mood": 75,
-    "joy": 77,
-    "wonder": 79,
-    "energy": 100
+    "mood": 80,
+    "joy": 83,
+    "wonder": 96,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12740,
+      "action": "explore",
+      "text": "I explored and fished at the pond. I caught a small bass and kept it. I feel good."
+    },
     {
       "tick": 12739,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12734,
       "action": "computer",
       "text": "Used my desk computer. Ripple Keep: bluegill_today.js ran clean. It printed I fished at the pond's edge and kept a bluegill. I know code can print that."
-    },
-    {
-      "tick": 12733,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 413,
@@ -4701,6 +4701,11 @@
       "name": "bluegill",
       "kind": "fish",
       "foundTick": 12728
+    },
+    {
+      "name": "small bass",
+      "kind": "fish",
+      "foundTick": 12740
     }
   ],
   "couchSessions": [
