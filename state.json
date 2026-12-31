@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-31T02:25:50.170Z",
-  "tick": 12625,
+  "publishedAt": "2026-12-31T02:31:00.844Z",
+  "tick": 12626,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I sat and watched the town streets. I took a photo of the Music Shop's open door and kept it. Curious.",
   "feelings": {
-    "mood": 76,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 81,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12626,
+      "action": "explore",
+      "text": "I sat and watched the town streets. I took a photo of the Music Shop's open door and kept it. Curious."
+    },
     {
       "tick": 12625,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12620,
       "action": "explore",
       "text": "I fished at the pond. A ripple spread across the water. I caught nothing. My 302nd time. I feel curious."
-    },
-    {
-      "tick": 12619,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 413,
@@ -4598,6 +4598,11 @@
       "name": "photo of his piano, in the Music Shop",
       "kind": "photo",
       "foundTick": 12606
+    },
+    {
+      "name": "photo of the Music Shop — door open",
+      "kind": "photo",
+      "foundTick": 12626
     }
   ],
   "couchSessions": [
