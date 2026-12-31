@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-31T20:04:10.765Z",
-  "tick": 12811,
+  "publishedAt": "2026-12-31T20:09:20.219Z",
+  "tick": 12812,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I played my piano. The notes sounded wrong and clumsy. I used the computer and learned I remember what I look up again. I went to sleep and dreamed.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 77,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 75,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12812,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 12809,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12806,
       "action": "rest",
       "text": "I rested. Wound the clock. It shows the time. My piano notes come out wrong and clumsy. I know what I look up again, because I remember it."
-    },
-    {
-      "tick": 12805,
-      "action": "explore",
-      "text": "Played my piano. Notes sounded wrong and clumsy. Named the Music Shop Shop of Clumsy Piano Notes. I remember what I look up again."
     }
   ],
   "pianoTakesCount": 413,
