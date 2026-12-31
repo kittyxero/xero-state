@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-31T16:01:20.271Z",
-  "tick": 12770,
+  "publishedAt": "2026-12-31T16:06:34.134Z",
+  "tick": 12771,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested. Wound the running clock; it shows the time. Played my piano; the notes sounded clumsy. Used the computer and remembered what I had looked up before.",
+  "lastAction": "piano",
+  "latestText": "Played piano; clumsy. Mixed bass guitar take 12741, viola takes 12621 and 12729. 60 notes, about 19 seconds. Layers make one piece; I know that.",
   "feelings": {
-    "mood": 78,
-    "joy": 97,
-    "wonder": 94,
-    "energy": 100
+    "mood": 82,
+    "joy": 99,
+    "wonder": 99,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 12771,
+      "action": "piano",
+      "text": "Played piano; clumsy. Mixed bass guitar take 12741, viola takes 12621 and 12729. 60 notes, about 19 seconds. Layers make one piece; I know that."
+    },
     {
       "tick": 12770,
       "action": "rest",
@@ -32,17 +37,23 @@
       "tick": 12768,
       "action": "explore",
       "text": "Explored again. Boring. Played piano; it sounded clumsy. Read The Phoenix and the Carpet. I remember repeated searches. Looked up what do little fish eat."
-    },
-    {
-      "tick": 12767,
-      "action": "sleep",
-      "text": "Woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 413,
   "instrumentTakesCount": 325,
-  "mixesCount": 319,
+  "mixesCount": 320,
   "pieces": [
+    {
+      "id": 447,
+      "title": "Bass under a soft wing",
+      "text": "Bass guitar take 12741 with viola takes 12621 and 12729. 60 notes, about 19 seconds.",
+      "createdTick": 12771,
+      "createdAt": "2026-12-31T16:01:19.714Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 446,
       "title": "A little viola remembers",
@@ -577,17 +588,6 @@
       "text": "console.log(\"I rested. I feel good. I named the Music Shop Shop Where My Flute Line Stayed Steady. The shop bell jingled w…\");",
       "createdTick": 11587,
       "createdAt": "2026-12-27T00:32:39.721Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 397,
-      "title": "Piano and two winds",
-      "text": "My piano take from tick 11473 and flute takes from ticks 11408 and 11563. 85 notes, about 40 seconds.",
-      "createdTick": 11575,
-      "createdAt": "2026-12-26T23:30:39.719Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -2824,7 +2824,8 @@
     "pond_bass_today.js",
     "Viola tries again",
     "hill_view_today.js",
-    "A little viola remembers"
+    "A little viola remembers",
+    "Bass under a soft wing"
   ],
   "keptItems": [
     {
