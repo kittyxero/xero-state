@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-31T10:46:50.864Z",
-  "tick": 12715,
+  "publishedAt": "2026-12-31T10:52:00.119Z",
+  "tick": 12716,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Used my computer again. Wrote and ran streets_and_photo_today.js; no errors. It said I played piano; the notes were clumsy. I remember repeated lookups. More boring this time.",
+  "lastAction": "rest",
+  "latestText": "Watched the lit screen on the couch. Resting again was more boring. Piano notes were wrong and clumsy. I remember repeated lookups.",
   "feelings": {
-    "mood": 85,
+    "mood": 81,
     "joy": 100,
-    "wonder": 100,
-    "energy": 78
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12716,
+      "action": "rest",
+      "text": "Watched the lit screen on the couch. Resting again was more boring. Piano notes were wrong and clumsy. I remember repeated lookups."
+    },
     {
       "tick": 12715,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 12712,
       "action": "make",
       "text": "I built Little Street Name Box for my second bedroom. I feel good."
-    },
-    {
-      "tick": 12711,
-      "action": "computer",
-      "text": "Used my computer. Worked on Street I Put in My Photo, wrote and ran exploring_again.js. I know it ran without errors."
     }
   ],
   "pianoTakesCount": 413,
@@ -4846,6 +4846,14 @@
       "zone": "living",
       "screen": "on",
       "sessionNumber": 19
+    },
+    {
+      "id": 20,
+      "tick": 12716,
+      "spot": "couch",
+      "zone": "living",
+      "screen": "on",
+      "sessionNumber": 20
     }
   ],
   "benchSits": [
