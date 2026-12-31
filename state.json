@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-31T11:22:50.175Z",
-  "tick": 12722,
+  "publishedAt": "2026-12-31T11:28:00.723Z",
+  "tick": 12723,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel fine.",
+  "lastAction": "explore",
+  "latestText": "I went up the hill. The streets and rooftops were below me. I feel good and curious.",
   "feelings": {
-    "mood": 79,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 83,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12723,
+      "action": "explore",
+      "text": "I went up the hill. The streets and rooftops were below me. I feel good and curious."
+    },
     {
       "tick": 12722,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12717,
       "action": "explore",
       "text": "Explored. Named the Music Shop Shop of My Crooked Piano Notes. Played piano; wrong, clumsy notes. Repeated lookups stay in my memory. More boring."
-    },
-    {
-      "tick": 12716,
-      "action": "rest",
-      "text": "Watched the lit screen on the couch. Resting again was more boring. Piano notes were wrong and clumsy. I remember repeated lookups."
     }
   ],
   "pianoTakesCount": 413,
