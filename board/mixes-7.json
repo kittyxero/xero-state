@@ -3,8 +3,8 @@
   "key": "mixes",
   "page": 7,
   "pages": 7,
-  "count": 37,
-  "total": 320,
+  "count": 38,
+  "total": 321,
   "entries": [
     {
       "id": 284,
@@ -15304,6 +15304,278 @@
         }
       ],
       "audio": "audio/mix-320.ogg"
+    },
+    {
+      "id": 321,
+      "tick": 12774,
+      "name": "Bass waits for viola",
+      "startedAtISO": "2026-12-31T16:27:09.860Z",
+      "durationMs": 21445,
+      "noteCount": 42,
+      "sourceCount": 3,
+      "source": "brain",
+      "recipe": [
+        {
+          "kind": "instrument",
+          "takeId": 325,
+          "offsetMs": 0,
+          "gain": 0.75
+        },
+        {
+          "kind": "instrument",
+          "takeId": 322,
+          "offsetMs": 1800,
+          "gain": 1
+        },
+        {
+          "kind": "instrument",
+          "takeId": 321,
+          "offsetMs": 4200,
+          "gain": 0.75
+        }
+      ],
+      "sources": [
+        {
+          "kind": "instrument",
+          "id": 325,
+          "tick": 12754,
+          "instrument": "bass guitar",
+          "playNumber": 6,
+          "outcome": "clumsy",
+          "noteCount": 6
+        },
+        {
+          "kind": "instrument",
+          "id": 322,
+          "tick": 12680,
+          "instrument": "viola",
+          "playNumber": 14,
+          "outcome": "clumsy",
+          "noteCount": 20
+        },
+        {
+          "kind": "instrument",
+          "id": 321,
+          "tick": 12663,
+          "instrument": "viola",
+          "playNumber": 13,
+          "outcome": "clumsy",
+          "noteCount": 16
+        }
+      ],
+      "notes": [
+        {
+          "n": 33,
+          "dtMs": 0,
+          "v": 75
+        },
+        {
+          "n": 36,
+          "dtMs": 1053,
+          "v": 75
+        },
+        {
+          "n": 63,
+          "dtMs": 1800,
+          "v": 100
+        },
+        {
+          "n": 36,
+          "dtMs": 1854,
+          "v": 75
+        },
+        {
+          "n": 63,
+          "dtMs": 2626,
+          "v": 100
+        },
+        {
+          "n": 39,
+          "dtMs": 2882,
+          "v": 75
+        },
+        {
+          "n": 59,
+          "dtMs": 3622,
+          "v": 100
+        },
+        {
+          "n": 44,
+          "dtMs": 3970,
+          "v": 75
+        },
+        {
+          "n": 61,
+          "dtMs": 4200,
+          "v": 75
+        },
+        {
+          "n": 59,
+          "dtMs": 4283,
+          "v": 100
+        },
+        {
+          "n": 49,
+          "dtMs": 4840,
+          "v": 75
+        },
+        {
+          "n": 59,
+          "dtMs": 5258,
+          "v": 75
+        },
+        {
+          "n": 55,
+          "dtMs": 5397,
+          "v": 100
+        },
+        {
+          "n": 59,
+          "dtMs": 6142,
+          "v": 75
+        },
+        {
+          "n": 57,
+          "dtMs": 6412,
+          "v": 100
+        },
+        {
+          "n": 58,
+          "dtMs": 7142,
+          "v": 75
+        },
+        {
+          "n": 53,
+          "dtMs": 7245,
+          "v": 100
+        },
+        {
+          "n": 57,
+          "dtMs": 8022,
+          "v": 75
+        },
+        {
+          "n": 58,
+          "dtMs": 8265,
+          "v": 100
+        },
+        {
+          "n": 60,
+          "dtMs": 9073,
+          "v": 75
+        },
+        {
+          "n": 57,
+          "dtMs": 9197,
+          "v": 100
+        },
+        {
+          "n": 58,
+          "dtMs": 10058,
+          "v": 75
+        },
+        {
+          "n": 59,
+          "dtMs": 10265,
+          "v": 100
+        },
+        {
+          "n": 57,
+          "dtMs": 11205,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 11316,
+          "v": 100
+        },
+        {
+          "n": 62,
+          "dtMs": 12218,
+          "v": 75
+        },
+        {
+          "n": 61,
+          "dtMs": 12381,
+          "v": 100
+        },
+        {
+          "n": 61,
+          "dtMs": 13123,
+          "v": 100
+        },
+        {
+          "n": 63,
+          "dtMs": 13258,
+          "v": 75
+        },
+        {
+          "n": 57,
+          "dtMs": 14163,
+          "v": 100
+        },
+        {
+          "n": 65,
+          "dtMs": 14365,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 15134,
+          "v": 100
+        },
+        {
+          "n": 70,
+          "dtMs": 15231,
+          "v": 75
+        },
+        {
+          "n": 71,
+          "dtMs": 16157,
+          "v": 75
+        },
+        {
+          "n": 59,
+          "dtMs": 16175,
+          "v": 100
+        },
+        {
+          "n": 70,
+          "dtMs": 17073,
+          "v": 75
+        },
+        {
+          "n": 58,
+          "dtMs": 17191,
+          "v": 100
+        },
+        {
+          "n": 75,
+          "dtMs": 18000,
+          "v": 75
+        },
+        {
+          "n": 60,
+          "dtMs": 18037,
+          "v": 100
+        },
+        {
+          "n": 60,
+          "dtMs": 18835,
+          "v": 100
+        },
+        {
+          "n": 79,
+          "dtMs": 18835,
+          "v": 75
+        },
+        {
+          "n": 58,
+          "dtMs": 19845,
+          "v": 100
+        }
+      ],
+      "audio": "audio/mix-321.ogg"
     }
   ]
 }
