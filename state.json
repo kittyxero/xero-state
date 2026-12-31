@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-31T13:26:40.376Z",
-  "tick": 12745,
+  "publishedAt": "2026-12-31T13:31:50.799Z",
+  "tick": 12746,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Watched streets. Took a photo of the Music Shop's open door. Kept it. Played piano. Wrong, clumsy notes. I remember things I look up again.",
   "feelings": {
-    "mood": 74,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 79,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12746,
+      "action": "explore",
+      "text": "Watched streets. Took a photo of the Music Shop's open door. Kept it. Played piano. Wrong, clumsy notes. I remember things I look up again."
+    },
     {
       "tick": 12745,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12740,
       "action": "explore",
       "text": "I explored and fished at the pond. I caught a small bass and kept it. I feel good."
-    },
-    {
-      "tick": 12739,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 413,
@@ -4706,6 +4706,11 @@
       "name": "small bass",
       "kind": "fish",
       "foundTick": 12740
+    },
+    {
+      "name": "photo of the Music Shop — door open",
+      "kind": "photo",
+      "foundTick": 12746
     }
   ],
   "couchSessions": [
