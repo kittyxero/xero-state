@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-31T00:01:20.141Z",
-  "tick": 12599,
+  "publishedAt": "2026-12-31T00:06:30.988Z",
+  "tick": 12600,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened. Birds are singing outside. I feel good.",
+  "lastAction": "explore",
+  "latestText": "Explored again; more boring. Caught and kept a sunfish. Played piano; notes sounded wrong and clumsy. Used the studio computer to look up flute tempo. I remember repeats.",
   "feelings": {
-    "mood": 90,
-    "joy": 99,
-    "wonder": 95,
-    "energy": 93
+    "mood": 87,
+    "joy": 100,
+    "wonder": 100,
+    "energy": 79
   },
   "recentDiary": [
+    {
+      "tick": 12600,
+      "action": "explore",
+      "text": "Explored again; more boring. Caught and kept a sunfish. Played piano; notes sounded wrong and clumsy. Used the studio computer to look up flute tempo. I remember repeats."
+    },
     {
       "tick": 12599,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 12596,
       "action": "piano",
       "text": "I went into the Music Shop. The bell jingled. I played 17 flute notes in about 16 seconds. They were wrong and clumsy. I kept trying. 185th time."
-    },
-    {
-      "tick": 12595,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 413,
@@ -4585,6 +4585,11 @@
       "name": "bluegill",
       "kind": "fish",
       "foundTick": 12584
+    },
+    {
+      "name": "sunfish",
+      "kind": "fish",
+      "foundTick": 12600
     }
   ],
   "couchSessions": [
