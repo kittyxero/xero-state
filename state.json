@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-31T12:04:03.493Z",
-  "tick": 12729,
+  "publishedAt": "2026-12-31T12:09:10.704Z",
+  "tick": 12730,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Went in; the bell jingled. Played 18 viola notes for 18 seconds. Wrong and clumsy. Kept trying. I know I remember things I look up again.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. Played piano; the notes were wrong and clumsy. I know I remember a thing when I look it up again.",
   "feelings": {
-    "mood": 92,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "mood": 93,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12730,
+      "action": "sleep",
+      "text": "I slept and dreamed. Played piano; the notes were wrong and clumsy. I know I remember a thing when I look it up again."
+    },
     {
       "tick": 12729,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 12726,
       "action": "make",
       "text": "Built Little Hill View Sketch Frame for my second bedroom. Played piano; notes sounded wrong and clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 12725,
-      "action": "computer",
-      "text": "I sat at my desk and ran hill_view_today.js. It printed that the streets and rooftops were below me. I know this. I feel good."
     }
   ],
   "pianoTakesCount": 413,
