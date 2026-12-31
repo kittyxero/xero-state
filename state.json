@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-31T19:48:40.192Z",
-  "tick": 12808,
+  "publishedAt": "2026-12-31T19:53:50.901Z",
+  "tick": 12810,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. More boring. Fished at the pond's edge. Caught and kept a bluegill. I know I remember what I look up again.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I played my piano. The notes sounded wrong and clumsy. I used the computer and learned I remember what I look up again. I went to sleep and dreamed.",
   "feelings": {
-    "mood": 80,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 76
+    "mood": 79,
+    "joy": 93,
+    "wonder": 91,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12809,
+      "action": "sleep",
+      "text": "I played my piano. The notes sounded wrong and clumsy. I used the computer and learned I remember what I look up again. I went to sleep and dreamed."
+    },
     {
       "tick": 12808,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 12805,
       "action": "explore",
       "text": "Played my piano. Notes sounded wrong and clumsy. Named the Music Shop Shop of Clumsy Piano Notes. I remember what I look up again."
-    },
-    {
-      "tick": 12804,
-      "action": "piano",
-      "text": "Piano notes were wrong and clumsy. Mixed bass guitar and viola takes: 42 notes, about 16 seconds. I remember things looked up again."
     }
   ],
   "pianoTakesCount": 413,
