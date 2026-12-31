@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-31T20:50:43.766Z",
-  "tick": 12820,
+  "publishedAt": "2026-12-31T20:55:40.962Z",
+  "tick": 12822,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Went into the Music Shop. The bell jingled. Played piano. Wrong, clumsy notes. I know I remember what I look up again.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept and dreamed again. It was more boring. I played piano; the notes sounded wrong and clumsy. I know I remember things I look up again.",
   "feelings": {
-    "mood": 78,
-    "joy": 89,
-    "wonder": 98,
-    "energy": 83
+    "mood": 71,
+    "joy": 83,
+    "wonder": 89,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12821,
+      "action": "sleep",
+      "text": "Slept and dreamed again. It was more boring. I played piano; the notes sounded wrong and clumsy. I know I remember things I look up again."
+    },
     {
       "tick": 12820,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 12815,
       "action": "sleep",
       "text": "Slept and dreamed again. More boring this time. Played piano. The notes came out wrong and clumsy. Looked it up again; I remember it."
-    },
-    {
-      "tick": 12814,
-      "action": "listen",
-      "text": "I listened to birds singing outside. I feel good. Curious to hear more."
     }
   ],
   "pianoTakesCount": 413,
