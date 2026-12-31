@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-31T16:58:10.788Z",
-  "tick": 12779,
+  "publishedAt": "2026-12-31T17:03:20.365Z",
+  "tick": 12780,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Pond fishing, 311th time. Caught and kept a catfish. Played piano; notes sounded wrong. I know I remember repeated searches. Exploring again felt more boring.",
   "feelings": {
-    "mood": 75,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 73,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12780,
+      "action": "explore",
+      "text": "Pond fishing, 311th time. Caught and kept a catfish. Played piano; notes sounded wrong. I know I remember repeated searches. Exploring again felt more boring."
+    },
     {
       "tick": 12779,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12774,
       "action": "piano",
       "text": "Played piano; wrong, clumsy again. Layered bass 12754, viola 12680 and 12663: 42 notes, about 21 seconds. I remember repeated computer searches."
-    },
-    {
-      "tick": 12773,
-      "action": "rest",
-      "text": "Bench rest again. More boring. Wound the clock; it runs and shows the time. Played piano; clumsy. I remember repeated computer searches."
     }
   ],
   "pianoTakesCount": 413,
@@ -4723,6 +4723,11 @@
       "name": "catfish",
       "kind": "fish",
       "foundTick": 12768
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 12780
     }
   ],
   "couchSessions": [
