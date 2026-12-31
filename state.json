@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-31T18:46:43.320Z",
-  "tick": 12798,
+  "publishedAt": "2026-12-31T18:51:50.782Z",
+  "tick": 12799,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Went in. The bell jingled. Played 26 viola notes for 16 seconds. They came smoothly, phrase after phrase. I know I remember things I look up again.",
+  "lastAction": "computer",
+  "latestText": "Used my computer. Wrote and ran latest_viola_memory.js. It said I played 26 viola notes smoothly. I know I remember things I look up again.",
   "feelings": {
-    "mood": 78,
+    "mood": 81,
     "joy": 100,
-    "wonder": 93,
-    "energy": 91
+    "wonder": 100,
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 12799,
+      "action": "computer",
+      "text": "Used my computer. Wrote and ran latest_viola_memory.js. It said I played 26 viola notes smoothly. I know I remember things I look up again."
+    },
     {
       "tick": 12798,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 12793,
       "action": "explore",
       "text": "I named the Music Shop Shop Where My Piano Notes Went Crooked. Played Pond Ripple Game; its screen changed. Played piano. The notes were clumsy. I know I remember things I look up again."
-    },
-    {
-      "tick": 12792,
-      "action": "make",
-      "text": "I built Little Bird Song Board for my bedroom."
     }
   ],
   "pianoTakesCount": 413,
@@ -615,6 +615,7 @@
         "latest_flute_try.js",
         "latest_steady_flute.js",
         "latest_try.js",
+        "latest_viola_memory.js",
         "latest_violin.js",
         "little_key_map.js",
         "music_today.js",
@@ -640,14 +641,14 @@
         "violin_today.js",
         "violin_try.js"
       ],
-      "sessions": 257,
+      "sessions": 258,
       "status": "open",
       "createdTick": 5365,
-      "updatedTick": 12703,
+      "updatedTick": 12799,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 12703,
-        "entryFile": "dream_piano_today.js",
+        "tick": 12799,
+        "entryFile": "latest_viola_memory.js",
         "ok": true,
         "timedOut": false,
         "firstError": null
