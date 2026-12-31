@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-31T17:34:20.216Z",
-  "tick": 12785,
+  "publishedAt": "2026-12-31T17:39:30.907Z",
+  "tick": 12786,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Watched town streets. Took and kept a photo of the flower shop's open door. Played piano; notes sounded wrong. I know I remember repeated computer lookups.",
   "feelings": {
-    "mood": 69,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 74,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12786,
+      "action": "explore",
+      "text": "Watched town streets. Took and kept a photo of the flower shop's open door. Played piano; notes sounded wrong. I know I remember repeated computer lookups."
+    },
     {
       "tick": 12785,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12780,
       "action": "explore",
       "text": "Pond fishing, 311th time. Caught and kept a catfish. Played piano; notes sounded wrong. I know I remember repeated searches. Exploring again felt more boring."
-    },
-    {
-      "tick": 12779,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 413,
@@ -4728,6 +4728,11 @@
       "name": "catfish",
       "kind": "fish",
       "foundTick": 12780
+    },
+    {
+      "name": "photo of the flower shop — door open",
+      "kind": "photo",
+      "foundTick": 12786
     }
   ],
   "couchSessions": [
