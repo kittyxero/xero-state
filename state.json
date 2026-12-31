@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-31T03:22:34.738Z",
-  "tick": 12635,
+  "publishedAt": "2026-12-31T03:32:50.837Z",
+  "tick": 12636,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened to the crickets outside. I feel good. I want to keep listening.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played my piano. The notes sounded clumsy. I know I remember what I look up again.",
   "feelings": {
-    "mood": 78,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 83
+    "mood": 80,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12636,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played my piano. The notes sounded clumsy. I know I remember what I look up again."
+    },
     {
       "tick": 12635,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 12632,
       "action": "explore",
       "text": "Explored again. More boring this time. Fished at the pond. Caught and kept a small bass. My piano notes come out clumsy. I know I remember things I look up."
-    },
-    {
-      "tick": 12631,
-      "action": "piano",
-      "text": "Went into the Music Shop. Bell jingled. Played 24 viola notes in 17 seconds. One line was clean and steady. Kept playing it. More boring again. I remember things I look up."
     }
   ],
   "pianoTakesCount": 413,
