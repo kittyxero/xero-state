@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-31T19:38:23.502Z",
-  "tick": 12807,
+  "publishedAt": "2026-12-31T19:48:40.192Z",
+  "tick": 12808,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Went into the Music Shop. The bell jingled. Played viola: 31 notes in 19 seconds. It flowed. I know I remember things I look up again.",
+  "lastAction": "explore",
+  "latestText": "Explored again. More boring. Fished at the pond's edge. Caught and kept a bluegill. I know I remember what I look up again.",
   "feelings": {
-    "mood": 82,
+    "mood": 80,
     "joy": 100,
     "wonder": 100,
-    "energy": 90
+    "energy": 76
   },
   "recentDiary": [
+    {
+      "tick": 12808,
+      "action": "explore",
+      "text": "Explored again. More boring. Fished at the pond's edge. Caught and kept a bluegill. I know I remember what I look up again."
+    },
     {
       "tick": 12807,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 12804,
       "action": "piano",
       "text": "Piano notes were wrong and clumsy. Mixed bass guitar and viola takes: 42 notes, about 16 seconds. I remember things looked up again."
-    },
-    {
-      "tick": 12803,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 413,
@@ -4735,6 +4735,11 @@
       "name": "photo of the flower shop — door open",
       "kind": "photo",
       "foundTick": 12786
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 12808
     }
   ],
   "couchSessions": [
