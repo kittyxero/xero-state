@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-31T14:49:20.198Z",
-  "tick": 12759,
+  "publishedAt": "2026-12-31T14:54:30.683Z",
+  "tick": 12760,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Explored. More boring. Fished at pond; caught and kept a bluegill. Played piano; notes sounded clumsy. I know I remember what I look up again.",
   "feelings": {
-    "mood": 72,
-    "joy": 77,
-    "wonder": 80,
-    "energy": 100
+    "mood": 69,
+    "joy": 83,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12760,
+      "action": "explore",
+      "text": "Explored. More boring. Fished at pond; caught and kept a bluegill. Played piano; notes sounded clumsy. I know I remember what I look up again."
+    },
     {
       "tick": 12759,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12754,
       "action": "piano",
       "text": "Bell jingled. I played six bass guitar notes in six seconds. Wrong and clumsy. Kept trying. I know I remember things I look up again."
-    },
-    {
-      "tick": 12753,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 413,
@@ -4711,6 +4711,11 @@
       "name": "photo of the Music Shop — door open",
       "kind": "photo",
       "foundTick": 12746
+    },
+    {
+      "name": "bluegill",
+      "kind": "fish",
+      "foundTick": 12760
     }
   ],
   "couchSessions": [
