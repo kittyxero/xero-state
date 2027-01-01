@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-01T12:14:10.696Z",
-  "tick": 12962,
+  "publishedAt": "2027-01-01T12:19:20.198Z",
+  "tick": 12963,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I slept and dreamed. I feel good. I know my piano notes can come out wrong and clumsy. Looking things up again helps me remember.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 84,
-    "joy": 88,
-    "wonder": 85,
+    "mood": 81,
+    "joy": 83,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12963,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 12960,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12957,
       "action": "piano",
       "text": "Went into the Music Shop. The bell jingled. Played 19 viola notes for about 13 seconds. One line came out clean and steady. I kept playing it."
-    },
-    {
-      "tick": 12956,
-      "action": "rest",
-      "text": "Rested. Wound the clock; it runs and shows the time. Played my piano; the notes came out wrong. Looked up a thing again; I knew it already."
     }
   ],
   "pianoTakesCount": 413,
