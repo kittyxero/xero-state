@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-01T03:27:51.029Z",
-  "tick": 12891,
+  "publishedAt": "2027-01-01T03:33:00.152Z",
+  "tick": 12892,
   "townName": null,
-  "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Used my computer. Ran bench_and_piano.js. I know I remember things I look up again. It printed that I played piano. The notes were wrong and clumsy.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. Piano notes come out wrong and clumsy. I know I remember things I look up again. I feel fine.",
   "feelings": {
-    "mood": 89,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 79
+    "mood": 91,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12892,
+      "action": "sleep",
+      "text": "I slept and dreamed. Piano notes come out wrong and clumsy. I know I remember things I look up again. I feel fine."
+    },
     {
       "tick": 12891,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 12888,
       "action": "make",
       "text": "Played piano. Notes sounded wrong and clumsy. Looked it up again. I knew it already. Built Little Mix Note Pocket for my second bedroom."
-    },
-    {
-      "tick": 12887,
-      "action": "piano",
-      "text": "Bell jingled. I played piano. Notes were wrong and clumsy. I mixed one bass take and two viola takes. I know mixes make one piece."
     }
   ],
   "pianoTakesCount": 413,
