@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-01T18:46:30.779Z",
-  "tick": 13031,
+  "publishedAt": "2027-01-01T18:51:40.278Z",
+  "tick": 13032,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I explored and fished at the pond. Caught a catfish and kept it. That was my 319th time fishing. I feel good.",
   "feelings": {
-    "mood": 66,
-    "joy": 83,
-    "wonder": 75,
-    "energy": 100
+    "mood": 71,
+    "joy": 89,
+    "wonder": 92,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 13032,
+      "action": "explore",
+      "text": "I explored and fished at the pond. Caught a catfish and kept it. That was my 319th time fishing. I feel good."
+    },
     {
       "tick": 13031,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 13026,
       "action": "piano",
       "text": "Bell jingled. 24th viola try: 29 notes in 17 seconds. It flowed. Worse this time. I know I remember things I look up again on the computer."
-    },
-    {
-      "tick": 13025,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 413,
@@ -4879,6 +4879,11 @@
       "name": "catfish",
       "kind": "fish",
       "foundTick": 13020
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 13032
     }
   ],
   "couchSessions": [
