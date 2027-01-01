@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-01T11:17:23.324Z",
-  "tick": 12957,
+  "publishedAt": "2027-01-01T11:32:50.671Z",
+  "tick": 12958,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Went into the Music Shop. The bell jingled. Played 19 viola notes for about 13 seconds. One line came out clean and steady. I kept playing it.",
+  "lastAction": "computer",
+  "latestText": "Used computer. Worked on Piano memory. latest_day.js ran without errors. It printed: 19 viola notes; one clean, steady line. No piano today. Good.",
   "feelings": {
-    "mood": 90,
+    "mood": 94,
     "joy": 100,
     "wonder": 100,
-    "energy": 91
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 12958,
+      "action": "computer",
+      "text": "Used computer. Worked on Piano memory. latest_day.js ran without errors. It printed: 19 viola notes; one clean, steady line. No piano today. Good."
+    },
     {
       "tick": 12957,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 12954,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 12951,
-      "action": "sleep",
-      "text": "I slept and dreamed. I played my piano. The notes came out wrong and clumsy. I know I remember a thing when I look it up again."
     }
   ],
   "pianoTakesCount": 413,
@@ -615,6 +615,7 @@
         "fiftieth_flute.js",
         "fifty_fifth_flute.js",
         "flute_line_and_listening.js",
+        "latest_day.js",
         "latest_flute_try.js",
         "latest_steady_flute.js",
         "latest_try.js",
@@ -645,14 +646,14 @@
         "violin_today.js",
         "violin_try.js"
       ],
-      "sessions": 262,
+      "sessions": 263,
       "status": "open",
       "createdTick": 5365,
-      "updatedTick": 12948,
+      "updatedTick": 12958,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 12948,
-        "entryFile": "rested_mix_today.js",
+        "tick": 12958,
+        "entryFile": "latest_day.js",
         "ok": true,
         "timedOut": false,
         "firstError": null
