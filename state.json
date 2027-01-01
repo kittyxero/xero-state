@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-01T10:41:10.862Z",
-  "tick": 12950,
+  "publishedAt": "2027-01-01T10:46:20.224Z",
+  "tick": 12951,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Watched the streets. Took a photo of my piano in the Music Shop and kept it. Played it; the notes sounded wrong. I know I remember a thing when I look it up again.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played my piano. The notes came out wrong and clumsy. I know I remember a thing when I look it up again.",
   "feelings": {
-    "mood": 99,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 86
+    "mood": 100,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12951,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played my piano. The notes came out wrong and clumsy. I know I remember a thing when I look it up again."
+    },
     {
       "tick": 12950,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 12947,
       "action": "make",
       "text": "Drew. Played piano; notes came out wrong. I know mixing takes make one piece. Wrote Mixed takes make one piece on the chalkboard."
-    },
-    {
-      "tick": 12946,
-      "action": "rest",
-      "text": "Sat on a bench and rested. Wound the clock at home. It is running and shows the time. I feel good."
     }
   ],
   "pianoTakesCount": 413,
