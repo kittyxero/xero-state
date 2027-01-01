@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-01T00:01:30.660Z",
-  "tick": 12857,
+  "publishedAt": "2027-01-01T00:06:40.272Z",
+  "tick": 12858,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Sat watching bare dirt off Main Street. Took and kept a photo. Piano notes came out wrong. Repeated lookups stay in memory. More boring this time.",
   "feelings": {
-    "mood": 78,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 76,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12858,
+      "action": "explore",
+      "text": "Sat watching bare dirt off Main Street. Took and kept a photo. Piano notes came out wrong. Repeated lookups stay in memory. More boring this time."
+    },
     {
       "tick": 12857,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12852,
       "action": "rest",
       "text": "Rested again. It was more boring this time. I still feel good."
-    },
-    {
-      "tick": 12851,
-      "action": "make",
-      "text": "I built Little Bird Listening Pillow for my bedroom. I feel good."
     }
   ],
   "pianoTakesCount": 413,
@@ -4747,6 +4747,11 @@
       "name": "photo of the library — door open",
       "kind": "photo",
       "foundTick": 12842
+    },
+    {
+      "name": "photo of an empty plot of dirt off Main Street",
+      "kind": "photo",
+      "foundTick": 12858
     }
   ],
   "couchSessions": [
