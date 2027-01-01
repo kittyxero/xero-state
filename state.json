@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-01T13:00:40.174Z",
-  "tick": 12970,
+  "publishedAt": "2027-01-01T13:05:50.878Z",
+  "tick": 12971,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Went exploring. Passed Cross Street again. I was curious. Feel good.",
   "feelings": {
-    "mood": 75,
-    "joy": 83,
-    "wonder": 77,
-    "energy": 100
+    "mood": 79,
+    "joy": 89,
+    "wonder": 96,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12971,
+      "action": "explore",
+      "text": "Went exploring. Passed Cross Street again. I was curious. Feel good."
+    },
     {
       "tick": 12970,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12965,
       "action": "rest",
       "text": "Rested on a bench. Wound the clock. I feel good. Looking things up again helps me remember. Piano notes can come out wrong and clumsy."
-    },
-    {
-      "tick": 12964,
-      "action": "explore",
-      "text": "I fished at the pond again. I caught a bluegill and kept it. It was more boring this time. I feel a little worse."
     }
   ],
   "pianoTakesCount": 413,
