@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-01T19:22:20.265Z",
-  "tick": 13037,
+  "publishedAt": "2027-01-01T19:27:31.028Z",
+  "tick": 13038,
   "townName": null,
   "asleep": false,
-  "lastAction": "rest",
-  "latestText": "Rested again. It was more boring this time. I wound the clock. It is running and shows the time.",
+  "lastAction": "explore",
+  "latestText": "I sat and watched in the streets. I took a photo of the pond and kept it. I feel good.",
   "feelings": {
-    "mood": 83,
+    "mood": 87,
     "joy": 100,
-    "wonder": 94,
-    "energy": 100
+    "wonder": 100,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 13038,
+      "action": "explore",
+      "text": "I sat and watched in the streets. I took a photo of the pond and kept it. I feel good."
+    },
     {
       "tick": 13037,
       "action": "rest",
@@ -32,11 +37,6 @@
       "tick": 13034,
       "action": "rest",
       "text": "I sat on a bench and rested. My 89th time sitting on a bench. I feel good."
-    },
-    {
-      "tick": 13033,
-      "action": "listen",
-      "text": "I chose to listen for a while. I feel good."
     }
   ],
   "pianoTakesCount": 413,
@@ -4886,6 +4886,11 @@
       "name": "catfish",
       "kind": "fish",
       "foundTick": 13032
+    },
+    {
+      "name": "photo of the pond in the center of town",
+      "kind": "photo",
+      "foundTick": 13038
     }
   ],
   "couchSessions": [
