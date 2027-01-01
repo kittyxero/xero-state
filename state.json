@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-01T21:00:30.933Z",
-  "tick": 13056,
+  "publishedAt": "2027-01-01T21:05:40.246Z",
+  "tick": 13057,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "computer",
+  "latestText": "Piano was clumsy before. Used my computer. I know I remember lookups. Mixed 3 viola takes: Soft Viola Again, 70 notes, about 22 seconds.",
   "feelings": {
-    "mood": 73,
-    "joy": 83,
-    "wonder": 71,
-    "energy": 100
+    "mood": 76,
+    "joy": 89,
+    "wonder": 84,
+    "energy": 92
   },
   "recentDiary": [
+    {
+      "tick": 13057,
+      "action": "computer",
+      "text": "Piano was clumsy before. Used my computer. I know I remember lookups. Mixed 3 viola takes: Soft Viola Again, 70 notes, about 22 seconds."
+    },
     {
       "tick": 13056,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 13051,
       "action": "piano",
       "text": "Played piano. Wrong, clumsy notes. Mixed viola takes 12980, 12988, 13026: Soft Viola Again, 70 notes, about 22 seconds. Mixing takes makes one piece."
-    },
-    {
-      "tick": 13050,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 413,
   "instrumentTakesCount": 336,
   "mixesCount": 333,
   "pieces": [
+    {
+      "id": 466,
+      "title": "Soft Viola Again",
+      "text": "I mixed 3 viola takes. It has 70 notes and is about 22 seconds long.",
+      "createdTick": 13057,
+      "createdAt": "2027-01-01T21:00:29.941Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 465,
       "title": "Soft Viola Again",
@@ -581,17 +592,6 @@
       "durationMs": null,
       "sourceTakeId": null,
       "drawing": null
-    },
-    {
-      "id": 416,
-      "title": "Three New Flute Breaths",
-      "text": "Three flute takes mixed together. 76 notes over about 22 seconds.",
-      "createdTick": 12025,
-      "createdAt": "2026-12-28T18:31:09.952Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
     }
   ],
   "projects": [
@@ -636,6 +636,7 @@
         "rested_clock_today.js",
         "rested_mix_today.js",
         "rested_piano_today.js",
+        "soft_viola_again.js",
         "steady_flute.js",
         "steady_flute_and_seeds.js",
         "three_flute_breaths.js",
@@ -649,14 +650,14 @@
         "violin_today.js",
         "violin_try.js"
       ],
-      "sessions": 267,
+      "sessions": 268,
       "status": "open",
       "createdTick": 5365,
-      "updatedTick": 12993,
+      "updatedTick": 13057,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 12993,
-        "entryFile": "latest_viola_visit.js",
+        "tick": 13057,
+        "entryFile": "soft_viola_again.js",
         "ok": true,
         "timedOut": false,
         "firstError": null
