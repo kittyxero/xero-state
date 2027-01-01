@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-01T22:59:20.210Z",
-  "tick": 13077,
+  "publishedAt": "2027-01-01T23:09:40.313Z",
+  "tick": 13078,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Sat in the chair and used my computer. I know looking things up again helps me remember. I feel good.",
+  "lastAction": "explore",
+  "latestText": "I explored. Sat in the empty dirt plot at the edge of town and watched. Took a photo of it and kept it. I feel good.",
   "feelings": {
-    "mood": 81,
-    "joy": 89,
-    "wonder": 93,
-    "energy": 92
+    "mood": 85,
+    "joy": 95,
+    "wonder": 100,
+    "energy": 78
   },
   "recentDiary": [
+    {
+      "tick": 13078,
+      "action": "explore",
+      "text": "I explored. Sat in the empty dirt plot at the edge of town and watched. Took a photo of it and kept it. I feel good."
+    },
     {
       "tick": 13077,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 13073,
       "action": "sleep",
       "text": "I slept and dreamed. I have played my piano. Its notes come out wrong and clumsy. I know looking up a thing again helps me remember it."
-    },
-    {
-      "tick": 13072,
-      "action": "explore",
-      "text": "Explored again. Read Chats on Violins. Looked up making 21 viola notes into a song. I know searches stay in my memory. More boring."
     }
   ],
   "pianoTakesCount": 413,
@@ -4910,6 +4910,11 @@
       "name": "sunfish",
       "kind": "fish",
       "foundTick": 13072
+    },
+    {
+      "name": "photo of an empty plot of dirt at the edge of town",
+      "kind": "photo",
+      "foundTick": 13078
     }
   ],
   "couchSessions": [
