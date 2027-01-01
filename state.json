@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-01T03:17:30.456Z",
-  "tick": 12889,
+  "publishedAt": "2027-01-01T03:22:40.170Z",
+  "tick": 12890,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I played piano. The notes were wrong and clumsy. I named the Music Shop Bell Shop of Clumsy Piano Notes. I know I remember things I look up again.",
+  "lastAction": "rest",
+  "latestText": "Sat on a bench and rested. I feel fine. Piano notes come out wrong and clumsy. I remember what I look up again.",
   "feelings": {
-    "mood": 83,
+    "mood": 86,
     "joy": 100,
-    "wonder": 100,
-    "energy": 65
+    "wonder": 94,
+    "energy": 87
   },
   "recentDiary": [
+    {
+      "tick": 12890,
+      "action": "rest",
+      "text": "Sat on a bench and rested. I feel fine. Piano notes come out wrong and clumsy. I remember what I look up again."
+    },
     {
       "tick": 12889,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 12886,
       "action": "sleep",
       "text": "I woke up. I feel rested."
-    },
-    {
-      "tick": 12883,
-      "action": "sleep",
-      "text": "I slept and dreamed again. It was more boring. My piano notes come out wrong and clumsy. I remember a thing when I look it up again."
     }
   ],
   "pianoTakesCount": 413,
@@ -5346,6 +5346,11 @@
       "id": 84,
       "tick": 12773,
       "sitNumber": 84
+    },
+    {
+      "id": 85,
+      "tick": 12890,
+      "sitNumber": 85
     }
   ],
   "chalkboard": {
