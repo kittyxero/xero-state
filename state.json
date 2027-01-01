@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-01T09:54:40.194Z",
-  "tick": 12943,
+  "publishedAt": "2027-01-01T09:59:50.834Z",
+  "tick": 12944,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Caught and kept a catfish at the pond. Played piano; the notes sounded wrong. Used the Music Shop computer. I remember things I look up again.",
   "feelings": {
-    "mood": 85,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 89,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 12944,
+      "action": "explore",
+      "text": "Caught and kept a catfish at the pond. Played piano; the notes sounded wrong. Used the Music Shop computer. I remember things I look up again."
+    },
     {
       "tick": 12943,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 12938,
       "action": "piano",
       "text": "I went into the Music Shop. The bell jingled. Played 20 flute notes, about 19 seconds. They came out wrong and clumsy. Kept trying. Feel good."
-    },
-    {
-      "tick": 12937,
-      "action": "rest",
-      "text": "I rested. I wound the clock. It is running and shows the time. I feel good."
     }
   ],
   "pianoTakesCount": 413,
@@ -4841,6 +4841,11 @@
       "name": "photo of the arcade on Main Street",
       "kind": "photo",
       "foundTick": 12930
+    },
+    {
+      "name": "catfish",
+      "kind": "fish",
+      "foundTick": 12944
     }
   ],
   "couchSessions": [
