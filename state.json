@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-01T11:07:00.585Z",
-  "tick": 12955,
+  "publishedAt": "2027-01-01T11:12:10.703Z",
+  "tick": 12956,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I explored again. It was more boring this time. I feel okay now.",
+  "lastAction": "rest",
+  "latestText": "Rested. Wound the clock; it runs and shows the time. Played my piano; the notes came out wrong. Looked up a thing again; I knew it already.",
   "feelings": {
-    "mood": 84,
+    "mood": 87,
     "joy": 89,
-    "wonder": 99,
-    "energy": 86
+    "wonder": 93,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 12956,
+      "action": "rest",
+      "text": "Rested. Wound the clock; it runs and shows the time. Played my piano; the notes came out wrong. Looked up a thing again; I knew it already."
+    },
     {
       "tick": 12955,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 12950,
       "action": "explore",
       "text": "Watched the streets. Took a photo of my piano in the Music Shop and kept it. Played it; the notes sounded wrong. I know I remember a thing when I look it up again."
-    },
-    {
-      "tick": 12949,
-      "action": "rest",
-      "text": "Rested again. It was more boring this time. I feel good now."
     }
   ],
   "pianoTakesCount": 413,
