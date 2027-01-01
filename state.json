@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-01T16:06:20.229Z",
-  "tick": 13000,
+  "publishedAt": "2027-01-01T16:11:30.787Z",
+  "tick": 13001,
   "townName": null,
   "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened. Birds were singing outside. I feel good.",
+  "lastAction": "rest",
+  "latestText": "I rested. I wound the clock while it was running. It still shows the time. I feel good.",
   "feelings": {
-    "mood": 80,
+    "mood": 83,
     "joy": 97,
-    "wonder": 100,
-    "energy": 80
+    "wonder": 94,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 13001,
+      "action": "rest",
+      "text": "I rested. I wound the clock while it was running. It still shows the time. I feel good."
+    },
     {
       "tick": 13000,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 12995,
       "action": "sleep",
       "text": "Slept and dreamed. Played piano; the notes were clumsy. Learned on the computer that I remember things I look up again."
-    },
-    {
-      "tick": 12994,
-      "action": "explore",
-      "text": "Explored again. More boring. Sat and watched on North Lane. Photographed the flower shop's open door and kept the photo. Played piano. Notes came out clumsy. I know I remember things I look up again."
     }
   ],
   "pianoTakesCount": 413,
