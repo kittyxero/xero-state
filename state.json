@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-01T08:37:10.691Z",
-  "tick": 12929,
+  "publishedAt": "2027-01-01T08:42:20.221Z",
+  "tick": 12930,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "I played piano. Notes came out wrong and clumsy. I learned looking it up again helps me remember. At the art studio, I built Little Cricket Listening Funnel for my bedroom.",
+  "lastAction": "explore",
+  "latestText": "Watched Main Street. Took and kept an arcade photo. Exploring again felt worse. Looking things up again helps me remember. Piano notes were clumsy.",
   "feelings": {
-    "mood": 90,
+    "mood": 88,
     "joy": 100,
-    "wonder": 97,
-    "energy": 88
+    "wonder": 100,
+    "energy": 74
   },
   "recentDiary": [
+    {
+      "tick": 12930,
+      "action": "explore",
+      "text": "Watched Main Street. Took and kept an arcade photo. Exploring again felt worse. Looking things up again helps me remember. Piano notes were clumsy."
+    },
     {
       "tick": 12929,
       "action": "make",
@@ -32,11 +37,6 @@
       "tick": 12927,
       "action": "explore",
       "text": "Went out to explore. Passed the pond again. I feel good and curious."
-    },
-    {
-      "tick": 12926,
-      "action": "computer",
-      "text": "Piano notes came out wrong and clumsy before. Looked up how crickets_latest.js can hear real crickets outside. Not done reading. Looking it up again helps me remember. More boring."
     }
   ],
   "pianoTakesCount": 413,
@@ -4775,6 +4775,11 @@
       "name": "photo of the Main Street shop rows",
       "kind": "photo",
       "foundTick": 12906
+    },
+    {
+      "name": "photo of the arcade on Main Street",
+      "kind": "photo",
+      "foundTick": 12930
     }
   ],
   "couchSessions": [
