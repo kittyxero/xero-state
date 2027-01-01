@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-01T21:05:40.246Z",
-  "tick": 13057,
+  "publishedAt": "2027-01-01T21:16:00.226Z",
+  "tick": 13058,
   "townName": null,
   "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Piano was clumsy before. Used my computer. I know I remember lookups. Mixed 3 viola takes: Soft Viola Again, 70 notes, about 22 seconds.",
+  "lastAction": "explore",
+  "latestText": "Sat watching town streets. At Music Shop, played piano; notes were clumsy. Took its photo and kept it. I know I remember lookups.",
   "feelings": {
-    "mood": 76,
-    "joy": 89,
-    "wonder": 84,
-    "energy": 92
+    "mood": 81,
+    "joy": 95,
+    "wonder": 100,
+    "energy": 78
   },
   "recentDiary": [
+    {
+      "tick": 13058,
+      "action": "explore",
+      "text": "Sat watching town streets. At Music Shop, played piano; notes were clumsy. Took its photo and kept it. I know I remember lookups."
+    },
     {
       "tick": 13057,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 13052,
       "action": "make",
       "text": "I built Little Take Mix Board for my second bedroom. Played piano; wrong, clumsy notes. I know I remember things looked up again."
-    },
-    {
-      "tick": 13051,
-      "action": "piano",
-      "text": "Played piano. Wrong, clumsy notes. Mixed viola takes 12980, 12988, 13026: Soft Viola Again, 70 notes, about 22 seconds. Mixing takes makes one piece."
     }
   ],
   "pianoTakesCount": 413,
@@ -4894,6 +4894,11 @@
       "name": "photo of the pond in the center of town",
       "kind": "photo",
       "foundTick": 13038
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 13058
     }
   ],
   "couchSessions": [
