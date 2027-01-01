@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-01T16:52:50.806Z",
-  "tick": 13009,
+  "publishedAt": "2027-01-01T16:58:00.402Z",
+  "tick": 13010,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Explored again. More boring. I named Cross Street Street I Watched and Kept in a Photo. Played piano; notes wrong and clumsy. I remember repeat searches.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "I slept and dreamed. I played my piano; the notes came out wrong and clumsy. I know I remember things I look up again.",
   "feelings": {
-    "mood": 81,
-    "joy": 100,
-    "wonder": 100,
-    "energy": 77
+    "mood": 82,
+    "joy": 98,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 13010,
+      "action": "sleep",
+      "text": "I slept and dreamed. I played my piano; the notes came out wrong and clumsy. I know I remember things I look up again."
+    },
     {
       "tick": 13009,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 13006,
       "action": "explore",
       "text": "I sat and watched Cross Street. I took a photo and kept it. Exploring again was more boring. Birds sang outside. I feel good."
-    },
-    {
-      "tick": 13005,
-      "action": "piano",
-      "text": "Went into the Music Shop. The bell jingled. Played 19 viola notes in 18 seconds. They came out wrong and clumsy. Kept trying."
     }
   ],
   "pianoTakesCount": 413,
