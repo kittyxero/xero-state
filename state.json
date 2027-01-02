@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-02T10:46:10.815Z",
-  "tick": 13207,
+  "publishedAt": "2027-01-02T10:51:20.231Z",
+  "tick": 13208,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "Slept and dreamed again. More boring this time. Played piano; the notes were wrong and clumsy. Looked up a thing again. I knew it already.",
+  "latestText": "I woke up. I feel rested.",
   "feelings": {
-    "mood": 74,
-    "joy": 81,
-    "wonder": 85,
+    "mood": 72,
+    "joy": 77,
+    "wonder": 80,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 13208,
+      "action": "sleep",
+      "text": "I woke up. I feel rested."
+    },
     {
       "tick": 13205,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 13202,
       "action": "piano",
       "text": "Played piano. The notes came out wrong and clumsy. Mixed three viola takes into one piece. I know mixing takes makes one piece."
-    },
-    {
-      "tick": 13201,
-      "action": "computer",
-      "text": "Worked on Bird listening at my computer. Wrote and ran crickets_before_and_now.js. No errors. It printed: before boring, now good. I know listening again felt good."
     }
   ],
   "pianoTakesCount": 413,
