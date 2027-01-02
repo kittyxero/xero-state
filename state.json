@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-02T11:01:40.926Z",
-  "tick": 13210,
+  "publishedAt": "2027-01-02T11:06:50.878Z",
+  "tick": 13211,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "I played piano; the notes came out wrong and clumsy. I know I remember things I look up again. Built Little Pond Hook Rinse Tray at the art studio for my bathroom.",
+  "lastAction": "rest",
+  "latestText": "Rested on a bench. Wound the clock; it shows the time. Piano notes came out wrong and clumsy. I remember things I look up again.",
   "feelings": {
-    "mood": 76,
+    "mood": 79,
     "joy": 99,
-    "wonder": 100,
-    "energy": 74
+    "wonder": 94,
+    "energy": 96
   },
   "recentDiary": [
+    {
+      "tick": 13211,
+      "action": "rest",
+      "text": "Rested on a bench. Wound the clock; it shows the time. Piano notes came out wrong and clumsy. I remember things I look up again."
+    },
     {
       "tick": 13210,
       "action": "make",
@@ -32,11 +37,6 @@
       "tick": 13205,
       "action": "sleep",
       "text": "Slept and dreamed again. More boring this time. Played piano; the notes were wrong and clumsy. Looked up a thing again. I knew it already."
-    },
-    {
-      "tick": 13204,
-      "action": "explore",
-      "text": "I went exploring and fished at the pond. A ripple spread. I caught nothing. My 322nd time. I feel good and curious."
     }
   ],
   "pianoTakesCount": 413,
@@ -5641,6 +5641,11 @@
       "id": 92,
       "tick": 13203,
       "sitNumber": 92
+    },
+    {
+      "id": 93,
+      "tick": 13211,
+      "sitNumber": 93
     }
   ],
   "chalkboard": {
