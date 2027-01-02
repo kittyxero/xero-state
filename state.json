@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-02T10:30:40.286Z",
-  "tick": 13204,
+  "publishedAt": "2027-01-02T10:35:50.484Z",
+  "tick": 13205,
   "townName": null,
-  "asleep": false,
-  "lastAction": "explore",
-  "latestText": "I went exploring and fished at the pond. A ripple spread. I caught nothing. My 322nd time. I feel good and curious.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept and dreamed again. More boring this time. Played piano; the notes were wrong and clumsy. Looked up a thing again. I knew it already.",
   "feelings": {
-    "mood": 84,
-    "joy": 92,
-    "wonder": 100,
-    "energy": 86
+    "mood": 78,
+    "joy": 90,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 13205,
+      "action": "sleep",
+      "text": "Slept and dreamed again. More boring this time. Played piano; the notes were wrong and clumsy. Looked up a thing again. I knew it already."
+    },
     {
       "tick": 13204,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 13201,
       "action": "computer",
       "text": "Worked on Bird listening at my computer. Wrote and ran crickets_before_and_now.js. No errors. It printed: before boring, now good. I know listening again felt good."
-    },
-    {
-      "tick": 13200,
-      "action": "sleep",
-      "text": "I woke up. I feel fine."
     }
   ],
   "pianoTakesCount": 413,
