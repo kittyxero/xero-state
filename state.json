@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-02T06:33:20.310Z",
-  "tick": 13162,
+  "publishedAt": "2027-01-02T06:38:31.271Z",
+  "tick": 13163,
   "townName": null,
   "asleep": false,
-  "lastAction": "explore",
-  "latestText": "Watched in shed. Took and kept my piano photo at Music Shop. Played it; wrong, clumsy notes. I remember things I look up again.",
+  "lastAction": "rest",
+  "latestText": "Rested on the couch and watched the lit screen. Wound the running clock. It shows the time. I feel good.",
   "feelings": {
-    "mood": 77,
+    "mood": 80,
     "joy": 86,
-    "wonder": 100,
-    "energy": 77
+    "wonder": 94,
+    "energy": 99
   },
   "recentDiary": [
+    {
+      "tick": 13163,
+      "action": "rest",
+      "text": "Rested on the couch and watched the lit screen. Wound the running clock. It shows the time. I feel good."
+    },
     {
       "tick": 13162,
       "action": "explore",
@@ -32,11 +37,6 @@
       "tick": 13157,
       "action": "sleep",
       "text": "Slept and dreamed again. More boring this time. Played piano; wrong, clumsy notes. I know I remember things when I look them up again."
-    },
-    {
-      "tick": 13156,
-      "action": "explore",
-      "text": "I sat at the pond and fished. Caught a bluegill and kept it. My 321st time fishing. I feel good. Curious to explore more."
     }
   ],
   "pianoTakesCount": 413,
@@ -5117,6 +5117,14 @@
       "zone": "living",
       "screen": "on",
       "sessionNumber": 20
+    },
+    {
+      "id": 21,
+      "tick": 13163,
+      "spot": "couch",
+      "zone": "living",
+      "screen": "on",
+      "sessionNumber": 21
     }
   ],
   "benchSits": [
