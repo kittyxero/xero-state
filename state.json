@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-02T11:12:03.366Z",
-  "tick": 13212,
+  "publishedAt": "2027-01-02T11:27:30.708Z",
+  "tick": 13213,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "The bell jingled when I went in. I played the viola. One line came out clean and steady, so I kept playing.",
+  "lastAction": "computer",
+  "latestText": "I used the computer. Code ran without errors and printed that I played viola. I know I remember lookups. My piano notes were wrong and clumsy.",
   "feelings": {
-    "mood": 83,
+    "mood": 87,
     "joy": 100,
     "wonder": 100,
-    "energy": 87
+    "energy": 79
   },
   "recentDiary": [
+    {
+      "tick": 13213,
+      "action": "computer",
+      "text": "I used the computer. Code ran without errors and printed that I played viola. I know I remember lookups. My piano notes were wrong and clumsy."
+    },
     {
       "tick": 13212,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 13209,
       "action": "explore",
       "text": "Explored again; more boring. Watching the pond, named it Pond Where My Hook Found No Fish. Piano sounded wrong and clumsy. Looked it up again; knew it already."
-    },
-    {
-      "tick": 13208,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 413,
@@ -653,18 +653,19 @@
         "today_mix_and_pond.js",
         "today_piano_and_pond.js",
         "today_piano_mix.js",
+        "today_viola_and_piano.js",
         "viola_line_today.js",
         "violin_today.js",
         "violin_try.js"
       ],
-      "sessions": 275,
+      "sessions": 276,
       "status": "open",
       "createdTick": 5365,
-      "updatedTick": 13135,
+      "updatedTick": 13213,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 13135,
-        "entryFile": "latest_viola_line.js",
+        "tick": 13213,
+        "entryFile": "today_viola_and_piano.js",
         "ok": true,
         "timedOut": false,
         "firstError": null
