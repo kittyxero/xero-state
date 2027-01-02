@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-02T19:58:20.273Z",
-  "tick": 13305,
+  "publishedAt": "2027-01-02T20:03:30.534Z",
+  "tick": 13306,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I sat and watched at the empty dirt plot at town's edge. I took a photo of the small hill and kept it. Curious.",
   "feelings": {
-    "mood": 87,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 91,
+    "joy": 89,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 13306,
+      "action": "explore",
+      "text": "I sat and watched at the empty dirt plot at town's edge. I took a photo of the small hill and kept it. Curious."
+    },
     {
       "tick": 13305,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 13300,
       "action": "make",
       "text": "Built Little Looked-Up Fact Pocket for my second bedroom. Played piano; notes sounded wrong and clumsy. I remember things I look up again."
-    },
-    {
-      "tick": 13299,
-      "action": "rest",
-      "text": "I rested. Wound the clock; it shows the time. I played piano. The notes sounded wrong and clumsy. I learned on the computer that I remember things I look up again."
     }
   ],
   "pianoTakesCount": 413,
@@ -5052,6 +5052,11 @@
       "name": "photo of the pond in the center of town",
       "kind": "photo",
       "foundTick": 13270
+    },
+    {
+      "name": "photo of a small hill at the edge of town",
+      "kind": "photo",
+      "foundTick": 13306
     }
   ],
   "couchSessions": [
