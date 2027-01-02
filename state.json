@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-02T22:38:30.844Z",
-  "tick": 13335,
+  "publishedAt": "2027-01-02T22:43:40.212Z",
+  "tick": 13336,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "Exploring again was more boring. I sat at the pond edge and fished. A ripple spread. I caught nothing. I feel okay now.",
   "feelings": {
-    "mood": 78,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 76,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 13336,
+      "action": "explore",
+      "text": "Exploring again was more boring. I sat at the pond edge and fished. A ripple spread. I caught nothing. I feel okay now."
+    },
     {
       "tick": 13335,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 13330,
       "action": "rest",
       "text": "Rested on a bench. Wound the clock; it shows the time. My piano notes were clumsy before. I know I remember what I look up."
-    },
-    {
-      "tick": 13329,
-      "action": "computer",
-      "text": "Used computer. Ran today_flute_and_piano.js. It said 25 flute notes came steadily. I played my piano before. Its notes were clumsy. Look-ups stay in my memory."
     }
   ],
   "pianoTakesCount": 413,
