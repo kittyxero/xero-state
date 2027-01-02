@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-02T22:02:23.261Z",
-  "tick": 13328,
+  "publishedAt": "2027-01-02T22:07:31.154Z",
+  "tick": 13329,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Music Shop bell jingled as I went in. I played 25 flute notes for about 15 seconds. They came steadily. I feel good.",
+  "lastAction": "computer",
+  "latestText": "Used computer. Ran today_flute_and_piano.js. It said 25 flute notes came steadily. I played my piano before. Its notes were clumsy. Look-ups stay in my memory.",
   "feelings": {
-    "mood": 81,
+    "mood": 85,
     "joy": 100,
-    "wonder": 93,
-    "energy": 91
+    "wonder": 100,
+    "energy": 83
   },
   "recentDiary": [
+    {
+      "tick": 13329,
+      "action": "computer",
+      "text": "Used computer. Ran today_flute_and_piano.js. It said 25 flute notes came steadily. I played my piano before. Its notes were clumsy. Look-ups stay in my memory."
+    },
     {
       "tick": 13328,
       "action": "piano",
@@ -32,17 +37,23 @@
       "tick": 13323,
       "action": "explore",
       "text": "I explored again. It was more boring this time. I passed the wooden benches. I still feel good."
-    },
-    {
-      "tick": 13322,
-      "action": "computer",
-      "text": "Sat in my desk chair. Wrote and ran bluegill_then_piano.js. No errors. I know look-ups stay in my memory. My piano notes were clumsy. More boring this time."
     }
   ],
   "pianoTakesCount": 413,
   "instrumentTakesCount": 353,
   "mixesCount": 339,
   "pieces": [
+    {
+      "id": 482,
+      "title": "today_flute_and_piano.js",
+      "text": "console.log(\"The Music Shop bell jingled when I went in. I played 25 flute notes in about 15 seconds. They came steadily.\");",
+      "createdTick": 13329,
+      "createdAt": "2027-01-02T22:02:19.735Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 481,
       "title": "edge_plot_today.js",
@@ -581,17 +592,6 @@
       "durationMs": null,
       "sourceTakeId": null,
       "drawing": null
-    },
-    {
-      "id": 432,
-      "title": "Clean and rough breaths",
-      "text": "A mix of my flute takes from ticks 12348, 12355, and 12377. 62 notes over about 32 seconds.",
-      "createdTick": 12440,
-      "createdAt": "2026-12-30T08:31:39.886Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
     }
   ],
   "projects": [
@@ -649,6 +649,7 @@
         "steady_flute_and_seeds.js",
         "three_flute_breaths.js",
         "three_flute_phrases.js",
+        "today_flute_and_piano.js",
         "today_flute_line.js",
         "today_memory.js",
         "today_mix.js",
@@ -661,14 +662,14 @@
         "violin_today.js",
         "violin_try.js"
       ],
-      "sessions": 279,
+      "sessions": 280,
       "status": "open",
       "createdTick": 5365,
-      "updatedTick": 13322,
+      "updatedTick": 13329,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 13322,
-        "entryFile": "bluegill_then_piano.js",
+        "tick": 13329,
+        "entryFile": "today_flute_and_piano.js",
         "ok": true,
         "timedOut": false,
         "firstError": null
@@ -2992,7 +2993,8 @@
     "Flute with Viola",
     "Three Viola Notes Together",
     "birds_chosen_today.js",
-    "edge_plot_today.js"
+    "edge_plot_today.js",
+    "today_flute_and_piano.js"
   ],
   "keptItems": [
     {
