@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-02T07:09:31.065Z",
-  "tick": 13169,
+  "publishedAt": "2027-01-02T07:14:40.211Z",
+  "tick": 13170,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel fine.",
+  "lastAction": "explore",
+  "latestText": "Explored again. More boring. Sat watching streets. Played piano; wrong, clumsy notes. Took and kept its photo. I remember what I look up again.",
   "feelings": {
-    "mood": 77,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 74,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 13170,
+      "action": "explore",
+      "text": "Explored again. More boring. Sat watching streets. Played piano; wrong, clumsy notes. Took and kept its photo. I remember what I look up again."
+    },
     {
       "tick": 13169,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 13164,
       "action": "make",
       "text": "Built Little Piano Try Bead Track for my second bedroom. Played piano; wrong, clumsy notes. I know I remember things I look up again."
-    },
-    {
-      "tick": 13163,
-      "action": "rest",
-      "text": "Rested on the couch and watched the lit screen. Wound the running clock. It shows the time. I feel good."
     }
   ],
   "pianoTakesCount": 413,
@@ -4955,6 +4955,11 @@
       "name": "photo of his piano, in the Music Shop",
       "kind": "photo",
       "foundTick": 13162
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 13170
     }
   ],
   "couchSessions": [
