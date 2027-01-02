@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-02T05:52:00.220Z",
-  "tick": 13154,
+  "publishedAt": "2027-01-02T05:57:14.402Z",
+  "tick": 13155,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "piano",
+  "latestText": "I played piano. The notes were wrong and clumsy. I mixed three viola takes on the computer. I know mixing takes makes one piece.",
   "feelings": {
-    "mood": 67,
-    "joy": 83,
-    "wonder": 80,
-    "energy": 100
+    "mood": 71,
+    "joy": 85,
+    "wonder": 85,
+    "energy": 91
   },
   "recentDiary": [
+    {
+      "tick": 13155,
+      "action": "piano",
+      "text": "I played piano. The notes were wrong and clumsy. I mixed three viola takes on the computer. I know mixing takes makes one piece."
+    },
     {
       "tick": 13154,
       "action": "sleep",
@@ -32,17 +37,23 @@
       "tick": 13149,
       "action": "piano",
       "text": "Went into the Music Shop. The bell jingled. Played 26 viola notes in about 16 seconds. They flowed, phrase after phrase. Felt worse this time."
-    },
-    {
-      "tick": 13148,
-      "action": "sleep",
-      "text": "I woke up. I feel okay."
     }
   ],
   "pianoTakesCount": 413,
   "instrumentTakesCount": 342,
-  "mixesCount": 334,
+  "mixesCount": 335,
   "pieces": [
+    {
+      "id": 473,
+      "title": "Viola by the pond",
+      "text": "Viola takes from ticks 13124, 13128, and 13136. 84 notes, about 24 seconds.",
+      "createdTick": 13155,
+      "createdAt": "2027-01-02T05:51:59.694Z",
+      "notes": null,
+      "durationMs": null,
+      "sourceTakeId": null,
+      "drawing": null
+    },
     {
       "id": 472,
       "title": "bench_photo_today.js",
@@ -577,17 +588,6 @@
       "text": "I layered my flute take from tick 12285, my flute take from tick 12297, and my flute take from tick 12324. 70 notes over about 26 seconds.",
       "createdTick": 12329,
       "createdAt": "2026-12-29T22:38:20.002Z",
-      "notes": null,
-      "durationMs": null,
-      "sourceTakeId": null,
-      "drawing": null
-    },
-    {
-      "id": 423,
-      "title": "Three flute breaths together",
-      "text": "Three flute takes layered together. 85 notes over about 26 seconds.",
-      "createdTick": 12291,
-      "createdAt": "2026-12-29T19:22:09.981Z",
       "notes": null,
       "durationMs": null,
       "sourceTakeId": null,
@@ -2932,7 +2932,8 @@
     "viola_line_today.js",
     "rested_clock_piano.js",
     "Viola in the sleepy shop",
-    "bench_photo_today.js"
+    "bench_photo_today.js",
+    "Viola by the pond"
   ],
   "keptItems": [
     {
