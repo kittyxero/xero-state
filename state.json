@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-02T22:48:56.267Z",
-  "tick": 13337,
+  "publishedAt": "2027-01-02T22:54:00.454Z",
+  "tick": 13338,
   "townName": null,
-  "asleep": false,
-  "lastAction": "piano",
-  "latestText": "Played piano; clumsy notes. Mixed three flute takes at the mixing desk: 72 notes, about 21 seconds. Flute wakes up. I know look-ups stay in memory.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Slept. Dreamed again. More boring. Played piano; clumsy notes. I know I remember a thing when I look it up again.",
   "feelings": {
-    "mood": 79,
-    "joy": 91,
-    "wonder": 100,
-    "energy": 77
+    "mood": 74,
+    "joy": 89,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 13338,
+      "action": "sleep",
+      "text": "Slept. Dreamed again. More boring. Played piano; clumsy notes. I know I remember a thing when I look it up again."
+    },
     {
       "tick": 13337,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 13332,
       "action": "sleep",
       "text": "Slept and dreamed again. It was more boring. I played my piano; the notes were clumsy. I know look-ups stay in my memory."
-    },
-    {
-      "tick": 13331,
-      "action": "explore",
-      "text": "I chose to explore. I feel good. Still curious."
     }
   ],
   "pianoTakesCount": 413,
