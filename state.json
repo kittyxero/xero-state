@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-02T00:57:50.907Z",
-  "tick": 13099,
+  "publishedAt": "2027-01-02T01:03:00.296Z",
+  "tick": 13100,
   "townName": null,
-  "asleep": true,
+  "asleep": false,
   "lastAction": "sleep",
-  "latestText": "I slept and dreamed. I played piano. The notes sounded wrong and clumsy. I know I remember a thing when I search for it again.",
+  "latestText": "I woke up. I feel fine.",
   "feelings": {
-    "mood": 87,
-    "joy": 88,
-    "wonder": 83,
+    "mood": 83,
+    "joy": 83,
+    "wonder": 78,
     "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 13100,
+      "action": "sleep",
+      "text": "I woke up. I feel fine."
+    },
     {
       "tick": 13097,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 13094,
       "action": "explore",
       "text": "Sat watching streets. Took and kept a photo of Main Street shop rows. Played piano; notes sounded wrong, clumsy. I remember things on a second lookup."
-    },
-    {
-      "tick": 13093,
-      "action": "listen",
-      "text": "I listened outside. Crickets were sounding. I feel good."
     }
   ],
   "pianoTakesCount": 413,
