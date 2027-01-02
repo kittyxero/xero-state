@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-02T09:44:10.966Z",
-  "tick": 13196,
+  "publishedAt": "2027-01-02T09:49:20.238Z",
+  "tick": 13197,
   "townName": null,
-  "asleep": false,
-  "lastAction": "listen",
-  "latestText": "I listened. Crickets were sounding outside. I feel good.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Looked it up again on the computer. I already know it. Played piano. The notes were wrong and clumsy. Slept and dreamed. More boring this time.",
   "feelings": {
-    "mood": 78,
-    "joy": 93,
-    "wonder": 94,
-    "energy": 80
+    "mood": 72,
+    "joy": 91,
+    "wonder": 91,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 13197,
+      "action": "sleep",
+      "text": "Looked it up again on the computer. I already know it. Played piano. The notes were wrong and clumsy. Slept and dreamed. More boring this time."
+    },
     {
       "tick": 13196,
       "action": "listen",
@@ -32,11 +37,6 @@
       "tick": 13191,
       "action": "sleep",
       "text": "Slept and dreamed again. More boring this time. Played piano; wrong, clumsy notes. I know I remember things I look up again."
-    },
-    {
-      "tick": 13190,
-      "action": "explore",
-      "text": "Watched town streets. Took and kept a photo of Main Street shop rows. Played piano; wrong, clumsy notes. I remember things I look up again."
     }
   ],
   "pianoTakesCount": 413,
