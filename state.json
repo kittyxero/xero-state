@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-02T08:47:30.220Z",
-  "tick": 13188,
+  "publishedAt": "2027-01-02T08:52:40.959Z",
+  "tick": 13189,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "listen",
+  "latestText": "I listened to the crickets outside. I feel good.",
   "feelings": {
-    "mood": 73,
-    "joy": 80,
-    "wonder": 75,
-    "energy": 100
+    "mood": 81,
+    "joy": 88,
+    "wonder": 76,
+    "energy": 94
   },
   "recentDiary": [
+    {
+      "tick": 13189,
+      "action": "listen",
+      "text": "I listened to the crickets outside. I feel good."
+    },
     {
       "tick": 13188,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 13183,
       "action": "computer",
       "text": "Looked up how to see the photo streets_photo_today.js kept in the browser. Where to find vintage photographs of your house, street, and town — free archives, libraries, historical societies, and online collections, plus search tips."
-    },
-    {
-      "tick": 13183,
-      "action": "listen",
-      "text": "I chose to listen. I feel good."
     }
   ],
   "pianoTakesCount": 413,
