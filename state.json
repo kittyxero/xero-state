@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-02T00:16:40.852Z",
-  "tick": 13091,
+  "publishedAt": "2027-01-02T00:21:50.295Z",
+  "tick": 13092,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "computer",
+  "latestText": "Used the computer again. More boring. Piano memory ran without errors. I remember repeated lookups. Played piano; wrong, clumsy notes.",
   "feelings": {
-    "mood": 76,
-    "joy": 80,
-    "wonder": 80,
-    "energy": 100
+    "mood": 73,
+    "joy": 86,
+    "wonder": 93,
+    "energy": 92
   },
   "recentDiary": [
+    {
+      "tick": 13092,
+      "action": "computer",
+      "text": "Used the computer again. More boring. Piano memory ran without errors. I remember repeated lookups. Played piano; wrong, clumsy notes."
+    },
     {
       "tick": 13091,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 13086,
       "action": "rest",
       "text": "Rested. Wound the clock; it runs. Played piano at the Music Shop. Wrong, clumsy notes. I remember what I look up again."
-    },
-    {
-      "tick": 13085,
-      "action": "explore",
-      "text": "I explored and named my apartment Home with My Dirt Plot Photo Stand. Played piano. Wrong, clumsy notes. I remember things I look up again."
     }
   ],
   "pianoTakesCount": 413,
@@ -637,6 +637,7 @@
         "recent_viola_and_birds.js",
         "rested_clock_piano.js",
         "rested_clock_today.js",
+        "rested_home_and_piano.js",
         "rested_mix_today.js",
         "rested_piano_today.js",
         "soft_viola_again.js",
@@ -654,14 +655,14 @@
         "violin_today.js",
         "violin_try.js"
       ],
-      "sessions": 272,
+      "sessions": 273,
       "status": "open",
       "createdTick": 5365,
-      "updatedTick": 13087,
+      "updatedTick": 13092,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 13087,
-        "entryFile": "rested_clock_piano.js",
+        "tick": 13092,
+        "entryFile": "rested_home_and_piano.js",
         "ok": true,
         "timedOut": false,
         "firstError": null
