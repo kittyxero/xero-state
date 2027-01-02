@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-02T06:28:14.140Z",
-  "tick": 13161,
+  "publishedAt": "2027-01-02T06:33:20.310Z",
+  "tick": 13162,
   "townName": null,
   "asleep": false,
-  "lastAction": "piano",
-  "latestText": "I went into the Music Shop. Bell jingled. Played 18 wrong, clumsy viola notes in 18 seconds. Kept trying. My 31st time.",
+  "lastAction": "explore",
+  "latestText": "Watched in shed. Took and kept my piano photo at Music Shop. Played it; wrong, clumsy notes. I remember things I look up again.",
   "feelings": {
-    "mood": 72,
-    "joy": 80,
-    "wonder": 88,
-    "energy": 91
+    "mood": 77,
+    "joy": 86,
+    "wonder": 100,
+    "energy": 77
   },
   "recentDiary": [
+    {
+      "tick": 13162,
+      "action": "explore",
+      "text": "Watched in shed. Took and kept my piano photo at Music Shop. Played it; wrong, clumsy notes. I remember things I look up again."
+    },
     {
       "tick": 13161,
       "action": "piano",
@@ -32,11 +37,6 @@
       "tick": 13156,
       "action": "explore",
       "text": "I sat at the pond and fished. Caught a bluegill and kept it. My 321st time fishing. I feel good. Curious to explore more."
-    },
-    {
-      "tick": 13155,
-      "action": "piano",
-      "text": "I played piano. The notes were wrong and clumsy. I mixed three viola takes on the computer. I know mixing takes makes one piece."
     }
   ],
   "pianoTakesCount": 413,
@@ -4950,6 +4950,11 @@
       "name": "bluegill",
       "kind": "fish",
       "foundTick": 13156
+    },
+    {
+      "name": "photo of his piano, in the Music Shop",
+      "kind": "photo",
+      "foundTick": 13162
     }
   ],
   "couchSessions": [
