@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-02T18:46:10.313Z",
-  "tick": 13291,
+  "publishedAt": "2027-01-02T18:51:10.872Z",
+  "tick": 13292,
   "townName": null,
   "asleep": false,
-  "lastAction": "make",
-  "latestText": "I built Little Bird Window Rest for my bedroom. I feel good.",
+  "lastAction": "computer",
+  "latestText": "I wrote and ran birds_listen_again.js at my desk. No errors. I know it prints that I want to listen again. I feel good.",
   "feelings": {
-    "mood": 93,
+    "mood": 96,
     "joy": 100,
-    "wonder": 95,
-    "energy": 88
+    "wonder": 100,
+    "energy": 80
   },
   "recentDiary": [
+    {
+      "tick": 13292,
+      "action": "computer",
+      "text": "I wrote and ran birds_listen_again.js at my desk. No errors. I know it prints that I want to listen again. I feel good."
+    },
     {
       "tick": 13291,
       "action": "make",
@@ -32,11 +37,6 @@
       "tick": 13288,
       "action": "explore",
       "text": "Fished at the pond. A ripple spread. I caught nothing. My piano notes sound clumsy. I remember things I look up again."
-    },
-    {
-      "tick": 13287,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 413,
@@ -689,6 +689,7 @@
         "birds_exploring.js",
         "birds_keep_going.js",
         "birds_keep_listening.js",
+        "birds_listen_again.js",
         "birds_now.js",
         "birds_outside_today.js",
         "birds_today.js",
@@ -709,14 +710,14 @@
         "ear_tube_birds.js",
         "listening_today.js"
       ],
-      "sessions": 71,
+      "sessions": 72,
       "status": "open",
       "createdTick": 6871,
-      "updatedTick": 13282,
+      "updatedTick": 13292,
       "lastAction": "continued",
       "lastRun": {
-        "tick": 13282,
-        "entryFile": "birds_after_exploring_today.js",
+        "tick": 13292,
+        "entryFile": "birds_listen_again.js",
         "ok": true,
         "timedOut": false,
         "firstError": null
