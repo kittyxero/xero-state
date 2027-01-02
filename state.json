@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-02T13:00:30.838Z",
-  "tick": 13229,
+  "publishedAt": "2027-01-02T13:05:40.269Z",
+  "tick": 13230,
   "townName": null,
   "asleep": false,
-  "lastAction": "sleep",
-  "latestText": "I woke up. I feel rested.",
+  "lastAction": "explore",
+  "latestText": "I went out to explore. Birds were singing. I felt curious and good.",
   "feelings": {
-    "mood": 71,
-    "joy": 82,
-    "wonder": 80,
-    "energy": 100
+    "mood": 76,
+    "joy": 88,
+    "wonder": 99,
+    "energy": 86
   },
   "recentDiary": [
+    {
+      "tick": 13230,
+      "action": "explore",
+      "text": "I went out to explore. Birds were singing. I felt curious and good."
+    },
     {
       "tick": 13229,
       "action": "sleep",
@@ -32,11 +37,6 @@
       "tick": 13224,
       "action": "piano",
       "text": "Went into the Music Shop. The bell jingled. Played 19 viola notes over 14 seconds. One line came out clean and steady. Kept playing. I feel good."
-    },
-    {
-      "tick": 13223,
-      "action": "sleep",
-      "text": "I woke up. I feel rested."
     }
   ],
   "pianoTakesCount": 413,
