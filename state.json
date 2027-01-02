@@ -1,18 +1,23 @@
 {
   "v": 1,
-  "publishedAt": "2027-01-02T12:03:40.251Z",
-  "tick": 13219,
+  "publishedAt": "2027-01-02T12:08:50.589Z",
+  "tick": 13220,
   "townName": null,
-  "asleep": false,
-  "lastAction": "computer",
-  "latestText": "Used my computer. I remember things I look up. Ran my file: viola line clean and steady. Piano notes were wrong and clumsy.",
+  "asleep": true,
+  "lastAction": "sleep",
+  "latestText": "Went to sleep and dreamed again. I played piano; the notes were wrong and clumsy. I know I remember things I look up. Dreaming again was more boring.",
   "feelings": {
-    "mood": 87,
-    "joy": 95,
-    "wonder": 100,
-    "energy": 78
+    "mood": 81,
+    "joy": 93,
+    "wonder": 97,
+    "energy": 100
   },
   "recentDiary": [
+    {
+      "tick": 13220,
+      "action": "sleep",
+      "text": "Went to sleep and dreamed again. I played piano; the notes were wrong and clumsy. I know I remember things I look up. Dreaming again was more boring."
+    },
     {
       "tick": 13219,
       "action": "computer",
@@ -32,11 +37,6 @@
       "tick": 13214,
       "action": "sleep",
       "text": "I went to sleep and dreamed. I played my piano. The notes sounded wrong and clumsy. I know I remember things I look up."
-    },
-    {
-      "tick": 13213,
-      "action": "computer",
-      "text": "I used the computer. Code ran without errors and printed that I played viola. I know I remember lookups. My piano notes were wrong and clumsy."
     }
   ],
   "pianoTakesCount": 413,
